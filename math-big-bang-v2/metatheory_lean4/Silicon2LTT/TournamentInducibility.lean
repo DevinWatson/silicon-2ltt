@@ -335,9 +335,10 @@ def evalSparseQuad : List SparseEntry → (Nat → Int) → Int
   | [], _ => 0
   | e :: rest, w => e.2.2 * (w e.1 * w e.2.1) + evalSparseQuad rest w
 
-def sparseSymCoeff : List SparseEntry → Nat → Nat → Int
-  | [], _, _ => 0
-  | e :: rest, i, j =>
+def sparseSymCoeff (entries : List SparseEntry) (i j : Nat) : Int :=
+  match entries with
+  | [] => 0
+  | e :: rest =>
     (if e.1 = i ∧ e.2.1 = j then e.2.2 else 0) +
     (if e.2.1 = i ∧ e.1 = j then e.2.2 else 0) +
     sparseSymCoeff rest i j
@@ -394,7 +395,7 @@ theorem two_mul_evalSparseQuad (entries : List SparseEntry) (m : Nat) (w : Nat �
       rw [sumRange_add, sumRange_add]
       apply sumRange_congr
       intro j _
-      unfold sparseSymCoeff
+      simp only [sparseSymCoeff]
       rw [Int.add_mul, Int.add_mul]
     rw [h_split,
         point_quad_sum m e.1 e.2.1 e.2.2 w he.1 he.2,
@@ -556,12 +557,12 @@ def vecGet (v : List Int) (i : Nat) : Int := listGetInt v i
 def evalCutAtGraph (lLcm : Int) (c : DualCut) (g : Nat) : Int :=
   match c.blk with
   | 0 => (lLcm / 30) * blk0Quad g (vecGet c.vec)
-  | 1 => (lLcm / 60) * blk1Quad g (vecGet c.vec)
-  | 2 => (lLcm / 20) * blk2Quad g (vecGet c.vec)
+  | 1 => (lLcm / 120) * blk1Quad g (vecGet c.vec)
+  | 2 => (lLcm / 120) * blk2Quad g (vecGet c.vec)
   | _ => 0
 
 theorem dualCut_psd {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
-    (lLcm : Int) (h0 : 0 ≤ lLcm / 30) (h1 : 0 ≤ lLcm / 60) (h2 : 0 ≤ lLcm / 20)
+    (lLcm : Int) (h0 : 0 ≤ lLcm / 30) (h1 : 0 ≤ lLcm / 120) (h2 : 0 ≤ lLcm / 120)
     (c : DualCut) :
     0 ≤ (c.weight : Int) * sumRange 12 (fun g => p g * evalCutAtGraph lLcm c g) := by
   have hw : (0 : Int) ≤ (c.weight : Int) := by omega
@@ -574,16 +575,16 @@ theorem dualCut_psd {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
       exact sumRange_congr (fun g _ => by rw [← Int.mul_assoc, Int.mul_comm (p g) (lLcm / 30), Int.mul_assoc])
     rw [heq]
     exact Int.mul_nonneg h0 (hp.psd0 (vecGet c.vec))
-  · have heq : sumRange 12 (fun g => p g * ((lLcm / 60) * blk1Quad g (vecGet c.vec))) =
-        (lLcm / 60) * sumRange 12 (fun g => p g * blk1Quad g (vecGet c.vec)) := by
+  · have heq : sumRange 12 (fun g => p g * ((lLcm / 120) * blk1Quad g (vecGet c.vec))) =
+        (lLcm / 120) * sumRange 12 (fun g => p g * blk1Quad g (vecGet c.vec)) := by
       rw [sumRange_mul_left]
-      exact sumRange_congr (fun g _ => by rw [← Int.mul_assoc, Int.mul_comm (p g) (lLcm / 60), Int.mul_assoc])
+      exact sumRange_congr (fun g _ => by rw [← Int.mul_assoc, Int.mul_comm (p g) (lLcm / 120), Int.mul_assoc])
     rw [heq]
     exact Int.mul_nonneg h1 (hp.psd1 (vecGet c.vec))
-  · have heq : sumRange 12 (fun g => p g * ((lLcm / 20) * blk2Quad g (vecGet c.vec))) =
-        (lLcm / 20) * sumRange 12 (fun g => p g * blk2Quad g (vecGet c.vec)) := by
+  · have heq : sumRange 12 (fun g => p g * ((lLcm / 120) * blk2Quad g (vecGet c.vec))) =
+        (lLcm / 120) * sumRange 12 (fun g => p g * blk2Quad g (vecGet c.vec)) := by
       rw [sumRange_mul_left]
-      exact sumRange_congr (fun g _ => by rw [← Int.mul_assoc, Int.mul_comm (p g) (lLcm / 20), Int.mul_assoc])
+      exact sumRange_congr (fun g _ => by rw [← Int.mul_assoc, Int.mul_comm (p g) (lLcm / 120), Int.mul_assoc])
     rw [heq]
     exact Int.mul_nonneg h2 (hp.psd2 (vecGet c.vec))
   · have hz : sumRange 12 (fun g => p g * 0) = 0 :=
@@ -591,38 +592,40 @@ theorem dualCut_psd {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
     rw [hz]
     exact Int.le_refl 0
 
-def dualSosSum (lLcm : Int) : List DualCut → (Nat → Int) → Int
-  | [], _ => 0
-  | c :: rest, p =>
+def dualSosSum (lLcm : Int) (cuts : List DualCut) (p : Nat → Int) : Int :=
+  match cuts with
+  | [] => 0
+  | c :: rest =>
     (c.weight : Int) * sumRange 12 (fun g => p g * evalCutAtGraph lLcm c g) +
       dualSosSum lLcm rest p
 
-def dualSosCoeff (lLcm : Int) : List DualCut → Nat → Int
-  | [], _ => 0
-  | c :: rest, g => (c.weight : Int) * evalCutAtGraph lLcm c g + dualSosCoeff lLcm rest g
+def dualSosCoeff (lLcm : Int) (cuts : List DualCut) (g : Nat) : Int :=
+  match cuts with
+  | [] => 0
+  | c :: rest => (c.weight : Int) * evalCutAtGraph lLcm c g + dualSosCoeff lLcm rest g
 
 theorem dualSosSum_nonneg {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
-    (lLcm : Int) (h0 : 0 ≤ lLcm / 30) (h1 : 0 ≤ lLcm / 60) (h2 : 0 ≤ lLcm / 20)
+    (lLcm : Int) (h0 : 0 ≤ lLcm / 30) (h1 : 0 ≤ lLcm / 120) (h2 : 0 ≤ lLcm / 120)
     (cuts : List DualCut) :
     0 ≤ dualSosSum lLcm cuts p := by
   induction cuts with
   | nil => exact Int.le_refl 0
   | cons c rest ih =>
-    unfold dualSosSum
+    simp only [dualSosSum]
     exact Int.add_le_add (dualCut_psd hp lLcm h0 h1 h2 c) ih
 
 theorem dualSosSum_eq_sumRange (lLcm : Int) (cuts : List DualCut) (p : Nat → Int) :
     dualSosSum lLcm cuts p = sumRange 12 (fun g => p g * dualSosCoeff lLcm cuts g) := by
   induction cuts with
   | nil =>
-    unfold dualSosSum
+    simp only [dualSosSum]
     symm
     exact (sumRange_congr (fun g _ => by simp [dualSosCoeff, Int.mul_zero])).trans (sumRange_zero 12)
   | cons c rest ih =>
-    unfold dualSosSum
+    simp only [dualSosSum]
     rw [ih, sumRange_mul_left, sumRange_add]
     exact sumRange_congr (fun g _ => by
-      unfold dualSosCoeff
+      simp only [dualSosCoeff]
       rw [Int.mul_add, ← Int.mul_assoc, Int.mul_comm (c.weight : Int) (p g), Int.mul_assoc])
 
 theorem indicator12_sum (hIdx : Nat) (hh : hIdx < 12) (p : Nat → Int) :
@@ -643,7 +646,7 @@ theorem indicator12_sum (hIdx : Nat) (hh : hIdx < 12) (p : Nat → Int) :
 theorem prove_flag_upper_bound
     (hIdx : Nat) (hh : hIdx < 12) (num den dAll lLcm : Int) (cuts : List DualCut)
     (hd : 0 < dAll) (hden : 0 < den)
-    (hl0 : 0 ≤ lLcm / 30) (hl1 : 0 ≤ lLcm / 60) (hl2 : 0 ≤ lLcm / 20)
+    (hl0 : 0 ≤ lLcm / 30) (hl1 : 0 ≤ lLcm / 120) (hl2 : 0 ≤ lLcm / 120)
     (hcert : checkAll 12 (fun g =>
       decide (dAll * (if g = hIdx then (1 : Int) else 0) + dualSosCoeff lLcm cuts g ≤ (dAll * num) / den)) = true)
     (hdiv : den * ((dAll * num) / den) = dAll * num) :
@@ -696,20 +699,22 @@ theorem prove_flag_upper_bound
 def primalDot (m : Nat) (u : List Int) (w : Nat → Int) : Int :=
   sumRange m (fun i => vecGet u i * w i)
 
-def primalSosEval (m : Nat) : List (Nat × List Int) → (Nat → Int) → Int
-  | [], _ => 0
-  | c :: rest, w => (c.1 : Int) * (primalDot m c.2 w * primalDot m c.2 w) + primalSosEval m rest w
+def primalSosEval (m : Nat) (cuts : List (Nat × List Int)) (w : Nat → Int) : Int :=
+  match cuts with
+  | [] => 0
+  | c :: rest => (c.1 : Int) * (primalDot m c.2 w * primalDot m c.2 w) + primalSosEval m rest w
 
-def primalSosMat : List (Nat × List Int) → Nat → Nat → Int
-  | [], _, _ => 0
-  | c :: rest, i, j => (c.1 : Int) * (vecGet c.2 i * vecGet c.2 j) + primalSosMat rest i j
+def primalSosMat (cuts : List (Nat × List Int)) (i j : Nat) : Int :=
+  match cuts with
+  | [] => 0
+  | c :: rest => (c.1 : Int) * (vecGet c.2 i * vecGet c.2 j) + primalSosMat rest i j
 
 theorem primalSosEval_nonneg (m : Nat) (cuts : List (Nat × List Int)) (w : Nat → Int) :
     0 ≤ primalSosEval m cuts w := by
   induction cuts with
   | nil => exact Int.le_refl 0
   | cons c rest ih =>
-    unfold primalSosEval
+    simp only [primalSosEval]
     have hc : (0 : Int) ≤ (c.1 : Int) := by omega
     exact Int.add_le_add (Int.mul_nonneg hc (sq_nonneg _)) ih
 
@@ -734,22 +739,22 @@ theorem primalSosEval_eq_mat (m : Nat) (cuts : List (Nat × List Int)) (w : Nat 
       sumRange m (fun i => sumRange m (fun j => primalSosMat cuts i j * (w i * w j))) := by
   induction cuts with
   | nil =>
-    unfold primalSosEval
+    simp only [primalSosEval]
     symm
     have hz : ∀ i, i < m → sumRange m (fun j => primalSosMat [] i j * (w i * w j)) = 0 := by
       intro i _
       exact (sumRange_congr (fun j _ => by simp [primalSosMat, Int.zero_mul])).trans (sumRange_zero m)
     exact (sumRange_congr hz).trans (sumRange_zero m)
   | cons c rest ih =>
-    unfold primalSosEval
+    simp only [primalSosEval]
     rw [ih, primalDot_sq_eq, sumRange_mul_left, sumRange_add]
     apply sumRange_congr
     intro i _
     rw [sumRange_mul_left, sumRange_add]
     apply sumRange_congr
     intro j _
-    unfold primalSosMat
-    rw [Int.add_mul, Int.mul_assoc]
+    simp only [primalSosMat]
+    rw [Int.add_mul, Int.mul_assoc (c.1 : Int) (vecGet c.2 i * vecGet c.2 j) (w i * w j)]
 
 def primalBlockSymMat (entriesFn : Nat → List SparseEntry) (p : Nat → Int) (i j : Nat) : Int :=
   sumRange 12 (fun g => p g * sparseSymCoeff (entriesFn g) i j)
