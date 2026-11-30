@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "phase": "3c",
+  "track": "DBall_ContinuumCert_and_RH_Min",
+  "suite": "tests/test_frontier_rhmin.py",
+  "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Phase 3C DBall<L> ContinuumCert and Frontier Track RH-Min certified engineering receipt. NO route to the Riemann Hypothesis is claimed by anyone and none is known. Finite-width Weil positivity, Li coefficients, Lagarias/Robin integer evaluations, Beurling falsifier screens, and F_2[x] vs Z carry-dictionary data say NOTHING about Riemann zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "WEIL-1952",
+      "citation": "A. Weil (1952), Sur les 'formules explicites' de la theorie des nombres premiers, Comm. Sem. Math. Univ. Lund"
+    },
+    {
+      "id": "LI-1997",
+      "citation": "X.-J. Li (1997), The positivity of a sequence of numbers and the Riemann hypothesis, J. Number Theory 65, 325-333"
+    },
+    {
+      "id": "LAGARIAS-2002",
+      "citation": "J. C. Lagarias (2002), An elementary problem equivalent to the Riemann hypothesis, Amer. Math. Monthly 109(6), 534-543"
+    },
+    {
+      "id": "ROBIN-1984",
+      "citation": "G. Robin (1984), Grandes valeurs de la fonction somme des diviseurs et hypothese de Riemann, J. Math. Pures Appl. 63, 187-213"
+    },
+    {
+      "id": "DMV-2006",
+      "citation": "H. G. Diamond, H. L. Montgomery, U. M. A. Vorhauer (2006), Beurling primes with large oscillation, Math. Ann. 334, 1-36"
+    },
+    {
+      "id": "WEIL-1948",
+      "citation": "A. Weil (1948), Sur les courbes algebriques et les varietes qui s'en deduisent (RH over F_q[t])"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "bb3_rh_carry_hsaco",
+      "src_path": "kernels/bb3_rh_carry.hip",
+      "src_blake3": "26c5483b20eff205d4d17ed482ab7f549f7ae8aa447a94bcc241283ab974c851",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_rh_carry.hsaco",
+      "bin_blake3": "a82ca455cc4423ba69f5462eccc60b066ec526b53a459c91a5f8d29956e2011e"
+    },
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "hsaco_audit": {
+    "hip_source_violations": 0,
+    "hsaco_isa_violations": 0,
+    "hsaco_path": "E:\\math-big-bang-v2\\hsaco\\bb3_rh_carry.hsaco",
+    "hsaco_blake3": "a82ca455cc4423ba69f5462eccc60b066ec526b53a459c91a5f8d29956e2011e"
+  },
+  "slab_export_dir": "E:\\math-big-bang-v2\\frontier_rhmin",
+  "slabs_exported": {
+    "anti_vac_cont_1": {
+      "id": "ANTI-VAC-CONT-1",
+      "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_1_realim.slab",
+      "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_1_realim_raw.json",
+      "merkle_root": "424dae679101353f176fcd49ca598cdb2d1d98fc9a49f8fcea0c66b291597d56",
+      "units": 22,
+      "imports": 103,
+      "zone_a_len": 28672,
+      "witness_count": 16
+    },
+    "anti_vac_cont_2": [
+      {
+        "id": "ANTI-VAC-CONT-2-L1",
+        "L": 1,
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L1.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L1_raw.json",
+        "merkle_root": "bec20bed80c46b50dad9a9bfdae0419528f7156301681eb06bb2acdec94af80b",
+        "vm_steps_ref": 888
+      },
+      {
+        "id": "ANTI-VAC-CONT-2-L2",
+        "L": 2,
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L2.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L2_raw.json",
+        "merkle_root": "ac4184e8d02b5cdf577e766aae69d5817cfccdf5014c4d4f504b0e1b4c08d7aa",
+        "vm_steps_ref": 1011
+      },
+      {
+        "id": "ANTI-VAC-CONT-2-L4",
+        "L": 4,
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L4.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L4_raw.json",
+        "merkle_root": "30b77a2e4a3f6fd593423e504ab458387aa075807e4594e2950dad4b58ba14fd",
+        "vm_steps_ref": 1257
+      },
+      {
+        "id": "ANTI-VAC-CONT-2-L8",
+        "L": 8,
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L8.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_2_L8_raw.json",
+        "merkle_root": "6ff5f0ebef8afd1018f53e5e9ca8185e12ad8ba0271c9c02de5511583726561a",
+        "vm_steps_ref": 1749
+      }
+    ],
+    "cont_3_and_positives": {
+      "pos_chart_cover": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_chart_cover.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_chart_cover_raw.json",
+        "merkle_root": "adf81ff8ba086b2c3c794176e0eae9a718a3853e5b71efb5646ebaad6166cdfa"
+      },
+      "anti_vac_cont_3a": {
+        "id": "ANTI-VAC-CONT-3a",
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_3a_chart_gap.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_3a_chart_gap_raw.json",
+        "merkle_root": "18d1dd9645003247b67ef080f2165d3ab76b3c3912cf58a6c6ce35e66b38c074"
+      },
+      "pos_banach_radii": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_banach_radii.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_banach_radii_raw.json",
+        "merkle_root": "2ae948145a6e8c20e322b2df747a32a0be49ea6693b648cf136c39958c7cbded"
+      },
+      "anti_vac_cont_3b": {
+        "id": "ANTI-VAC-CONT-3b",
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_3b_banach_rstar.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_cont_3b_banach_rstar_raw.json",
+        "merkle_root": "172dbd9ba066c30318130aae7bac7f6af3e40d1ad210c26c0e51bf7800bd30b4"
+      },
+      "pos_taylor_zono": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_taylor_zono.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_taylor_zono_raw.json",
+        "merkle_root": "aae4dc24b14e44ce76e2423dc3ceffc8d79aef920f62837948aab0b75f112c9b"
+      }
+    },
+    "weil": {
+      "pos_weil_psd_z8": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_weil_psd_z8.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_weil_psd_z8_raw.json",
+        "merkle_root": "815cca8888c9abc2ce86554750840808d2af8d24200b11306f4b51c0006dcf93",
+        "ldlt_ok": true,
+        "vm_steps_ref": 21105,
+        "n": 8,
+        "mode": 3,
+        "prog_words": 324,
+        "data_words": 49,
+        "zone_a_len": 12288,
+        "gershgorin_max_err": 2,
+        "min_pivot_num": 6685
+      },
+      "anti_vac_rh_1": {
+        "id": "ANTI-VAC-RH-1",
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_1_weil_beurling.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_1_weil_beurling_raw.json",
+        "merkle_root": "9cf3a0d856142b17d396cb4e2f3d386722d9a822b4bf5abf826b7e4f53c48bbb",
+        "witness_c": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "quad_val": -12,
+        "quad_val_hi": -3082,
+        "pos_tot": 2,
+        "neg_tot": 14
+      }
+    },
+    "li_lagarias_robin": {
+      "pos_li_nonneg": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_li_nonneg.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_li_nonneg_raw.json",
+        "merkle_root": "4a5a1716ff9c7f0c81386f816f580b3bf4f6e209ccd5c88874999de675cb8e19",
+        "count": 8
+      },
+      "anti_vac_rh_2": {
+        "id": "ANTI-VAC-RH-2",
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_2_li_neg.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_2_li_neg_raw.json",
+        "merkle_root": "0449e2aa8732378b570a9bde2e69efeff7403497f7c7b4da7ce29631d01eb644"
+      },
+      "pos_lagarias_robin": {
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_lagarias_robin.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\pos_lagarias_robin_raw.json",
+        "merkle_root": "f0d2b721dbc1698648ddd9c09f69e6f6bbd7a82b9513210a54bbc7a5d1721589",
+        "entries": 7,
+        "vm_steps_ref": 93524
+      },
+      "anti_vac_rh_3": {
+        "id": "ANTI-VAC-RH-3",
+        "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_3_robin_5040.slab",
+        "raw_path": "E:\\math-big-bang-v2\\frontier_rhmin\\anti_vac_rh_3_robin_5040_raw.json",
+        "merkle_root": "e752ea40bc0771e0c41d27c1c24eccaefb729f381e2a3568b15cde523368e5bb",
+        "n": 5040,
+        "sigma": 19344,
+        "vm_steps_ref": 15374
+      }
+    },
+    "carry_f2_vs_z": {
+      "slab_path": "E:\\math-big-bang-v2\\frontier_rhmin\\carry_f2_frobenius_vs_z.slab",
+      "merkle_root": "95321d93dd7995f90f9b8da639f67b1ffea7b2bd17b8ba9cb755f0e2032b8bbb"
+    }
+  },
+  "carry_dictionary_gpu": {
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "runtime_ver": 60551382,
+    "hsaco_path": "E:\\math-big-bang-v2\\hsaco\\bb3_rh_carry.hsaco",
+    "hsaco_blake3": "a82ca455cc4423ba69f5462eccc60b066ec526b53a459c91a5f8d29956e2011e",
+    "n_small": 16384,
+    "n_large": 262144,
+    "carry_gpu_small_blake3": "0cc741ae43fe0a571639f348cf40d0bdfa16c55ac46721d33d3d15acfc90c346",
+    "carry_cpu_small_blake3": "0cc741ae43fe0a571639f348cf40d0bdfa16c55ac46721d33d3d15acfc90c346",
+    "carry_chunked_b_div_4_blake3": "0cc741ae43fe0a571639f348cf40d0bdfa16c55ac46721d33d3d15acfc90c346",
+    "carry_gpu_large_blake3": "e931eb45e7bf17c99b24b063d40df7b30da1a2f06a7af4dcd2194c37e47c49ba",
+    "carry_replay_exact": true,
+    "chunk_invariance_exact": true,
+    "elapsed_small_ns": 1038600,
+    "elapsed_large_ns": 1164600,
+    "evals_per_sec_small": 15775081,
+    "evals_per_sec_large": 225093594,
+    "throughput_scale_x100": 1426,
+    "sync_small_ns": 1002900,
+    "sync_large_ns": 1137200,
+    "carry_summary_large": {
+      "count": 262144,
+      "frob_f2_nonzero_count": 0,
+      "z_frob_nonzero_count": 262144,
+      "mean_carry_pop_x100": 6088,
+      "total_sigma_z": 55638016,
+      "total_sigma_f2": 45522944,
+      "quadric_exact_zero_z": 0,
+      "quadric_exact_zero_f2": 0
+    },
+    "dball1_batch_count": 16384,
+    "dball1_gpu_blake3": "ee36d0ac5623c31d64608f6d9d17491d456d36be3fdf766b4f435f1b439efa13",
+    "dball1_cpu_blake3": "ee36d0ac5623c31d64608f6d9d17491d456d36be3fdf766b4f435f1b439efa13",
+    "dball1_replay_exact": true
+  },
+  "beurling_litmus": {
+    "num_gpu_candidates": 4096,
+    "gpu_blake3": "a01968766c3b23a7b7ba8962f8e116005fb412a79ddd73aa72e0a45c8560b074",
+    "cpu_blake3": "a01968766c3b23a7b7ba8962f8e116005fb412a79ddd73aa72e0a45c8560b074",
+    "gpu_cpu_replay_exact": true,
+    "elapsed_ns": 181500,
+    "sync_ns": 173200,
+    "neg_count_f2": 0,
+    "neg_count_z": 0,
+    "neg_count_beurling_a": 1589,
+    "discriminating_vector_count": 1589,
+    "beurling_a_min_quad_val": -22000065,
+    "beurling_a_min_quad_vec": [
+      7,
+      7,
+      7,
+      7,
+      5,
+      2,
+      5,
+      5
+    ],
+    "beurling_b_neg_li_indices": [
+      7,
+      8
+    ],
+    "det2_f2": 1241801145,
+    "det2_z": 42734821,
+    "det2_beurling_a": -938922936,
+    "weak_pruned_count": 4,
+    "weak_total_count": 4,
+    "discriminating_retained_count": 4,
+    "discriminating_total_count": 4,
+    "candidates": [
+      {
+        "id": "L1_weil_diag_pos",
+        "category": "weak",
+        "description": "Weil diagonal positivity W_{0,0} > 0",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": true,
+        "beurling_system": "Beurling-A",
+        "decision": "PRUNED"
+      },
+      {
+        "id": "L2_weil_trace_pos",
+        "category": "weak",
+        "description": "Weil matrix trace tr(W) > 0",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": true,
+        "beurling_system": "Beurling-A",
+        "decision": "PRUNED"
+      },
+      {
+        "id": "L3_chebyshev_pnt_band",
+        "category": "weak",
+        "description": "Chebyshev PNT density band 1/2 <= psi(e^2)/e^2 <= 3/2",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": true,
+        "beurling_system": "Beurling-B",
+        "decision": "PRUNED"
+      },
+      {
+        "id": "L4_mertens_log_weight_pos",
+        "category": "weak",
+        "description": "First-order prime-power weight positivity sum log(q)/sqrt(q) > 0",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": true,
+        "beurling_system": "Beurling-A",
+        "decision": "PRUNED"
+      },
+      {
+        "id": "D1_weil_full_quadratic_psd_gpu",
+        "category": "discriminating",
+        "description": "Full 8x8 Weil quadratic form c^T W c >= 0 across 4,096 GPU-screened vectors",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": false,
+        "beurling_system": "Beurling-A",
+        "decision": "RETAINED"
+      },
+      {
+        "id": "D2_weil_schur_ldlt_min_pivot",
+        "category": "discriminating",
+        "description": "Exact rational LDLT / Schur complement minimum pivot > 0",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": false,
+        "beurling_system": "Beurling-A",
+        "decision": "RETAINED"
+      },
+      {
+        "id": "D3_li_nonneg_all_k_1_to_8",
+        "category": "discriminating",
+        "description": "Exact DBall<4> Li positivity lambda_k > 0 for k = 1..8",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": false,
+        "beurling_system": "Beurling-B",
+        "decision": "RETAINED"
+      },
+      {
+        "id": "D4_weil_pair_det_2x2",
+        "category": "discriminating",
+        "description": "Off-diagonal 2x2 principal minor W_{0,0}*W_{2,2} - W_{0,2}^2 > 0",
+        "pass_f2": true,
+        "pass_z": true,
+        "pass_beurling": false,
+        "beurling_system": "Beurling-A",
+        "decision": "RETAINED"
+      }
+    ]
+  },
+  "delta_mdl_benchmark": {
+    "rule": "Playbook Rule #1 (REAL Measured Ring-2 DeltaMDL: Naive Unrolled Full-Matrix vs O(1)-Code Looped Toeplitz-LDLT)",
+    "looped_prog_words_constant": 324,
+    "widths": [
+      {
+        "n": 4,
+        "naive_zone_a_bytes": 24576,
+        "looped_zone_a_bytes": 12288,
+        "naive_zone_a_bits": 196608,
+        "looped_zone_a_bits": 98304,
+        "delta_mdl_zone_a_bits": 98304,
+        "zone_a_compression_ratio_x100": 200,
+        "naive_prog_words": 2040,
+        "naive_data_words": 41,
+        "looped_prog_words": 324,
+        "looped_data_words": 19,
+        "naive_slice_bits": 133184,
+        "looped_slice_bits": 21952,
+        "delta_mdl_bits": 111232,
+        "compression_ratio_x100": 606,
+        "looped_vm_steps": 11967,
+        "naive_vm_steps": 6114,
+        "looped_merkle_root": "a60de350dc479b31a38399331ef4ac3016f76c0ce6fabb11f93cbe6a42460bef",
+        "looped_r_n": "65734ce6f8ecf8085b643a51111fca00617c0e686a62c575a4df8252423c5d10",
+        "naive_r_n": "366713778d36a8cc7241c18265031b35fecdf48a9fd73d6fce8eafca545d3e67"
+      },
+      {
+        "n": 8,
+        "naive_zone_a_bytes": 98304,
+        "looped_zone_a_bytes": 12288,
+        "naive_zone_a_bits": 786432,
+        "looped_zone_a_bits": 98304,
+        "delta_mdl_zone_a_bits": 688128,
+        "zone_a_compression_ratio_x100": 800,
+        "naive_prog_words": 10760,
+        "naive_data_words": 141,
+        "looped_prog_words": 324,
+        "looped_data_words": 49,
+        "naive_slice_bits": 697664,
+        "looped_slice_bits": 23872,
+        "delta_mdl_bits": 673792,
+        "compression_ratio_x100": 2922,
+        "looped_vm_steps": 63315,
+        "naive_vm_steps": 32274,
+        "looped_merkle_root": "5c74d66b93852ae03bf0025a7369115a1a1ed8d96dfd754df4881f46603b77b4",
+        "looped_r_n": "09038a959a8ec6ef7e978da392f47f1a29e10d1bc3bf0c34f4aa566c28ca6370",
+        "naive_r_n": "94ebee1d487e05da3005001ebd3d4fecf9759f40d4ad822f487441cb831446df"
+      },
+      {
+        "n": 16,
+        "naive_zone_a_bytes": 540672,
+        "looped_zone_a_bytes": 12288,
+        "naive_zone_a_bits": 4325376,
+        "looped_zone_a_bits": 98304,
+        "delta_mdl_zone_a_bits": 4227072,
+        "zone_a_compression_ratio_x100": 4400,
+        "naive_prog_words": 65768,
+        "naive_data_words": 533,
+        "looped_prog_words": 324,
+        "looped_data_words": 157,
+        "naive_slice_bits": 4243264,
+        "looped_slice_bits": 30784,
+        "delta_mdl_bits": 4212480,
+        "compression_ratio_x100": 13783,
+        "looped_vm_steps": 394011,
+        "naive_vm_steps": 197298,
+        "looped_merkle_root": "1189e9a0f42b8c47962a1c51d235c9c405b6fdb6b077f83481df110f6dbe7856",
+        "looped_r_n": "ee3375277d596d3529e0c2e8e30747ce851162f7a85c91fc66c4a71aef0a59ba",
+        "naive_r_n": "42740f05085f6d0c1663fba72f65e7f0fb763edff31d1d87b8a44dd36171f14a"
+      },
+      {
+        "n": 32,
+        "naive_zone_a_bytes": 3608576,
+        "looped_zone_a_bytes": 16384,
+        "naive_zone_a_bits": 28868608,
+        "looped_zone_a_bits": 131072,
+        "delta_mdl_zone_a_bits": 28737536,
+        "zone_a_compression_ratio_x100": 22025,
+        "naive_prog_words": 447912,
+        "naive_data_words": 2085,
+        "looped_prog_words": 324,
+        "looped_data_words": 565,
+        "naive_slice_bits": 28799808,
+        "looped_slice_bits": 56896,
+        "delta_mdl_bits": 28742912,
+        "compression_ratio_x100": 50618,
+        "looped_vm_steps": 2730795,
+        "naive_vm_steps": 1343730,
+        "looped_merkle_root": "16f0d8dba7d87a40124db4fe610bdf8b774f25ba6e40f5c58039940cd14052a3",
+        "looped_r_n": "bd05cce6a2aea50bab96560cebefeb48cfe82a31d4622b89aa784070a7cf61fb",
+        "naive_r_n": "342b34b25117f0c7f2f55e60f3624f3170c4dbb630ee170684ff155349111ea8"
+      }
+    ],
+    "monotone_growth_ok": true,
+    "max_delta_mdl_bits": 28742912,
+    "max_compression_ratio_x100": 50618,
+    "max_delta_mdl_zone_a_bits": 28737536,
+    "max_zone_a_compression_ratio_x100": 22025
+  },
+  "soundness_exploit_regressions": [
+    {
+      "id": "RHMin-B2a-WEIL-2P32-WRAP",
+      "naive_r0": 0,
+      "naive_steps": 81,
+      "looped_r0": 0,
+      "looped_steps": 94,
+      "blocked": true
+    },
+    {
+      "id": "RHMin-B2b-TAYLOR-FORGED-OUT",
+      "r0": 0,
+      "steps": 7131,
+      "blocked": true
+    },
+    {
+      "id": "RHMin-B2c-BANACH-FORGED-PR",
+      "r0": 0,
+      "steps": 5414,
+      "blocked": true
+    },
+    {
+      "id": "RHMin-B2d-LAGROB-FORGED-MARGIN",
+      "r0": 0,
+      "steps": 1387,
+      "blocked": true
+    }
+  ],
+  "oracle_summary": {
+    "receipt_path": "evidence/oracle_rh_dball.json",
+    "verdict": "PASS",
+    "flint_arb_cases": 10000,
+    "flint_arb_escapes": 0,
+    "anti_vacuity_proofs_verified": 10,
+    "positive_slabs_verified": 10,
+    "raw_redecode_checked": 34,
+    "looped_weil_prog_words_constant": 324,
+    "mutants_tested": 3,
+    "mutants_killed": 3,
+    "soundness_exploits_tested": 4,
+    "soundness_exploits_blocked": 4,
+    "stdout": "[oracle_rh_dball] PASS: flint_arb_cliff=10000 (escapes=0), anti_vac=10/10, pos_slabs=10/10, redecode=34, mutants_killed=3/3, exploits_blocked=4/4, ms=18228, wrote_receipt=True"
+  },
+  "total_duration_ns": 196705924300,
+  "verdict": "PASS"
+}

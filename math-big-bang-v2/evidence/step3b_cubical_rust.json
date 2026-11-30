@@ -1,0 +1,966 @@
+{
+  "schema": "STEP3B_CUBICAL_RUST_V3",
+  "schema_version": 1,
+  "phase": "3b",
+  "suite": "step3b_cubical_rust",
+  "status": "PASS",
+  "verdict": "PASS",
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "crate_path": "crates/siv3-cubical",
+  "binary_path": "E:\\math-big-bang-v2\\cargo-target-cubical\\release\\siv3-cubical.exe",
+  "binary_sha256": "0c984967c0c3533a682a1b971ded70cbc87d7212cf4e159d1219eb9fee13b26d",
+  "rlib_path": "E:\\math-big-bang-v2\\cargo-target-cubical\\release\\libsiv3_cubical.rlib",
+  "rlib_sha256": "185082faf4148ffaa83c6d56ec9aedd49e2c6166b2bf101af3d9fb8c12afd7f1",
+  "constraints": {
+    "no_std": true,
+    "forbid_unsafe_code": true,
+    "external_dependencies": 0,
+    "overflow_checks_release": true,
+    "panic_abort_release": true,
+    "opt_level_release": 3,
+    "rustfmt_100col_clean": true,
+    "src_non_comment_sloc": 8594,
+    "sloc_budget_max": 9500,
+    "pycache_count": 0,
+    "max_file_bytes": 64436
+  },
+  "fp_x86_audit": {
+    "libsiv3_cubical.rlib": [],
+    "siv3-cubical.exe": []
+  },
+  "miri": {
+    "command": "cargo +nightly miri test --manifest-path math-big-bang-v2/crates/siv3-cubical/Cargo.toml --lib",
+    "flags": "-Zmiri-strict-provenance -Zmiri-tree-borrows -Zmiri-symbolic-alignment-check",
+    "passed": 3,
+    "failed": 0,
+    "ignored": 0
+  },
+  "cargo_tests": {
+    "lib_unit": {
+      "passed": 3,
+      "failed": 0
+    },
+    "cubical_exploits": {
+      "passed": 5,
+      "failed": 0,
+      "coverage": "CE01..CE44 + exploits_regression_3w2_blockers"
+    },
+    "cubical_goldens": {
+      "passed": 7,
+      "failed": 0,
+      "coverage": "CB01..CB24 + cb_regression_partial_tube_hcomp"
+    },
+    "golden_moda": {
+      "passed": 1,
+      "failed": 0,
+      "coverage": "G001..G064"
+    }
+  },
+  "opposite_ccx_module_a_parity": {
+    "checker_a": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe (--ccx 0x00ff)",
+    "checker_b": "E:\\math-big-bang-v2\\cargo-target-cubical\\release\\siv3-cubical.exe (--ccx 0xff00)",
+    "nonce_mode": "csprng_128bit_per_slab",
+    "total": 64,
+    "matched": 64,
+    "mismatches": 0,
+    "slabs": [
+      {
+        "slab": "G001.slab",
+        "rc": 0,
+        "out": "OK 2ea98a116a14a9857cd1860d677a6935f476880c8c2ca76a126734aca2ffdc95 3 0"
+      },
+      {
+        "slab": "G002.slab",
+        "rc": 0,
+        "out": "OK 2750947ef5bb9272da803bbdc7cb2ff896caa2c307c2288ac141cff995391d85 2 0"
+      },
+      {
+        "slab": "G003.slab",
+        "rc": 0,
+        "out": "OK 90cfd1ae39322c37e16a79a988d99ff9e128f9e74fe57c45d2adde89c5bbae3e 1 0"
+      },
+      {
+        "slab": "G004.slab",
+        "rc": 0,
+        "out": "OK 1ac2943336a00c7b84a1c3c1b6f46d2906edc1cdb42c64f7246f1d81c2870072 3 0"
+      },
+      {
+        "slab": "G005.slab",
+        "rc": 0,
+        "out": "OK 99a9ea08604c20a4b86fed03cf19b4433f1c0b3f8c1be371f9d1ecced25dc92d 2 0"
+      },
+      {
+        "slab": "G006.slab",
+        "rc": 0,
+        "out": "OK 1ec6f1596ff5d9a92573d3e980c18d9334f5e061cfed3cab499bd746f4607025 1 0"
+      },
+      {
+        "slab": "G007.slab",
+        "rc": 0,
+        "out": "OK f8c6c66d1667182e4948f6edd89c3a45d2e993f70b8244c771266e3b6c75b8af 1 0"
+      },
+      {
+        "slab": "G008.slab",
+        "rc": 0,
+        "out": "OK 10e6f4e7a6000719059559a25148134b034d10f3c6b6df16818624a7d7de5e19 2 0"
+      },
+      {
+        "slab": "G009.slab",
+        "rc": 0,
+        "out": "OK 96f996d66be20cbeb5e61cdb586d0067169ce205b61aca5501f9997a3f98a07c 1 0"
+      },
+      {
+        "slab": "G010.slab",
+        "rc": 0,
+        "out": "OK 4dc7e91579cf3502efbfb9634e79683e004accbe4102b88b8aa6517d976ef38e 1 0"
+      },
+      {
+        "slab": "G011.slab",
+        "rc": 0,
+        "out": "OK f6ae96a090bd36ceb69c855c6a7148c3731fd4056feeff986679dd28939df342 1 0"
+      },
+      {
+        "slab": "G012.slab",
+        "rc": 0,
+        "out": "OK 6b4f2194134811de316d4b42e5bb27d213837e435011e92d00d6c0154f2cc46e 2 0"
+      },
+      {
+        "slab": "G013.slab",
+        "rc": 0,
+        "out": "OK 842614b05acc9b6a73311a863fb3c9a5cb03dc574d5c5d7ee19e67fffcb4f890 2 0"
+      },
+      {
+        "slab": "G014.slab",
+        "rc": 0,
+        "out": "OK bd23619db9ec65fa048a99c012d7fafe43955d4e505382064df5785994f91224 2 0"
+      },
+      {
+        "slab": "G015.slab",
+        "rc": 0,
+        "out": "OK e2b599a7bbad1e233900205e5b37656c246fd9a4c6322a794e2b321dbfea03c3 1 0"
+      },
+      {
+        "slab": "G016.slab",
+        "rc": 0,
+        "out": "OK 786243ca2bb7fd5ceca6ff62fcb8f9a3d7c425a6ab67630105c80f27c77600b0 1 0"
+      },
+      {
+        "slab": "G017.slab",
+        "rc": 0,
+        "out": "OK 2275a17aaef787d1c8881638a407d75d4c0c7c70164119ac658a41d615e47301 2 0"
+      },
+      {
+        "slab": "G018.slab",
+        "rc": 0,
+        "out": "OK 1dc8c2fdbb83adfd928573388ff462c3ae067c018a7855f49123fd18ede26d33 2 0"
+      },
+      {
+        "slab": "G019.slab",
+        "rc": 0,
+        "out": "OK f37a420660623b39859e389945f36e6c91594330204a9c4dc44d708733c012e8 1 0"
+      },
+      {
+        "slab": "G020.slab",
+        "rc": 0,
+        "out": "OK cb7ee6d6429f53ea707c25c324ddf38edd30eb2de49972e36ce55450edbe1eb3 1 0"
+      },
+      {
+        "slab": "G021.slab",
+        "rc": 0,
+        "out": "OK 26b7c4196b4f951e2cda61b1db2506bac6d2613405fa1b8fb9eee15580de07a1 1 0"
+      },
+      {
+        "slab": "G022.slab",
+        "rc": 0,
+        "out": "OK 1f18fa20ed8e89f724e58ec820c46de88477ac6180d4c87d2ee2a8e81a6edf6a 1 0"
+      },
+      {
+        "slab": "G023.slab",
+        "rc": 0,
+        "out": "OK 18cce29f79f58f181e79abae53f7595c78862395a2846ccbe5277604cd777803 2 0"
+      },
+      {
+        "slab": "G024.slab",
+        "rc": 0,
+        "out": "OK 09ebea573cefee70e5ce05049a512bc597ddc3233363f7d7acb097be451ba8ab 2 0"
+      },
+      {
+        "slab": "G025.slab",
+        "rc": 0,
+        "out": "OK ff8c6cc49d81146171bee176aeb49a7eabed1e7cae04037db82afd71f05fcc67 2 0"
+      },
+      {
+        "slab": "G026.slab",
+        "rc": 0,
+        "out": "OK 60ba269eda448c2d811f53198a93ed49e772720f5f263c8b81f4aaec9ec2d892 3 0"
+      },
+      {
+        "slab": "G027.slab",
+        "rc": 0,
+        "out": "OK e0eacdb22c48e05fae2925ac8437eb8d8cca139012c4639549a86319774e87ea 2 0"
+      },
+      {
+        "slab": "G028.slab",
+        "rc": 0,
+        "out": "OK 8cfb00bd5fa28f19e2465bd11a9b2ae9680ef355b393bd5e620a26daf2380fe3 3 0"
+      },
+      {
+        "slab": "G029.slab",
+        "rc": 0,
+        "out": "OK c451d3f3d06c67d43d3e07335f9d4200638cfb9efdfa8a6943c9aff5def87b3f 1 0"
+      },
+      {
+        "slab": "G030.slab",
+        "rc": 0,
+        "out": "OK 2607b208d906173daf6579f1103c257b102204061d58e81d7f8d879b6f54df85 1 0"
+      },
+      {
+        "slab": "G031.slab",
+        "rc": 0,
+        "out": "OK d43f5afa944f8dc5afd05d8f61865b8cb75f01253a4d6004bf8ad65f5a7ea514 1 0"
+      },
+      {
+        "slab": "G032.slab",
+        "rc": 0,
+        "out": "OK b1416aaae82809740c615dab96f7dde04fc6194fac5e2793a23232271aa4c324 1 0"
+      },
+      {
+        "slab": "G033.slab",
+        "rc": 0,
+        "out": "OK f7f5fb69b8f147b4853a531ea8f1e918d423fb2b7fcc1a0285eab9600385c4a5 1 0"
+      },
+      {
+        "slab": "G034.slab",
+        "rc": 0,
+        "out": "OK 8985b42458fe83f3e979082409f0a3330f6478ccdc7e578f37876869273cb5ad 1 0"
+      },
+      {
+        "slab": "G035.slab",
+        "rc": 0,
+        "out": "OK 3b759e36f0f7d54f4db995ebd25a2c0d056428abcb97b586bd4ae3c877a411bb 2 0"
+      },
+      {
+        "slab": "G036.slab",
+        "rc": 0,
+        "out": "OK 9cbea6ecc84a0476254984a94d34e852d3233c0722d04588e2e6961609fc1d52 3 0"
+      },
+      {
+        "slab": "G037.slab",
+        "rc": 0,
+        "out": "OK a4d984e4a1b33a4d36026b3facf593389794e73a2f50fd3951880b2cc0fd4acc 1 0"
+      },
+      {
+        "slab": "G038.slab",
+        "rc": 0,
+        "out": "OK 56b0982ec78ae34bed8eb76eede7196e0f1f5311d5f25e0c3d9a52acb006d62a 2 0"
+      },
+      {
+        "slab": "G039.slab",
+        "rc": 0,
+        "out": "OK f370b89f34982076b438f060e852b3e238050e2e8d89b2a3abb3ce3c3c05bbd4 2 0"
+      },
+      {
+        "slab": "G040.slab",
+        "rc": 0,
+        "out": "OK 7859b47d07ab8e4fca5463eee2c575744fd8f239a575e4451503b7a168e7f7f4 2 0"
+      },
+      {
+        "slab": "G041.slab",
+        "rc": 0,
+        "out": "OK adeb4d3913f035a2ab710cf9ed53b9b969bf3f6502fd7d24e7b2af90667b5e0b 3 0"
+      },
+      {
+        "slab": "G042.slab",
+        "rc": 0,
+        "out": "OK 4b209b6984efca796b0d599b7126ab57a6ad2cbb8b3c935051ae6db995a13252 1 0"
+      },
+      {
+        "slab": "G043.slab",
+        "rc": 0,
+        "out": "OK a9e8df49a40d982d69b2bafe3b7497312e032177cb5c326a7ed9e7023bbc9c5f 1 0"
+      },
+      {
+        "slab": "G044.slab",
+        "rc": 0,
+        "out": "OK 383dcd66dbc0223baa563990b0ba471f167c26227901b14993b3ff76134e12b8 5 0"
+      },
+      {
+        "slab": "G045.slab",
+        "rc": 0,
+        "out": "OK 719eb91392947d2838b14557b2a3fd695d0510cbbe6d92bd1b3d4c58111eb209 3 0"
+      },
+      {
+        "slab": "G046.slab",
+        "rc": 0,
+        "out": "OK e54f9290c415c2fa492f4b6c2ea49667f0b4058037c2705d72d9a5c189615277 19 0"
+      },
+      {
+        "slab": "G047.slab",
+        "rc": 0,
+        "out": "OK 90ef7203c6554a48002c265c94f8bd2900930acf72702189c4b8e30fe19a9b3a 5 0"
+      },
+      {
+        "slab": "G048.slab",
+        "rc": 0,
+        "out": "OK ae6e38de2d2f38d9ff71e7be9fc16aa1ebd979c719c6bc255440e819525dad3e 15 15"
+      },
+      {
+        "slab": "G049.slab",
+        "rc": 0,
+        "out": "OK 58a8b14273f700c9ef99323cd5e11cb81331dd050e0dd669f78c96f19903197d 3 87"
+      },
+      {
+        "slab": "G050.slab",
+        "rc": 0,
+        "out": "OK dd048b8c2df810f85f4be3289042925b4657a38913ff42c6cf2362a10a820f75 8 5"
+      },
+      {
+        "slab": "G051.slab",
+        "rc": 0,
+        "out": "OK 05560cd8ac5151bfe1f35756244e3982495fb47bb748c035830f073bb13d90ba 4 0"
+      },
+      {
+        "slab": "G052.slab",
+        "rc": 0,
+        "out": "OK 2a8e4310ddf1ba488d8815b35212b8f1165a044cf8e410d95d623ca76694ed6f 3 0"
+      },
+      {
+        "slab": "G053.slab",
+        "rc": 0,
+        "out": "OK 4db8a9c23b8484607d83fdb8b1cbd88c263637536ed8c64352c0dbd90ff734d0 2 15"
+      },
+      {
+        "slab": "G054.slab",
+        "rc": 0,
+        "out": "OK 27c1a54d47f1e8d3ff6ceda34784bd016d81686083fa90d8f97797034eeddd2b 2 4"
+      },
+      {
+        "slab": "G055.slab",
+        "rc": 0,
+        "out": "OK 0fa0109a5063b10354d999ba1d4122ebfa6f152a6d31ccc04e097d9fd5002715 7 0"
+      },
+      {
+        "slab": "G056.slab",
+        "rc": 0,
+        "out": "OK a6873ac7586cfdf972cbdd8905bc3bab0721d41785a5c8b8fbe4de833776219a 5 0"
+      },
+      {
+        "slab": "G057.slab",
+        "rc": 0,
+        "out": "OK 83a6f50056c9052b790d659c89a763cea28dfcde732fccfe7a3018dd9e895c79 5 0"
+      },
+      {
+        "slab": "G058.slab",
+        "rc": 0,
+        "out": "OK fb4fa6d72d097ad6617a13053bfce64310703d16c8b3668ed6ea75fcaf3d82f9 4 0"
+      },
+      {
+        "slab": "G059.slab",
+        "rc": 0,
+        "out": "OK 85f4b1d6512cfd56f8f2f264cb48cbf2150c9b94ff3cb21b8ed7ffd9e0d353ce 4 0"
+      },
+      {
+        "slab": "G060.slab",
+        "rc": 0,
+        "out": "OK c33cbd7ba553b2f2a66fd0741c5431c164ee80396259cdc606cd003a1a3cf39d 2 0"
+      },
+      {
+        "slab": "G061.slab",
+        "rc": 0,
+        "out": "OK 1adb693dd306933bae12a6d99df1da748971711b2dff5128f4826cb2092d5806 1 0"
+      },
+      {
+        "slab": "G062.slab",
+        "rc": 0,
+        "out": "OK 49c3f839dff8e0c0c805cf401ef1abb02a18ec11883ca3e0d9b3c725f834b235 1 0"
+      },
+      {
+        "slab": "G063.slab",
+        "rc": 0,
+        "out": "OK af8082d25e6d48d198b07c1deab2f7d42587d896d834c75a5328e78c39b1a71e 3 305"
+      },
+      {
+        "slab": "G064.slab",
+        "rc": 0,
+        "out": "OK 0d65b6fe6ce2579d38d24d178a9f670b6a94ef810a60f80ddfcf85fc50168377 2 2"
+      }
+    ]
+  },
+  "opposite_ccx_module_b_parity": {
+    "checker_a_c99": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o2.exe (--ccx 0x00ff)",
+    "checker_b_rust": "E:\\math-big-bang-v2\\cargo-target-cubical\\release\\siv3-cubical.exe (--ccx 0xff00)",
+    "nonce_mode": "csprng_128bit_per_slab",
+    "total": 79,
+    "ok_count": 26,
+    "err_count": 53,
+    "matched": 79,
+    "mismatches": 0,
+    "slabs": [
+      {
+        "slab": "CB01.slab",
+        "rc": 0,
+        "out": "OK 77957ff7135af0f788c7bb9630a652742636a5173ff800a65b4091ea4b8b03f6 2 0"
+      },
+      {
+        "slab": "CB02.slab",
+        "rc": 0,
+        "out": "OK cec1f268fd8ef67a26e9ffdc8a36f91b8ede732fe467e15c6fc5ae642bb0200a 1 0"
+      },
+      {
+        "slab": "CB03.slab",
+        "rc": 0,
+        "out": "OK e6bb4ab43bd326322715945ee7b2fe442de8ad701e3eae8612ef4e2e20a12bb3 2 0"
+      },
+      {
+        "slab": "CB04.slab",
+        "rc": 0,
+        "out": "OK 67fe81af6e6d8433fc4a5427c99b7941e1bb46a0eca89218411e7038aad418c7 1 0"
+      },
+      {
+        "slab": "CB05.slab",
+        "rc": 0,
+        "out": "OK fc647daa4c91310347133a1c346e699091a3f94bd94ebde4fb98099d1152eb8d 4 0"
+      },
+      {
+        "slab": "CB06.slab",
+        "rc": 0,
+        "out": "OK 18414d251ee559c67422e43e54556a1c0021d4ed31177a30ab79d5938633e976 2 0"
+      },
+      {
+        "slab": "CB07.slab",
+        "rc": 0,
+        "out": "OK 85d198dc2034e619ca55bf09d2151137420e97200cc92f56db33289cf3ee706c 2 0"
+      },
+      {
+        "slab": "CB08.slab",
+        "rc": 0,
+        "out": "OK 8b2307088be5689d7d439a025cdce38f16353fb5cacfbe681c31679988a27ad5 2 0"
+      },
+      {
+        "slab": "CB09.slab",
+        "rc": 0,
+        "out": "OK b329f3f1998ddc865010b14f3816dca7dd472a4211101c693fb3cad63fd3124b 3 0"
+      },
+      {
+        "slab": "CB10.slab",
+        "rc": 0,
+        "out": "OK 507f8a32a303d6286c4ff30e6d8f6441f1bc5d68d5a56a7ccff570cbef8c25b3 1 0"
+      },
+      {
+        "slab": "CB11.slab",
+        "rc": 0,
+        "out": "OK ad19eab31312413335961a656483da09218dcb2909e0a4075e342cd40d9fb95c 4 0"
+      },
+      {
+        "slab": "CB12.slab",
+        "rc": 0,
+        "out": "OK 2230286b076c01d70c915755d7380ce4009e4e3bcbc0cadd83f3685f93399788 1 0"
+      },
+      {
+        "slab": "CB13.slab",
+        "rc": 0,
+        "out": "OK 344f66c7b8de1228cb521a33f704a981e925e7cfa9dee31bdabed1bc6fa98242 3 0"
+      },
+      {
+        "slab": "CB14.slab",
+        "rc": 0,
+        "out": "OK 78fbc7c250038eea8c56c0a18796e8bb2036b5975b18a377ac35cd683cbb68f4 2 0"
+      },
+      {
+        "slab": "CB15.slab",
+        "rc": 0,
+        "out": "OK f6068ada486fc4c0bc5652f247d40c54c6aa548c81d0e49f91f19dedeead8f6c 2 0"
+      },
+      {
+        "slab": "CB16.slab",
+        "rc": 0,
+        "out": "OK 4b900d2ee19011ce34fa2007b26079b4fbf88bee7ff1f3857ce0532e096f7cfb 2 0"
+      },
+      {
+        "slab": "CB17.slab",
+        "rc": 0,
+        "out": "OK 11c308b584904c4d62d8b7c6aaded108d3eb7ffd1b6b6900c42a0b24ecf21a60 3 0"
+      },
+      {
+        "slab": "CB18.slab",
+        "rc": 0,
+        "out": "OK 6e9b0bd3ab8999eb64143f1fee636866900b966320a3892f32d02506eecb8a0a 3 0"
+      },
+      {
+        "slab": "CB19.slab",
+        "rc": 0,
+        "out": "OK a2b2b3043e94f7121a7b0004c60265201579e935719a5747854650433a8ccc6a 1 0"
+      },
+      {
+        "slab": "CB20.slab",
+        "rc": 0,
+        "out": "OK 32bc84b9a7ba781f2be5101f0fc4c8b2e602162727666f0613c9aa41b449c772 3 0"
+      },
+      {
+        "slab": "CB21.slab",
+        "rc": 0,
+        "out": "OK ba08e919afc89498c1fb7c759265dc0c6997eb75adfca7838d71bce8c6a61a70 1 0"
+      },
+      {
+        "slab": "CB22.slab",
+        "rc": 0,
+        "out": "OK 1fb6166fa2a8770eec854779db2329849050666c0e6c11dbd15f871e71b19504 1 0"
+      },
+      {
+        "slab": "CB23.slab",
+        "rc": 0,
+        "out": "OK 8f9a638c1e363874b5f17d69c8145d0b10e85f389f44d743dc0de2c80a235960 2 0"
+      },
+      {
+        "slab": "CB24.slab",
+        "rc": 0,
+        "out": "OK 8cbe25a048569c4c5653dce42c1085e448a32ff2b47aee709a5cb5d7ef6ed46b 2 0"
+      },
+      {
+        "slab": "exploits/CE01.slab",
+        "rc": 1,
+        "out": "ERR HDR 204 0 0"
+      },
+      {
+        "slab": "exploits/CE02.slab",
+        "rc": 1,
+        "out": "ERR TLV 312 0 0"
+      },
+      {
+        "slab": "exploits/CE03.slab",
+        "rc": 1,
+        "out": "ERR TLV 312 0 0"
+      },
+      {
+        "slab": "exploits/CE04.slab",
+        "rc": 1,
+        "out": "ERR IMPORT 409 0 0"
+      },
+      {
+        "slab": "exploits/CE05.slab",
+        "rc": 1,
+        "out": "ERR DAG 516 0 0"
+      },
+      {
+        "slab": "exploits/CE06.slab",
+        "rc": 1,
+        "out": "ERR DAG 516 0 1"
+      },
+      {
+        "slab": "exploits/CE07.slab",
+        "rc": 1,
+        "out": "ERR DAG 505 0 0"
+      },
+      {
+        "slab": "exploits/CE08.slab",
+        "rc": 1,
+        "out": "ERR DAG 517 0 1"
+      },
+      {
+        "slab": "exploits/CE09.slab",
+        "rc": 1,
+        "out": "ERR DAG 517 0 1"
+      },
+      {
+        "slab": "exploits/CE10.slab",
+        "rc": 1,
+        "out": "ERR DAG 505 0 2"
+      },
+      {
+        "slab": "exploits/CE11.slab",
+        "rc": 1,
+        "out": "ERR INFER 611 0 0"
+      },
+      {
+        "slab": "exploits/CE12.slab",
+        "rc": 1,
+        "out": "ERR INFER 611 0 3"
+      },
+      {
+        "slab": "exploits/CE13.slab",
+        "rc": 1,
+        "out": "ERR INFER 611 0 3"
+      },
+      {
+        "slab": "exploits/CE14.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 3"
+      },
+      {
+        "slab": "exploits/CE15.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 5"
+      },
+      {
+        "slab": "exploits/CE16.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 3"
+      },
+      {
+        "slab": "exploits/CE17.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 3"
+      },
+      {
+        "slab": "exploits/CE18.slab",
+        "rc": 1,
+        "out": "ERR INFER 612 0 3"
+      },
+      {
+        "slab": "exploits/CE19.slab",
+        "rc": 1,
+        "out": "ERR INFER 613 0 2"
+      },
+      {
+        "slab": "exploits/CE20.slab",
+        "rc": 1,
+        "out": "ERR INFER 614 0 4"
+      },
+      {
+        "slab": "exploits/CE21.slab",
+        "rc": 1,
+        "out": "ERR CONV 702 0 7"
+      },
+      {
+        "slab": "exploits/CE22.slab",
+        "rc": 1,
+        "out": "ERR INFER 614 0 3"
+      },
+      {
+        "slab": "exploits/CE23.slab",
+        "rc": 1,
+        "out": "ERR INFER 615 0 2"
+      },
+      {
+        "slab": "exploits/CE24.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 0"
+      },
+      {
+        "slab": "exploits/CE25.slab",
+        "rc": 1,
+        "out": "ERR CONV 703 0 66"
+      },
+      {
+        "slab": "exploits/CE26.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 6"
+      },
+      {
+        "slab": "exploits/CE27.slab",
+        "rc": 1,
+        "out": "ERR CONV 703 0 2"
+      },
+      {
+        "slab": "exploits/CE28.slab",
+        "rc": 1,
+        "out": "ERR INFER 620 0 3"
+      },
+      {
+        "slab": "exploits/CE29.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 2"
+      },
+      {
+        "slab": "exploits/CE30.slab",
+        "rc": 1,
+        "out": "ERR CONV 703 0 2"
+      },
+      {
+        "slab": "exploits/CE31.slab",
+        "rc": 1,
+        "out": "ERR INFER 615 0 1"
+      },
+      {
+        "slab": "exploits/CE32.slab",
+        "rc": 1,
+        "out": "ERR CONV 703 0 6"
+      },
+      {
+        "slab": "exploits/CE33.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 5"
+      },
+      {
+        "slab": "exploits/CE34.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 8"
+      },
+      {
+        "slab": "exploits/CE35.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 9"
+      },
+      {
+        "slab": "exploits/CE36.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 11"
+      },
+      {
+        "slab": "exploits/CE37.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 12"
+      },
+      {
+        "slab": "exploits/CE38.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 5"
+      },
+      {
+        "slab": "exploits/CE39.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 6"
+      },
+      {
+        "slab": "exploits/CE40.slab",
+        "rc": 1,
+        "out": "ERR INFER 607 0 8"
+      },
+      {
+        "slab": "exploits/CE41.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 30"
+      },
+      {
+        "slab": "exploits/CE42.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 28"
+      },
+      {
+        "slab": "exploits/CE43.slab",
+        "rc": 2,
+        "out": "ERR BUDGET 801 0 11"
+      },
+      {
+        "slab": "exploits/CE44.slab",
+        "rc": 1,
+        "out": "ERR INFER 601 0 1"
+      },
+      {
+        "slab": "module_a_consistency_k1.slab",
+        "rc": 0,
+        "out": "OK 8b18dfae6361153412d78bc4b812b3cfd144589668b6ad7f72c28e34e252ea5c 42 0"
+      },
+      {
+        "slab": "regressions/REG01.slab",
+        "rc": 1,
+        "out": "ERR CONV 701 0 0"
+      },
+      {
+        "slab": "regressions/REG02.slab",
+        "rc": 0,
+        "out": "OK 2a2b864f844490e499b43b60bfa1edc4834bdf02efd5682c375fe6aa06a455f7 1 0"
+      },
+      {
+        "slab": "regressions/REG03.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 1"
+      },
+      {
+        "slab": "regressions/REG04.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 1"
+      },
+      {
+        "slab": "regressions/REG05.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 1"
+      },
+      {
+        "slab": "regressions/REG06.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 7"
+      },
+      {
+        "slab": "regressions/REG07.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 4"
+      },
+      {
+        "slab": "regressions/REG08.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 3"
+      },
+      {
+        "slab": "regressions/REG09.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 12"
+      },
+      {
+        "slab": "regressions/REG10.slab",
+        "rc": 1,
+        "out": "ERR INFER 602 0 17"
+      }
+    ]
+  },
+  "scope_disclaimer": "This receipt certifies clean-room Rust Checker B-Cubical (crates/siv3-cubical) compliance with 2LTT-SILICON-A/B and SLIR-v3, 0 x86 FP/SSE ops, 0 Miri UB under strict provenance/tree borrows, and bit-exact opposite-CCX Ring-2 parity across 64 Module-A golden slabs and 79 Module-B cubical golden, exploit, consistency, and regression slabs. Passing finite test slabs and cross-checker parity establishes kernel implementation conformance only and makes no claim regarding open mathematical conjectures or zeros of L-functions.",
+  "paper_inputs": [
+    {
+      "id": "CCHM-2018-CUBICAL",
+      "citation": "Cohen, Coquand, Huber, Mortberg (2018), Cubical Type Theory: A Constructive Interpretation of the Univalence Axiom.",
+      "status": "implemented_in_silicon_checker_b_module_b"
+    },
+    {
+      "id": "SWAN-2016-IDF-EQUIV-PATH",
+      "citation": "Swan (2016), An Algebraic Weak Factorisation System on 01-Substitution Sets: A Constructive Proof (IdF <-> Path).",
+      "status": "implemented_idf_box_unbox_strict_j_f_refl_f"
+    },
+    {
+      "id": "ACK-2017-2023-2LTT",
+      "citation": "Annenkov, Capriotti, Kraus, Sattler (2017/2023), Two-Level Type Theory and Applications.",
+      "status": "strict_sort_f_sort_s_stratification_enforced"
+    },
+    {
+      "id": "BLAKE3-2020",
+      "citation": "OConnor et al. (2020), BLAKE3 Cryptographic Hash Specification.",
+      "status": "integer_no_std_implementation_in_crate"
+    }
+  ],
+  "files": [
+    {
+      "rel": "Cargo.lock",
+      "bytes": 156,
+      "sloc": 6,
+      "sha256": "3bc2ab80f4d8723bc74d5b9f6eb9ae6397406e1356a699c956b9930a78e108a0"
+    },
+    {
+      "rel": "Cargo.toml",
+      "bytes": 298,
+      "sloc": 17,
+      "sha256": "647f2ffdfcf2c54470268ffb49a89ec5cceaa8923489e0b30d90a7ca04a77ea7"
+    },
+    {
+      "rel": "src/ax.rs",
+      "bytes": 7000,
+      "sloc": 93,
+      "sha256": "50209f41e41666e353bd15246171bc76251ff0dbdc5690ca2c5abf4abec015c1"
+    },
+    {
+      "rel": "src/bin/siv3_cubical.rs",
+      "bytes": 6857,
+      "sloc": 196,
+      "sha256": "4dba5b15e7eb4040cc92ba118b8d9a28249cbff532f07849a95102c9e8359485"
+    },
+    {
+      "rel": "src/bin/sys.rs",
+      "bytes": 4789,
+      "sloc": 116,
+      "sha256": "c2131c02f6e7f8f4384e9c0e1ce957a719652a5b75ad728bf73b2c186f488f04"
+    },
+    {
+      "rel": "src/blake3.rs",
+      "bytes": 5577,
+      "sloc": 181,
+      "sha256": "803caf0d71223b4f04c9464b89446292a6d0d85cf92130d0b3190e17babc528d"
+    },
+    {
+      "rel": "src/conv.rs",
+      "bytes": 30591,
+      "sloc": 736,
+      "sha256": "c3069397889f515c61e17e33ef38078eaf33ef44a7fc9a27b50903e33aa8a650"
+    },
+    {
+      "rel": "src/cubical.rs",
+      "bytes": 45067,
+      "sloc": 1033,
+      "sha256": "05f76364819094cb04b7c544fa054f451333e4da2e4803ee1f1d071c57da732c"
+    },
+    {
+      "rel": "src/cubical_eval.rs",
+      "bytes": 35373,
+      "sloc": 915,
+      "sha256": "d1fc9d39922938f44a64e4f1872067d36c605efa415ab37239ee1f1c4a254252"
+    },
+    {
+      "rel": "src/hits.rs",
+      "bytes": 64436,
+      "sloc": 1390,
+      "sha256": "3d16a4352fb236ba0cf7dee5e5045d9203fece0db3bfc1869861defdc1395577"
+    },
+    {
+      "rel": "src/iface.rs",
+      "bytes": 10456,
+      "sloc": 337,
+      "sha256": "5d69c5c781684b9385645f7f415f611c473c99dc6757b7606e83abbc8df0d115"
+    },
+    {
+      "rel": "src/infer.rs",
+      "bytes": 38689,
+      "sloc": 943,
+      "sha256": "f554bc39db9816026d84a6a72a545023c2889336c72541e47b6a8e199e7acfdd"
+    },
+    {
+      "rel": "src/lib.rs",
+      "bytes": 2745,
+      "sloc": 114,
+      "sha256": "c927a42d95cf528d758273734d35717ebf0c98735d3a18142079b1f5416c8426"
+    },
+    {
+      "rel": "src/lvl.rs",
+      "bytes": 1940,
+      "sloc": 61,
+      "sha256": "b4605993f01501b5063b8c17966e45a9df4c8f82085620ca9dc4fa3ba34e4361"
+    },
+    {
+      "rel": "src/nbe.rs",
+      "bytes": 26649,
+      "sloc": 836,
+      "sha256": "4a5c444afdbf7ebaf26ed1d7251b6811077dc09aaddc9a2b108e3aec4b1689e1"
+    },
+    {
+      "rel": "src/slab.rs",
+      "bytes": 13837,
+      "sloc": 415,
+      "sha256": "2bb843a2520c0081e4c529a62eff218b05e8c483dfd89b1b38acdd056c1bebf9"
+    },
+    {
+      "rel": "src/tests.rs",
+      "bytes": 12572,
+      "sloc": 327,
+      "sha256": "472ab80a6e537ce46869edfa2f0f4f824623ad81c4965b2772237bf68af062cd"
+    },
+    {
+      "rel": "src/tm.rs",
+      "bytes": 12068,
+      "sloc": 212,
+      "sha256": "6026e1ab120ae1c474f5fda17bc6cdd8d71d2149ec89a18e8f231ed691f9c939"
+    },
+    {
+      "rel": "src/vm.rs",
+      "bytes": 14727,
+      "sloc": 375,
+      "sha256": "67d93fc82868b13a43b953905c7208cea9e7194f304bb706dabe46f2f6dfa042"
+    },
+    {
+      "rel": "src/wire.rs",
+      "bytes": 10359,
+      "sloc": 314,
+      "sha256": "094ef55d80d3b8a86aaee6c30afcea759efd90de87f49114189fdb2d64916f30"
+    },
+    {
+      "rel": "tests/cubical_exploits.rs",
+      "bytes": 24607,
+      "sloc": 518,
+      "sha256": "9240c55aebdf9c828f2b15d13404f034a30758cddd5d22e6c0e55d36e9a132fd"
+    },
+    {
+      "rel": "tests/cubical_goldens.rs",
+      "bytes": 43369,
+      "sloc": 849,
+      "sha256": "6abbb372d8fb764c0b264b1dc0962216902474740f9d5f339ea2b14237f16f7a"
+    },
+    {
+      "rel": "tests/golden_moda.rs",
+      "bytes": 2627,
+      "sloc": 63,
+      "sha256": "d717e2ade66a71c7441c7d01282b220b5fed883436bc42c97dd20710b1ce8c73"
+    },
+    {
+      "rel": "tests/support/mod.rs",
+      "bytes": 26417,
+      "sloc": 871,
+      "sha256": "9a195950f094c3fc2a79361087923ed42cc73363e0eb4d6a76946f7006d5e015"
+    }
+  ]
+}

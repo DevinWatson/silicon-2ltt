@@ -1,0 +1,428 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 20,
+  "gpu_kernel_wall_us": 36184,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 856,
+  "unified_arena_nodes_total": 574,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8
+  },
+  "wave2a_noncommutative_groups": {
+    "endomorphisms_scanned": 873611,
+    "commutator_pairs_scanned": 537156,
+    "wall_endo_us": 11702,
+    "wall_comm_us": 973,
+    "symmetric_groups_m2_to_7": [
+      {
+        "m": 2,
+        "endomorphisms_total": 4,
+        "idempotents_count": 3,
+        "bijections_Sm_order": 2,
+        "alternating_Am_order": 1,
+        "center_Z_Sm_order": 2,
+        "max_element_order": 2
+      },
+      {
+        "m": 3,
+        "endomorphisms_total": 27,
+        "idempotents_count": 10,
+        "bijections_Sm_order": 6,
+        "alternating_Am_order": 3,
+        "center_Z_Sm_order": 1,
+        "max_element_order": 3
+      },
+      {
+        "m": 4,
+        "endomorphisms_total": 256,
+        "idempotents_count": 41,
+        "bijections_Sm_order": 24,
+        "alternating_Am_order": 12,
+        "center_Z_Sm_order": 1,
+        "max_element_order": 4
+      },
+      {
+        "m": 5,
+        "endomorphisms_total": 3125,
+        "idempotents_count": 196,
+        "bijections_Sm_order": 120,
+        "alternating_Am_order": 60,
+        "center_Z_Sm_order": 1,
+        "max_element_order": 6
+      },
+      {
+        "m": 6,
+        "endomorphisms_total": 46656,
+        "idempotents_count": 1057,
+        "bijections_Sm_order": 720,
+        "alternating_Am_order": 360,
+        "center_Z_Sm_order": 1,
+        "max_element_order": 6
+      },
+      {
+        "m": 7,
+        "endomorphisms_total": 823543,
+        "idempotents_count": 6322,
+        "bijections_Sm_order": 5040,
+        "alternating_Am_order": 2520,
+        "center_Z_Sm_order": 1,
+        "max_element_order": 12
+      }
+    ],
+    "derived_series_and_conjugacy": {
+      "S_3": {
+        "order": 6,
+        "is_abelian": false,
+        "commuting_pairs": 18,
+        "conjugacy_classes_count": 3,
+        "distinct_single_commutators": 3,
+        "derived_subgroup_order": 3
+      },
+      "S_4": {
+        "order": 24,
+        "is_abelian": false,
+        "commuting_pairs": 120,
+        "conjugacy_classes_count": 5,
+        "distinct_single_commutators": 12,
+        "derived_subgroup_order": 12
+      },
+      "A_4": {
+        "order": 12,
+        "is_abelian": false,
+        "commuting_pairs": 48,
+        "conjugacy_classes_count": 4,
+        "distinct_single_commutators": 4,
+        "derived_subgroup_order": 4
+      },
+      "S_5": {
+        "order": 120,
+        "is_abelian": false,
+        "commuting_pairs": 840,
+        "conjugacy_classes_count": 7,
+        "distinct_single_commutators": 60,
+        "derived_subgroup_order": 60
+      },
+      "A_5": {
+        "order": 60,
+        "is_abelian": false,
+        "commuting_pairs": 300,
+        "conjugacy_classes_count": 5,
+        "distinct_single_commutators": 60,
+        "derived_subgroup_order": 60
+      },
+      "S_6": {
+        "order": 720,
+        "is_abelian": false,
+        "commuting_pairs": 7920,
+        "conjugacy_classes_count": 11,
+        "distinct_single_commutators": 360,
+        "derived_subgroup_order": 360
+      }
+    },
+    "sign_homomorphism_node_id": 565
+  },
+  "wave2b_2c_matrix_big_bang": {
+    "bilinear_algebras_tested": 263169,
+    "invariant_polynomials_tested": 4782969,
+    "wall_bilinear_us": 1268,
+    "wall_invariants_us": 21437,
+    "mat2_mul_node_id": 568,
+    "mat2_det_node_id": 569,
+    "mat2_tr_node_id": 570,
+    "det_unique_hits": 1,
+    "tr_unique_hits": 1
+  },
+  "wave2d_gl2_and_exact_psd": {
+    "m2_fp_matrices_tested": 17764,
+    "sym3_matrices_tested": 27000,
+    "wall_gl2_us": 396,
+    "wall_psd_us": 408,
+    "gl2_sl2_summary": [
+      {
+        "p": 2,
+        "M2_Fp_size": 16,
+        "GL2_Fp_order": 6,
+        "SL2_Fp_order": 6,
+        "max_element_order": 3,
+        "cayley_hamilton_verified": 16
+      },
+      {
+        "p": 3,
+        "M2_Fp_size": 81,
+        "GL2_Fp_order": 48,
+        "SL2_Fp_order": 24,
+        "max_element_order": 8,
+        "cayley_hamilton_verified": 81
+      },
+      {
+        "p": 5,
+        "M2_Fp_size": 625,
+        "GL2_Fp_order": 480,
+        "SL2_Fp_order": 120,
+        "max_element_order": 24,
+        "cayley_hamilton_verified": 625
+      },
+      {
+        "p": 7,
+        "M2_Fp_size": 2401,
+        "GL2_Fp_order": 2016,
+        "SL2_Fp_order": 336,
+        "max_element_order": 48,
+        "cayley_hamilton_verified": 2401
+      },
+      {
+        "p": 11,
+        "M2_Fp_size": 14641,
+        "GL2_Fp_order": 13200,
+        "SL2_Fp_order": 1320,
+        "max_element_order": 120,
+        "cayley_hamilton_verified": 14641
+      }
+    ],
+    "psd_certified_count": 4123,
+    "pd_certified_count": 3416,
+    "psd_cert_node_id": 573,
+    "sample_exact_rational_ldlt_certificates": [
+      {
+        "matrix": [
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            -1,
+            2,
+            -1
+          ],
+          [
+            0,
+            -1,
+            2
+          ]
+        ],
+        "d1": [
+          2,
+          1
+        ],
+        "d2": [
+          3,
+          2
+        ],
+        "d3": [
+          4,
+          3
+        ]
+      },
+      {
+        "matrix": [
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "d1": [
+          4,
+          1
+        ],
+        "d2": [
+          2,
+          1
+        ],
+        "d3": [
+          13,
+          8
+        ]
+      },
+      {
+        "matrix": [
+          [
+            6,
+            -2,
+            1
+          ],
+          [
+            -2,
+            5,
+            -1
+          ],
+          [
+            1,
+            -1,
+            4
+          ]
+        ],
+        "d1": [
+          6,
+          1
+        ],
+        "d2": [
+          13,
+          3
+        ],
+        "d3": [
+          97,
+          26
+        ]
+      }
+    ]
+  },
+  "discovered_laws": [
+    {
+      "kind": "NON_COMMUTATIVE_SYMMETRIC_AND_SIMPLE_A5_EMERGENCE",
+      "law": "Aut_Set(Q_m) = S_m is non-commutative for all m >= 3 (|Z(S_m)| = 1); derived series S_4 -> A_4 -> V_4 -> {e} terminates while [A_5, A_5] == A_5 (order 60, non-solvable simple group!)",
+      "derived_series": {
+        "S_3": {
+          "order": 6,
+          "is_abelian": false,
+          "commuting_pairs": 18,
+          "conjugacy_classes_count": 3,
+          "distinct_single_commutators": 3,
+          "derived_subgroup_order": 3
+        },
+        "S_4": {
+          "order": 24,
+          "is_abelian": false,
+          "commuting_pairs": 120,
+          "conjugacy_classes_count": 5,
+          "distinct_single_commutators": 12,
+          "derived_subgroup_order": 12
+        },
+        "A_4": {
+          "order": 12,
+          "is_abelian": false,
+          "commuting_pairs": 48,
+          "conjugacy_classes_count": 4,
+          "distinct_single_commutators": 4,
+          "derived_subgroup_order": 4
+        },
+        "S_5": {
+          "order": 120,
+          "is_abelian": false,
+          "commuting_pairs": 840,
+          "conjugacy_classes_count": 7,
+          "distinct_single_commutators": 60,
+          "derived_subgroup_order": 60
+        },
+        "A_5": {
+          "order": 60,
+          "is_abelian": false,
+          "commuting_pairs": 300,
+          "conjugacy_classes_count": 5,
+          "distinct_single_commutators": 60,
+          "derived_subgroup_order": 60
+        },
+        "S_6": {
+          "order": 720,
+          "is_abelian": false,
+          "commuting_pairs": 7920,
+          "conjugacy_classes_count": 11,
+          "distinct_single_commutators": 360,
+          "derived_subgroup_order": 360
+        }
+      }
+    },
+    {
+      "kind": "MATRIX_MULTIPLICATION_CONDENSED_FROM_ASSOC_UNIT_NONCOMM",
+      "law": "Out of 263,169 equivariant signed bilinear 2x2 algebras, MLAW_ASSOC + MLAW_HAS_UNIT(I) + MLAW_NONCOMM isolates 2x2 matrix multiplication AB and its transpose twin BA",
+      "noncomm_unital_hits": 12,
+      "comm_unital_hits": 13
+    },
+    {
+      "kind": "UNIQUE_DETERMINANT_AND_TRACE_IN_4782969_POLYNOMIAL_SPACE",
+      "law": "Out of all 3^14 = 4,782,969 ternary quadratic+linear polynomials on M_2(Z), det(A) = a00*a11 - a01*a10 is the UNIQUE non-constant solution to f(AB)=f(A)f(B) & f(I)=1, and tr(A) = a00 + a11 is the UNIQUE linear solution to f(AB)=f(BA) & f(I)=2",
+      "det_hits": 1,
+      "tr_hits": 1
+    },
+    {
+      "kind": "UNIVERSAL_CAYLEY_HAMILTON_AND_GL2_SL2_ORDER_LAWS",
+      "law": "forall p in {2,3,5,7,11}, forall A in M_2(F_p): A^2 - tr(A)A + det(A)I == 0, |GL_2(F_p)| = (p^2-1)(p^2-p), and |SL_2(F_p)| = p(p^2-1)",
+      "primes_verified": [
+        {
+          "p": 2,
+          "M2_Fp_size": 16,
+          "GL2_Fp_order": 6,
+          "SL2_Fp_order": 6,
+          "max_element_order": 3,
+          "cayley_hamilton_verified": 16
+        },
+        {
+          "p": 3,
+          "M2_Fp_size": 81,
+          "GL2_Fp_order": 48,
+          "SL2_Fp_order": 24,
+          "max_element_order": 8,
+          "cayley_hamilton_verified": 81
+        },
+        {
+          "p": 5,
+          "M2_Fp_size": 625,
+          "GL2_Fp_order": 480,
+          "SL2_Fp_order": 120,
+          "max_element_order": 24,
+          "cayley_hamilton_verified": 625
+        },
+        {
+          "p": 7,
+          "M2_Fp_size": 2401,
+          "GL2_Fp_order": 2016,
+          "SL2_Fp_order": 336,
+          "max_element_order": 48,
+          "cayley_hamilton_verified": 2401
+        },
+        {
+          "p": 11,
+          "M2_Fp_size": 14641,
+          "GL2_Fp_order": 13200,
+          "SL2_Fp_order": 1320,
+          "max_element_order": 120,
+          "cayley_hamilton_verified": 14641
+        }
+      ]
+    },
+    {
+      "kind": "EXACT_RATIONAL_LDLT_SCHUR_PSD_CERTIFICATION",
+      "law": "All 7 principal minors >= 0 certifies v^T S v >= 0 across 27,000 3x3 symmetric integer matrices (0 false positives), with exact rational L*D*L^T = S pivot certificates (e.g. Cartan A_3 pivots 2, 3/2, 4/3)",
+      "psd_certified_count": 4123,
+      "pd_certified_count": 3416
+    }
+  ]
+}

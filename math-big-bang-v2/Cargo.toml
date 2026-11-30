@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/siv3-kernel", "crates/siv3-wire", "crates/siv3-cli"]
+
+[profile.release]
+overflow-checks = true
+panic = "abort"
+opt-level = 3
+lto = false

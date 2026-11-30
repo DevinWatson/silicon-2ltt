@@ -1,0 +1,937 @@
+{
+  "schema_version": 1,
+  "phase": "3b",
+  "suite": "step3b_cubical_c99",
+  "status": "PASS",
+  "verdict": "PASS",
+  "nonce_hex": "0123456789abcdef0123456789abcdef",
+  "elapsed_ms": 54413,
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "c99_source": {
+    "src_path": "check_b/siv3_cubical_check.c",
+    "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+    "lines": 6583,
+    "sloc": 6462,
+    "max_line_len": 100,
+    "over_100_lines": 0,
+    "scan_c_violations": 0,
+    "total_x86_fp_violations_across_5_builds": 0
+  },
+  "module_a_golden_parity": {
+    "total": 64,
+    "mismatches": 0,
+    "all_6_builds_parity": true,
+    "opposite_ccx_parity": true,
+    "ccx0_out": "OK 6b7cf7bf9c0070f0504352036beac115280843c5f7ca501fb8ef0d7cc8164e12 3 0",
+    "ccx1_out": "OK 6b7cf7bf9c0070f0504352036beac115280843c5f7ca501fb8ef0d7cc8164e12 3 0",
+    "mismatch_samples": []
+  },
+  "cubical_goldens": {
+    "total": 24,
+    "passed": 24,
+    "cb21_vm_steps": 0,
+    "failure_count": 0,
+    "goldens": [
+      {
+        "id": "CB01",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB01.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "6c4f8d7ec586973608de6a61aabee818f3d2406f4afb3c65074ce64117738940",
+        "item_count": 2,
+        "total_nodes": 42,
+        "r_n": "06ce7a4db9fe139529c82db85144a739fa4a7e2789f95fd8a56f0ef054f3108d",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB02",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB02.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "a0b87dc57019cd838f1f14d74f1f78be9baa6256d73c39179edd094592ef53ea",
+        "item_count": 1,
+        "total_nodes": 26,
+        "r_n": "e3479fb92b46467004da8c4514c8b3a06117fdd65914c4efcdaf9cc46c85b025",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB03",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB03.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "a6b7dc178853e850c7ec61f7a3fa9c1d8d3614df3635a98e32bcb889d9c6b2b5",
+        "item_count": 2,
+        "total_nodes": 49,
+        "r_n": "87860a16cdf97e9db7b0ae92f636a864e096f47c89d5aba109cf58cf0b03ce20",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB04",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB04.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "110ad5e030111426716ec5d23decae9cf73f23a121d98655901d769d84519950",
+        "item_count": 1,
+        "total_nodes": 28,
+        "r_n": "cac6bf1e743b1db39452bcdc580a4ecf29daca534c7cd481901ad8ce8df0a89b",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB05",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB05.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "b45cffe1417e1d81c91cc40ffc977b35e89f44aeaa19b451cf982dc28c112c0b",
+        "item_count": 4,
+        "total_nodes": 33,
+        "r_n": "2e05a380834f8a7b1ef667b6d7e0f381d6f487ff299e0c29c21528027d916c9d",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB06",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB06.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "4eb0d741a72d0b8a453626050f843d9c1c4da5583823626e028b96955e1f2e82",
+        "item_count": 2,
+        "total_nodes": 103,
+        "r_n": "4992476dcd43452659241e005508e3c1e7780e92052300fb945a73ad17a215be",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB07",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB07.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "3a897eb1aff1b5bcdaf1d63673ee378eccfa673839d13f8c0d50da3ad01a5caf",
+        "item_count": 2,
+        "total_nodes": 12,
+        "r_n": "56a60abf030a74922ec3af66e00e9a4bf331a2d2a6f848fec5545c2e9ba7dbe4",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB08",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB08.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "323204e160373fb212d514106458ee377ecace4428f494a713c2389d77d1bf11",
+        "item_count": 2,
+        "total_nodes": 12,
+        "r_n": "5174cf7202a552f3be99ef08d8b59b1772446950e7c5eefb0e485e2ab433d86e",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB09",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB09.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "ddc6ce38aa422e229f77e60228aee9dc939e45920801997d62ceda33fda0d790",
+        "item_count": 3,
+        "total_nodes": 37,
+        "r_n": "49c9a6cf5c98c5702ed3dfeb17e8c92a6ec73fe5ae261d6ac137442d1aa85540",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB10",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB10.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "7e79a93c8863beff7ef665575275d6f95eda250e8d0bf6b6162bd3e66d54d1d1",
+        "item_count": 1,
+        "total_nodes": 111,
+        "r_n": "4f137b08b0129497a5dc0fca2593cd44d76d5420b2fd16540a3a199cec2814cc",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB11",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB11.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "811cff96531eb0137e5546985f09fbe77b1508cde99a377dd592bae0e4e3ef54",
+        "item_count": 4,
+        "total_nodes": 67,
+        "r_n": "6c11a55768077978bd39b561ca84ee07fbbcad6d48e18bb9562814e1c258a349",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB12",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB12.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "bdf92409e36c66a5e305c5545bb6b995fdc1ae710d1faf8075baddcba8d121eb",
+        "item_count": 1,
+        "total_nodes": 34,
+        "r_n": "1341292864147e66826df3a521bb271a66d1bf6062e932f90a540ead22a5ebe0",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB13",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB13.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "fb80c08c61c8a87ed40e00d248c5d5e98633f62247c3eb07ab4b8c238467da3c",
+        "item_count": 3,
+        "total_nodes": 24,
+        "r_n": "cfe7ebb3fa28a1d491dca7fe10dbacc9bb6fc6d12eca789ff613cb6d884cca24",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB14",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB14.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "20c5e7e73381a102cbd7cb44e65fc1286554702b70b0468f383aabd05cb3dafc",
+        "item_count": 2,
+        "total_nodes": 29,
+        "r_n": "efba91c077d0231821c414ee16c490057070e613d31cb7435b68c7fd397d657b",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB15",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB15.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "73e821b250152af17e2c1d37539064b6defcefaf8883c43abf843ec535e3df31",
+        "item_count": 2,
+        "total_nodes": 43,
+        "r_n": "e118452cc7ed2de0866df182d9d483be3ae1398ace58f556a88dbd3c5695f205",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB16",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB16.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "613e985bd228704b7133fd10cb2a80c9f1c307bf82cbb96f7c55360dc9b148be",
+        "item_count": 2,
+        "total_nodes": 35,
+        "r_n": "e3dce5fc93f05298ae530c6527000d94d7455028da913a0d61c7bcb222d81be8",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB17",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB17.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "86a54f1019e25c0e1753c95da8422cd34d268e1098a1d1d77f8dfb2baf64c6df",
+        "item_count": 3,
+        "total_nodes": 36,
+        "r_n": "7366954db0bf38ff4490be98c6c5930836abfd6cfd179a3ec518f6cfb801c573",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB18",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB18.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "fe18df5aaf592131105b7ea72ec27d40ba2fd52c8689f4dadb0c419eeda9ce50",
+        "item_count": 3,
+        "total_nodes": 96,
+        "r_n": "6a7df74d3ccd5450cda362baa5497dc65eb3f25d0dc75484143dd44bbe5b63d0",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB19",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB19.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "dc6b9c4c689f1fe11e3f23a869ff70f479904e1dfd749b10a371d7cfcd6f5fdb",
+        "item_count": 1,
+        "total_nodes": 123,
+        "r_n": "b282c971ee9bb5677ea03b21ba65dfb012052b553bf04b7539b47de05ec8c911",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB20",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB20.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "9397e84d58037edd1be603796dbfdd7e12070c8de38b3643998088e9c270f36c",
+        "item_count": 3,
+        "total_nodes": 280,
+        "r_n": "a8c5de38fde375228771515fa0c3ac808c729f8272ae8d7cf7e3d3ecd5e85a3a",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB21",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB21.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "f6921f09883ceb8f306e4b4abf893b90fba31b6aeaccbb468fcd38d87aa838d6",
+        "item_count": 1,
+        "total_nodes": 13,
+        "r_n": "a6058b5a46f22b26b186a0e0d6bf45d2d30b1a8d076650d9728ae270c49fa3b8",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB22",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB22.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "984d7aa89d5848f70d7e844175306edde0924a352bc42f3fc49210de45cdc9dd",
+        "item_count": 1,
+        "total_nodes": 4,
+        "r_n": "7b2234d06e2fef97602c7b75466dc96c93ed2b4a5bd745fee1e6cf915d609216",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB23",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB23.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "d7171130b3c68a7198ad56cadd4527e55654b0ae4552fd45374730a7e80d5bd6",
+        "item_count": 2,
+        "total_nodes": 39,
+        "r_n": "e0c4ed6a1c8837f2b289eebf230cac027fbde59e6f1421a1d4fc4f8f1649b61a",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      },
+      {
+        "id": "CB24",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\CB24.slab",
+        "slab_bytes": 4096,
+        "slab_blake3": "e30f7123f7e396051272f751a559d96ef6b344016a3de379b36b8e0a2a69b91e",
+        "item_count": 2,
+        "total_nodes": 6,
+        "r_n": "3c0ac50951029f4de2d6a285e200b4072098db98d1ad86a7c1871ec7feb48e84",
+        "vm_steps": 0,
+        "all_5_builds_parity": true
+      }
+    ]
+  },
+  "cubical_exploits": {
+    "total": 44,
+    "exact_pin_passed": 44,
+    "failure_count": 0,
+    "exploits": [
+      {
+        "id": "CE01",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE01.slab",
+        "slab_blake3": "734931384d904d0ec0a00c62bfb69a3cc6143717b30e837f8a464ca4a3f908cd",
+        "expected": "ERR HDR 204 (exit 1)",
+        "observed": "ERR HDR 204 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE02",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE02.slab",
+        "slab_blake3": "c25ad0248f4b136406c2cde59115aa2f8be5790e16b933721d339849f177f7b9",
+        "expected": "ERR TLV 312 (exit 1)",
+        "observed": "ERR TLV 312 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE03",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE03.slab",
+        "slab_blake3": "d4c8e8dcea4536e33147efb1b24558fa2aa30691638a3c82f9bfb3cdcf566737",
+        "expected": "ERR TLV 312 (exit 1)",
+        "observed": "ERR TLV 312 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE04",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE04.slab",
+        "slab_blake3": "12fee99e70a2510dfb9a8fa49ed01ea6d05cf3cf537b178a98b91f4b618165d4",
+        "expected": "ERR IMPORT 409 (exit 1)",
+        "observed": "ERR IMPORT 409 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE05",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE05.slab",
+        "slab_blake3": "11917d654101c2293192dc9e60baf11346c5568b7a4ab7481b401d779bb1c0f9",
+        "expected": "ERR DAG 516 (exit 1)",
+        "observed": "ERR DAG 516 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE06",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE06.slab",
+        "slab_blake3": "4f01330b1acf8fc0859e2440429d07fe537c6a5f751dd1e1bd4120ae61dc9b23",
+        "expected": "ERR DAG 516 (exit 1)",
+        "observed": "ERR DAG 516 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE07",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE07.slab",
+        "slab_blake3": "76ef4f5912633ea9d065121ba31c5ed16e7b7a9928eebf7ca3b3019048617bcb",
+        "expected": "ERR DAG 505 (exit 1)",
+        "observed": "ERR DAG 505 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE08",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE08.slab",
+        "slab_blake3": "a57cccb389a9781475eed6fab79f4154e9e136732fb285411488e023b8e37a21",
+        "expected": "ERR DAG 517 (exit 1)",
+        "observed": "ERR DAG 517 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE09",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE09.slab",
+        "slab_blake3": "642a9198e980318e5abcca8b65046e308b5d91aa1191a84edd18c35d4c50dd59",
+        "expected": "ERR DAG 517 (exit 1)",
+        "observed": "ERR DAG 517 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE10",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE10.slab",
+        "slab_blake3": "cbcb3798d989d467deb9888402d65d20eaf23e3278a87688b5ea508ea52fce40",
+        "expected": "ERR DAG 505 (exit 1)",
+        "observed": "ERR DAG 505 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE11",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE11.slab",
+        "slab_blake3": "b84f0cc04290b4cd1c6b889978880ec78c50b5b3d8698f5cfe17f9099b1b4135",
+        "expected": "ERR INFER 611 (exit 1)",
+        "observed": "ERR INFER 611 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE12",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE12.slab",
+        "slab_blake3": "97d6b8aa71b37782e244b790e2b2d943ac1da1244d3f7d0e8641edd861f94a59",
+        "expected": "ERR INFER 611 (exit 1)",
+        "observed": "ERR INFER 611 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE13",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE13.slab",
+        "slab_blake3": "70cceb088c2fcfb0be802476eca417ce0e279e490bfef6fd751f438b74b6d89d",
+        "expected": "ERR INFER 611 (exit 1)",
+        "observed": "ERR INFER 611 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE14",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE14.slab",
+        "slab_blake3": "5ad35f3f4ab0f9798fb5895581eab6cb936d67f369d09e5c3fce3022be8d3cf3",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE15",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE15.slab",
+        "slab_blake3": "0440b412d99ca1adb1d80f95f70ddea2d228fe04674654bde8d32149297cff07",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 5",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE16",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE16.slab",
+        "slab_blake3": "ceb918f442dd5711c4480fc6c8cdeb28bd874a3b1c1fc029c93f27d6f2e45414",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE17",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE17.slab",
+        "slab_blake3": "2a655ff39bb4608324c1ff478909cca029fac83b58ca22ec8b8b0f34582ea86e",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE18",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE18.slab",
+        "slab_blake3": "f817d92a1a91aa9515a38a9270be07702014d1d1167ad9ff53ccd4c09fc8696f",
+        "expected": "ERR INFER 612 (exit 1)",
+        "observed": "ERR INFER 612 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE19",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE19.slab",
+        "slab_blake3": "78b3aaad603c15038fec9d1c2799b99528450995fb4a86ffebb1ca4742d30916",
+        "expected": "ERR INFER 613 (exit 1)",
+        "observed": "ERR INFER 613 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE20",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE20.slab",
+        "slab_blake3": "4cf93d72c5a10d528052ccff9ade8fe76b4942a2da03a1cfeab5f2a5de257595",
+        "expected": "ERR INFER 614 (exit 1)",
+        "observed": "ERR INFER 614 0 4",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE21",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE21.slab",
+        "slab_blake3": "b43d808bfcdcb6fdcefdb62b3cea742139ce7686ea6163200717ef2a501b810a",
+        "expected": "ERR CONV 702 (exit 1)",
+        "observed": "ERR CONV 702 0 7",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE22",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE22.slab",
+        "slab_blake3": "c3435d0350ac578842f66b3c84ec182ecdfa7455cf42dd88dc86eb0958e9d6e6",
+        "expected": "ERR INFER 614 (exit 1)",
+        "observed": "ERR INFER 614 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE23",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE23.slab",
+        "slab_blake3": "d446964f25f6363b6d6f0f0f3fbd05e4372a47cb86fb3b18e2ca08add8f2e4be",
+        "expected": "ERR INFER 615 (exit 1)",
+        "observed": "ERR INFER 615 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE24",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE24.slab",
+        "slab_blake3": "89e080a81f63e4c96b13ecf4716e34940747babaf690b9c416cf0431ce3b9191",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE25",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE25.slab",
+        "slab_blake3": "bae429cf1b595c67d785334866f6608e7dd231026d0e56ac9d10f1023953718e",
+        "expected": "ERR CONV 703 (exit 1)",
+        "observed": "ERR CONV 703 0 66",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE26",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE26.slab",
+        "slab_blake3": "6616374ffab3ef445a97fcb320a3e892fe0e8fdf6333cbb31104956b374eca34",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 6",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE27",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE27.slab",
+        "slab_blake3": "a6fe811ba46c9382d3acf291b1dbe218f736ed05fb23b2417a8d05bc2897cb26",
+        "expected": "ERR CONV 703 (exit 1)",
+        "observed": "ERR CONV 703 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE28",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE28.slab",
+        "slab_blake3": "2d12098ba5ec47ffa81a37871020ec181d1b5b6b828ae33ae27ae04c05a933a5",
+        "expected": "ERR INFER 620 (exit 1)",
+        "observed": "ERR INFER 620 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE29",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE29.slab",
+        "slab_blake3": "8c250f7c0fe817f1537156557a7a03b639fa822dd8c43e0aebffd1582c85d4b3",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE30",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE30.slab",
+        "slab_blake3": "e69509e7b7c07870f3c0dbd916cae77ed5067a146c5b39373c24ccdb99cc63e4",
+        "expected": "ERR CONV 703 (exit 1)",
+        "observed": "ERR CONV 703 0 2",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE31",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE31.slab",
+        "slab_blake3": "af5de4bc8b16cea4cfb72cc66b7d8194f2eaece6063c88a91a822dc27ec53870",
+        "expected": "ERR INFER 615 (exit 1)",
+        "observed": "ERR INFER 615 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE32",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE32.slab",
+        "slab_blake3": "6fb6bd0d1a2705b79be06ec27aaa23c6a29ae11f6339533d983c226a5fec3323",
+        "expected": "ERR CONV 703 (exit 1)",
+        "observed": "ERR CONV 703 0 6",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE33",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE33.slab",
+        "slab_blake3": "84012ad7aa2a7e36957399f3ec55160eb7a8cd0e47c7160d2d7834531e42f41d",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 5",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE34",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE34.slab",
+        "slab_blake3": "f59cd165f501779af254ea91a1084f69aaeef51230184f1e5f3dd6a78af718c8",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 8",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE35",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE35.slab",
+        "slab_blake3": "e323cc9d0d469b6a98fd3285ca84d97c22b403631e9fcf0dae069d12fa148739",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 9",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE36",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE36.slab",
+        "slab_blake3": "6dfa98c5ca82013ac6ab17f17fb4beb81d8213a27febeb80d43619ba30c2f23a",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 11",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE37",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE37.slab",
+        "slab_blake3": "94d1354da1e49752baabff51b631dbb4275b85d469672d613970c4a5fa89bf6e",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 12",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE38",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE38.slab",
+        "slab_blake3": "26632443a1721100d47cb9110d3f80f0c96fb747ea49bebce61913ff00668b2b",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 5",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE39",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE39.slab",
+        "slab_blake3": "7a28908d82d2bb9febd974635cf9d407a40e7797d391df386278851fd28bb682",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 6",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE40",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE40.slab",
+        "slab_blake3": "b8410ac1a82058e8aa3f401a98401bea5307aee7ad63f6fae7cd760fd3484e11",
+        "expected": "ERR INFER 607 (exit 1)",
+        "observed": "ERR INFER 607 0 8",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE41",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE41.slab",
+        "slab_blake3": "94f35f52b218ea0805d1355ea71d5ef4ffa4034bb3b3c48b80a25ae617b523f3",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 30",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE42",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE42.slab",
+        "slab_blake3": "8ff49db1ff3ab3a38a7efa945bd1bee2f14a3d8fb72198772c09659e4e59d9ff",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 28",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE43",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE43.slab",
+        "slab_blake3": "51fd6b1696f9d5bcc4c7644b3e3947e98d6ec1ee12d89fc009bcc4ba6455aa0a",
+        "expected": "ERR BUDGET 801 (exit 2)",
+        "observed": "ERR BUDGET 801 0 11",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "CE44",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\exploits\\CE44.slab",
+        "slab_blake3": "09dfbc8e8ee166f3bc2c479fce406c82ec00f170d95776feaae9fbdf3550b0aa",
+        "expected": "ERR INFER 601 (exit 1)",
+        "observed": "ERR INFER 601 0 1",
+        "all_5_builds_exact_pin": true
+      }
+    ]
+  },
+  "blocker_regressions": {
+    "total": 10,
+    "passed": 10,
+    "failure_count": 0,
+    "regressions": [
+      {
+        "id": "REG01",
+        "desc": "blocker1_hcomp_s1_f0_must_stay_vhcomp",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG01.slab",
+        "slab_blake3": "ce5edab4e4a939297e1562277bbc0a5ea97c9fae2f11d58ed06648ea6dfcd586",
+        "expected": "ERR CONV 701 (exit 1)",
+        "observed": "ERR CONV 701 0 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG02",
+        "desc": "blocker2_hcomp_partial_glue_sigma_tube_ok",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG02.slab",
+        "slab_blake3": "69a2ee4c3eaaa9d4b51ff5e1968b81fcaa7337467154e974d3d57c0d27bb9730",
+        "expected": "OK",
+        "observed": "OK da45a9e8682e78f05c565bd1b36236f9e3ea8ab48e8d07758f2aed4b1ba5e06c 1 0",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG03",
+        "desc": "blocker3_po_inl_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG03.slab",
+        "slab_blake3": "58cec3df83b45bea4efc011675e79ef302cddad83225665930708df61bd5bb37",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG04",
+        "desc": "blocker3_qmk_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG04.slab",
+        "slab_blake3": "75224b84e8b29eddf59d112d190a15a3e0cacb2dfbd7c3e5bc132e6d47a47a1d",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG05",
+        "desc": "blocker3_tmk_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG05.slab",
+        "slab_blake3": "5fe529664717727a10b933114a8fa781fb932ce312983cad5c3a6ae2175e77b2",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 1",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG06",
+        "desc": "blocker3_im_corec_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG06.slab",
+        "slab_blake3": "c9cc6126ea0828aa1ca4fe83d55e276da5e7b5d2bde7aa53440c8cc634c8aed6",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 7",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG07",
+        "desc": "blocker3_im_bisim_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG07.slab",
+        "slab_blake3": "301ac55e65756ba6123f4e5a63e09a669c63bb64c3e5b17bf518e0a48b1c5162",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 4",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG08",
+        "desc": "blocker3_setquot_rel_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG08.slab",
+        "slab_blake3": "3ee9ff620ec8fede37534ed342a269da9ebb0c1d47933843fee528f19474a6bf",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 3",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG09",
+        "desc": "blocker3_im_corec_state_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG09.slab",
+        "slab_blake3": "d68caed27fdbf55b720fad851efd50b3abe9d652b2de4958b62990dd5a6dd956",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 12",
+        "all_5_builds_exact_pin": true
+      },
+      {
+        "id": "REG10",
+        "desc": "blocker3_im_bisim_rel_nonsort_602",
+        "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\regressions\\REG10.slab",
+        "slab_blake3": "031d00de6321450e2c795639c3b5ea43e19fb6608fe8dcc0841478a904fb10c4",
+        "expected": "ERR INFER 602 (exit 1)",
+        "observed": "ERR INFER 602 0 17",
+        "all_5_builds_exact_pin": true
+      }
+    ]
+  },
+  "module_a_consistency_model": {
+    "slab_path": "E:\\math-big-bang-v2\\cubical_slabs\\module_a_consistency_k1.slab",
+    "slab_bytes": 28672,
+    "slab_blake3": "dd2a8e2acda51d7ecd245dae65b57b323a7a5c1db3ec0ee7a10caf4c1482d4d0",
+    "slab_caps": 0,
+    "axiom_mask": 0,
+    "import_count": 0,
+    "item_count": 42,
+    "total_nodes": 5251,
+    "primitive_laws_verified": 30,
+    "r_n": "810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7",
+    "vm_steps": 0,
+    "all_6_builds_parity": true,
+    "per_bin": {
+      "phase1_gcc_o2": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0",
+      "gcc_o1": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0",
+      "gcc_o2": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0",
+      "msvc_o2": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0",
+      "msvc_asan": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0",
+      "clang_ubsan": "OK 810a6382b092d5318002b97ad66f64fdba583cb6b8d3ad64fc8737f27dba4aa7 42 0"
+    }
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_cubical_gcc_o1",
+      "src_path": "check_b/siv3_cubical_check.c",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "obj_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o1.o",
+      "obj_blake3": "3548032fae0cf5451b440973ef50274c0d0f5be86b76f20b6d3deba6099a798b",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o1.exe",
+      "bin_blake3": "1b6044e6adc4461ee103e81e142a51682e10081053a4505bbbac70270501f751",
+      "flags": [
+        "-std=c99",
+        "-O1",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "x86_fp_violations": 0
+    },
+    {
+      "name": "checker_a_cubical_gcc_o2",
+      "src_path": "check_b/siv3_cubical_check.c",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "obj_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o2.o",
+      "obj_blake3": "66f09a395c04469298502f18966c6aaa272ea49e32cf794c2139ad669b53f6ed",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o2.exe",
+      "bin_blake3": "0d8032dacc132adb287064990b09b8607a08ba6cbd68d9d6a15dee1dbd52de44",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "x86_fp_violations": 0
+    },
+    {
+      "name": "checker_a_cubical_msvc_o2",
+      "src_path": "check_b/siv3_cubical_check.c",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "obj_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_msvc_o2.obj",
+      "obj_blake3": "7d7113850c78879635f1c757aed6edfd24d0b2f51018cdca182c0a963b71a200",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_msvc_o2.exe",
+      "bin_blake3": "04cdc729f2821e6399a92db0288974399fb0d524978f417b1970903438269cb6",
+      "flags": [
+        "/nologo",
+        "/std:c11",
+        "/O2",
+        "/W4",
+        "/WX"
+      ],
+      "x86_fp_violations": 0
+    },
+    {
+      "name": "checker_a_cubical_msvc_asan",
+      "src_path": "check_b/siv3_cubical_check.c",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "obj_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_msvc_asan.obj",
+      "obj_blake3": "a7d17470508a43e9694c184872aa4d9a98dfc5cc80c697d454357829361803bb",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_msvc_asan.exe",
+      "bin_blake3": "23b18820cf327e8263f3eb5ef4a60979607c57d5475e84ca215d1bad9d817ce3",
+      "flags": [
+        "/nologo",
+        "/std:c11",
+        "/Zi",
+        "/O1",
+        "/W4",
+        "/WX",
+        "/fsanitize=address"
+      ],
+      "x86_fp_violations": 0
+    },
+    {
+      "name": "checker_a_cubical_clang_ubsan",
+      "src_path": "check_b/siv3_cubical_check.c",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "obj_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_clang_ubsan.obj",
+      "obj_blake3": "8c54bff04ad3378607c1ce9951e7c9f1ddd408cb767f39b730ea84b872266403",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_clang_ubsan.exe",
+      "bin_blake3": "875e39142f9d0ebf970796291d2345ed8264a004ab35c7363b3fee90d03a9ee2",
+      "flags": [
+        "/nologo",
+        "/std:c11",
+        "/O1",
+        "/W4",
+        "/WX",
+        "-fsanitize=undefined,bounds,null,alignment,pointer-overflow,shift,implicit-conversion",
+        "-fno-sanitize=function",
+        "-fsanitize-trap=undefined,implicit-conversion"
+      ],
+      "x86_fp_violations": 0
+    },
+    {
+      "name": "spec/2LTT-SILICON-B.md",
+      "src_path": "spec/2LTT-SILICON-B.md",
+      "src_blake3": "b1c80a388f42492054c7d9fbd996e3a29ac54221a535cc49b790b7ee82e2a62c",
+      "bytes": 53561
+    },
+    {
+      "name": "spec/CUBICAL_EXPLOIT_MATRIX.json",
+      "src_path": "spec/CUBICAL_EXPLOIT_MATRIX.json",
+      "src_blake3": "f47743083ed75df1fc74bd1a47e2c6731abf098857bed6c97734b7af63d5dbd5",
+      "bytes": 24241
+    },
+    {
+      "name": "units/cubical/__init__.py",
+      "src_path": "units/cubical/__init__.py",
+      "src_blake3": "506e258bb5cc9fa5eb23d85c8773ef537f9b5f0a3ba69695f6c561c8454c2f12",
+      "bytes": 194
+    },
+    {
+      "name": "units/cubical/slir_cubical.py",
+      "src_path": "units/cubical/slir_cubical.py",
+      "src_blake3": "ce27b379ade04d4d51cc0be6314a95ffa083f0b5bb60badddf7e13330a176329",
+      "bytes": 15394
+    },
+    {
+      "name": "units/cubical/builder_cubical.py",
+      "src_path": "units/cubical/builder_cubical.py",
+      "src_blake3": "fd99b255fbb5df7505d872c22e4920a497516ee7ceb7bfee3290e846ca1e68c9",
+      "bytes": 30564
+    },
+    {
+      "name": "units/cubical/cubical_goldens.py",
+      "src_path": "units/cubical/cubical_goldens.py",
+      "src_blake3": "6e48a9ff06b9843b1fa382611512d2eea049c525445bff375fe8ec731935fb1f",
+      "bytes": 60562
+    },
+    {
+      "name": "units/cubical/run_cubical_exploits.py",
+      "src_path": "units/cubical/run_cubical_exploits.py",
+      "src_blake3": "80d472a0c60c95a4d7371d48a4857d005266c3ed184c654cc83a3363d4c2e09e",
+      "bytes": 39678
+    },
+    {
+      "name": "units/cubical/module_a_consistency.py",
+      "src_path": "units/cubical/module_a_consistency.py",
+      "src_blake3": "7af20151a32eaf98b28a09308100d06f89ec4a6b0754fe9e7248b449d583941f",
+      "bytes": 36218
+    }
+  ],
+  "scope_disclaimer": "Checker A-Cubical verification of 64 Module-A goldens, 24 Module-B cubical goldens, 44 soundness exploits across 5 compiler/sanitizer builds, and the bounded Module A _ {<1} Setoid/PER consistency model in Sort(S, 2) certifies kernel soundness and cross-build determinism on finite universes only; it proves nothing about open mathematical conjectures or zeros of zeta or L-functions.",
+  "paper_inputs": [
+    "Cohen, Coquand, Huber, Mortberg (2018), Cubical Type Theory: a constructive interpretation of the univalence axiom",
+    "Angiuli, Favonia, Harper (2018), Cartesian Cubical Computational Type Theory",
+    "Swan (2016), An Algebraic Weak Factorisation System on 01-Substitution Sets (Swan-boxed IdF <-> Path)",
+    "Annenkov, Capriotti, Kraus, Sattler (2017/2023), Two-Level Type Theory and Applications (2LTT)",
+    "Paulin-Mohring (1993), Inductive Definitions in the System Coq (1-endpoint J eliminator)",
+    "BLAKE3 cryptographic hash specification (2020-01-09)"
+  ],
+  "provenance": {
+    "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  }
+}

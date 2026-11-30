@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "phase": "3w1",
+  "track": "PvsNP",
+  "suite": "tests/oracles/oracle_pvsnp.py",
+  "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Clean-room off-Cert-Plane semantic oracle receipt for Frontier Track PvsNP (Rungs 1-3). Every certified lower bound holds strictly for the exact formalized circuit model and gate basis (AC^0 depth-2 DNF, monotone {AND,OR}, full B2 linear gate-elimination, and U2 linear gate-elimination). Natural properties (Razborov-Rudich 1997) are restricted to Rung 3 bounded linear gate-elimination. This artifact does NOT claim a proof of P != NP.",
+  "paper_inputs": [
+    {
+      "id": "BGS-1975",
+      "citation": "T. Baker, J. Gill, R. Solovay (1975), Relativizations of the P =? NP question, SIAM J. Comput. 4(4), 431-442"
+    },
+    {
+      "id": "RR-1997",
+      "citation": "A. A. Razborov, S. Rudich (1997), Natural proofs, J. Comput. System Sci. 55(1), 24-35"
+    },
+    {
+      "id": "AW-2009",
+      "citation": "S. Aaronson, A. Wigderson (2009), Algebrization: A new barrier in complexity theory, ACM TOCT 1(1), 2:1-2:54"
+    },
+    {
+      "id": "SCHNORR-1974",
+      "citation": "C. P. Schnorr (1974), Zwei lineare untere Schranken fuer die Komplexitaet Boolescher Funktionen, Computing 13, 155-171"
+    },
+    {
+      "id": "BLUM-1984",
+      "citation": "N. Blum (1984), A Boolean function requiring 3n network size, Theor. Comput. Sci. 28(3), 337-345"
+    },
+    {
+      "id": "HASTAD-1986",
+      "citation": "J. Hastad (1986), Almost optimal lower bounds for small depth circuits, STOC 1986, 6-20"
+    },
+    {
+      "id": "RAZBOROV-1985",
+      "citation": "A. A. Razborov (1985), Lower bounds on the monotone complexity of some Boolean functions, Dokl. Akad. Nauk SSSR 281, 798-801"
+    }
+  ],
+  "slab_dir": "E:\\math-big-bang-v2\\frontier_pvsnp",
+  "anti_vacuity_proofs_verified": 4,
+  "anti_vacuity_proofs": [
+    {
+      "id": "ANTI-VAC-PVSNP-1",
+      "slab": "anti_vac_pvsnp_1.slab",
+      "merkle_root": "238e516bfc6f1c5748ecc5c93ab1b8ec9e00d4b89e321f6e33f5d7e483e9a07c",
+      "item_count": 3,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_to_empty": false,
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 4,
+      "opposite_ccx_ok": true,
+      "r_n": "745be8d2fd644dc0ebe3fc5476d6a1552c21a6b308dff0f58e0f4e7078bf94be",
+      "vm_steps": 56,
+      "wall_ns": 209122800
+    },
+    {
+      "id": "ANTI-VAC-PVSNP-2a",
+      "slab": "anti_vac_pvsnp_2a.slab",
+      "merkle_root": "75b8309f593a8b5982b3ea225cfab56f0fcf0bb2b4afbb1d925855d069a4a4d9",
+      "item_count": 1,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_to_empty": true,
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "opposite_ccx_ok": true,
+      "r_n": "edcbcca357b310dfb516ddfd31bb213f6491524670347e5feb78f52223f8a468",
+      "vm_steps": 0,
+      "wall_ns": 41240400
+    },
+    {
+      "id": "ANTI-VAC-PVSNP-2b",
+      "slab": "anti_vac_pvsnp_2b.slab",
+      "merkle_root": "1b544a87ab08fc266205401eb109fe60efd4401624e1e6b29c654484bcfcceb4",
+      "item_count": 1,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_to_empty": true,
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "opposite_ccx_ok": true,
+      "r_n": "0d089ac208175bb132cd88e9f2fda569b5f19b31a22b9e25e9c6bf4ba80774ee",
+      "vm_steps": 0,
+      "wall_ns": 207589800
+    },
+    {
+      "id": "ANTI-VAC-PVSNP-3",
+      "slab": "anti_vac_pvsnp_3.slab",
+      "merkle_root": "a8bad8e9e46aab242af56a37a0e395f4a90a7a557611a32559e3ae559de932db",
+      "item_count": 1,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_to_empty": true,
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "opposite_ccx_ok": true,
+      "r_n": "29395084d0ea4ca7eb8d9131ae3d00cd5af1fb647505318fb738b4f30b3ef26e",
+      "vm_steps": 0,
+      "wall_ns": 59166700
+    }
+  ],
+  "workloads_verified": 8,
+  "raw_redecode_checked": 12,
+  "pvsnpckt_verified": 6,
+  "pvsnp3st_verified": 1,
+  "pvsnpge_verified": 5,
+  "dead_word_slices_total": 0,
+  "closed_all_n_bounds_verified": 4,
+  "conditional_combinators_verified": 1,
+  "raw_redecode_workloads": [
+    {
+      "id": "ANTI-VAC-PVSNP-2a",
+      "slab": "anti_vac_pvsnp_2a.slab",
+      "merkle_root": "75b8309f593a8b5982b3ea225cfab56f0fcf0bb2b4afbb1d925855d069a4a4d9",
+      "r_n": "60778069473402681fdf0b4f637854aa28a38a0f0479cf09d1dfb41aa365b6bd",
+      "item_count": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "anti_vacuity",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "closed_item_ast_checked": [],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 4,
+          "n_gates": 0,
+          "basis_id": 0
+        }
+      ]
+    },
+    {
+      "id": "ANTI-VAC-PVSNP-2b",
+      "slab": "anti_vac_pvsnp_2b.slab",
+      "merkle_root": "1b544a87ab08fc266205401eb109fe60efd4401624e1e6b29c654484bcfcceb4",
+      "r_n": "a60b71237e8b3a4bf84f9ee5bbfc9dacde3c73845b21a8d5e0c257b180145283",
+      "item_count": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "anti_vacuity",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "closed_item_ast_checked": [],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 4,
+          "n_gates": 3,
+          "basis_id": 0
+        }
+      ]
+    },
+    {
+      "id": "ANTI-VAC-PVSNP-3",
+      "slab": "anti_vac_pvsnp_3.slab",
+      "merkle_root": "a8bad8e9e46aab242af56a37a0e395f4a90a7a557611a32559e3ae559de932db",
+      "r_n": "edb2154eb8fad51fcf3efcccc62dd2e65ec47d7a31d5f95c2ef6fbcabc0d1284",
+      "item_count": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "anti_vacuity",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "closed_item_ast_checked": [],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNP3ST",
+          "n_vars": 4,
+          "n_clauses": 4
+        }
+      ]
+    },
+    {
+      "id": "RUNG2-AC0-DEPTH2-PARITY",
+      "slab": "rung2_ac0_depth2_parity.slab",
+      "merkle_root": "6571d4fe0d5d6e56ad49ff91c799cadc0e5621ac48ab639d9ba9a6a16e46bfe5",
+      "r_n": "cfd4fc1eed4e83b9ccc1bec4c8dc7827568e35b2dedb08318a915fe33bc6e0cf",
+      "item_count": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "closed_all_n",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 1,
+      "closed_item_ast_checked": [
+        0
+      ],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPGEL",
+          "slope_q10": 0,
+          "base_check": "ac0_depth2_parity_full_sensitivity_verified_n1_to_6"
+        }
+      ]
+    },
+    {
+      "id": "RUNG2-MONOTONE-LB",
+      "slab": "rung2_monotone_lb.slab",
+      "merkle_root": "73636ab43c25b052b26c672025b4e76e2e4c5624e46a0e960a10db846fd1ea62",
+      "r_n": "3bf832325521ee98d68cf39a2d3fce4c292bdddf01ddf705428ff12db12b0db4",
+      "item_count": 4,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "closed_all_n",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 2,
+      "closed_item_ast_checked": [
+        0,
+        1,
+        3
+      ],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 3,
+          "n_gates": 2,
+          "basis_id": 2
+        },
+        {
+          "kind": "PVSNPGEL",
+          "slope_q10": 2048,
+          "base_check": "cadical_unsat_confirmed(n0=2,s=0,wall_ns=0)"
+        }
+      ]
+    },
+    {
+      "id": "RUNG2-B2-GATE-ELIM-2N",
+      "slab": "rung2_b2_gate_elim.slab",
+      "merkle_root": "6b9e2437aa7edb86a6727e03935d86cae2bb95f75ca9f5f620911e0c659fc655",
+      "r_n": "9a4efce4dcc1856ea940cd08d604f37a4feebf9bbabd3be310ee25b61fe377de",
+      "item_count": 4,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "closed_all_n",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 2,
+      "closed_item_ast_checked": [
+        0,
+        1,
+        3
+      ],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 3,
+          "n_gates": 3,
+          "basis_id": 0
+        },
+        {
+          "kind": "PVSNPGEL",
+          "slope_q10": 2048,
+          "base_check": "cadical_unsat_confirmed(n0=2,s=0,wall_ns=0)"
+        }
+      ]
+    },
+    {
+      "id": "RUNG3-B2-MOD3-2P5N",
+      "slab": "rung3_b2_depth2_2p5n.slab",
+      "merkle_root": "05e7d6a0dfb7d10e0af305818a2baabae303730229bcf32120a431f3c6743ab2",
+      "r_n": "10abbccdc7c206ecfc2cd5f9f16cba9fb76747a85dc4a0496b8c990bdeecbba3",
+      "item_count": 3,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "conditional_combinator",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 2,
+      "closed_item_ast_checked": [
+        0
+      ],
+      "conditional_item_ast_checked": [
+        2
+      ],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 4,
+          "n_gates": 7,
+          "basis_id": 0
+        },
+        {
+          "kind": "PVSNPGEL",
+          "slope_q10": 2560,
+          "base_check": "cadical_unsat_confirmed(n0=3,s=1,wall_ns=26882800)"
+        }
+      ]
+    },
+    {
+      "id": "RUNG3-U2-PARITY-3N",
+      "slab": "rung3_u2_parity_3n.slab",
+      "merkle_root": "5a378e9d311d5d0e478e4931e32e61626480a5a879c0142da172eadc64037a44",
+      "r_n": "3bb2b2390342dbe699909bfc298737c1303bff24cfbae91ab9c25d7390bbb742",
+      "item_count": 4,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "proof_status": "closed_all_n",
+      "dead_word_slice_count": 0,
+      "reachable_word_slices": 2,
+      "closed_item_ast_checked": [
+        0,
+        1,
+        3
+      ],
+      "conditional_item_ast_checked": [],
+      "slices_verified": [
+        {
+          "kind": "PVSNPCKT",
+          "n_vars": 3,
+          "n_gates": 6,
+          "basis_id": 1
+        },
+        {
+          "kind": "PVSNPGEL",
+          "slope_q10": 3072,
+          "base_check": "cadical_unsat_confirmed(n0=2,s=2,wall_ns=22460200)"
+        }
+      ]
+    }
+  ],
+  "live_tamper_tests_passed": 4,
+  "live_tamper_tests": [
+    {
+      "id": "TAMPER-ZONEA-2B",
+      "slab": "anti_vac_pvsnp_2b.slab",
+      "mode": "zone_a_word_slice_1bit_flip",
+      "flipped_byte_offset": 23904,
+      "rc_a": 1,
+      "rc_b": 1,
+      "rejected_by_both_checkers": true
+    },
+    {
+      "id": "TAMPER-ZONEA-B2-2N",
+      "slab": "rung2_b2_gate_elim.slab",
+      "mode": "zone_a_word_slice_1bit_flip",
+      "flipped_byte_offset": 159968,
+      "rc_a": 1,
+      "rc_b": 1,
+      "rejected_by_both_checkers": true
+    },
+    {
+      "id": "TAMPER-ZONEA-U2-3N",
+      "slab": "rung3_u2_parity_3n.slab",
+      "mode": "zone_a_word_slice_1bit_flip",
+      "flipped_byte_offset": 300448,
+      "rc_a": 1,
+      "rc_b": 1,
+      "rejected_by_both_checkers": true
+    },
+    {
+      "id": "TAMPER-TYPECHECK-1BIT",
+      "slab": "TAMPER-TYPECHECK-1BIT.slab",
+      "mode": "valid_framing_nbe_pin_1bit_flip",
+      "rc_a": 1,
+      "rc_b": 1,
+      "stdout_a": "ERR CONV 701 0 69",
+      "stdout_b": "ERR CONV 701 0 69",
+      "rejected_by_both_checkers": true
+    }
+  ],
+  "mutants_tested": 6,
+  "mutants_killed": 6,
+  "mutants": [
+    {
+      "id": "SM-PVSNP-1",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "PVSNPCKT",
+      "description": "Live-bound flipped gate opcode (XOR 6 -> XNOR 9) in PARITY_4 circuit witness",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "04af5b0981104e43027e859fae768dffa71eb6b245e035b7789f54840c500bbe",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 0,
+      "killed": true,
+      "kill_reason": "cleanroom_pvsnpckt_reject: truth_table_mismatch(eval_tt=0x9669,expected_tt=0x6996,hdist=16)"
+    },
+    {
+      "id": "SM-PVSNP-2",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "PVSNPCKT",
+      "description": "Live-bound swapped basis U2 vs B2 (XOR gate op=6 smuggled inside BASIS_U2)",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "e7e090facfb19be122fef3e89bc54b5df5027259b5f76f6958c6112e09bf255d",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 0,
+      "killed": true,
+      "kill_reason": "cleanroom_pvsnpckt_reject: basis_u2_violation(gate=0,op=6)"
+    },
+    {
+      "id": "SM-PVSNP-3",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "PVSNPCKT",
+      "description": "Live-bound vacuous fanin-0 constant wire bypass claiming 0-gate PARITY_4",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "b2ebc33c6000963d48e6f3ad9fe198ee423c45a2f2941407f127668723c46ea9",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 0,
+      "killed": true,
+      "kill_reason": "cleanroom_pvsnpckt_reject: truth_table_mismatch(eval_tt=0x0,expected_tt=0x6996,hdist=8)"
+    },
+    {
+      "id": "SM-PVSNP-4",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "PVSNPGEL",
+      "description": "Live-bound false circuit-size accounting claiming L_{B2}(MOD3_0^3) >= 4 (refuted live by CaDiCaL)",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "4c409710605f1e1d7612fd22702b29e0ff10866a7a9d3359c24f286902209711",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 0,
+      "killed": true,
+      "kill_reason": "cleanroom_pvsnpge_reject: cadical_refuted_base_size_lb(basis=0,fn=2,n0=3,claimed_lb=4,counterexample_size=3,gates=[[6, 2, 4], [6, 2, 3], [1, 5, 6]],wall_ns=24883200)"
+    },
+    {
+      "id": "SM-PVSNP-5",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "HSTEP_AST",
+      "description": "Live-bound undischarged higher-order hstep_ty premise smuggling bogus 10*n <= s",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "72f9bf2d53dc417b627954a9ae1a7d3f1141722d090869f5f0b5f2ea5e502b65",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 0,
+      "killed": true,
+      "kill_reason": "cleanroom_root_ast_reject: undischarged_leading_pi_hstep_premise_detected"
+    },
+    {
+      "id": "SM-PVSNP-6",
+      "phase": "3w1",
+      "subsystem": "PvsNP",
+      "kind": "DEAD_DUMMY",
+      "description": "Dead unreferenced PVSNPCKT import paired with dummy `forall x:Nat, IdF Nat x x` theorem",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "5fe6cb4e93a8be63f8d3dbe3555e4c33535b88554d780063d460678839b77390",
+      "mutant_axiom_mask": 0,
+      "dead_word_slice_count": 1,
+      "killed": true,
+      "kill_reason": "cleanroom_dag_and_ast_reject: dead_word_slice_count=1 and is_dummy_nat_refl=True"
+    }
+  ],
+  "total_duration_ns": 93988641100,
+  "provenance": {
+    "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

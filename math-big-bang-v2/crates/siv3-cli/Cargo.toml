@@ -1,0 +1,12 @@
+[package]
+name = "siv3-cli"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "siv3"
+path = "src/main.rs"
+
+[dependencies]
+siv3-kernel = { path = "../siv3-kernel" }
+siv3-wire = { path = "../siv3-wire" }

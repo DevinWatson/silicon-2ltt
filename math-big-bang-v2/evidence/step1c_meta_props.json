@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "phase": "1c",
+  "suite": "step1c_meta_props",
+  "status": "PASS",
+  "seed_hex": "0x51c03e7a20261121",
+  "nonce_hex": "cafebabedeadbeef0123456789abcdef",
+  "elapsed_ms": 407431,
+  "part_a_silvm_confluence": {
+    "total_cases": 106,
+    "opcodes_covered_count": 21,
+    "all_21_opcodes_covered": true,
+    "category_counts": {
+      "all_21_opcodes": 25,
+      "trap_pc_oob": 3,
+      "trap_bad_op": 4,
+      "trap_unused_bits": 10,
+      "trap_mem_oob": 8,
+      "aliasing": 8,
+      "status_idle": 12,
+      "alu_edges": 28,
+      "exec_multistep": 8
+    },
+    "rn_parity_pass": 106,
+    "vm_steps_exact_pass": 106,
+    "vm_steps_rust_known_g053_pattern_count": 0,
+    "vm_steps_rust_known_g053_samples": [],
+    "failures": []
+  },
+  "part_b_total_cases": 5000,
+  "part_b1_subject_reduction": {
+    "total_cases": 2000,
+    "passed": 2000,
+    "strict_f_le_s_tightenings": 522,
+    "family_counts": {
+      "sort_f_to_s_tighten": 200,
+      "lift_beta": 200,
+      "pi_beta": 200,
+      "sigma_beta": 200,
+      "bool_iota": 200,
+      "nat_iota": 200,
+      "iw_iota": 200,
+      "id_eq_iota": 200,
+      "def_zeta": 200,
+      "silvm_alu_iota": 200
+    },
+    "sample_3way_total": 250,
+    "sample_3way_pass": 250,
+    "failures": []
+  },
+  "part_b2_def_eta_confluence": {
+    "total_cases": 1500,
+    "ok_cases": 1228,
+    "neg_cases": 272,
+    "parity_3way_pass": 1500,
+    "category_counts": {
+      "def_lazy_same_head": 188,
+      "sigma_eta": 187,
+      "def_lazy_unequal_neg": 39,
+      "unit_eta": 187,
+      "def_lazy_fallback_ok": 149,
+      "def_asym_poly_chain": 188,
+      "lift_eta": 141,
+      "lift_eta_neg": 46,
+      "pi_eta": 188,
+      "non_eta_neg_guard": 187
+    },
+    "failures": [],
+    "failure_count": 0
+  },
+  "part_b3_budget_termination": {
+    "total_cases": 1500,
+    "exit2_both_pass": 1500,
+    "exact_code_parity_pass": 1500,
+    "code_counts_c99": {
+      "BUDGET_803": 1213,
+      "BUDGET_804": 240,
+      "BUDGET_801": 25,
+      "BUDGET_805": 10,
+      "BUDGET_802": 12
+    },
+    "code_counts_rust": {
+      "BUDGET_803": 1213,
+      "BUDGET_804": 240,
+      "BUDGET_801": 25,
+      "BUDGET_805": 10,
+      "BUDGET_802": 12
+    },
+    "failures": [],
+    "failure_count": 0
+  },
+  "total_failures": 0,
+  "artifacts": [
+    {
+      "name": "meta_props_harness",
+      "src_path": "tools/meta_props.py",
+      "src_blake3": "449a0354fd9cc1729dc0fb82392bd298e45c390b4a74b1bdd57b2610bf57aa53",
+      "flags": [
+        "PYTHONDONTWRITEBYTECODE=1"
+      ]
+    },
+    {
+      "name": "checker_a_c99_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ]
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-kernel/src/lib.rs",
+      "src_blake3": "0a761fdde90dbd603dfa16098708eebad9781f2977c3e87297953a5dc318c6b6",
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ]
+    },
+    {
+      "name": "ref_oracle",
+      "src_path": "units/ref_oracle.py",
+      "src_blake3": "415cf270ffb7bb6a5beade56b28e8207f958dc55a6e3b4880b8d6827871d0900",
+      "flags": [
+        "PYTHONDONTWRITEBYTECODE=1"
+      ]
+    }
+  ],
+  "scope_disclaimer": "Finite seeded meta-property testing and SilVM-0 opcode confluence checks verify engineering correctness and cross-checker parity on bounded finite instances only; they prove nothing about open mathematical conjectures or zeros of L-functions.",
+  "paper_inputs": [
+    "Annenkov, Capriotti, Kraus, Sattler (2017/2023), Two-Level Type Theory and Applications (2LTT)",
+    "Paulin-Mohring (1993), Inductive Definitions in the System Coq (1-endpoint J eliminator)",
+    "BLAKE3 cryptographic hash specification (2020-01-09)"
+  ],
+  "provenance": {
+    "tree_blake3": "898011557c79be222aa6a1e66828a64b633ecb19ab7c5d6d433fced2219eb55b"
+  }
+}

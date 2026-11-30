@@ -1,0 +1,3304 @@
+{
+  "schema_version": 1,
+  "slir_proto": 769,
+  "spec_files": [
+    "spec/SLIR-v3.md",
+    "spec/2LTT-SILICON-A.md"
+  ],
+  "summary": {
+    "total_spec_rules": 140,
+    "covered_spec_rules": 140,
+    "bucket_count": 11,
+    "golden_count": 64,
+    "exploit_count": 148,
+    "mutant_count": 25
+  },
+  "buckets": [
+    {
+      "id": "B01_STAGED_SORT_COERCION",
+      "title": "Staged Sort(F/S, u), Head-Only Coercion, Pi/Sigma, Closed Memo"
+    },
+    {
+      "id": "B02_LEVEL_NF_ENV_LEVELS",
+      "title": "Canonical Level NF, Absorption, Pre-Op <65535, env_levels"
+    },
+    {
+      "id": "B03_LIFT_UNIVERSE",
+      "title": "Lift.{u,v}, Stage Preservation, Lift conv Rule, Beta/Eta"
+    },
+    {
+      "id": "B04_NBE_CONV_LAZY_DEF",
+      "title": "Type-Directed conv, Unit-Eta, conv_neutral, Lazy DEF Unfolding"
+    },
+    {
+      "id": "B05_DISCRETE_BASES",
+      "title": "Discrete Fibrant Bases: Empty, Unit, Bool, Unary Nat"
+    },
+    {
+      "id": "B06_HYBRID_IW",
+      "title": "Large-Index Hybrid IW, Stage Locks, Asymmetric k, Open has_inf & iw_map_ih"
+    },
+    {
+      "id": "B07_IDF_EQS_EQUALITY",
+      "title": "Paulin-Mohring IdF/J_f (F) vs. Strict EqS/J_s/K_s (S)"
+    },
+    {
+      "id": "B08_W64_BINREC_SLICE",
+      "title": "Word64, Binary Gas w64_bin_rec, Stage-Split Step Laws, WordSlice Ops"
+    },
+    {
+      "id": "B09_SILVM_ISA_CONFLUENCE",
+      "title": "SilVM-0 21 Opcodes, 4 TRAP Triggers, Symbolic Confluence & vm_summary"
+    },
+    {
+      "id": "B10_PRIMITIVE_IDF_LAWS",
+      "title": "All 7 WordSlice & 18 Word64 ALU Primitive IdF Laws at axiom_mask=0"
+    },
+    {
+      "id": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "title": "Module-A Caps/Axiom Gates, ictx_len=1 Guard, Wire/DAG & 5 Budgets"
+    }
+  ],
+  "spec_rule_index": [
+    "R-ALU-ADD",
+    "R-ALU-BIT",
+    "R-ALU-BITOPS",
+    "R-ALU-CLMUL",
+    "R-ALU-CLZ",
+    "R-ALU-CMOV",
+    "R-ALU-EQ",
+    "R-ALU-LT",
+    "R-ALU-MUL",
+    "R-ALU-SHL",
+    "R-ALU-SHR",
+    "R-ALU-SUB",
+    "R-APP",
+    "R-AX-ALU-ADD-COUT",
+    "R-AX-ALU-ADD-LO",
+    "R-AX-ALU-AND",
+    "R-AX-ALU-CLMUL-HI",
+    "R-AX-ALU-CLMUL-LO",
+    "R-AX-ALU-CLZ",
+    "R-AX-ALU-CMOV",
+    "R-AX-ALU-EQ-REFL",
+    "R-AX-ALU-EQ-SOUND",
+    "R-AX-ALU-LT",
+    "R-AX-ALU-MUL-HI",
+    "R-AX-ALU-MUL-LO",
+    "R-AX-ALU-OR",
+    "R-AX-ALU-SHL",
+    "R-AX-ALU-SHR",
+    "R-AX-ALU-SUB-BOUT",
+    "R-AX-ALU-SUB-LO",
+    "R-AX-ALU-XOR",
+    "R-AX-BINREC-F",
+    "R-AX-BINREC-S",
+    "R-AX-SILVM-EXEC",
+    "R-AX-SLICE-GET-OOB",
+    "R-AX-SLICE-GET-SET-EQ",
+    "R-AX-SLICE-GET-SET-NE",
+    "R-AX-SLICE-GET-ZERO",
+    "R-AX-SLICE-LEN-SET",
+    "R-AX-SLICE-LEN-ZERO",
+    "R-AX-SLICE-SET-OOB",
+    "R-AX-VM-ETA",
+    "R-AX-W64-EXT",
+    "R-BOOL",
+    "R-BOOL-BETA",
+    "R-BOOL-LIT",
+    "R-BOOL-REC",
+    "R-BUDGET-ARENA",
+    "R-BUDGET-NBE",
+    "R-BUDGET-SLICE",
+    "R-BUDGET-STACK",
+    "R-BUDGET-VM",
+    "R-CAP-MODA",
+    "R-CLOSED-MEMO",
+    "R-CONST",
+    "R-CONV-DEF-LAZY",
+    "R-CONV-EQ",
+    "R-CONV-IW",
+    "R-CONV-LIFT",
+    "R-CONV-NEUTRAL",
+    "R-CONV-PI",
+    "R-CONV-SIGMA",
+    "R-CONV-SORT",
+    "R-CONV-UNIT",
+    "R-EMPTY",
+    "R-EMPTY-REC",
+    "R-EQS-BETA",
+    "R-EQS-FORM",
+    "R-EQS-J",
+    "R-EQS-K",
+    "R-EQS-K-BETA",
+    "R-EQS-REFL",
+    "R-EVALCTX-ICTX",
+    "R-FST",
+    "R-IDF-BETA",
+    "R-IDF-FORM",
+    "R-IDF-J",
+    "R-IDF-REFL",
+    "R-IW-BETA",
+    "R-IW-CHFIN",
+    "R-IW-CHINF",
+    "R-IW-FORM",
+    "R-IW-IHFIN",
+    "R-IW-IHINF",
+    "R-IW-MAP-IH",
+    "R-IW-MAP-INF",
+    "R-IW-REC",
+    "R-IW-SUP",
+    "R-LAM",
+    "R-LE",
+    "R-LIFT",
+    "R-LIFT-BETA",
+    "R-LIFT-INTRO",
+    "R-LIFT-LOWER",
+    "R-LVL-EQ",
+    "R-LVL-MAX",
+    "R-LVL-NF",
+    "R-LVL-SUBST",
+    "R-LVL-SUCC",
+    "R-ITEM-DEF",
+    "R-ITEM-THM",
+    "R-NAT",
+    "R-NAT-BETA",
+    "R-NAT-REC",
+    "R-NBE-ENV",
+    "R-NBE-WHNF",
+    "R-PAIR",
+    "R-PI",
+    "R-SIGMA",
+    "R-SILVM-EXEC-FAST",
+    "R-SILVM-EXEC-HALF",
+    "R-SILVM-EXEC-IDLE",
+    "R-SILVM-EXEC-ZERO",
+    "R-SILVM-ISA",
+    "R-SILVM-STEP-FAST",
+    "R-SILVM-STEP-IDLE",
+    "R-SILVM-STEP-SYM",
+    "R-SILVM-TRAP",
+    "R-SLICE-GET",
+    "R-SLICE-LEN",
+    "R-SLICE-LIT",
+    "R-SLICE-SET",
+    "R-SLICE-TYPE",
+    "R-SLICE-ZERO",
+    "R-SND",
+    "R-SORT",
+    "R-SUCC",
+    "R-TT",
+    "R-UNIT",
+    "R-VAR",
+    "R-VM-SUMMARY",
+    "R-VMSTATE-BETA",
+    "R-VMSTATE-MK",
+    "R-VMSTATE-PROJ",
+    "R-VMSTATE-TYPE",
+    "R-W64-BINREC-BETA",
+    "R-W64-BINREC-TYPE",
+    "R-W64-LIT",
+    "R-W64-TYPE",
+    "R-ZERO"
+  ],
+  "goldens": [
+    {
+      "id": "G001",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-SORT",
+        "R-ITEM-THM",
+        "R-CLOSED-MEMO"
+      ],
+      "description": "Sort(F,0) : Sort(F,1) and Sort(S,0) : Sort(S,1) valid top-level THM items with closed-node memoization",
+      "expected_exit": 0
+    },
+    {
+      "id": "G002",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-SORT",
+        "R-LE",
+        "R-LAM",
+        "R-APP",
+        "R-PI",
+        "R-VAR"
+      ],
+      "description": "Head-only coercion Sort(F,0) <= Sort(S,0) passing Nat into (Lam X:Sort(S,0). X) with Subject Reduction up to <=",
+      "expected_exit": 0
+    },
+    {
+      "id": "G003",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-PI",
+        "R-SORT",
+        "R-LE"
+      ],
+      "description": "Mixed-stage Pi formation: (Nat : Sort(F,0)) -> Sort(S,0) lives in Sort(S,1) via s1 | s2",
+      "expected_exit": 0
+    },
+    {
+      "id": "G004",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-SIGMA",
+        "R-PAIR",
+        "R-FST",
+        "R-SND",
+        "R-VAR"
+      ],
+      "description": "Dependent Sigma pair intro/elim with mixed-stage F/S components and Church sigma_ty annotation",
+      "expected_exit": 0
+    },
+    {
+      "id": "G005",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-ITEM-DEF",
+        "R-CONST",
+        "R-LAM",
+        "R-APP"
+      ],
+      "description": "Multi-item slab: DEF identity function imported via ImportSigTable (01-tag) and applied in THM",
+      "expected_exit": 0
+    },
+    {
+      "id": "G006",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-CLOSED-MEMO",
+        "R-LAM",
+        "R-VAR",
+        "R-APP"
+      ],
+      "description": "DAG sharing: single closed node referenced inside two binders plus open Var(0) shared across Nat and Bool Lams",
+      "expected_exit": 0
+    },
+    {
+      "id": "G007",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-SUCC",
+        "R-SORT"
+      ],
+      "description": "Universe level boundary: Sort(F, 65533) : Sort(F, 65534) accepted right below 65535 ceiling",
+      "expected_exit": 0
+    },
+    {
+      "id": "G008",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-MAX",
+        "R-LVL-EQ",
+        "R-PI"
+      ],
+      "description": "Canonical level NF c_eff absorption: max(1, u+1) absorbs to (0,[(u,1)]) while max(2, u+1) keeps c_eff=2",
+      "expected_exit": 0
+    },
+    {
+      "id": "G009",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-MAX",
+        "R-PI",
+        "R-SIGMA"
+      ],
+      "description": "Multi-parameter sorted level NF coalescing duplicate params max(u+1, max(v+2, u+3)) == (0,[(u,3),(v,2)])",
+      "expected_exit": 0
+    },
+    {
+      "id": "G010",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-SUBST",
+        "R-CONST",
+        "R-NBE-ENV",
+        "R-ITEM-DEF"
+      ],
+      "description": "Universe-polymorphic DEF (univ_arity=2) instantiated at (u=10, v=20) preserving env_levels inside returned closure",
+      "expected_exit": 0
+    },
+    {
+      "id": "G011",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-SUBST",
+        "R-LVL-EQ",
+        "R-CONST",
+        "R-IDF-REFL"
+      ],
+      "description": "Polymorphic DEF instantiated at large non-overflowing sum 32000 + 33534 == 65534",
+      "expected_exit": 0
+    },
+    {
+      "id": "G012",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-EQ",
+        "R-SORT"
+      ],
+      "description": "Polymorphic THM over univ_arity=3 verifying Sort(F, u) : Sort(F, u+1) with inline 11-tag Var and OP_CONST",
+      "expected_exit": 0
+    },
+    {
+      "id": "G013",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT",
+        "R-LIFT-INTRO",
+        "R-LIFT-LOWER",
+        "R-LIFT-BETA"
+      ],
+      "description": "Fibrant Lift.{0, 2} Nat : Sort(F, 2) with lift/lower beta reduction lower(lift(Nat, zero)) == zero",
+      "expected_exit": 0
+    },
+    {
+      "id": "G014",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT",
+        "R-LIFT-INTRO",
+        "R-LIFT-LOWER",
+        "R-SORT"
+      ],
+      "description": "Strict Lift.{1, 3} (Sort(S, 0)) : Sort(S, 3) strictly preserving S stage",
+      "expected_exit": 0
+    },
+    {
+      "id": "G015",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT",
+        "R-LIFT",
+        "R-LIFT-INTRO",
+        "R-IDF-REFL"
+      ],
+      "description": "Lift conv equivalence: Lift.{1, 0} A == Lift.{1, 1} A (same u=1 and same max(u,v)=1) proved by reflF",
+      "expected_exit": 0
+    },
+    {
+      "id": "G016",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT",
+        "R-LIFT-LOWER",
+        "R-IDF-REFL"
+      ],
+      "description": "Lift-eta on neutral e : Lift.{0, 1} Nat: lift.{0, 1} Nat (lower e) == e via type-directed conv",
+      "expected_exit": 0
+    },
+    {
+      "id": "G017",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT",
+        "R-LE",
+        "R-LAM",
+        "R-APP"
+      ],
+      "description": "Subject Reduction up to <= with Lift: ((Lam X:Sort(S,0). Lift.{0,1} X) Nat) : Sort(S,1) reduces to Lift.{0,1} Nat : Sort(F,1)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G018",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-UNIT",
+        "R-CONV-NEUTRAL",
+        "R-UNIT",
+        "R-TT",
+        "R-IDF-REFL"
+      ],
+      "description": "Type-directed Unit-eta on neutral-vs-neutral x == y and dependent application f x == f y for x, y : Unit",
+      "expected_exit": 0
+    },
+    {
+      "id": "G019",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-PI",
+        "R-LAM",
+        "R-APP",
+        "R-IDF-REFL"
+      ],
+      "description": "Pi-eta: f == (Lam x. f x) for neutral f : Nat -> Bool via reflF",
+      "expected_exit": 0
+    },
+    {
+      "id": "G020",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-SIGMA",
+        "R-PAIR",
+        "R-FST",
+        "R-SND",
+        "R-IDF-REFL"
+      ],
+      "description": "Sigma-eta: p == Pair(sigma_ty, fst p, snd p) for neutral dependent pair p",
+      "expected_exit": 0
+    },
+    {
+      "id": "G021",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY",
+        "R-NBE-WHNF",
+        "R-CONST",
+        "R-ITEM-DEF"
+      ],
+      "description": "Lazy DEF shortcut: equal DefCID and equal levels with convertible neutral args short-circuits without unfolding",
+      "expected_exit": 0
+    },
+    {
+      "id": "G022",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY",
+        "R-NBE-WHNF",
+        "R-CONST",
+        "R-IDF-REFL"
+      ],
+      "description": "Lazy DEF fallback: two distinct DEFs (imp_idx 0 vs 1) with equal bodies unfold higher index first and prove equal",
+      "expected_exit": 0
+    },
+    {
+      "id": "G023",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-NEUTRAL",
+        "R-CONV-SORT",
+        "R-CONST",
+        "R-IDF-REFL"
+      ],
+      "description": "Opaque THM import neutral equality and dependent conv_neutral spine type propagation",
+      "expected_exit": 0
+    },
+    {
+      "id": "G024",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-EMPTY",
+        "R-EMPTY-REC"
+      ],
+      "description": "Empty.rec eliminating into both Sort(F, 0) and Sort(S, 1) with dependent motive",
+      "expected_exit": 0
+    },
+    {
+      "id": "G025",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-UNIT",
+        "R-TT",
+        "R-CONV-UNIT"
+      ],
+      "description": "Unit and tt inline 11-tag encoding matching 00-local DAG node canon_hash",
+      "expected_exit": 0
+    },
+    {
+      "id": "G026",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL",
+        "R-BOOL-LIT",
+        "R-BOOL-REC",
+        "R-BOOL-BETA",
+        "R-IDF-REFL"
+      ],
+      "description": "Bool.rec(P, bf, bt, false) == bf and Bool.rec(P, bf, bt, true) == bt into both Sort(F, 0) and Sort(S, 0)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G027",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-NAT",
+        "R-ZERO",
+        "R-SUCC",
+        "R-NAT-REC",
+        "R-NAT-BETA",
+        "R-IDF-REFL"
+      ],
+      "description": "Unary Nat addition via Nat.rec proving 2 + 3 == 5 by reflF, plus elimination into Sort(S, 0)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G028",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-NAT-REC",
+        "R-BOOL-REC",
+        "R-PI"
+      ],
+      "description": "Derived Stream A := Nat -> A and Fin-indexed lookup constructed purely from unary Nat + Bool",
+      "expected_exit": 0
+    },
+    {
+      "id": "G029",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHFIN",
+        "R-IW-CHINF",
+        "R-IW-SUP",
+        "R-IW-IHFIN",
+        "R-IW-IHINF",
+        "R-IW-REC",
+        "R-IW-BETA"
+      ],
+      "description": "Fibrant IW^f with k_fin=0, has_inf=false using UnitAt(F, u_W) and large elimination IW^f.rec into Sort(F, 1) (w=1 > 0, UnitAt(F, 1))",
+      "expected_exit": 0
+    },
+    {
+      "id": "G030",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHFIN",
+        "R-IW-SUP",
+        "R-IW-IHFIN",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-IDF-REFL"
+      ],
+      "description": "Asymmetric k_fin=2 IW^f (distinct indices r 0 != r 1) verifying descending-index ChildrenFin (W(r 1), W(r 0), ttAt(F, u_W)) and IHFin",
+      "expected_exit": 0
+    },
+    {
+      "id": "G031",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHFIN",
+        "R-IW-SUP",
+        "R-IW-IHFIN",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-IDF-REFL"
+      ],
+      "description": "Asymmetric k_fin=3 IW^f verifying 3-deep right-nested Sigma (r 2, r 1, r 0, ttAt(F, u_W)) beta reduction",
+      "expected_exit": 0
+    },
+    {
+      "id": "G032",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHINF",
+        "R-IW-SUP",
+        "R-IW-IHINF",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-IW-MAP-INF"
+      ],
+      "description": "Infinitary IW^f with has_inf=true, u_B=1 > w=0 (u_W=1 > 0, w_inf=max(1,0)=1), evaluating IW^f.rec on sup via infinitary lambda IH",
+      "expected_exit": 0
+    },
+    {
+      "id": "G033",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHFIN",
+        "R-IW-IHFIN",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-IW-MAP-IH",
+        "R-CONV-IW",
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Open symbolic k_fin in IW^f.rec(sup ...): reduces via NIWMapIH with UnitAt(F, u_W)/UnitAt(F, w) and matches under conv_neutral",
+      "expected_exit": 0
+    },
+    {
+      "id": "G034",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-CHINF",
+        "R-IW-IHINF",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-IW-MAP-INF",
+        "R-CONV-IW"
+      ],
+      "description": "Open symbolic has_inf in IW^f: dependent Bool.rec motive using UnitAt(F, u_W)/UnitAt(F, w_inf) and NIWMapInf beta reduction",
+      "expected_exit": 0
+    },
+    {
+      "id": "G035",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM",
+        "R-IW-SUP",
+        "R-IW-REC",
+        "R-IW-BETA",
+        "R-SORT"
+      ],
+      "description": "Large-Index IW^s (stage=S) with I = Sort(S, 2) (u_I = 3), u_W = 1, eliminating into Sort(S, 1) using strict UnitAt(S, u) := Lift.{0, u} (EqS Unit tt tt)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G036",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-FORM",
+        "R-IDF-REFL",
+        "R-IDF-J",
+        "R-IDF-BETA"
+      ],
+      "description": "Paulin-Mohring J_f symmetry and transitivity proofs on fibrant types with strict beta on reflF",
+      "expected_exit": 0
+    },
+    {
+      "id": "G037",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J",
+        "R-IDF-BETA",
+        "R-BOOL-REC",
+        "R-EMPTY"
+      ],
+      "description": "Fibrant true != false (IdF Bool true false -> Empty) proved via J_f + Bool.rec into Sort(F, 0)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G038",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-FORM",
+        "R-EQS-REFL",
+        "R-EQS-J",
+        "R-EQS-BETA",
+        "R-CONV-EQ"
+      ],
+      "description": "Strict EqS over both Sort(F, 0) and Sort(S, 0) with J_s into Sort(S, 0) and beta on reflS",
+      "expected_exit": 0
+    },
+    {
+      "id": "G039",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-K",
+        "R-EQS-K-BETA",
+        "R-CAP-MODA"
+      ],
+      "description": "Strict K_s proving UIP for EqS at axiom_mask=0x0000 with strict beta on reflS",
+      "expected_exit": 0
+    },
+    {
+      "id": "G040",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J",
+        "R-EQS-K",
+        "R-BOOL-REC"
+      ],
+      "description": "Coexistence of fibrant IdF (no K_f) and strict EqS (with K_s) in same multi-item slab at axiom_mask=0x0000",
+      "expected_exit": 0
+    },
+    {
+      "id": "G041",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-W64-TYPE",
+        "R-W64-LIT",
+        "R-W64-BINREC-TYPE",
+        "R-W64-BINREC-BETA",
+        "R-IDF-REFL"
+      ],
+      "description": "w64_bin_rec on ground g=0 and g=13 (4 halving steps 13->6->3->1->0) into Sort(F, 0) and Sort(S, 0)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G042",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-F",
+        "R-W64-BINREC-TYPE",
+        "R-IDF-FORM"
+      ],
+      "description": "Stage-split w64_bin_rec_step_f unfolding open g != 0 into IdF over Sort(F, 0) motive",
+      "expected_exit": 0
+    },
+    {
+      "id": "G043",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-S",
+        "R-W64-BINREC-TYPE",
+        "R-EQS-FORM"
+      ],
+      "description": "Stage-split w64_bin_rec_step_s unfolding open g != 0 into EqS over Sort(S, 0) motive",
+      "expected_exit": 0
+    },
+    {
+      "id": "G044",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-TYPE",
+        "R-SLICE-LIT",
+        "R-SLICE-LEN",
+        "R-SLICE-GET",
+        "R-SLICE-SET",
+        "R-IDF-REFL"
+      ],
+      "description": "WordSlice literal folding: slice_len, in-bounds/OOB slice_get (OOB=>0), in-bounds/OOB slice_set (OOB=>no-op)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G045",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-ZERO",
+        "R-SLICE-LEN",
+        "R-SLICE-GET",
+        "R-IDF-REFL"
+      ],
+      "description": "slice_zero literal folding including boundary clamp slice_len(slice_zero(2^21 + 5)) == 2^21",
+      "expected_exit": 0
+    },
+    {
+      "id": "G046",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-ALU-ADD",
+        "R-ALU-SUB",
+        "R-ALU-MUL",
+        "R-ALU-CLMUL",
+        "R-ALU-CLZ",
+        "R-ALU-SHL",
+        "R-ALU-SHR",
+        "R-ALU-BITOPS",
+        "R-ALU-CMOV",
+        "R-ALU-EQ",
+        "R-ALU-LT",
+        "R-ALU-BIT"
+      ],
+      "description": "Ground literal folding of all 18 Word64 ALU ops including sub_borrow(0, 2^64-1, 1), clz64(0)=64, shl/shr(x, 64)=0",
+      "expected_exit": 0
+    },
+    {
+      "id": "G047",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-VMSTATE-TYPE",
+        "R-VMSTATE-MK",
+        "R-VMSTATE-PROJ",
+        "R-VMSTATE-BETA",
+        "R-AX-VM-ETA"
+      ],
+      "description": "VMState construction, pc/status/r0..r15/mem projections beta rules, and OP_AX_VM_STATE_ETA",
+      "expected_exit": 0
+    },
+    {
+      "id": "G048",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-ISA",
+        "R-SILVM-STEP-FAST",
+        "R-VM-SUMMARY",
+        "R-IDF-REFL"
+      ],
+      "description": "SilVM-0 ground fast-path single-step execution of ALU opcodes 0..12 including rd1==rd2 tie-break (rd2 wins)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G049",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-ISA",
+        "R-SILVM-STEP-FAST",
+        "R-SILVM-EXEC-FAST",
+        "R-VM-SUMMARY"
+      ],
+      "description": "SilVM-0 ground fast-path program using MOVI, LEN_IN, LEN_MEM, LOAD_IN, LOAD_MEM, STORE_MEM, BR_IF loop, HALT",
+      "expected_exit": 0
+    },
+    {
+      "id": "G050",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST",
+        "R-SILVM-STEP-IDLE",
+        "R-SILVM-EXEC-IDLE",
+        "R-SILVM-EXEC-ZERO"
+      ],
+      "description": "All 4 SilVM-0 TRAP(2) triggers (pc>=len, op>=21, nonzero unused bits, OOB LOAD/STORE) leaving state unchanged + status!=0 idempotence + gas=0",
+      "expected_exit": 0
+    },
+    {
+      "id": "G051",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-SYM",
+        "R-SILVM-ISA",
+        "R-IDF-REFL"
+      ],
+      "description": "Symbolic branch-free silvm_step on open registers for ALU, MOVI, LEN_IN, LEN_MEM, BR_IF, HALT",
+      "expected_exit": 0
+    },
+    {
+      "id": "G052",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-SYM",
+        "R-SILVM-TRAP",
+        "R-IDF-REFL"
+      ],
+      "description": "Symbolic branch-free silvm_step for LOAD_IN, LOAD_MEM, STORE_MEM preserving exact OOB TRAP(2) cmov guards",
+      "expected_exit": 0
+    },
+    {
+      "id": "G053",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-EXEC-HALF",
+        "R-SILVM-STEP-SYM",
+        "R-IDF-REFL"
+      ],
+      "description": "Open-state silvm_exec with literal gas=5 expanding via binary halving exec(exec(s,2),2) + step and matching fast-path on instantiation",
+      "expected_exit": 0
+    },
+    {
+      "id": "G054",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-FAST",
+        "R-SILVM-STEP-SYM",
+        "R-VM-SUMMARY",
+        "R-IDF-REFL"
+      ],
+      "description": "Fast-path vs. symbolic confluence proof via reflF applying (Lam r0. silvm_step prog inp (mk ... r0 ...)) to literal r0 across opcodes",
+      "expected_exit": 0
+    },
+    {
+      "id": "G055",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-LEN-SET",
+        "R-AX-SLICE-GET-SET-EQ",
+        "R-AX-SLICE-GET-SET-NE",
+        "R-AX-SLICE-GET-OOB",
+        "R-AX-SLICE-SET-OOB",
+        "R-AX-SLICE-LEN-ZERO",
+        "R-AX-SLICE-GET-ZERO"
+      ],
+      "description": "All 7 WordSlice primitive IdF laws instantiated on open slice/index terms including clamped len_zero and guarded get_set_eq",
+      "expected_exit": 0
+    },
+    {
+      "id": "G056",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-AND",
+        "R-AX-ALU-OR",
+        "R-AX-ALU-XOR",
+        "R-AX-ALU-SHL",
+        "R-AX-ALU-SHR",
+        "R-AX-W64-EXT"
+      ],
+      "description": "Bitwise and shift ALU IdF laws (and, or, xor, shl, shr) combined with w64_ext to prove (x ^ x) == 0",
+      "expected_exit": 0
+    },
+    {
+      "id": "G057",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-CMOV",
+        "R-AX-ALU-EQ-REFL",
+        "R-AX-ALU-EQ-SOUND",
+        "R-AX-ALU-LT",
+        "R-AX-ALU-CLZ"
+      ],
+      "description": "Control/comparison/CLZ ALU IdF laws (cmov, eq_refl, eq_sound, lt, clz) typed on open Word64 terms",
+      "expected_exit": 0
+    },
+    {
+      "id": "G058",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-ADD-LO",
+        "R-AX-ALU-ADD-COUT",
+        "R-AX-ALU-SUB-LO",
+        "R-AX-ALU-SUB-BOUT"
+      ],
+      "description": "Arithmetic carry/borrow ALU IdF laws (add_lo, add_cout, sub_lo, sub_bout) typed on open (a, b, cin/bin)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G059",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-MUL-LO",
+        "R-AX-ALU-MUL-HI",
+        "R-AX-ALU-CLMUL-LO",
+        "R-AX-ALU-CLMUL-HI"
+      ],
+      "description": "Wide multiplication and carry-less multiplication ALU IdF laws (mul_lo/hi, clmul_lo/hi) on open (a, b)",
+      "expected_exit": 0
+    },
+    {
+      "id": "G060",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SILVM-EXEC",
+        "R-AX-BINREC-F",
+        "R-AX-VM-ETA"
+      ],
+      "description": "Composing OP_AX_SILVM_EXEC_STEP with w64_bin_rec to prove silvm_exec preserves HALT_OK status for arbitrary open gas",
+      "expected_exit": 0
+    },
+    {
+      "id": "G061",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA",
+        "R-EVALCTX-ICTX",
+        "R-VM-SUMMARY"
+      ],
+      "description": "Purely symbolic slab with Zone-B advisory payload appended (file_len > zone_a_len) verifying identical R_N and vm_summary == 0",
+      "expected_exit": 0
+    },
+    {
+      "id": "G062",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA",
+        "R-CONST",
+        "R-ITEM-THM",
+        "R-ITEM-DEF"
+      ],
+      "description": "Multi-import chain (THM0 -> DEF1 -> THM2) with KIND_FLAG_PRELUDE_TIER0=0x0004 hint bit verifying unified acyclic rank propagation",
+      "expected_exit": 0
+    },
+    {
+      "id": "G063",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-NBE",
+        "R-BUDGET-ARENA",
+        "R-BUDGET-STACK",
+        "R-BUDGET-SLICE",
+        "R-BUDGET-VM"
+      ],
+      "description": "Budget headroom stress golden: deep valid Nat.rec + slice_zero + silvm_exec loop staying cleanly below all 5 caps",
+      "expected_exit": 0
+    },
+    {
+      "id": "G064",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA",
+        "R-EVALCTX-ICTX",
+        "R-SILVM-EXEC-FAST"
+      ],
+      "description": "Empty ImportCutTable (count=0) + empty ExportCutTable (count=0) + WordSliceArena + multi-item slab accepted with exit 0",
+      "expected_exit": 0
+    }
+  ],
+  "exploits": [
+    {
+      "id": "E001",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE"
+      ],
+      "description": "Reverse coercion Sort(S,0) <= Sort(F,0) attempted when passing Sort(S,0) type into Sort(F,0) parameter",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E002",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-CONV-SORT"
+      ],
+      "description": "Coercion Sort(F,0) <= Sort(S,0) attempted inside conv via reflS (Sort(S,1)) (Sort(F,0)) : EqS (Sort(S,1)) (Sort(F,0)) (Sort(S,0))",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E003",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-PI"
+      ],
+      "description": "Structural covariant coercion (Nat -> Sort(F,0)) <= (Nat -> Sort(S,0)) rejected (<= is strictly head-only)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E004",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-PI"
+      ],
+      "description": "Structural contravariant coercion (Sort(S,0) -> Nat) <= (Sort(F,0) -> Nat) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E005",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-SIGMA"
+      ],
+      "description": "Structural coercion under Sigma: Sigma(Sort(F,0), Unit) <= Sigma(Sort(S,0), Unit) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E006",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-SORT"
+      ],
+      "description": "Mismatched-level head coercion Sort(F,0) <= Sort(S,1) rejected (levels must match u == v)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E007",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-PI"
+      ],
+      "description": "Pi domain is value zero : Nat instead of a Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 602,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E008",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-PI"
+      ],
+      "description": "Pi codomain is value true : Bool instead of a Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 602,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E009",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LAM"
+      ],
+      "description": "Lam domain annotation is value tt : Unit instead of a Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 602,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E010",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-APP"
+      ],
+      "description": "App applying non-function zero : Nat to true : Bool",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 603,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E011",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-APP",
+        "R-LE"
+      ],
+      "description": "App argument type Bool does not match expected Pi domain Nat",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E012",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-PAIR"
+      ],
+      "description": "Pair Church annotation sigma_ty is Pi type instead of Sigma",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 604,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E013",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-FST",
+        "R-SND"
+      ],
+      "description": "Fst applied to non-Sigma value zero : Nat",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 604,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E014",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-ITEM-THM",
+        "R-ITEM-DEF"
+      ],
+      "description": "THM type_root is value true : Bool instead of a Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 602,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E015",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level c_eff == 65535 rejected pre-op",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 510,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E016",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level c_eff == 0xFFFFFFFF (u32 wraparound trap to 0) rejected pre-op before succ",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 510,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E017",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level param offset == 65535 rejected pre-op",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 510,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E018",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level param index == univ_arity (out of bounds) rejected",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 510,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E019",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level duplicate param [(u,1),(u,2)] rejected as non-canonical",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 511,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E020",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level unsorted params [(1,0),(0,0)] rejected as non-canonical",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 511,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E021",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "description": "Wire level unabsorbed c_eff == 1 with [(u,1)] (c_eff <= max_off) rejected as non-canonical",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 511,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E022",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-SUCC",
+        "R-SORT"
+      ],
+      "description": "Sort(F, 65534) : Sort(F, 65535) overflows level_succ ceiling",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 601,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E023",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-SUCC",
+        "R-SORT"
+      ],
+      "description": "Sort(F, u + 65534) overflows level_succ on param offset",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 601,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E024",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-SUBST",
+        "R-CONST"
+      ],
+      "description": "Polymorphic DEF instantiation subst_level(u + 40000, [u := 40000]) overflows 65534",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 601,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E025",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-EQ"
+      ],
+      "description": "Incorrectly equating max(2, u+1) with u+1 (c_eff=2 must NOT be absorbed when > max_off=1)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E026",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-EQ"
+      ],
+      "description": "Incorrectly equating max(5, u+0) with constant 5 (param term (u,0) must NEVER be dropped)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E027",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-NBE-ENV",
+        "R-CONST"
+      ],
+      "description": "Polymorphic DEF closure instantiated at distinct levels u=0 vs u=1 must not compare equal",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E028",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT"
+      ],
+      "description": "Lift.{1, 2} Nat where Nat : Sort(F, 0) fails strict source level u' == u check",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 608,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E029",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT-INTRO"
+      ],
+      "description": "lift.{1, 2} Nat zero fails strict source level check on A",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 608,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E030",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT",
+        "R-LE"
+      ],
+      "description": "Lift.{1, 2} (Sort(S, 0)) attempted as Sort(F, 2) rejected (Lift strictly preserves S stage)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E031",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT"
+      ],
+      "description": "Lift.{0, 1} zero where argument is a value, not a Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 602,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E032",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT-INTRO"
+      ],
+      "description": "lift.{0, 1} Nat true where value true : Bool does not match A = Nat",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E033",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT-LOWER"
+      ],
+      "description": "lower applied to non-Lift term zero : Nat",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 605,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E034",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT"
+      ],
+      "description": "Lift.{0, 2} Nat equated with Lift.{0, 1} Nat rejected (max(0,2) != max(0,1))",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E035",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT"
+      ],
+      "description": "Lift.{0, 1} Nat equated with Lift.{1, 1} (Sort(F,0)) rejected (u=0 != u'=1)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E036",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT"
+      ],
+      "description": "lift.{0, 1} Nat zero equated with lift.{0, 1} Nat (succ zero) rejected by Lift-eta",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E037",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT-INTRO",
+        "R-LE"
+      ],
+      "description": "Lift.{0, 1} (Sort(F, 0)) vs Lift.{0, 1} (Sort(S, 0)) rejected in conv",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E038",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-UNIT",
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Unit-eta must NOT apply to Bool neutrals x, y : Bool (f x != f y)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E039",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-PI"
+      ],
+      "description": "Non-equivalent functions (Lam x:Bool. x) vs (Lam x:Bool. false) rejected by Pi-eta",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E040",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-SIGMA"
+      ],
+      "description": "Pairs differing only in snd component (0, true) vs (0, false) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E041",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-SIGMA"
+      ],
+      "description": "Pairs differing only in fst component (0, tt) vs (1, tt) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E042",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY"
+      ],
+      "description": "Lazy DEF shortcut with equal DefCID and equal levels but unequal arg (0 vs 1) must fall back and reject",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E043",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY"
+      ],
+      "description": "Lazy DEF with equal DefCID and unequal levels (Sort(F,0) vs Sort(F,1)) must unfold and reject",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E044",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY",
+        "R-CONST"
+      ],
+      "description": "Opaque THM import must NEVER unfold to its proof body during conv",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E045",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Neutral variables at different De Bruijn levels Var(0) vs Var(1) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E046",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-NEUTRAL",
+        "R-CONV-SORT"
+      ],
+      "description": "Neutral spine f (Sort(F, 0)) vs f (Sort(S, 0)) rejected (no <= inside conv_neutral)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E047",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-EQ"
+      ],
+      "description": "IdF Bool true true equated with EqS Bool true true rejected (distinct type constructors)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E048",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-NEUTRAL",
+        "R-NBE-WHNF"
+      ],
+      "description": "Bool.rec neutral with identical scrutinee/motive but differing false-branch rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E049",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-EMPTY-REC"
+      ],
+      "description": "Empty.rec scrutinee is tt : Unit instead of Empty",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E050",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-EMPTY-REC"
+      ],
+      "description": "Empty.rec motive returns value zero instead of Sort",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 609,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E051",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL-REC"
+      ],
+      "description": "Bool.rec(P, bf, bt, b) with false/true branch types swapped on dependent motive",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E052",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL-REC",
+        "R-BOOL-BETA"
+      ],
+      "description": "Bool.rec(P, false, true, false) claimed equal to true (detects swapped Bool.rec branches)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E053",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL-REC"
+      ],
+      "description": "Bool.rec motive is non-Pi type Nat",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 603,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E054",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL-REC"
+      ],
+      "description": "Bool.rec scrutinee is zero : Nat instead of Bool",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E055",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-SUCC"
+      ],
+      "description": "succ applied to true : Bool instead of Nat",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E056",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-NAT-REC"
+      ],
+      "description": "Nat.rec base case z has type P (succ zero) instead of P zero",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E057",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-NAT-REC"
+      ],
+      "description": "Nat.rec step case returns P k instead of P (succ k)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E058",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-NAT-REC",
+        "R-NAT-BETA"
+      ],
+      "description": "Nat.rec(P, zero, _, succ zero) claimed equal to zero when step adds succ",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E059",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "description": "IW^f (stage=F) with strict index type I : Sort(S, 0) rejected (breaks Module B CHM transp)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 8
+    },
+    {
+      "id": "E060",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "description": "IW^f (stage=F) with strict shape family A : I -> Sort(S, 0) rejected",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 8
+    },
+    {
+      "id": "E061",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "description": "IW^f (stage=F) with strict branching family B : Pi i, A i -> Sort(S, 0) rejected",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 8
+    },
+    {
+      "id": "E062",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "description": "IW^f with u_A = 0 and u_B = 1 claimed to inhabit Sort(F, 0) (must be max(u_A, u_B) = 1, detecting dropped u_B)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 9
+    },
+    {
+      "id": "E063",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-REC"
+      ],
+      "description": "IW^f.rec eliminating into Sort(S, 0) motive rejected (strict F motive required)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 12
+    },
+    {
+      "id": "E064",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-REC"
+      ],
+      "description": "IW^s.rec eliminating into Sort(F, 0) motive rejected (strict S motive required)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 12
+    },
+    {
+      "id": "E065",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-SUP"
+      ],
+      "description": "OP_SUP with iw_ty = Nat (not an IW type) rejected",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 606,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E066",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-SUP",
+        "R-IW-CHFIN"
+      ],
+      "description": "Asymmetric k=2 IW^f sup supplying (W(r 0), W(r 1), tt) in reversed order instead of descending (W(r 1), W(r 0), tt)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 10
+    },
+    {
+      "id": "E067",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-SUP",
+        "R-IW-CHINF"
+      ],
+      "description": "IW^f sup with has_inf=true supplying tt : Unit instead of Pi b, W(r_inf i a b)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 10
+    },
+    {
+      "id": "E068",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-REC"
+      ],
+      "description": "IW.rec scrutinee has type Nat instead of IW",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 606,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E069",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-REC",
+        "R-IW-IHFIN"
+      ],
+      "description": "IW.rec step function expecting reversed IHFin order on asymmetric k=2",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 12
+    },
+    {
+      "id": "E070",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-MAP-IH",
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Open-k NIWMapIH conv_neutral mismatch on differing step function (5-arg discrimination)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 14
+    },
+    {
+      "id": "E071",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-MAP-IH",
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Open-k NIWMapIH conv_neutral mismatch on differing c_fin argument",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 14
+    },
+    {
+      "id": "E072",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-MAP-INF",
+        "R-CONV-NEUTRAL"
+      ],
+      "description": "Open-has_inf NIWMapInf conv_neutral mismatch on differing c_inf argument",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 14
+    },
+    {
+      "id": "E073",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-CONV-IW"
+      ],
+      "description": "Attempted IW-eta equating neutral w : IW with sup(...) rejected (no IW-eta)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 11
+    },
+    {
+      "id": "E074",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-FORM"
+      ],
+      "description": "IdF formed over strict type A : Sort(S, 0) rejected (strict F required)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E075",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-REFL"
+      ],
+      "description": "reflF formed over strict type A : Sort(S, 0) rejected",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E076",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J"
+      ],
+      "description": "J_f with motive P into Sort(S, 0) rejected (Kraus-Hedberg / Phase-3B ua(not) Empty escape)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E077",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J"
+      ],
+      "description": "J_f with carrier A : Sort(S, 0) rejected",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E078",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J"
+      ],
+      "description": "J_f motive missing IdF A a y second argument",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 609,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E079",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J"
+      ],
+      "description": "J_f base witness d has type P y p instead of P a (reflF A a)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E080",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-BETA",
+        "R-CONV-EQ"
+      ],
+      "description": "Attempted IdF-eta / K_f equating open loop p : IdF A a a with reflF A a via reflF rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E081",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-J"
+      ],
+      "description": "J_s with fibrant motive P into Sort(F, 0) rejected (strict S motive required)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E082",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-K"
+      ],
+      "description": "K_s with fibrant motive P into Sort(F, 0) rejected (strict S motive required)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E083",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-K"
+      ],
+      "description": "K_s applied to heterogeneous proof e : EqS A a b where a != b rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E084",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-K"
+      ],
+      "description": "K_s applied to IdF A a a instead of EqS A a a rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E085",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-REFL",
+        "R-CONV-EQ"
+      ],
+      "description": "reflF Bool true claimed to inhabit IdF Bool true false rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E086",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-REFL",
+        "R-CONV-EQ"
+      ],
+      "description": "reflS Nat zero claimed to inhabit EqS Nat zero (succ zero) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E087",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-F"
+      ],
+      "description": "w64_bin_rec_step_f given Sort(S, 0) motive P rejected (Bug B2 guard)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E088",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-S"
+      ],
+      "description": "w64_bin_rec_step_s given Sort(F, 0) motive P rejected (Bug B2 guard)",
+      "expected_exit": 1,
+      "expected_phase": "INFER",
+      "expected_code_id": 607,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E089",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-F"
+      ],
+      "description": "w64_bin_rec_step_f invoked on g = 0 with bogus nz witness rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E090",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-W64-BINREC-TYPE"
+      ],
+      "description": "w64_bin_rec step missing IdF Bool (w64_eq x 0) false guard rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E091",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-W64-BINREC-BETA"
+      ],
+      "description": "w64_bin_rec on g=2 claimed equal to base case when step alters result rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E092",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-LIT"
+      ],
+      "description": "OP_WORD_SLICE_LIT word_len == 2^21 + 1 exceeds MAX_SLICE_WORDS",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 512,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E093",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-LIT"
+      ],
+      "description": "OP_WORD_SLICE_LIT word_off + word_len overflows WordSliceArena length",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 512,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E094",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-LEN"
+      ],
+      "description": "slice_len applied to Word64 literal instead of WordSlice",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 2
+    },
+    {
+      "id": "E095",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-GET"
+      ],
+      "description": "slice_get on OOB index claimed equal to nonzero value 1 instead of 0",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E096",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-SET"
+      ],
+      "description": "slice_set on OOB index claimed to increase slice_len",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E097",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-SLICE-ZERO"
+      ],
+      "description": "slice_len(slice_zero(2^21 + 1)) claimed equal to 2^21 + 1 instead of clamped 2^21 (Bug B1)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E098",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-ALU-SUB",
+        "R-ALU-CLZ",
+        "R-ALU-SHL",
+        "R-ALU-SHR"
+      ],
+      "description": "Ground ALU mismatch: sub_bout(0, 2^64-1, 1) claimed 0 instead of 1 (wrap bug)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E099",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 1 (pc >= prog.len): claiming status == 0 or pc incremented on trap rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E100",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 2 (op == 21 invalid opcode): claiming status == 0 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E101",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 3 (nonzero unused bit in ADD_CARRY imm): claiming status == 0 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E102",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 3 (nonzero unused bit in HALT): claiming HALT_OK(1) instead of TRAP(2) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E103",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 4 (LOAD_IN OOB): claiming rd1 overwritten with 0 and status == 0 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E104",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-TRAP",
+        "R-SILVM-STEP-FAST"
+      ],
+      "description": "SilVM-0 TRAP trigger 4 (STORE_MEM OOB): claiming status == 0 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E105",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-SYM",
+        "R-SILVM-TRAP"
+      ],
+      "description": "Symbolic STORE_MEM under open addr claiming status == 0 unconditionally (VerifyQA-1 escape vector #2)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 8
+    },
+    {
+      "id": "E106",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-SYM",
+        "R-SILVM-TRAP"
+      ],
+      "description": "Symbolic LOAD_IN under open addr claiming status == 0 unconditionally rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 8
+    },
+    {
+      "id": "E107",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-ISA"
+      ],
+      "description": "rd1 == rd2 aliasing on ADD_CARRY claiming rd1 (sum_lo) wins instead of rd2 (carry_out) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E108",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-ISA"
+      ],
+      "description": "CLZ64(0) in SilVM-0 claimed equal to 63 or 65 instead of 64 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E109",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-IDLE"
+      ],
+      "description": "silvm_step on status == 1 (HALT_OK) claiming pc advances rejected (must stay idempotent)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E110",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-VMSTATE-PROJ"
+      ],
+      "description": "OP_VM_REG with reg_idx == 16 (>= 16) rejected at DAG decode",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 505,
+      "expected_item_idx": 0,
+      "expected_node_idx": 1
+    },
+    {
+      "id": "E111",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-VMSTATE-MK",
+        "R-CONV-EQ"
+      ],
+      "description": "Attempted definitional VMState-eta without OP_AX_VM_STATE_ETA rejected in conv",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E112",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-GET-SET-EQ"
+      ],
+      "description": "OP_AX_SLICE_GET_SET_EQ invoked on empty slice_zero 0 with false h_lt witness rejected (Bug B1)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E113",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-GET-SET-NE"
+      ],
+      "description": "OP_AX_SLICE_GET_SET_NE invoked with i == j (h_ne witness fails) rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E114",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-GET-OOB"
+      ],
+      "description": "OP_AX_SLICE_GET_OOB invoked on in-bounds index i < len rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E115",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-SET-OOB"
+      ],
+      "description": "OP_AX_SLICE_SET_OOB invoked on in-bounds index i < len rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E116",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-LEN-ZERO"
+      ],
+      "description": "OP_AX_SLICE_LEN_ZERO claimed to yield unclamped IdF Word64 (slice_len (slice_zero n)) n rejected (Bug B1)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 3
+    },
+    {
+      "id": "E117",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-W64-EXT"
+      ],
+      "description": "OP_AX_W64_EXT given witness missing k < 64 guard or wrong target bits rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E118",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-EQ-SOUND"
+      ],
+      "description": "OP_AX_W64_EQ_SOUND invoked on 0 == 1 with reflF Bool false rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E119",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-SHL",
+        "R-AX-ALU-SHR"
+      ],
+      "description": "OP_AX_W64_SHR_BIT claimed equal to unguarded w64_bit a (w64_add_lo k s 0) without s < 64 guard rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E120",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-ADD-COUT",
+        "R-AX-ALU-SUB-BOUT"
+      ],
+      "description": "OP_AX_W64_SUB_BOUT_SPEC claimed equal to raw add_cout without final xor 1 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E121",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-MUL-LO",
+        "R-AX-ALU-MUL-HI"
+      ],
+      "description": "OP_AX_W64_MUL_HI_SPEC claimed equal without carry c_lo addition rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E122",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-CLMUL-LO",
+        "R-AX-ALU-CLMUL-HI"
+      ],
+      "description": "OP_AX_W64_CLMUL_LO_SPEC claimed using add_lo instead of xor rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E123",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-ALU-CLZ"
+      ],
+      "description": "OP_AX_W64_CLZ_SPEC claimed to return 63 on a == 0 instead of 64 rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 4
+    },
+    {
+      "id": "E124",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SILVM-EXEC"
+      ],
+      "description": "OP_AX_SILVM_EXEC_STEP invoked on g == 0 with invalid nz witness rejected",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 5
+    },
+    {
+      "id": "E125",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Nonzero slab_caps = 0x0001 (CAP_CUBICAL_I) rejected in Module A",
+      "expected_exit": 1,
+      "expected_phase": "HDR",
+      "expected_code_id": 204,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E126",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Nonzero item axiom_mask = 0x0001 (unassigned/classical bit) rejected in Module A",
+      "expected_exit": 1,
+      "expected_phase": "TLV",
+      "expected_code_id": 310,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E127",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "ImportSigEntry with nonzero axiom_mask = 0x0001 rejected in Module A",
+      "expected_exit": 1,
+      "expected_phase": "IMPORT",
+      "expected_code_id": 402,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E128",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-EVALCTX-ICTX",
+        "R-SILVM-STEP-FAST",
+        "R-SILVM-EXEC-FAST"
+      ],
+      "description": "White-box harness test: forcing EvalCtx.ictx_len = 1 MUST disable SilVM-0 fast-path (0 fast-path steps executed; halving/symbolic path runs)",
+      "expected_exit": 1,
+      "expected_phase": "CONV",
+      "expected_code_id": 701,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E129",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Bad header magic bytes rejected at HDR 201",
+      "expected_exit": 1,
+      "expected_phase": "HDR",
+      "expected_code_id": 201,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E130",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Unaligned zone_a_len = 4095 (and > 32 MiB, and file_len < zone_a_len) rejected at HDR 205",
+      "expected_exit": 1,
+      "expected_phase": "HDR",
+      "expected_code_id": 205,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E131",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Nonzero byte in header pad[30] rejected at HDR 208",
+      "expected_exit": 1,
+      "expected_phase": "HDR",
+      "expected_code_id": 208,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E132",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Unknown critical TLV tag 0x0099 rejected at TLV 303",
+      "expected_exit": 1,
+      "expected_phase": "TLV",
+      "expected_code_id": 303,
+      "expected_item_idx": 0,
+      "expected_node_idx": 153
+    },
+    {
+      "id": "E133",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Unsorted / duplicate TLV tags rejected at TLV 304",
+      "expected_exit": 1,
+      "expected_phase": "TLV",
+      "expected_code_id": 304,
+      "expected_item_idx": 1,
+      "expected_node_idx": 6
+    },
+    {
+      "id": "E134",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Nonzero byte in inter-TLV padding gap rejected at TLV 306",
+      "expected_exit": 1,
+      "expected_phase": "TLV",
+      "expected_code_id": 306,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E135",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CAP-MODA"
+      ],
+      "description": "Non-empty TLV_CRIT_IMPORT_CUTS or TLV_CRIT_EXPORT_CUTS (count == 1) rejected in Phases 1-3 at TLV 309",
+      "expected_exit": 1,
+      "expected_phase": "TLV",
+      "expected_code_id": 309,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E136",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CONST"
+      ],
+      "description": "Cyclic/forward import ref imp_ref >= cur_import_idx inside ImportAstArena rejected at IMPORT 404",
+      "expected_exit": 1,
+      "expected_phase": "IMPORT",
+      "expected_code_id": 404,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E137",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CONST"
+      ],
+      "description": "ImportSigEntry[1] referencing THM ImportSigEntry[0] (max_rank=5) with declared max_rank=5 (< 6) rejected at IMPORT 406",
+      "expected_exit": 1,
+      "expected_phase": "IMPORT",
+      "expected_code_id": 406,
+      "expected_item_idx": 1,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E138",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CONST"
+      ],
+      "description": "ImportSigEntry with 1-bit flipped cid[32] (forged CID mismatch) rejected at IMPORT 407",
+      "expected_exit": 1,
+      "expected_phase": "IMPORT",
+      "expected_code_id": 407,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E139",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-VAR"
+      ],
+      "description": "Overlong non-minimal ULEB128 (0x80 0x00) rejected at DAG 503",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 503,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E140",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-VAR"
+      ],
+      "description": "5-byte ULEB128 overflowing u32 (b4 = 0x10) rejected at DAG 504",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 504,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E141",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-VAR"
+      ],
+      "description": "Self-cyclic / forward local node ref idx >= cur_node_idx rejected at DAG 506",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 506,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E142",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-VAR"
+      ],
+      "description": "Unbound free De Bruijn variable Var(0) escaping root rejected at DAG 513",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 513,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E143",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-CLOSED-MEMO"
+      ],
+      "description": "Dead / unreachable untyped DAG node present in item frame rejected at DAG 514",
+      "expected_exit": 1,
+      "expected_phase": "DAG",
+      "expected_code_id": 514,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E144",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-NBE"
+      ],
+      "description": "Exponential open-DAG beta/Nat.rec bomb exceeding max_nbe_steps = 2^24 exits 2 with BUDGET 801",
+      "expected_exit": 2,
+      "expected_phase": "BUDGET",
+      "expected_code_id": 801,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E145",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-ARENA"
+      ],
+      "description": "Boxed Val allocation bomb exceeding max_arena = 2^22 slots exits 2 with BUDGET 802",
+      "expected_exit": 2,
+      "expected_phase": "BUDGET",
+      "expected_code_id": 802,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E146",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-STACK"
+      ],
+      "description": "Nested binder/rec depth 4097 exceeding combined max_stack = 4096 exits 2 with BUDGET 803",
+      "expected_exit": 2,
+      "expected_phase": "BUDGET",
+      "expected_code_id": 803,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E147",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-SLICE"
+      ],
+      "description": "Five slice_zero(2^21) calls allocating 5 * 2^21 > 2^23 live slice words exits 2 with BUDGET 804",
+      "expected_exit": 2,
+      "expected_phase": "BUDGET",
+      "expected_code_id": 804,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    },
+    {
+      "id": "E148",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-BUDGET-VM"
+      ],
+      "description": "SilVM-0 infinite BR_IF loop with gas = 2^30 + 1 exceeding MAX_SLAB_VM_STEPS = 2^30 exits 2 with BUDGET 805",
+      "expected_exit": 2,
+      "expected_phase": "BUDGET",
+      "expected_code_id": 805,
+      "expected_item_idx": 0,
+      "expected_node_idx": 0
+    }
+  ],
+  "soundness_mutants": [
+    {
+      "id": "M001",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE"
+      ],
+      "target_component": "check_le",
+      "mutation_description": "Allow reverse coercion Sort(S, u) <= Sort(F, u) in check_le",
+      "killed_by_exploit_ids": [
+        "E001",
+        "E030"
+      ]
+    },
+    {
+      "id": "M002",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-CONV-SORT"
+      ],
+      "target_component": "conv",
+      "mutation_description": "Allow Sort(F, u) == Sort(S, u) inside conv instead of top-level check_le only",
+      "killed_by_exploit_ids": [
+        "E002",
+        "E037",
+        "E046"
+      ]
+    },
+    {
+      "id": "M003",
+      "bucket": "B01_STAGED_SORT_COERCION",
+      "rule_ids": [
+        "R-LE",
+        "R-PI"
+      ],
+      "target_component": "check_le",
+      "mutation_description": "Recurse check_le structurally under Pi codomains instead of head-only",
+      "killed_by_exploit_ids": [
+        "E003",
+        "E004"
+      ]
+    },
+    {
+      "id": "M004",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF",
+        "R-LVL-SUCC"
+      ],
+      "target_component": "level_ops",
+      "mutation_description": "Drop pre-op u >= 65535 check allowing u32 0xFFFFFFFF + 1 wraparound to 0",
+      "killed_by_exploit_ids": [
+        "E015",
+        "E016",
+        "E022"
+      ]
+    },
+    {
+      "id": "M005",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "target_component": "level_max",
+      "mutation_description": "Absorb c_eff unconditionally to 0 whenever k > 0 (ignoring c_eff > max_off)",
+      "killed_by_exploit_ids": [
+        "E025"
+      ]
+    },
+    {
+      "id": "M006",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-LVL-NF"
+      ],
+      "target_component": "level_max",
+      "mutation_description": "Drop (param, off) term whenever off <= c_eff",
+      "killed_by_exploit_ids": [
+        "E026"
+      ]
+    },
+    {
+      "id": "M007",
+      "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+      "rule_ids": [
+        "R-NBE-ENV",
+        "R-CONST"
+      ],
+      "target_component": "eval_const",
+      "mutation_description": "Skip env_levels propagation when creating closures inside polymorphic DEF bodies",
+      "killed_by_exploit_ids": [
+        "E027",
+        "E043"
+      ]
+    },
+    {
+      "id": "M008",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT"
+      ],
+      "target_component": "infer_lift",
+      "mutation_description": "Force Lift.{u, v} A to return Sort(F, max(u, v)) even when A : Sort(S, u)",
+      "killed_by_exploit_ids": [
+        "E030"
+      ]
+    },
+    {
+      "id": "M009",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-LIFT"
+      ],
+      "target_component": "infer_lift",
+      "mutation_description": "Skip strict u' == u level check in Lift.{u, v} A",
+      "killed_by_exploit_ids": [
+        "E028",
+        "E029"
+      ]
+    },
+    {
+      "id": "M010",
+      "bucket": "B03_LIFT_UNIVERSE",
+      "rule_ids": [
+        "R-CONV-LIFT"
+      ],
+      "target_component": "conv_lift",
+      "mutation_description": "Compare only u == u' in Lift conv rule, omitting max(u, v) == max(u', v')",
+      "killed_by_exploit_ids": [
+        "E034"
+      ]
+    },
+    {
+      "id": "M011",
+      "bucket": "B04_NBE_CONV_LAZY_DEF",
+      "rule_ids": [
+        "R-CONV-DEF-LAZY"
+      ],
+      "target_component": "conv_def",
+      "mutation_description": "Short-circuit equal DefCID without checking argument spine or universe levels",
+      "killed_by_exploit_ids": [
+        "E042",
+        "E043"
+      ]
+    },
+    {
+      "id": "M012",
+      "bucket": "B05_DISCRETE_BASES",
+      "rule_ids": [
+        "R-BOOL-BETA"
+      ],
+      "target_component": "do_bool_rec",
+      "mutation_description": "Swap bf and bt branches in Bool.rec beta reduction",
+      "killed_by_exploit_ids": [
+        "E052"
+      ]
+    },
+    {
+      "id": "M013",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "target_component": "infer_iw",
+      "mutation_description": "Omit s_I == F / s_A == F / s_B == F check when IW stage == F",
+      "killed_by_exploit_ids": [
+        "E059",
+        "E060",
+        "E061"
+      ]
+    },
+    {
+      "id": "M014",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-FORM"
+      ],
+      "target_component": "infer_iw",
+      "mutation_description": "Drop u_B from IW result universe (return u_A instead of max(u_A, u_B))",
+      "killed_by_exploit_ids": [
+        "E062"
+      ]
+    },
+    {
+      "id": "M015",
+      "bucket": "B06_HYBRID_IW",
+      "rule_ids": [
+        "R-IW-REC"
+      ],
+      "target_component": "infer_iw_rec",
+      "mutation_description": "Allow IW^f.rec to eliminate into Sort(S, w) motives",
+      "killed_by_exploit_ids": [
+        "E063"
+      ]
+    },
+    {
+      "id": "M016",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-J"
+      ],
+      "target_component": "infer_j_f",
+      "mutation_description": "Allow J_f motive P to target Sort(S, w) instead of strictly Sort(F, w)",
+      "killed_by_exploit_ids": [
+        "E076"
+      ]
+    },
+    {
+      "id": "M017",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-IDF-FORM"
+      ],
+      "target_component": "infer_idf",
+      "mutation_description": "Allow IdF to form over strict carrier A : Sort(S, u)",
+      "killed_by_exploit_ids": [
+        "E074",
+        "E075"
+      ]
+    },
+    {
+      "id": "M018",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-K",
+        "R-CONV-EQ"
+      ],
+      "target_component": "conv_idf",
+      "mutation_description": "Enable K_f / IdF-eta equating all loops p : IdF A a a with reflF A a",
+      "killed_by_exploit_ids": [
+        "E080"
+      ]
+    },
+    {
+      "id": "M019",
+      "bucket": "B07_IDF_EQS_EQUALITY",
+      "rule_ids": [
+        "R-EQS-J",
+        "R-EQS-K"
+      ],
+      "target_component": "infer_k_s",
+      "mutation_description": "Allow J_s / K_s to eliminate into fibrant Sort(F, w) motives",
+      "killed_by_exploit_ids": [
+        "E081",
+        "E082"
+      ]
+    },
+    {
+      "id": "M020",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-AX-BINREC-F",
+        "R-AX-BINREC-S"
+      ],
+      "target_component": "infer_binrec_step",
+      "mutation_description": "Drop F/S stage split on w64_bin_rec_step_f / w64_bin_rec_step_s",
+      "killed_by_exploit_ids": [
+        "E087",
+        "E088"
+      ]
+    },
+    {
+      "id": "M021",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-LEN-ZERO"
+      ],
+      "target_component": "infer_ax_len_zero",
+      "mutation_description": "Omit min(n, 2^21) clamp in OP_AX_SLICE_LEN_ZERO (Bug B1)",
+      "killed_by_exploit_ids": [
+        "E116"
+      ]
+    },
+    {
+      "id": "M022",
+      "bucket": "B10_PRIMITIVE_IDF_LAWS",
+      "rule_ids": [
+        "R-AX-SLICE-GET-SET-EQ"
+      ],
+      "target_component": "infer_ax_get_set_eq",
+      "mutation_description": "Drop i < slice_len s proof premise check in OP_AX_SLICE_GET_SET_EQ (Bug B1)",
+      "killed_by_exploit_ids": [
+        "E112"
+      ]
+    },
+    {
+      "id": "M023",
+      "bucket": "B08_W64_BINREC_SLICE",
+      "rule_ids": [
+        "R-ALU-SUB"
+      ],
+      "target_component": "w64_sub_bout",
+      "mutation_description": "Compute sub_bout as a < ((b + c) & MASK64) with u64 wraparound",
+      "killed_by_exploit_ids": [
+        "E098"
+      ]
+    },
+    {
+      "id": "M024",
+      "bucket": "B09_SILVM_ISA_CONFLUENCE",
+      "rule_ids": [
+        "R-SILVM-STEP-SYM",
+        "R-SILVM-TRAP"
+      ],
+      "target_component": "sym_silvm_step",
+      "mutation_description": "Omit OOB TRAP(2) cmov guard in symbolic STORE_MEM / LOAD_IN lowering",
+      "killed_by_exploit_ids": [
+        "E105",
+        "E106"
+      ]
+    },
+    {
+      "id": "M025",
+      "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+      "rule_ids": [
+        "R-EVALCTX-ICTX"
+      ],
+      "target_component": "silvm_fast_path",
+      "mutation_description": "Drop EvalCtx.ictx_len == 0 guard before invoking SilVM-0 ground fast-path",
+      "killed_by_exploit_ids": [
+        "E128"
+      ]
+    }
+  ]
+}

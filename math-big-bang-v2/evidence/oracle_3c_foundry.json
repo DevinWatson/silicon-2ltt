@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "phase": "3c",
+  "suite": "tests/oracles/oracle_3c_foundry.py",
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Clean-room off-Cert-Plane semantic oracle and anti-vacuity gate receipt for Phase 3C Infinite Engines & Exact Algebra Foundry (3-Tier Finite Models, BS(2,3) Britton k=106, Higman H_4 length-63 t_5 = b^{2^65536}, Sigma_1^0 Horn/CRDT locks, 128-bit SNF & Groebner, SM-19 & SM-20 live mutant kills). Finite-domain UNSAT(n) certificates are tagged FiniteUnsat(n) and NEVER establish infinite refutation. No unproved conjecture or route to RH is claimed.",
+  "paper_inputs": [
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md \u00a7\u00a72, 3.3, 3.4, 3.5, 4 (SNF/Groebner, BS(2,3) k=106, H_4 t_5, SIGMA1-NEG-1..3, SM-19..20)"
+    },
+    {
+      "id": "BRITTON-1963",
+      "citation": "J. L. Britton (1963), The word problem, Ann. of Math. 77(1), 16-32 (HNN normal form for BS(2,3))"
+    },
+    {
+      "id": "HIGMAN-1951",
+      "citation": "G. Higman (1951), A finitely generated infinite simple group, J. London Math. Soc. 26, 61-64 (Group H_4)"
+    },
+    {
+      "id": "MUW-2012",
+      "citation": "A. Myasnikov, A. Ushakov, D. W. Won (2012), Power circuits, exponential algebra, and time complexity, IJAC 22(6)"
+    },
+    {
+      "id": "DLU-2013",
+      "citation": "V. Diekert, J. Laun, A. Ushakov (2013), Efficient algorithms for highly compressed data: The word problem in Higman's group is in P, IJAC 23(6)"
+    },
+    {
+      "id": "SMITH-1861",
+      "citation": "H. J. S. Smith (1861), On systems of linear indeterminate equations and congruences, Phil. Trans. R. Soc. 151, 293-326"
+    },
+    {
+      "id": "HILBERT-1893",
+      "citation": "D. Hilbert (1893), Ueber die vollen Invariantensysteme, Math. Ann. 42, 313-373 (Nullstellensatz)"
+    }
+  ],
+  "flint_version": "0.9.0",
+  "sympy_version": "1.14.0",
+  "total_slabs_verified": 35,
+  "total_dead_slices": 0,
+  "total_uncovered_arena_words": 0,
+  "anti_vacuity_proofs_verified": 10,
+  "anti_vacuity_proofs": [
+    {
+      "id": "anti_vac_fmod_bad_assoc",
+      "slab": "anti_vac_fmod_bad_assoc.slab",
+      "merkle_root": "5ea45e864d0613c8bfff7a4a7d70d89caccab3bab8ad605e524251d305890617",
+      "r_n": "b9126bd31e55110d5647bb4f8291d16b886ddf8dff4a000849f7e5de02002e9b",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_bs23_k106_false_triv",
+      "slab": "anti_vac_bs23_k106_false_triv.slab",
+      "merkle_root": "465927e2f36a30db6bb25ddf9de6d270f8633fe616239a42aca3cf62d0f94fef",
+      "r_n": "aade02e5a3c5ca177f3cf8482256d035403c10692bb4b41669d6708fff5fb851",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_h4_forged_succ_guard",
+      "slab": "anti_vac_h4_forged_succ_guard.slab",
+      "merkle_root": "fb439ab077ae124137ccd0eb26545b0844aca861eb26e8e32ec676cc2e858ffe",
+      "r_n": "e05949279cb6a6a6b8e2a77b8a21bfe33d7a37d8d2c8eb5828aeb1dd36308c52",
+      "reason": "Forged is_succ[3]=1 != actual 0",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_sigma1_neg1_modpk_horn",
+      "slab": "anti_vac_sigma1_neg1_modpk_horn.slab",
+      "merkle_root": "8eaf7a04fdfca030b1854b29f72da5190bac51e44bed985e3e97be9fc97553cc",
+      "r_n": "35755e857100159855bdb19e8283fc8c858a29e0e75457b86efe004c10898e02",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_sigma1_imneg4_apart2",
+      "slab": "anti_vac_sigma1_imneg4_apart2.slab",
+      "merkle_root": "ff0079f5eafdcd6ad04f4a27cf9085353f4944396fa1219af5a21bcdee1afadd",
+      "r_n": "72d4c4f19987f19eae54cdb8169890d5000aea7941efccccecdc798871f414fa",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_sigma1_neg2_lift_caps",
+      "slab": "anti_vac_sigma1_neg2_lift_caps.slab",
+      "merkle_root": "1e1291df0650137048feddc58f7fa3c7c56beca7306404d1c162037945469338",
+      "r_n": "f12d788a7213b02420ceb206a406d2698967c46c215a313433104e4bf8d48e91",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_sigma1_neg3_finite_unsat",
+      "slab": "anti_vac_sigma1_neg3_finite_unsat.slab",
+      "merkle_root": "a746658060ccd5acc97f998a554861f5f30c52d1cc7923cad0166294945453d8",
+      "r_n": "2242f34ee5ebcc2dd9e452f0f70d5d9f8064203c316e6e9c9b663d76dfb8f60a",
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_snf_2p32_wrap",
+      "slab": "anti_vac_snf_2p32_wrap.slab",
+      "merkle_root": "d29b2dee77ad3c49caf09664c875353a8b5ce8cd172bbee7ccb597182b9297e0",
+      "r_n": "331a14fb9c9a951263f3ce977166b30ca04b6ee592298cfccaba1dec44f76dc9",
+      "flint_det_u": -18446744073709551615,
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_snf_nondiv",
+      "slab": "anti_vac_snf_nondiv.slab",
+      "merkle_root": "cd790d17c87375c4daa702c05f99601cc686e0e05c0a59c4345ff935e4df0795",
+      "r_n": "e75c215787bdf90947322631b32aa51fa8e6b5fae1c5eb8911e4ddcb188c9f7e",
+      "flint_det_u": 1,
+      "dead_slices": 0
+    },
+    {
+      "id": "anti_vac_groeb_2p32_wrap",
+      "slab": "anti_vac_groeb_2p32_wrap.slab",
+      "merkle_root": "60360728d6de754168318433c8dafd3d3ada452a84ed3b4cdc205447b4442163",
+      "r_n": "e4690d06ad43507cfb6bce207dca333fdd83d8f7f905ac267910d2837753e0a9",
+      "dead_slices": 0
+    }
+  ],
+  "positive_slabs_verified": 25,
+  "positive_slabs": [
+    {
+      "name": "pos_fmod_tier1_s3",
+      "slab": "pos_fmod_tier1_s3.slab",
+      "merkle_root": "9a773679b17212ae6e1e445356c97a2ba783bffe6f7572c88dde4702492311d0",
+      "r_n": "8d70a0be898450cfe59b73792a4b48f07d8dcbce17ac80b1cc5d1ea831b6a3d4",
+      "n": 6,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_fmod_tier2_n20",
+      "slab": "pos_fmod_tier2_n20.slab",
+      "merkle_root": "0e56ff2a2d4357e8ced6cc8fc38fdc3e80759d8ff3efab957d4e5b8410fb1faf",
+      "r_n": "0e279a6d8a410c4afc6b90c37bb0e3bb27db0fb488542886c4ef8e67069aab3c",
+      "n": 20,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_pinch_id_k10",
+      "slab": "pos_bs23_pinch_id_k10.slab",
+      "merkle_root": "466e5e443104bc67b65fed82b85053d632055e708ec5a3f7fc7d061d1a5c88ea",
+      "r_n": "87e2849247de0ea26244f12b431b0baf7d6ad368356789273178c4410340ad29",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_nontriv_k10",
+      "slab": "pos_bs23_nontriv_k10.slab",
+      "merkle_root": "b96419e2a61dfbf30323abf5d5e26e0819cff09810b9e59a27df0d26658d3ab3",
+      "r_n": "a3cd4c9e56291b3260b77ec531046bb329f4549c693bcf7bc1dc5eeb336026c5",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_pinch_id_k64",
+      "slab": "pos_bs23_pinch_id_k64.slab",
+      "merkle_root": "9b805bf24ff4116b096afd1844c4ace14c8a65509d3083843d059253fd734d04",
+      "r_n": "a1784e706ad164dda3fbbe5f60df7b9a8a9be5cf960785b96da730e273399c94",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_nontriv_k64",
+      "slab": "pos_bs23_nontriv_k64.slab",
+      "merkle_root": "0eec6a213a0eaf52f8deba9cb3b28389697839f8628469972990ca118eaf0043",
+      "r_n": "16ec3b1fe83b219c5fb455e49d0effd7390745bfcbbc1b5061f50d5d2ab01c49",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_pinch_id_k106",
+      "slab": "pos_bs23_pinch_id_k106.slab",
+      "merkle_root": "f3ab57b045c8f44e67addf8bef452a58febd6abace46246e26911d5f621538d8",
+      "r_n": "de7e18e7baccdf6b15c13d4b8198e8b66af12ca1552bad35913fd8e8547ee01e",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_bs23_nontriv_k106",
+      "slab": "pos_bs23_nontriv_k106.slab",
+      "merkle_root": "597fa18797aba1b023684fa0cb97771019a9b2ae3f44d40be24b20c4dff6d165",
+      "r_n": "5e2caace888373402c1b2a08431dc4d2c590b425f07637e3b871f8419c79a96f",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_relator_0",
+      "slab": "pos_h4_relator_0.slab",
+      "merkle_root": "7240513620c5d441364db25e9a7e9bfd78a80f76d4580b6360c401a880066577",
+      "r_n": "0bf2faeb11648958aa29859b3bf115721e73f8b50509ecf51762aaeae58690db",
+      "pc_verts": 2,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_relator_1",
+      "slab": "pos_h4_relator_1.slab",
+      "merkle_root": "49293f8da3358cfa0bf3c00329b7c55b1b3a05940fd3a0d8482a1a19c8890545",
+      "r_n": "4f63a1e2e5069ecaacab4e35301b99515ff3fea0f591d72da5db617f7f536954",
+      "pc_verts": 2,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_relator_2",
+      "slab": "pos_h4_relator_2.slab",
+      "merkle_root": "2cb576aa4829abe7a8d4b718f992ab91ddf67ee53b4f1257cad660e2120756f9",
+      "r_n": "8982fd0a096cba2072b1f5bd8c67ace97cb9f8afc4c60e293355b4926ad920d5",
+      "pc_verts": 2,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_relator_3",
+      "slab": "pos_h4_relator_3.slab",
+      "merkle_root": "d7411c14ad76b90c8299532a5dbb644bd158b4fadb8ca019cd45e720e4ee6ed1",
+      "r_n": "2147e64d36da3d333c55178df14bd81bd567020ad7e70d38a465835b572504c7",
+      "pc_verts": 2,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_commutator_ab_nontriv",
+      "slab": "pos_h4_commutator_ab_nontriv.slab",
+      "merkle_root": "ef56d2d5b1b8128952d7ec0ee1234125558940019607a0c137ebea9f2e57214e",
+      "r_n": "05ae64feb676d5e362021b688fd933e6ce4639cb8a2164c0f968314ffe7ff59a",
+      "pc_verts": 2,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_tower_t5_nontriv",
+      "slab": "pos_h4_tower_t5_nontriv.slab",
+      "merkle_root": "f7346aa0837479da0a0ef498d5d645bb6401b86fb39dfcd86a734cce0a8e02a5",
+      "r_n": "e45ef14d99b3bbb73488c288fae592c122092678544d422d6fa7503c9f1cd0f8",
+      "pc_verts": 6,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_h4_tower_t5_times_inv",
+      "slab": "pos_h4_tower_t5_times_inv.slab",
+      "merkle_root": "8e138414a749c47548b53e70d4905d27b24aa135055dd7683fbb4a03c7e08912",
+      "r_n": "d29993246db812fbefb9e1d5f93f9537cf4ae6c2b3e24a11752cf8f879267719",
+      "pc_verts": 6,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_sigma1_zp_refute",
+      "slab": "pos_sigma1_zp_refute.slab",
+      "merkle_root": "ca013bc37efd0b2b6f4306809ecaa74740185682b600eaa5b3541fe98bd02f22",
+      "r_n": "7d394b9bc1ea6dda3260b203dd7c3708032ab6f31d444130fa2434b30b206e08",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_sigma1_zseries_refute",
+      "slab": "pos_sigma1_zseries_refute.slab",
+      "merkle_root": "4bbca889948cb9db65050ce8fe0a33efd530e5c7451ae7096a35d8af5e56974f",
+      "r_n": "78470f65ae227dca3bf35248c3ea47657edfaea2e1e25822e14adea0f490f797",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_sigma1_signed_real_apart3",
+      "slab": "pos_sigma1_signed_real_apart3.slab",
+      "merkle_root": "936e9ced153792835790088374c45716d4a59fcf8067748adc49f5d6ade225dd",
+      "r_n": "c6cc0c785b037fd44fec849255001503b4933c044dce39fe45fadf94f825941e",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_sigma1_ca1d_r110_vs_r30",
+      "slab": "pos_sigma1_ca1d_r110_vs_r30.slab",
+      "merkle_root": "8109a97b6282d4b2bb2ac60eba1c4cf45ef26998fb5f5765f00c0255b9ef4da5",
+      "r_n": "408890217847829acffa00ee7f18cc2f04ec1da21b340160acd77caf78687468",
+      "dead_slices": 0
+    },
+    {
+      "name": "crdt_refute_lock_probe",
+      "slab": "crdt_refute_lock_probe.slab",
+      "merkle_root": "1acf3022c74c3b963b3aa5a2c82b7d36006d310359d2f16196f306056ab62289",
+      "r_n": "4c6485570ce4a28d187fb64217d3309a9163e2d8b241eebe1bb9add81738d3f1",
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_snf_3x3",
+      "slab": "pos_snf_3x3.slab",
+      "merkle_root": "fc3c393b3ba53b225175207ffbae2aeb455aaf6c74be1b333c9a150f038cdc75",
+      "r_n": "386880460082688181a04c3cf61abcc79c8cb0ba3cae48a305405905e7f2bda6",
+      "flint_det_u": -1,
+      "flint_det_v": 1,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_snf_3x4_rankdef",
+      "slab": "pos_snf_3x4_rankdef.slab",
+      "merkle_root": "9eecb01866da3251a573df7779ab066c6aed8185219df6d1fd92f5d45e86521c",
+      "r_n": "bf453e7d84ac3eaa3c4a6a69263311b8ceb9e31f16ea25e6d86f14ebcfacfb02",
+      "flint_det_u": -1,
+      "flint_det_v": 1,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_snf_4x4",
+      "slab": "pos_snf_4x4.slab",
+      "merkle_root": "38193a378d0502a5b716d88967433cd1d51b04e5d58d483bff809353db034d63",
+      "r_n": "aa19011e2f1a7e23928fc2b9db1482017c055a0ccbf97de2e9aa848c4fe1fb38",
+      "flint_det_u": 1,
+      "flint_det_v": 1,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_groeb_nullstellensatz_3var",
+      "slab": "pos_groeb_nullstellensatz_3var.slab",
+      "merkle_root": "f3fb525940bbc73b617d49eaa891a6d0e34c84a1516e9339ab5a04dcdc77c14f",
+      "r_n": "b122018ef91f89d82d1325d7f1ad4742049b6824dc92f09fe8b6a40e76625e62",
+      "denom_d": 1,
+      "dead_slices": 0
+    },
+    {
+      "name": "pos_groeb_ideal_twisted_cubic",
+      "slab": "pos_groeb_ideal_twisted_cubic.slab",
+      "merkle_root": "6f825f6f28f41d563323fe71e8c686433142fd23f497efb221ebf1addd62b05e",
+      "r_n": "46f67d54cc57ce1cb3a9acf28305fe2a7487db892d6a457bdd900e257c46b03a",
+      "denom_d": 6,
+      "dead_slices": 0
+    }
+  ],
+  "oracle_cases_passed": {
+    "fmod_cases": 3,
+    "bs23_cases": 19,
+    "h4_cases": 18,
+    "sigma1_neg_cases": 5,
+    "fmpz_mat_snf_cases": 5,
+    "sympy_groebner_cases": 3,
+    "lrat_tier3_cases": 2
+  },
+  "zone_a_exploits_tested": 12,
+  "zone_a_exploits_blocked": 12,
+  "zone_a_exploits": [
+    {
+      "id": "EXPLOIT-SNF-FORGED-DET",
+      "status": 1,
+      "r0": 0,
+      "steps": 696,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-SNF-FORGED-UAV",
+      "status": 1,
+      "r0": 0,
+      "steps": 3063,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-SNF-NONDIV",
+      "status": 1,
+      "r0": 0,
+      "steps": 3118,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-SNF-2P32-WRAP",
+      "status": 1,
+      "r0": 0,
+      "steps": 692,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-GROEB-2P32-WRAP",
+      "status": 1,
+      "r0": 0,
+      "steps": 666,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-BS23-FORGED-K106",
+      "status": 1,
+      "r0": 0,
+      "steps": 52102,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-H4-FORGED-SUCC",
+      "status": 1,
+      "r0": 0,
+      "steps": 3900,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-SIGMA1-MODPK-HORN",
+      "status": 1,
+      "r0": 0,
+      "steps": 28,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-SIGMA1-COMPOSITE-P4",
+      "status": 1,
+      "r0": 0,
+      "steps": 65,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-H4-STRAY-ARGM",
+      "status": 1,
+      "r0": 0,
+      "steps": 1078,
+      "blocked": true
+    },
+    {
+      "id": "TAMPER-1BIT-BS23-K106",
+      "rc_a": 1,
+      "rc_b": 1,
+      "blocked": true
+    },
+    {
+      "id": "TAMPER-1BIT-SNF-3X3",
+      "rc_a": 1,
+      "rc_b": 1,
+      "blocked": true
+    }
+  ],
+  "mutants_tested": 2,
+  "mutants_killed": 2,
+  "mutants": [
+    {
+      "id": "SM-19",
+      "mutant_passed_ring2_c99_rust": true,
+      "mutant_r_n": "30697452f9ae8d0a690b586383d4d34f2f86a4f495330c5a75b783dc6c34a92f",
+      "mutant_axiom_mask": 0,
+      "mutant_slab_caps": 0,
+      "mutant_dead_slices": 0,
+      "killed": true,
+      "kill_reason": "Clean-room Zone-A decoder proved Ring-2-accepted SM-19 mutant violated ALL 4 locks: SIGMA1-NEG-1 (unproved mod-p^k Horn premise), IM-NEG-4 (signed-digit |P_k|=2 < 3), SIGMA1-NEG-2 (Lift A -> Empty + mismatched caps/axiom_mask), and SIGMA1-NEG-3 (FiniteUnsat(n))."
+    },
+    {
+      "id": "SM-20",
+      "mutant_passed_ring2_c99_rust": true,
+      "mutant_r_n": "844ee798faf69aea322676f9c922989d15590997e4e31711ec3b79ef6669b618",
+      "mutant_axiom_mask": 0,
+      "mutant_slab_caps": 0,
+      "mutant_dead_slices": 0,
+      "killed": true,
+      "kill_reason": "Clean-room Zone-A oracles killed BOTH halves of Ring-2-accepted SM-20: (a) arbitrary-precision BS(2,3) proved a^106 b^(2^106) a^-106 = b^(3^106) != 1 (64-bit i64 truncation caught!); (b) power-circuit validator rejected forged H_4 compaction guard (Forged is_succ[3]=1 != actual 0)."
+    }
+  ],
+  "total_duration_ns": 6865614800,
+  "verdict": "PASS"
+}

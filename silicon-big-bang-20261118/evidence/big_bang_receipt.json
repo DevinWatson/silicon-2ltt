@@ -1,0 +1,2376 @@
+{
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 104,
+  "gpu_kernel_wall_us": 3573750,
+  "invalid_hip_events": 3,
+  "total_wall_ms": 218930,
+  "cpu_differential_mismatches": 0,
+  "unified_arena_nodes": 359,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 26,
+    "BIN_REC": 30
+  },
+  "stage_a": {
+    "k2": {
+      "truth_tables": 16,
+      "npn_classes": 4,
+      "epochs": [
+        {
+          "epoch": 0,
+          "discovered_total": 4,
+          "candidates_tested": 0,
+          "wall_us": 0
+        },
+        {
+          "epoch": 1,
+          "discovered_total": 12,
+          "candidates_tested": 64,
+          "wall_us": 752
+        },
+        {
+          "epoch": 2,
+          "discovered_total": 16,
+          "candidates_tested": 1728,
+          "wall_us": 104
+        }
+      ]
+    },
+    "k3": {
+      "truth_tables": 256,
+      "npn_classes": 14,
+      "epochs": [
+        {
+          "epoch": 0,
+          "discovered_total": 5,
+          "candidates_tested": 0,
+          "wall_us": 0
+        },
+        {
+          "epoch": 1,
+          "discovered_total": 32,
+          "candidates_tested": 125,
+          "wall_us": 91
+        },
+        {
+          "epoch": 2,
+          "discovered_total": 236,
+          "candidates_tested": 32768,
+          "wall_us": 107
+        },
+        {
+          "epoch": 3,
+          "discovered_total": 256,
+          "candidates_tested": 13144256,
+          "wall_us": 741
+        }
+      ]
+    },
+    "k4": {
+      "truth_tables": 65536,
+      "npn_classes": 222,
+      "epochs": [
+        {
+          "epoch": 0,
+          "discovered_total": 6,
+          "candidates_tested": 0,
+          "wall_us": 0
+        },
+        {
+          "epoch": 1,
+          "discovered_total": 70,
+          "candidates_tested": 216,
+          "wall_us": 85
+        },
+        {
+          "epoch": 2,
+          "discovered_total": 16096,
+          "candidates_tested": 343000,
+          "wall_us": 137
+        },
+        {
+          "epoch": 3,
+          "discovered_total": 64759,
+          "candidates_tested": 4145299456,
+          "wall_us": 45879
+        },
+        {
+          "epoch": 4,
+          "discovered_total": 65536,
+          "candidates_tested": 25162368486,
+          "wall_us": 234122
+        }
+      ]
+    }
+  },
+  "stage_b1": {
+    "candidates_tested": 262656,
+    "wall_us": 7737,
+    "universal_eclasses": 102092,
+    "psync_proved_merges": 160564,
+    "mirages_caught_and_split": 274,
+    "mirage_examples": [
+      {
+        "cfg_a": 0,
+        "cfg_b": 262144,
+        "agreed_on_probes": 64,
+        "counterexample_xy": [
+          0,
+          0
+        ],
+        "val_a": 0,
+        "val_b": 0
+      },
+      {
+        "cfg_a": 0,
+        "cfg_b": 305664,
+        "agreed_on_probes": 64,
+        "counterexample_xy": [
+          0,
+          0
+        ],
+        "val_a": 0,
+        "val_b": 0
+      },
+      {
+        "cfg_a": 0,
+        "cfg_b": 264704,
+        "agreed_on_probes": 64,
+        "counterexample_xy": [
+          0,
+          0
+        ],
+        "val_a": 0,
+        "val_b": 0
+      },
+      {
+        "cfg_a": 0,
+        "cfg_b": 270848,
+        "agreed_on_probes": 64,
+        "counterexample_xy": [
+          0,
+          0
+        ],
+        "val_a": 0,
+        "val_b": 0
+      },
+      {
+        "cfg_a": 0,
+        "cfg_b": 296960,
+        "agreed_on_probes": 64,
+        "counterexample_xy": [
+          0,
+          0
+        ],
+        "val_a": 0,
+        "val_b": 0
+      }
+    ]
+  },
+  "stage_b2": {
+    "wave_5a": {
+      "wave": "Epoch-5a (1st-order BinRec)",
+      "candidates_tested": 8230475,
+      "wall_us": 628506,
+      "cpu_slice_verified": 16384,
+      "novel_eclasses": 3124296,
+      "inter_stage_collapses": 45,
+      "promoted_op_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    "wave_5b": {
+      "wave": "Epoch-5b (2nd-order BinRec)",
+      "candidates_tested": 6171011,
+      "wall_us": 1197427,
+      "cpu_slice_verified": 16384,
+      "novel_eclasses": 2172004,
+      "inter_stage_collapses": 65,
+      "promoted_op_indices": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    }
+  },
+  "stage_b3_and_stage_5": {
+    "composite_dags_tested": 23639688,
+    "wall_us": 1458062,
+    "collision_pairs_64probe": 2500,
+    "mirages_refuted_on_1024_triples": 515,
+    "mirage_examples": [
+      {
+        "lhs": "('op', 57, ('var', 0), ('var', 2))",
+        "rhs": "('op', 57, ('var', 1), ('var', 2))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 63, ('var', 0), ('var', 2))",
+        "rhs": "('op', 63, ('var', 1), ('var', 2))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 72, ('var', 0), ('var', 2))",
+        "rhs": "('op', 72, ('var', 1), ('var', 2))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 73, ('var', 0), ('var', 2))",
+        "rhs": "('op', 73, ('var', 1), ('var', 2))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 57, ('var', 0), ('var', 2))",
+        "rhs": "('op', 2, ('op', 57, ('var', 1), ('var', 2)), ('const', 0))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 63, ('var', 0), ('var', 1))",
+        "rhs": "('op', 63, ('var', 0), ('op', 64, ('var', 1), ('var', 0)))",
+        "refuted_at_probe": 83,
+        "xyz": [
+          0,
+          2,
+          524287
+        ],
+        "val_lhs": 1,
+        "val_rhs": 0
+      },
+      {
+        "lhs": "('op', 63, ('var', 0), ('var', 2))",
+        "rhs": "('op', 2, ('op', 63, ('var', 1), ('var', 2)), ('const', 0))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 72, ('const', 1), ('var', 2))",
+        "rhs": "('op', 72, ('const', 1), ('op', 64, ('var', 2), ('var', 1)))",
+        "refuted_at_probe": 143,
+        "xyz": [
+          63,
+          0,
+          256
+        ],
+        "val_lhs": 0,
+        "val_rhs": 1
+      },
+      {
+        "lhs": "('op', 72, ('var', 0), ('var', 2))",
+        "rhs": "('op', 2, ('op', 72, ('var', 1), ('var', 2)), ('const', 0))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      },
+      {
+        "lhs": "('op', 73, ('var', 0), ('var', 2))",
+        "rhs": "('op', 2, ('op', 73, ('var', 1), ('var', 2)), ('const', 0))",
+        "refuted_at_probe": 113,
+        "xyz": [
+          1048575,
+          349525,
+          0
+        ],
+        "val_lhs": 1048575,
+        "val_rhs": 349525
+      }
+    ],
+    "universal_theorems_proved": 1402,
+    "nontrivial_inductive_and_sync_theorems": 867,
+    "open_conjectures_surviving_1024_triples": 583
+  },
+  "condensed_operators": [
+    {
+      "op_idx": 0,
+      "arena_node_id": 256,
+      "epoch": 0,
+      "kind": 0,
+      "arity": 0,
+      "gravity": 0,
+      "multiplicity": 1,
+      "mux_cost": 0,
+      "decomposed_dag_nodes": 1,
+      "decomposed_tag_counts": {
+        "ZERO": 1
+      },
+      "atomic_expr": "Zero",
+      "posthoc_observer_gloss": "0 (Zero)"
+    },
+    {
+      "op_idx": 1,
+      "arena_node_id": 257,
+      "epoch": 1,
+      "kind": 1,
+      "arity": 0,
+      "gravity": 0,
+      "multiplicity": 1,
+      "mux_cost": 0,
+      "decomposed_dag_nodes": 2,
+      "decomposed_tag_counts": {
+        "BIT_LIFT1": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Lift1(b1)",
+      "posthoc_observer_gloss": "1 (One)"
+    },
+    {
+      "op_idx": 2,
+      "arena_node_id": 261,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 110,
+      "multiplicity": 1984,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 3,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "BVAR": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#3, st=#0)",
+      "posthoc_observer_gloss": "x_0 (Proj0)"
+    },
+    {
+      "op_idx": 3,
+      "arena_node_id": 262,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 68,
+      "multiplicity": 992,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "MUX": 1,
+        "BIT1": 1,
+        "BVAR": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#10, st=#0)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 4,
+      "arena_node_id": 263,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 46,
+      "multiplicity": 2,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT1": 1,
+        "MUX": 2,
+        "BVAR": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#158, st=#1)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 5,
+      "arena_node_id": 264,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 44,
+      "multiplicity": 2,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BIT0": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#120, st=#11)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 6,
+      "arena_node_id": 265,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 44,
+      "multiplicity": 2,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BIT0": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=1,tl=1](out=#120, st=#11)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 7,
+      "arena_node_id": 266,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 40,
+      "multiplicity": 4,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 1,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=1,tl=0](out=#14, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 8,
+      "arena_node_id": 267,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 38,
+      "multiplicity": 2,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 3,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=1,tl=1](out=#2, st=#3)",
+      "posthoc_observer_gloss": "2 * x_0 + 1 (SHL1_OR1)"
+    },
+    {
+      "op_idx": 9,
+      "arena_node_id": 268,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 38,
+      "multiplicity": 2,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 3,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#2, st=#3)",
+      "posthoc_observer_gloss": "2 * x_0 (SHL1)"
+    },
+    {
+      "op_idx": 10,
+      "arena_node_id": 269,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 36,
+      "multiplicity": 2,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 4,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#27, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 11,
+      "arena_node_id": 270,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 36,
+      "multiplicity": 2,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#19, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 12,
+      "arena_node_id": 271,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 36,
+      "multiplicity": 2,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 4,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#27, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 13,
+      "arena_node_id": 272,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 36,
+      "multiplicity": 2,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 4,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#2, st=#27)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 14,
+      "arena_node_id": 273,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 34,
+      "multiplicity": 2,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 2,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=1,tl=0](out=#158, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 15,
+      "arena_node_id": 274,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 34,
+      "multiplicity": 2,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 6,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 2,
+        "BIT0": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#27, st=#11)",
+      "posthoc_observer_gloss": "x_0 (Proj0)"
+    },
+    {
+      "op_idx": 16,
+      "arena_node_id": 275,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 34,
+      "multiplicity": 2,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 4,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#27, st=#27)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 17,
+      "arena_node_id": 276,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 1,
+      "gravity": 34,
+      "multiplicity": 2,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 2,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=1,tl=1](out=#158, st=#3)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 18,
+      "arena_node_id": 277,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 130,
+      "multiplicity": 1984,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 6,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "MUX": 2,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#83, st=#0)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 19,
+      "arena_node_id": 278,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 96,
+      "multiplicity": 1984,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "MUX": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#31, st=#0)",
+      "posthoc_observer_gloss": "x_0 | x_1 (Bitwise OR)"
+    },
+    {
+      "op_idx": 20,
+      "arena_node_id": 279,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 90,
+      "multiplicity": 992,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "MUX": 2,
+        "BVAR": 2,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#191, st=#0)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 21,
+      "arena_node_id": 280,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 86,
+      "multiplicity": 2,
+      "mux_cost": 7,
+      "decomposed_dag_nodes": 12,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 6,
+        "BVAR": 3,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#250, st=#220)",
+      "posthoc_observer_gloss": "x_0 + x_1 (Carried Int Add)"
+    },
+    {
+      "op_idx": 22,
+      "arena_node_id": 281,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 84,
+      "multiplicity": 1984,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "BIT0": 1,
+        "MUX": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#20, st=#0)",
+      "posthoc_observer_gloss": "x_0 & x_1 (Bitwise AND)"
+    },
+    {
+      "op_idx": 23,
+      "arena_node_id": 282,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 82,
+      "multiplicity": 4,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#87)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 24,
+      "arena_node_id": 283,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 82,
+      "multiplicity": 4,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BIT0": 1,
+        "BVAR": 3
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#104)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 25,
+      "arena_node_id": 284,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 82,
+      "multiplicity": 4,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#48, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 26,
+      "arena_node_id": 285,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 80,
+      "multiplicity": 4,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BIT0": 1,
+        "BVAR": 3
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#48)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 27,
+      "arena_node_id": 286,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 80,
+      "multiplicity": 4,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#48, st=#87)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 28,
+      "arena_node_id": 287,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 80,
+      "multiplicity": 4,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BIT0": 1,
+        "BVAR": 3
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#89)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 29,
+      "arena_node_id": 288,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 80,
+      "multiplicity": 4,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BIT0": 1,
+        "BVAR": 3
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#122)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 30,
+      "arena_node_id": 289,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 80,
+      "multiplicity": 4,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#249, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 31,
+      "arena_node_id": 290,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 78,
+      "multiplicity": 2,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#85, st=#20)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 32,
+      "arena_node_id": 291,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 78,
+      "multiplicity": 2,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=1](out=#85, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 33,
+      "arena_node_id": 292,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 78,
+      "multiplicity": 4,
+      "mux_cost": 7,
+      "decomposed_dag_nodes": 11,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 6,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#249, st=#87)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 34,
+      "arena_node_id": 293,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 78,
+      "multiplicity": 4,
+      "mux_cost": 7,
+      "decomposed_dag_nodes": 11,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 6,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#185, st=#240)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 35,
+      "arena_node_id": 294,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 76,
+      "multiplicity": 2,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#85, st=#87)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 36,
+      "arena_node_id": 295,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 76,
+      "multiplicity": 2,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#187, st=#87)",
+      "posthoc_observer_gloss": "x_0 ^ x_1 (F_2[x] Add / XOR)"
+    },
+    {
+      "op_idx": 37,
+      "arena_node_id": 296,
+      "epoch": 4,
+      "kind": 5,
+      "arity": 2,
+      "gravity": 76,
+      "multiplicity": 2,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 11,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 5,
+        "BVAR": 3,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=0,s0=0,tl=0](out=#250, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 38,
+      "arena_node_id": 297,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 40,
+      "multiplicity": 4,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 1,
+        "BVAR": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=1,s0=0,tl=0](out=#0, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 39,
+      "arena_node_id": 298,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 30,
+      "multiplicity": 1,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 2,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=1,s0=0,tl=0](out=#0, st=#87)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 40,
+      "arena_node_id": 299,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 28,
+      "multiplicity": 4,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 1,
+        "BVAR": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "Scan[m=1,s0=1,tl=0](out=#0, st=#20)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 41,
+      "arena_node_id": 300,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 28,
+      "multiplicity": 1,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 8,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BIT0": 1,
+        "BVAR": 3
+      },
+      "atomic_expr": "Scan[m=1,s0=0,tl=0](out=#0, st=#89)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 42,
+      "arena_node_id": 301,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 28,
+      "multiplicity": 1,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BIT0": 1,
+        "BVAR": 3,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=1,s0=0,tl=0](out=#0, st=#90)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 43,
+      "arena_node_id": 302,
+      "epoch": 4,
+      "kind": 6,
+      "arity": 2,
+      "gravity": 28,
+      "multiplicity": 1,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BVAR": 3,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "Scan[m=1,s0=0,tl=0](out=#0, st=#142)",
+      "posthoc_observer_gloss": "0 (Zero)"
+    },
+    {
+      "op_idx": 44,
+      "arena_node_id": 305,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 125,
+      "multiplicity": 8,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 13,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "BIT0": 1,
+        "MUX": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#304)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 45,
+      "arena_node_id": 307,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 124,
+      "multiplicity": 8,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 14,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "BIT0": 1,
+        "MUX": 2
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#306)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 46,
+      "arena_node_id": 309,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 120,
+      "multiplicity": 8,
+      "mux_cost": 10,
+      "decomposed_dag_nodes": 19,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 6,
+        "BIT0": 1,
+        "BIT1": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#308)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 47,
+      "arena_node_id": 311,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 115,
+      "multiplicity": 224,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "ZERO": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 2,
+        "BVAR": 2
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#303, s1=#310)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 48,
+      "arena_node_id": 314,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 110,
+      "multiplicity": 8,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 3,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 3,
+        "MUX": 2,
+        "BVAR": 3,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#313)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 49,
+      "arena_node_id": 316,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 108,
+      "multiplicity": 8,
+      "mux_cost": 8,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 4,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#315)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 50,
+      "arena_node_id": 319,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 97,
+      "multiplicity": 1,
+      "mux_cost": 7,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 3,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 3,
+        "BVAR": 3,
+        "MUX": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#312, s1=#318)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 51,
+      "arena_node_id": 320,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 96,
+      "multiplicity": 8,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 3,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 3,
+        "BVAR": 3,
+        "MUX": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#318)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 52,
+      "arena_node_id": 322,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 94,
+      "multiplicity": 8,
+      "mux_cost": 8,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 4,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#321)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 53,
+      "arena_node_id": 324,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 94,
+      "multiplicity": 8,
+      "mux_cost": 8,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 4,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#323)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 54,
+      "arena_node_id": 326,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 94,
+      "multiplicity": 8,
+      "mux_cost": 8,
+      "decomposed_dag_nodes": 16,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 4,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#325)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 55,
+      "arena_node_id": 328,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 8,
+      "mux_cost": 9,
+      "decomposed_dag_nodes": 17,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 5,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#327)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 56,
+      "arena_node_id": 330,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 8,
+      "mux_cost": 9,
+      "decomposed_dag_nodes": 17,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 5,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#329)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 57,
+      "arena_node_id": 331,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 81,
+      "multiplicity": 9990,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 3,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "XVAR": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#256, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 58,
+      "arena_node_id": 333,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 62,
+      "multiplicity": 7020,
+      "mux_cost": 2,
+      "decomposed_dag_nodes": 7,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "BIN_COMP": 1,
+        "XVAR": 1,
+        "BIN_SCAN": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "BinRec(base=#332, s0=#256, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 59,
+      "arena_node_id": 335,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 61,
+      "multiplicity": 5109,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 9,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "BIN_COMP": 1,
+        "XVAR": 1,
+        "BIN_SCAN": 1,
+        "BVAR": 2,
+        "MUX": 1,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#334, s0=#256, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 60,
+      "arena_node_id": 337,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 60,
+      "multiplicity": 6808,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 12,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "BIN_COMP": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 1,
+        "BIT1": 1,
+        "MUX": 2,
+        "BVAR": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#336, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 61,
+      "arena_node_id": 339,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 59,
+      "multiplicity": 4995,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 11,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "BIN_COMP": 1,
+        "XVAR": 1,
+        "BIN_SCAN": 1,
+        "MUX": 3,
+        "BIT0": 1,
+        "BVAR": 2
+      },
+      "atomic_expr": "BinRec(base=#338, s0=#256, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 62,
+      "arena_node_id": 342,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 57,
+      "multiplicity": 24,
+      "mux_cost": 3,
+      "decomposed_dag_nodes": 10,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "ZERO": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 2,
+        "BVAR": 2
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#340, s1=#341)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 63,
+      "arena_node_id": 343,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 55,
+      "multiplicity": 1036,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "ZERO": 1,
+        "BIT_LIFT1": 1,
+        "BIT1": 1,
+        "XVAR": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#257, s1=#256)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 64,
+      "arena_node_id": 344,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 465,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 3,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "XVAR": 1,
+        "ZERO": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#258, s1=#258)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 65,
+      "arena_node_id": 346,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 8,
+      "mux_cost": 9,
+      "decomposed_dag_nodes": 17,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 5,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#345)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 66,
+      "arena_node_id": 348,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 8,
+      "mux_cost": 9,
+      "decomposed_dag_nodes": 17,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 5,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#347)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 67,
+      "arena_node_id": 350,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 93,
+      "multiplicity": 8,
+      "mux_cost": 9,
+      "decomposed_dag_nodes": 17,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "MUX": 5,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#256, s0=#303, s1=#349)",
+      "posthoc_observer_gloss": "x_0 * x_1 (Carried Int Mul)"
+    },
+    {
+      "op_idx": 68,
+      "arena_node_id": 351,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 89,
+      "multiplicity": 392,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 14,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "ZERO": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 2,
+        "BVAR": 2,
+        "BIT1": 1,
+        "MUX": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#336, s1=#310)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 69,
+      "arena_node_id": 352,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 89,
+      "multiplicity": 392,
+      "mux_cost": 5,
+      "decomposed_dag_nodes": 14,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "ZERO": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 2,
+        "BIT1": 1,
+        "MUX": 2,
+        "BVAR": 2,
+        "BIT0": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#310, s1=#336)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 70,
+      "arena_node_id": 354,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 60,
+      "multiplicity": 568,
+      "mux_cost": 6,
+      "decomposed_dag_nodes": 14,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 1,
+        "XVAR": 2,
+        "BIN_SCAN": 1,
+        "MUX": 4,
+        "BVAR": 3,
+        "BIT0": 1,
+        "ZERO": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#256, s1=#353)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 71,
+      "arena_node_id": 356,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 58,
+      "multiplicity": 280,
+      "mux_cost": 4,
+      "decomposed_dag_nodes": 13,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIN_COMP": 2,
+        "XVAR": 2,
+        "ZERO": 1,
+        "BIN_SCAN": 2,
+        "BVAR": 3,
+        "BIT0": 1,
+        "MUX": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#256, s1=#355)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 72,
+      "arena_node_id": 357,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 55,
+      "multiplicity": 1540,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 5,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIT_LIFT1": 1,
+        "BIT1": 1,
+        "ZERO": 1,
+        "XVAR": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#256, s1=#257)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    },
+    {
+      "op_idx": 73,
+      "arena_node_id": 358,
+      "epoch": 5,
+      "kind": 7,
+      "arity": 2,
+      "gravity": 55,
+      "multiplicity": 1932,
+      "mux_cost": 1,
+      "decomposed_dag_nodes": 4,
+      "decomposed_tag_counts": {
+        "BIN_REC": 1,
+        "BIT_LIFT1": 1,
+        "BIT1": 1,
+        "XVAR": 1
+      },
+      "atomic_expr": "BinRec(base=#258, s0=#257, s1=#257)",
+      "posthoc_observer_gloss": "Synthesized Composite/Recursive Map"
+    }
+  ],
+  "sample_proved_theorems": [
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #261[x_0](0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #331[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #331[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #331[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #331[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #331[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #344[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #344[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "0 == #268[2 * x_0](0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_0 == #261[x_0](x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_0 == #344[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_1 == #261[x_0](x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_1 == #344[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_2 == #261[x_0](x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 1,
+      "equation": "x_2 == #344[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #281[x_0 & x_1](0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #281[x_0 & x_1](0, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #297[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #297[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #333[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #333[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #333[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #333[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "0 == #333[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "1 == #299[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "1 == #299[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "1 == #299[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#343[Synthesized Composite/Recursive Map](0, x_0) == #343[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#343[Synthesized Composite/Recursive Map](0, x_1) == #343[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#343[Synthesized Composite/Recursive Map](0, x_2) == #343[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_0) == #358[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_0) == #358[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_1) == #358[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_1) == #358[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_2) == #358[Synthesized Composite/Recursive Map](0, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_2) == #358[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#357[Synthesized Composite/Recursive Map](0, x_0) == #357[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#357[Synthesized Composite/Recursive Map](0, x_1) == #357[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 2,
+      "equation": "#357[Synthesized Composite/Recursive Map](0, x_2) == #357[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_0 == #278[x_0 | x_1](0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_0 == #278[x_0 | x_1](x_0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_0 == #281[x_0 & x_1](x_0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_1 == #278[x_0 | x_1](0, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_1 == #278[x_0 | x_1](x_1, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_1 == #281[x_0 & x_1](x_1, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_2 == #278[x_0 | x_1](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 2,
+      "equation": "x_2 == #281[x_0 & x_1](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #277[x_0 ^ x_1](x_0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #277[x_0 ^ x_1](x_1, x_1)"
+    },
+    {
+      "proof_engine": "P_SYNC_DAG(states=1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #277[x_0 ^ x_1](x_2, x_2)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #298[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "P_SYNC_PRED(states=1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #298[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #335[Synthesized Composite/Recursive Map](0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #335[Synthesized Composite/Recursive Map](0, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #335[Synthesized Composite/Recursive Map](x_0, x_0)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #335[Synthesized Composite/Recursive Map](x_1, x_1)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_2)",
+      "round": 0,
+      "cost": 3,
+      "equation": "0 == #335[Synthesized Composite/Recursive Map](x_2, x_2)"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_1, x_0) == #331[Synthesized Composite/Recursive Map](x_1, #344[Synthesized Composite/Recursive Map](x_0, x_0))"
+    },
+    {
+      "proof_engine": "BIN_IND(x_0)",
+      "round": 0,
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_2, x_0) == #331[Synthesized Composite/Recursive Map](x_2, #344[Synthesized Composite/Recursive Map](x_0, x_0))"
+    },
+    {
+      "proof_engine": "BIN_IND(x_1)",
+      "round": 0,
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_2, x_1) == #331[Synthesized Composite/Recursive Map](x_2, #344[Synthesized Composite/Recursive Map](x_1, x_1))"
+    }
+  ],
+  "sample_open_conjectures": [
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_0) == #299[Synthesized Composite/Recursive Map](0, x_0)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_0) == #299[Synthesized Composite/Recursive Map](x_0, 0)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_0) == #331[Synthesized Composite/Recursive Map](1, #268[2 * x_0](x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_1) == #299[Synthesized Composite/Recursive Map](0, x_1)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_1) == #299[Synthesized Composite/Recursive Map](x_1, 0)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_1) == #331[Synthesized Composite/Recursive Map](1, #268[2 * x_0](x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_2) == #299[Synthesized Composite/Recursive Map](0, x_2)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_2) == #299[Synthesized Composite/Recursive Map](x_2, 0)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](1, x_2) == #331[Synthesized Composite/Recursive Map](1, #268[2 * x_0](x_2))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_0, x_1) == #331[Synthesized Composite/Recursive Map](x_0, #344[Synthesized Composite/Recursive Map](x_0, x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_0, x_1) == #331[Synthesized Composite/Recursive Map](x_0, #268[2 * x_0](x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_1, x_0) == #331[Synthesized Composite/Recursive Map](x_1, #268[2 * x_0](x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_2, x_0) == #331[Synthesized Composite/Recursive Map](x_2, #268[2 * x_0](x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#331[Synthesized Composite/Recursive Map](x_2, x_1) == #331[Synthesized Composite/Recursive Map](x_2, #268[2 * x_0](x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_0) == #297[Synthesized Composite/Recursive Map](x_0, x_0)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_1) == #297[Synthesized Composite/Recursive Map](x_1, x_1)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](1, x_2) == #297[Synthesized Composite/Recursive Map](x_2, x_2)",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_1) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_0, x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_1) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_2) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_0, x_2))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_2) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_0) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_1, x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_0) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_2) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_0, x_2))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_2) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_0) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_1, x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_0) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_1) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_0, x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_1) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "verified_exact_triples": 1024
+    },
+    {
+      "cost": 3,
+      "equation": "#358[Synthesized Composite/Recursive Map](x_0, x_1) == #343[Synthesized Composite/Recursive Map](x_0, #268[2 * x_0](x_1))",
+      "verified_exact_triples": 1024
+    }
+  ],
+  "note": "Epoch 0..6 finite Boolean/NPN synthesis and algebraic equivalence classes; says nothing about analytic L-function zeros."
+}

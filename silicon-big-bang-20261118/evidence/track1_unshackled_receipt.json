@@ -1,0 +1,9794 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 4,
+  "gpu_kernel_wall_us": 391726,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 3640,
+  "unified_arena_nodes_total": 700,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4,
+    "POSET_MOBIUS": 4,
+    "MARKOV_PROB": 2,
+    "CANTOR_POW": 2,
+    "GALOIS_EXT": 4,
+    "SIMPLE_GRP": 4,
+    "COHOM_CUP": 4,
+    "SKEIN_INV": 4,
+    "CHAR_REP": 3,
+    "MODULAR_FORM": 5,
+    "SOS_POS": 4,
+    "LINEAR_CODE": 4,
+    "RH_CRITERIA": 6,
+    "WEIL_POS": 6,
+    "SCAN_KSTATE": 3,
+    "COUPLED_REC2": 4,
+    "FOLD_SUM": 1,
+    "INEQ_DOM": 2,
+    "HORN_GUARD": 2
+  },
+  "track1a_multistate_automata_4state": {
+    "transition_tables_swept": 65536,
+    "nonperiodic_dfao_tables": 54480,
+    "universal_mod3_divisibility_dfas_proved": 162,
+    "rudin_shapiro_multiscale_bent_dfaos": 36,
+    "thue_morse_overlap_free_dfaos": 4932,
+    "global_min_walsh256_max_sq": 256,
+    "canonical_cfgs": {
+      "mod3_dfa_cfg": 360,
+      "rudin_shapiro_cfg": 4830,
+      "thue_morse_cfg": 20
+    },
+    "node_ids": [
+      688,
+      689,
+      690
+    ]
+  },
+  "track1a_coupled_2reg_recurrences": {
+    "candidates_swept": 262144,
+    "distinct_two_tier_eclasses": 208115,
+    "superpolynomial_ops_rescued_from_u64_overflow": 163813,
+    "calkin_wilf_stern_coprime_trees": 8570,
+    "fibonacci_cassini_unimodular_pairs": 16,
+    "montgomery_power_ladders": 1,
+    "carry_save_sum_invariants": 8,
+    "node_ids": [
+      691,
+      692,
+      693,
+      694,
+      695
+    ]
+  },
+  "track1b_dominance_and_horn_rescue": {
+    "catalog_expressions": 64,
+    "dominance_probes": 4096,
+    "discovered_fold_and_algebraic_equalities": [
+      "x|y == (x^y)+(x&y)",
+      "(x^y)+2*(x&y) == x+y",
+      "gcd(x,y) == gcd(x,x+y)",
+      "popcnt(x)+popcnt(y) == popcnt(x^y)+2*popcnt(x&y)",
+      "max(bitlen(x),bitlen(y)) == bitlen(x|y)",
+      "clmul(x,x)^clmul(y,y) == clmul(x^y,x^y)",
+      "1 == gcd(stern_u,stern_v)",
+      "fib(n+2) == 1+Sum_{j<=n}fib(j)",
+      "2^n == Sum_{j<=n}C(n,j)",
+      "C(2n,n) == Sum_{j<=n}C(n,j)^2",
+      "Sum_{j<=n}j*C(n,j) == n*2^(n-1)",
+      "2*(x&y) == (x+y)-(x^y)"
+    ],
+    "pareto_tight_hasse_inequalities": [
+      "0 <= 1",
+      "0 <= |x-y|",
+      "0 <= gcd(x,y)",
+      "0 <= popcnt(x&y)",
+      "0 <= popcnt(x^y)",
+      "0 <= fib(n)",
+      "1 <= stern_u(n+1)",
+      "1 <= stern_v(n+1)",
+      "x <= max(x,y)",
+      "x <= clmul(x,x)",
+      "y <= max(x,y)",
+      "y <= clmul(y,y)",
+      "min(x,y) <= x",
+      "min(x,y) <= y",
+      "min(x,y) <= 2*min(x,y)",
+      "min(x,y) <= lcm(x,y)",
+      "min(x,y) <= clmul(x,y)",
+      "max(x,y) <= x|y",
+      "x&y <= min(x,y)",
+      "x&y <= 2*(x&y)",
+      "x^y <= x|y",
+      "x^y <= clmul(x,x)^clmul(y,y)",
+      "x|y <= (x^y)+2*(x&y)",
+      "2*(x&y) <= 2*min(x,y)",
+      "(x^y)+2*(x&y) <= 2*max(x,y)",
+      "(x^y)+2*(x&y) <= x^2+y^2",
+      "|x-y| <= max(x,y)",
+      "|x-y| <= x^y",
+      "|x-y| <= (x-y)^2",
+      "2*min(x,y) <= (x^y)+2*(x&y)",
+      "2*min(x,y) <= 2*x*y",
+      "x*y <= 2*x*y",
+      "2*x*y <= 4*x*y",
+      "2*x*y <= x^2+y^2",
+      "4*x*y <= (x+y)^2",
+      "x^2+y^2 <= (x+y)^2",
+      "x^2+y^2 <= x^3+y^3",
+      "(x-y)^2 <= x^2+y^2",
+      "(x+y)^2 <= (x+y)^3",
+      "x^3+y^3 <= (x+y)^3",
+      "gcd(x,y) <= max(x,y)",
+      "gcd(x,y) <= gcd(x+y,x*y)",
+      "lcm(x,y) <= x*y",
+      "gcd(x+y,x*y) <= (x^y)+2*(x&y)",
+      "popcnt(x) <= popcnt(x|y)",
+      "popcnt(x) <= bitlen(x)",
+      "popcnt(y) <= popcnt(x|y)",
+      "popcnt(y) <= bitlen(y)",
+      "popcnt(x&y) <= x&y",
+      "popcnt(x&y) <= popcnt(x)",
+      "popcnt(x&y) <= popcnt(y)",
+      "popcnt(x&y) <= popcnt(x+y)",
+      "popcnt(x&y) <= bitlen(x*y)",
+      "popcnt(x^y) <= popcnt(x|y)",
+      "popcnt(x^y) <= bitlen(x^y)",
+      "popcnt(x|y) <= popcnt(x)+popcnt(y)",
+      "popcnt(x|y) <= max(bitlen(x),bitlen(y))",
+      "popcnt(x+y) <= popcnt(x|y)",
+      "popcnt(x)+popcnt(y) <= bitlen(x)+bitlen(y)",
+      "bitlen(x) <= x",
+      "bitlen(x) <= max(bitlen(x),bitlen(y))",
+      "bitlen(y) <= y",
+      "bitlen(y) <= max(bitlen(x),bitlen(y))",
+      "max(bitlen(x),bitlen(y)) <= max(x,y)",
+      "max(bitlen(x),bitlen(y)) <= bitlen(x+y)",
+      "bitlen(x^y) <= x^y",
+      "bitlen(x^y) <= max(bitlen(x),bitlen(y))",
+      "bitlen(x+y) <= bitlen(x|y)+1",
+      "bitlen(x+y) <= bitlen(x)+bitlen(y)",
+      "bitlen(x)+bitlen(y) <= (x^y)+2*(x&y)",
+      "bitlen(x*y) <= bitlen(x)+bitlen(y)",
+      "bitlen(x*y) <= clmul(x,y)",
+      "clmul(x,y) <= x*y",
+      "clmul(x,x) <= x^2+y^2",
+      "clmul(y,y) <= x^2+y^2",
+      "clmul(x,x)^clmul(y,y) <= x^2+y^2",
+      "stern_u(n+1) <= bitlen(x|y)+1",
+      "stern_u(n+1) <= fib(n+2)",
+      "stern_v(n+1) <= bitlen(x|y)+1",
+      "stern_v(n+1) <= fib(n+1)",
+      "fib(n) <= x^3+y^3",
+      "fib(n) <= fib(n+1)",
+      "fib(n) <= Sum_{j<=n}j*C(n,j)",
+      "fib(n+1) <= fib(n+2)",
+      "fib(n+2) <= 2^n",
+      "2^n <= C(2n,n)",
+      "Sum_{j<=n}j*C(n,j) <= C(2n,n)"
+    ],
+    "universal_divisibility_laws": [
+      "x | 0",
+      "x | x*y",
+      "x | 2*x*y",
+      "x | 4*x*y",
+      "x | lcm(x,y)",
+      "y | 0",
+      "y | x*y",
+      "y | 2*x*y",
+      "y | 4*x*y",
+      "y | lcm(x,y)",
+      "min(x,y) | 0",
+      "min(x,y) | 2*min(x,y)",
+      "min(x,y) | x*y",
+      "min(x,y) | 2*x*y",
+      "min(x,y) | 4*x*y",
+      "min(x,y) | lcm(x,y)",
+      "max(x,y) | 0",
+      "max(x,y) | 2*max(x,y)",
+      "max(x,y) | x*y",
+      "max(x,y) | 2*x*y",
+      "max(x,y) | 4*x*y",
+      "max(x,y) | lcm(x,y)",
+      "x&y | 0",
+      "x&y | 2*(x&y)",
+      "x^y | 0",
+      "x|y | 0",
+      "2*(x&y) | 0",
+      "(x^y)+2*(x&y) | 0",
+      "(x^y)+2*(x&y) | (x+y)^2",
+      "(x^y)+2*(x&y) | x^3+y^3",
+      "(x^y)+2*(x&y) | (x+y)^3",
+      "|x-y| | 0",
+      "|x-y| | (x-y)^2",
+      "2*min(x,y) | 0",
+      "2*min(x,y) | 2*x*y",
+      "2*min(x,y) | 4*x*y",
+      "2*max(x,y) | 0",
+      "2*max(x,y) | 2*x*y",
+      "2*max(x,y) | 4*x*y",
+      "x*y | 0",
+      "x*y | 2*x*y",
+      "x*y | 4*x*y",
+      "2*x*y | 0",
+      "2*x*y | 4*x*y",
+      "4*x*y | 0",
+      "x^2+y^2 | 0",
+      "(x-y)^2 | 0",
+      "(x+y)^2 | 0",
+      "(x+y)^2 | (x+y)^3",
+      "x^3+y^3 | 0",
+      "(x+y)^3 | 0",
+      "gcd(x,y) | 0",
+      "gcd(x,y) | x",
+      "gcd(x,y) | y",
+      "gcd(x,y) | min(x,y)",
+      "gcd(x,y) | max(x,y)",
+      "gcd(x,y) | (x^y)+2*(x&y)",
+      "gcd(x,y) | |x-y|",
+      "gcd(x,y) | 2*min(x,y)",
+      "gcd(x,y) | 2*max(x,y)",
+      "gcd(x,y) | x*y",
+      "gcd(x,y) | 2*x*y",
+      "gcd(x,y) | 4*x*y",
+      "gcd(x,y) | x^2+y^2",
+      "gcd(x,y) | (x-y)^2",
+      "gcd(x,y) | (x+y)^2",
+      "gcd(x,y) | x^3+y^3",
+      "gcd(x,y) | (x+y)^3",
+      "gcd(x,y) | lcm(x,y)",
+      "gcd(x,y) | gcd(x+y,x*y)",
+      "lcm(x,y) | 0",
+      "lcm(x,y) | x*y",
+      "lcm(x,y) | 2*x*y",
+      "lcm(x,y) | 4*x*y",
+      "gcd(x+y,x*y) | 0",
+      "gcd(x+y,x*y) | (x^y)+2*(x&y)",
+      "gcd(x+y,x*y) | x*y",
+      "gcd(x+y,x*y) | 2*x*y",
+      "gcd(x+y,x*y) | 4*x*y",
+      "gcd(x+y,x*y) | x^2+y^2",
+      "gcd(x+y,x*y) | (x-y)^2",
+      "gcd(x+y,x*y) | (x+y)^2",
+      "gcd(x+y,x*y) | x^3+y^3",
+      "gcd(x+y,x*y) | (x+y)^3",
+      "popcnt(x) | 0",
+      "popcnt(y) | 0",
+      "popcnt(x&y) | 0",
+      "popcnt(x^y) | 0",
+      "popcnt(x|y) | 0",
+      "popcnt(x+y) | 0",
+      "popcnt(x)+popcnt(y) | 0",
+      "bitlen(x) | 0",
+      "bitlen(y) | 0",
+      "max(bitlen(x),bitlen(y)) | 0",
+      "bitlen(x^y) | 0",
+      "bitlen(x+y) | 0",
+      "bitlen(x|y)+1 | 0",
+      "bitlen(x)+bitlen(y) | 0",
+      "bitlen(x*y) | 0",
+      "clmul(x,y) | 0",
+      "clmul(x,x) | 0",
+      "clmul(y,y) | 0",
+      "clmul(x,x)^clmul(y,y) | 0",
+      "stern_u(n+1) | 0",
+      "stern_v(n+1) | 0",
+      "fib(n) | 0",
+      "fib(n+1) | 0",
+      "fib(n+2) | 0",
+      "2^n | 0",
+      "C(2n,n) | 0",
+      "Sum_{j<=n}j*C(n,j) | 0"
+    ],
+    "carry_free_disjoint_implications": [
+      "(x & y) == 0 -> 0 == x&y",
+      "(x & y) == 0 -> 0 == 2*(x&y)",
+      "(x & y) == 0 -> 0 == popcnt(x&y)",
+      "(x & y) == 0 -> x&y == 2*(x&y)",
+      "(x & y) == 0 -> x&y == popcnt(x&y)",
+      "(x & y) == 0 -> x^y == x|y",
+      "(x & y) == 0 -> x^y == (x^y)+2*(x&y)",
+      "(x & y) == 0 -> x|y == (x^y)+2*(x&y)",
+      "(x & y) == 0 -> 2*(x&y) == popcnt(x&y)",
+      "(x & y) == 0 -> popcnt(x^y) == popcnt(x|y)",
+      "(x & y) == 0 -> popcnt(x^y) == popcnt(x+y)",
+      "(x & y) == 0 -> popcnt(x^y) == popcnt(x)+popcnt(y)",
+      "(x & y) == 0 -> popcnt(x|y) == popcnt(x+y)",
+      "(x & y) == 0 -> popcnt(x|y) == popcnt(x)+popcnt(y)",
+      "(x & y) == 0 -> popcnt(x+y) == popcnt(x)+popcnt(y)",
+      "(x & y) == 0 -> max(bitlen(x),bitlen(y)) == bitlen(x^y)",
+      "(x & y) == 0 -> max(bitlen(x),bitlen(y)) == bitlen(x+y)",
+      "(x & y) == 0 -> bitlen(x^y) == bitlen(x+y)"
+    ],
+    "epoch6_refutations_tested": 186,
+    "rescued_universal_conditional_theorems_proved": 186,
+    "rescued_positive_domain_theorems": 186,
+    "sample_rescued_conditional_theorems": [
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 64, ('var', 0), ('var', 1))",
+        "rhs": "('op', 57, ('var', 0), ('op', 57, ('var', 2), ('var', 1)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 64, ('var', 0), ('var', 2))",
+        "rhs": "('op', 57, ('var', 0), ('op', 57, ('var', 1), ('var', 2)))",
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 64, ('var', 1), ('var', 0))",
+        "rhs": "('op', 57, ('var', 1), ('op', 57, ('var', 2), ('var', 0)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 64, ('var', 1), ('var', 2))",
+        "rhs": "('op', 57, ('var', 1), ('op', 57, ('var', 0), ('var', 2)))",
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 64, ('var', 2), ('var', 0))",
+        "rhs": "('op', 57, ('var', 2), ('op', 57, ('var', 1), ('var', 0)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 64, ('var', 2), ('var', 1))",
+        "rhs": "('op', 57, ('var', 2), ('op', 57, ('var', 0), ('var', 1)))",
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 57, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 57, ('var', 2), ('var', 1)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_2 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 57, ('var', 0), ('var', 2)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 57, ('var', 1), ('var', 2)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 57, ('var', 1), ('var', 0)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 57, ('var', 2), ('var', 0)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 63, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 63, ('var', 2), ('var', 1)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_2 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 63, ('var', 0), ('var', 2)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 63, ('var', 1), ('var', 2)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 63, ('var', 1), ('var', 0)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 63, ('var', 2), ('var', 0)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 72, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 72, ('var', 2), ('var', 1)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_2 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 72, ('var', 0), ('var', 2)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 72, ('var', 1), ('var', 2)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 72, ('var', 1), ('var', 0)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 72, ('var', 2), ('var', 0)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 73, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 73, ('var', 0), ('var', 2)))",
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 73, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 73, ('var', 1), ('var', 2)))",
+        "engine": "BINREC_IND(x_2:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('const', 1), ('op', 73, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('const', 1), ('op', 73, ('var', 2), ('var', 0)))",
+        "engine": "BINREC_IND(x_1:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('op', 63, ('var', 0), ('var', 2)), ('var', 0))",
+        "rhs": "('op', 57, ('op', 63, ('var', 1), ('var', 2)), ('var', 0))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('op', 72, ('const', 0), ('var', 1)), ('var', 0))",
+        "rhs": "('op', 57, ('op', 72, ('var', 2), ('var', 1)), ('var', 0))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('op', 72, ('var', 0), ('var', 0)), ('var', 1))",
+        "rhs": "('op', 57, ('op', 72, ('var', 2), ('var', 0)), ('var', 1))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('op', 72, ('var', 0), ('var', 0)), ('var', 2))",
+        "rhs": "('op', 57, ('op', 72, ('var', 1), ('var', 0)), ('var', 2))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_0 >= 1",
+        "lhs": "('op', 57, ('op', 72, ('var', 0), ('var', 2)), ('var', 0))",
+        "rhs": "('op', 57, ('op', 72, ('var', 1), ('var', 2)), ('var', 0))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('var', 0), ('op', 63, ('var', 0), ('var', 1)))",
+        "rhs": "('op', 57, ('var', 0), ('op', 63, ('var', 2), ('var', 1)))",
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard": "x_1 >= 1",
+        "lhs": "('op', 57, ('var', 0), ('op', 63, ('var', 0), ('var', 2)))",
+        "rhs": "('op', 57, ('var', 0), ('op', 63, ('var', 1), ('var', 2)))",
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      }
+    ],
+    "all_rescued_conditional_theorems_raw": [
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            0
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            0
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(19)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          73,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(9)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "const",
+            0
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "const",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            8,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          63,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          63,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=P_SYNC_PROPHECY(9),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          58,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          58,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          64,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          58,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          72,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          72,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          8,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "const",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          73,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          22,
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          22,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          22,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 9,
+        "guard": "x_2 >= 2",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            57,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "GE2_SPLIT_X2(BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(42),2q+1=EGRAPH+UNFOLD),BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(62),2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 9,
+        "guard": "x_2 >= 2",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "GE2_SPLIT_X2(BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(114),2q+1=EGRAPH+UNFOLD),BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(142),2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 9,
+        "guard": "x_2 >= 2",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "GE2_SPLIT_X2(BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(114),2q+1=EGRAPH+UNFOLD),BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(142),2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 9,
+        "guard": "x_2 >= 2",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "GE2_SPLIT_X2(BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(114),2q+1=EGRAPH+UNFOLD),BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(142),2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 9,
+        "guard": "x_2 >= 2",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "GE2_SPLIT_X2(BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(114),2q+1=EGRAPH+UNFOLD),BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=P_SYNC_PROPHECY(142),2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            9,
+            [
+              "var",
+              0
+            ],
+            [
+              "const",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            2
+          ],
+          [
+            "op",
+            9,
+            [
+              "var",
+              1
+            ],
+            [
+              "const",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          38,
+          [
+            "op",
+            8,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          38,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            9,
+            [
+              "var",
+              2
+            ],
+            [
+              "const",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(312)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            0
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "var",
+            2
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(99)"
+      },
+      {
+        "guard_idx": 7,
+        "guard": "x_0 >= 2",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            0
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "GE2_SPLIT_X0(BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=P_SYNC_PROPHECY(78),2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD),BINREC_IND(x_2:0=P_SYNC_PROPHECY(102),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "P_SYNC_PROPHECY(99)"
+      },
+      {
+        "guard_idx": 8,
+        "guard": "x_1 >= 2",
+        "lhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          40,
+          [
+            "var",
+            1
+          ],
+          [
+            "op",
+            73,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "GE2_SPLIT_X1(BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=P_SYNC_PROPHECY(78),2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD),BINREC_IND(x_2:0=P_SYNC_PROPHECY(102),1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD))"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_1,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 2,
+        "guard": "x_2 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_1)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ],
+          [
+            "op",
+            64,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              1
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_1:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "MULTI_GUARD_SPLIT(x_0,x_2)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "EGRAPH+UNFOLD"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "const",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 1,
+        "guard": "x_1 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              1
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_0:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      },
+      {
+        "guard_idx": 0,
+        "guard": "x_0 >= 1",
+        "lhs": [
+          "op",
+          57,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            63,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "rhs": [
+          "op",
+          64,
+          [
+            "op",
+            72,
+            [
+              "var",
+              2
+            ],
+            [
+              "var",
+              1
+            ]
+          ],
+          [
+            "op",
+            72,
+            [
+              "var",
+              0
+            ],
+            [
+              "var",
+              2
+            ]
+          ]
+        ],
+        "engine": "BINREC_IND(x_2:0=EGRAPH+UNFOLD,1=EGRAPH+UNFOLD,2q=EGRAPH+UNFOLD,2q+1=EGRAPH+UNFOLD)"
+      }
+    ],
+    "node_ids": [
+      696,
+      697,
+      698,
+      699
+    ]
+  }
+}

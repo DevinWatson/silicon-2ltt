@@ -1,0 +1,3983 @@
+{
+  "schema_version": 1,
+  "step": "1C",
+  "suite": "tools/run_soundness_matrix.py",
+  "scope_disclaimer": "Engineering soundness-matrix verification receipt for SLIR v3.3 Module A checkers (148 exact-pinned exploits + 25 soundness mutants); finite exploit and mutation results prove nothing about open mathematical conjectures or zeros of zeta/L-functions.",
+  "paper_inputs": [
+    {
+      "id": "2LTT-Annenkov-Capriotti-Kraus-Sattler",
+      "citation": "D. Annenkov, P. Capriotti, N. Kraus, C. Sattler, Two-Level Type Theory and Applications (2017/2023)",
+      "status": "formalized_module_a_rules"
+    },
+    {
+      "id": "Paulin-Mohring-1993",
+      "citation": "C. Paulin-Mohring, Inductive Definitions in the System Coq: Rules and Properties (TLCA 1993)",
+      "status": "formalized_idf_j_rule"
+    }
+  ],
+  "part_a_exploits": {
+    "total": 148,
+    "exact_pin_pass": 148,
+    "c99_rust_code_parity_pass": 148,
+    "c99_rust_full_5tuple_parity_pass": 147,
+    "three_way_code_parity_pass": 147,
+    "three_way_code_parity_applicable": 147,
+    "three_way_full_5tuple_parity_pass": 86,
+    "e148_ref_oracle_note": "C99 and Rust both reject E148 with exact ERR BUDGET 805 (exit 2) via R-SILVM-EXEC-FAST; units/ref_oracle.py intentionally implements pure binary-halving without a fast-path loop and therefore exhausts nbe_steps=2^24 (BUDGET 801) before 2^30 SilVM-0 steps.",
+    "asan_crashes_or_mismatches": 0,
+    "ubsan_crashes_or_mismatches": 0,
+    "pin_failures": [],
+    "code_divergences": [],
+    "node_idx_divergences_count": 61,
+    "node_idx_divergences_sample": [
+      {
+        "id": "E002",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E003",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 2"
+      },
+      {
+        "id": "E004",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3"
+      },
+      {
+        "id": "E005",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E006",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1"
+      },
+      {
+        "id": "E025",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3"
+      },
+      {
+        "id": "E026",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3"
+      },
+      {
+        "id": "E027",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 6"
+      },
+      {
+        "id": "E030",
+        "c99": "ERR INFER 607 0 0",
+        "rust": "ERR INFER 607 0 0",
+        "ref_oracle": "ERR INFER 607 0 2"
+      },
+      {
+        "id": "E034",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1"
+      },
+      {
+        "id": "E035",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5"
+      },
+      {
+        "id": "E036",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5"
+      },
+      {
+        "id": "E037",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 6"
+      },
+      {
+        "id": "E038",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 10"
+      },
+      {
+        "id": "E039",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E040",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E041",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5"
+      },
+      {
+        "id": "E042",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E043",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E044",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1"
+      },
+      {
+        "id": "E045",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5"
+      },
+      {
+        "id": "E046",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 9"
+      },
+      {
+        "id": "E047",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4"
+      },
+      {
+        "id": "E048",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7"
+      },
+      {
+        "id": "E052",
+        "c99": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3"
+      }
+    ],
+    "whitebox_ictx1_clean": {
+      "golden": "G049",
+      "baseline_vm_steps": 87,
+      "baseline_rn": "2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea",
+      "c99_ictx1": "OK 2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea 3 0",
+      "rust_ictx1": "OK 2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea 3 0",
+      "ref_oracle_ictx1": "OK 2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea 3 0"
+    },
+    "results": [
+      {
+        "id": "E001",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 4",
+        "rust": "ERR INFER 607 0 4",
+        "ref_oracle": "ERR INFER 607 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E002",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E003",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E004",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E005",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E006",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E007",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 602
+        },
+        "c99_o2": "ERR INFER 602 0 1",
+        "rust": "ERR INFER 602 0 1",
+        "ref_oracle": "ERR INFER 602 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E008",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 602
+        },
+        "c99_o2": "ERR INFER 602 0 1",
+        "rust": "ERR INFER 602 0 1",
+        "ref_oracle": "ERR INFER 602 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E009",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 602
+        },
+        "c99_o2": "ERR INFER 602 0 1",
+        "rust": "ERR INFER 602 0 1",
+        "ref_oracle": "ERR INFER 602 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E010",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 603
+        },
+        "c99_o2": "ERR INFER 603 0 1",
+        "rust": "ERR INFER 603 0 1",
+        "ref_oracle": "ERR INFER 603 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E011",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 2",
+        "rust": "ERR CONV 701 0 2",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E012",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 604
+        },
+        "c99_o2": "ERR INFER 604 0 1",
+        "rust": "ERR INFER 604 0 1",
+        "ref_oracle": "ERR INFER 604 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E013",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 604
+        },
+        "c99_o2": "ERR INFER 604 0 1",
+        "rust": "ERR INFER 604 0 1",
+        "ref_oracle": "ERR INFER 604 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E014",
+        "bucket": "B01_STAGED_SORT_COERCION",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 602
+        },
+        "c99_o2": "ERR INFER 602 0 0",
+        "rust": "ERR INFER 602 0 0",
+        "ref_oracle": "ERR INFER 602 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E015",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 510
+        },
+        "c99_o2": "ERR DAG 510 0 0",
+        "rust": "ERR DAG 510 0 0",
+        "ref_oracle": "ERR DAG 510 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E016",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 510
+        },
+        "c99_o2": "ERR DAG 510 0 1",
+        "rust": "ERR DAG 510 0 1",
+        "ref_oracle": "ERR DAG 510 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E017",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 510
+        },
+        "c99_o2": "ERR DAG 510 0 0",
+        "rust": "ERR DAG 510 0 0",
+        "ref_oracle": "ERR DAG 510 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E018",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 510
+        },
+        "c99_o2": "ERR DAG 510 0 0",
+        "rust": "ERR DAG 510 0 0",
+        "ref_oracle": "ERR DAG 510 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E019",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 511
+        },
+        "c99_o2": "ERR DAG 511 0 0",
+        "rust": "ERR DAG 511 0 0",
+        "ref_oracle": "ERR DAG 511 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E020",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 511
+        },
+        "c99_o2": "ERR DAG 511 0 0",
+        "rust": "ERR DAG 511 0 0",
+        "ref_oracle": "ERR DAG 511 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E021",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 511
+        },
+        "c99_o2": "ERR DAG 511 0 0",
+        "rust": "ERR DAG 511 0 0",
+        "ref_oracle": "ERR DAG 511 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E022",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 601
+        },
+        "c99_o2": "ERR INFER 601 0 1",
+        "rust": "ERR INFER 601 0 1",
+        "ref_oracle": "ERR INFER 601 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E023",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 601
+        },
+        "c99_o2": "ERR INFER 601 0 1",
+        "rust": "ERR INFER 601 0 1",
+        "ref_oracle": "ERR INFER 601 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E024",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 601
+        },
+        "c99_o2": "ERR INFER 601 0 1",
+        "rust": "ERR INFER 601 0 1",
+        "ref_oracle": "ERR INFER 601 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E025",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E026",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E027",
+        "bucket": "B02_LEVEL_NF_ENV_LEVELS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E028",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 608
+        },
+        "c99_o2": "ERR INFER 608 0 1",
+        "rust": "ERR INFER 608 0 1",
+        "ref_oracle": "ERR INFER 608 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E029",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 608
+        },
+        "c99_o2": "ERR INFER 608 0 1",
+        "rust": "ERR INFER 608 0 1",
+        "ref_oracle": "ERR INFER 608 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E030",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 0",
+        "rust": "ERR INFER 607 0 0",
+        "ref_oracle": "ERR INFER 607 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E031",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 602
+        },
+        "c99_o2": "ERR INFER 602 0 1",
+        "rust": "ERR INFER 602 0 1",
+        "ref_oracle": "ERR INFER 602 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E032",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 1",
+        "rust": "ERR CONV 701 0 1",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E033",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 605
+        },
+        "c99_o2": "ERR INFER 605 0 1",
+        "rust": "ERR INFER 605 0 1",
+        "ref_oracle": "ERR INFER 605 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E034",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E035",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E036",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E037",
+        "bucket": "B03_LIFT_UNIVERSE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E038",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E039",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E040",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E041",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E042",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E043",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E044",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E045",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E046",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 9",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E047",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E048",
+        "bucket": "B04_NBE_CONV_LAZY_DEF",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E049",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 2",
+        "rust": "ERR CONV 701 0 2",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E050",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 609
+        },
+        "c99_o2": "ERR INFER 609 0 2",
+        "rust": "ERR INFER 609 0 2",
+        "ref_oracle": "ERR INFER 609 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E051",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 5",
+        "rust": "ERR CONV 701 0 5",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E052",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E053",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 603
+        },
+        "c99_o2": "ERR INFER 603 0 1",
+        "rust": "ERR INFER 603 0 1",
+        "ref_oracle": "ERR INFER 603 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E054",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 2",
+        "rust": "ERR CONV 701 0 2",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E055",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 1",
+        "rust": "ERR CONV 701 0 1",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E056",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 10",
+        "rust": "ERR CONV 701 0 10",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E057",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 10",
+        "rust": "ERR CONV 701 0 10",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E058",
+        "bucket": "B05_DISCRETE_BASES",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E059",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 16",
+        "rust": "ERR INFER 607 0 16",
+        "ref_oracle": "ERR INFER 607 0 16",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E060",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 15",
+        "rust": "ERR INFER 607 0 15",
+        "ref_oracle": "ERR INFER 607 0 15",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E061",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 15",
+        "rust": "ERR INFER 607 0 15",
+        "ref_oracle": "ERR INFER 607 0 15",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E062",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 14",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E063",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 27",
+        "rust": "ERR INFER 607 0 27",
+        "ref_oracle": "ERR INFER 607 0 27",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E064",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 28",
+        "rust": "ERR INFER 607 0 28",
+        "ref_oracle": "ERR INFER 607 0 28",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E065",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 606
+        },
+        "c99_o2": "ERR INFER 606 0 1",
+        "rust": "ERR INFER 606 0 1",
+        "ref_oracle": "ERR INFER 606 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E066",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 31",
+        "rust": "ERR CONV 701 0 31",
+        "ref_oracle": "ERR CONV 701 0 31",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E067",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 14",
+        "rust": "ERR CONV 701 0 14",
+        "ref_oracle": "ERR CONV 701 0 14",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E068",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 606
+        },
+        "c99_o2": "ERR INFER 606 0 3",
+        "rust": "ERR INFER 606 0 3",
+        "ref_oracle": "ERR INFER 606 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E069",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 37",
+        "rust": "ERR CONV 701 0 37",
+        "ref_oracle": "ERR CONV 701 0 37",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E070",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 82",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E071",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 78",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E072",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 60",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E073",
+        "bucket": "B06_HYBRID_IW",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 19",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E074",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 3",
+        "rust": "ERR INFER 607 0 3",
+        "ref_oracle": "ERR INFER 607 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E075",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 2",
+        "rust": "ERR INFER 607 0 2",
+        "ref_oracle": "ERR INFER 607 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E076",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 6",
+        "rust": "ERR INFER 607 0 6",
+        "ref_oracle": "ERR INFER 607 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E077",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 7",
+        "rust": "ERR INFER 607 0 7",
+        "ref_oracle": "ERR INFER 607 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E078",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 609
+        },
+        "c99_o2": "ERR INFER 609 0 3",
+        "rust": "ERR INFER 609 0 3",
+        "ref_oracle": "ERR INFER 609 0 3",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E079",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 8",
+        "rust": "ERR CONV 701 0 8",
+        "ref_oracle": "ERR CONV 701 0 8",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E080",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E081",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 5",
+        "rust": "ERR INFER 607 0 5",
+        "ref_oracle": "ERR INFER 607 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E082",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 4",
+        "rust": "ERR INFER 607 0 4",
+        "ref_oracle": "ERR INFER 607 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E083",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 6",
+        "rust": "ERR CONV 701 0 6",
+        "ref_oracle": "ERR CONV 701 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E084",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 5",
+        "rust": "ERR CONV 701 0 5",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E085",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E086",
+        "bucket": "B07_IDF_EQS_EQUALITY",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E087",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 12",
+        "rust": "ERR INFER 607 0 12",
+        "ref_oracle": "ERR INFER 607 0 12",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E088",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "INFER",
+          "code_id": 607
+        },
+        "c99_o2": "ERR INFER 607 0 16",
+        "rust": "ERR INFER 607 0 16",
+        "ref_oracle": "ERR INFER 607 0 16",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E089",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 9",
+        "rust": "ERR CONV 701 0 9",
+        "ref_oracle": "ERR CONV 701 0 9",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E090",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 5",
+        "rust": "ERR CONV 701 0 5",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E091",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 12",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E092",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 512
+        },
+        "c99_o2": "ERR DAG 512 0 1",
+        "rust": "ERR DAG 512 0 1",
+        "ref_oracle": "ERR DAG 512 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E093",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 512
+        },
+        "c99_o2": "ERR DAG 512 0 1",
+        "rust": "ERR DAG 512 0 1",
+        "ref_oracle": "ERR DAG 512 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E094",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 2",
+        "rust": "ERR CONV 701 0 2",
+        "ref_oracle": "ERR CONV 701 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E095",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E096",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E097",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E098",
+        "bucket": "B08_W64_BINREC_SLICE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E099",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E100",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E101",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E102",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 8",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E103",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E104",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E105",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E106",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E107",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 10",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E108",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 8",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E109",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 8",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E110",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 505
+        },
+        "c99_o2": "ERR DAG 505 0 1",
+        "rust": "ERR DAG 505 0 1",
+        "ref_oracle": "ERR DAG 505 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E111",
+        "bucket": "B09_SILVM_ISA_CONFLUENCE",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 23",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E112",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 7",
+        "rust": "ERR CONV 701 0 7",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E113",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 9",
+        "rust": "ERR CONV 701 0 9",
+        "ref_oracle": "ERR CONV 701 0 9",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E114",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 6",
+        "rust": "ERR CONV 701 0 6",
+        "ref_oracle": "ERR CONV 701 0 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E115",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 7",
+        "rust": "ERR CONV 701 0 7",
+        "ref_oracle": "ERR CONV 701 0 7",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E116",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E117",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 8",
+        "rust": "ERR CONV 701 0 8",
+        "ref_oracle": "ERR CONV 701 0 8",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E118",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 4",
+        "rust": "ERR CONV 701 0 4",
+        "ref_oracle": "ERR CONV 701 0 4",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E119",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 12",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E120",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 14",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E121",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 18",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E122",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 17",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E123",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 13",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E124",
+        "bucket": "B10_PRIMITIVE_IDF_LAWS",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 5",
+        "rust": "ERR CONV 701 0 5",
+        "ref_oracle": "ERR CONV 701 0 5",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E125",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "HDR",
+          "code_id": 204
+        },
+        "c99_o2": "ERR HDR 204 0 0",
+        "rust": "ERR HDR 204 0 0",
+        "ref_oracle": "ERR HDR 204 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E126",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "TLV",
+          "code_id": 310
+        },
+        "c99_o2": "ERR TLV 310 0 0",
+        "rust": "ERR TLV 310 0 0",
+        "ref_oracle": "ERR TLV 310 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E127",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "IMPORT",
+          "code_id": 402
+        },
+        "c99_o2": "ERR IMPORT 402 0 0",
+        "rust": "ERR IMPORT 402 0 0",
+        "ref_oracle": "ERR IMPORT 402 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E128",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "CONV",
+          "code_id": 701
+        },
+        "c99_o2": "ERR CONV 701 0 0",
+        "rust": "ERR CONV 701 0 0",
+        "ref_oracle": "ERR CONV 701 0 9",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E129",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "HDR",
+          "code_id": 201
+        },
+        "c99_o2": "ERR HDR 201 0 0",
+        "rust": "ERR HDR 201 0 0",
+        "ref_oracle": "ERR HDR 201 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E130",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "HDR",
+          "code_id": 205
+        },
+        "c99_o2": "ERR HDR 205 0 0",
+        "rust": "ERR HDR 205 0 0",
+        "ref_oracle": "ERR HDR 205 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E131",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "HDR",
+          "code_id": 208
+        },
+        "c99_o2": "ERR HDR 208 0 0",
+        "rust": "ERR HDR 208 0 0",
+        "ref_oracle": "ERR HDR 208 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E132",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "TLV",
+          "code_id": 303
+        },
+        "c99_o2": "ERR TLV 303 0 153",
+        "rust": "ERR TLV 303 0 153",
+        "ref_oracle": "ERR TLV 303 0 153",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E133",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "TLV",
+          "code_id": 304
+        },
+        "c99_o2": "ERR TLV 304 1 6",
+        "rust": "ERR TLV 304 1 6",
+        "ref_oracle": "ERR TLV 304 1 6",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E134",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "TLV",
+          "code_id": 306
+        },
+        "c99_o2": "ERR TLV 306 0 0",
+        "rust": "ERR TLV 306 0 0",
+        "ref_oracle": "ERR TLV 306 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E135",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "TLV",
+          "code_id": 309
+        },
+        "c99_o2": "ERR TLV 309 0 0",
+        "rust": "ERR TLV 309 0 0",
+        "ref_oracle": "ERR TLV 309 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E136",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "IMPORT",
+          "code_id": 404
+        },
+        "c99_o2": "ERR IMPORT 404 0 0",
+        "rust": "ERR IMPORT 404 0 0",
+        "ref_oracle": "ERR IMPORT 404 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E137",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "IMPORT",
+          "code_id": 406
+        },
+        "c99_o2": "ERR IMPORT 406 1 0",
+        "rust": "ERR IMPORT 406 1 0",
+        "ref_oracle": "ERR IMPORT 406 1 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E138",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "IMPORT",
+          "code_id": 407
+        },
+        "c99_o2": "ERR IMPORT 407 0 0",
+        "rust": "ERR IMPORT 407 0 0",
+        "ref_oracle": "ERR IMPORT 407 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E139",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 503
+        },
+        "c99_o2": "ERR DAG 503 0 0",
+        "rust": "ERR DAG 503 0 0",
+        "ref_oracle": "ERR DAG 503 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E140",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 504
+        },
+        "c99_o2": "ERR DAG 504 0 0",
+        "rust": "ERR DAG 504 0 0",
+        "ref_oracle": "ERR DAG 504 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E141",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 506
+        },
+        "c99_o2": "ERR DAG 506 0 0",
+        "rust": "ERR DAG 506 0 0",
+        "ref_oracle": "ERR DAG 506 0 0",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E142",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 513
+        },
+        "c99_o2": "ERR DAG 513 0 1",
+        "rust": "ERR DAG 513 0 1",
+        "ref_oracle": "ERR DAG 513 0 1",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E143",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 1,
+          "phase": "DAG",
+          "code_id": 514
+        },
+        "c99_o2": "ERR DAG 514 0 2",
+        "rust": "ERR DAG 514 0 2",
+        "ref_oracle": "ERR DAG 514 0 2",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E144",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 2,
+          "phase": "BUDGET",
+          "code_id": 801
+        },
+        "c99_o2": "ERR BUDGET 801 0 0",
+        "rust": "ERR BUDGET 801 0 0",
+        "ref_oracle": "ERR BUDGET 801 0 536",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E145",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 2,
+          "phase": "BUDGET",
+          "code_id": 802
+        },
+        "c99_o2": "ERR BUDGET 802 0 32",
+        "rust": "ERR BUDGET 802 0 36",
+        "ref_oracle": "ERR BUDGET 802 0 24",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E146",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 2,
+          "phase": "BUDGET",
+          "code_id": 803
+        },
+        "c99_o2": "ERR BUDGET 803 0 105",
+        "rust": "ERR BUDGET 803 0 105",
+        "ref_oracle": "ERR BUDGET 803 0 105",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": true
+      },
+      {
+        "id": "E147",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 2,
+          "phase": "BUDGET",
+          "code_id": 804
+        },
+        "c99_o2": "ERR BUDGET 804 0 0",
+        "rust": "ERR BUDGET 804 0 0",
+        "ref_oracle": "ERR BUDGET 804 0 23",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": true,
+        "three_way_full_parity": false
+      },
+      {
+        "id": "E148",
+        "bucket": "B11_CAPS_WIRE_BUDGET_ICTX",
+        "expected": {
+          "exit": 2,
+          "phase": "BUDGET",
+          "code_id": 805
+        },
+        "c99_o2": "ERR BUDGET 805 0 0",
+        "rust": "ERR BUDGET 805 0 0",
+        "ref_oracle": "ERR BUDGET 801 0 0 (expected: ref_oracle has no R-SILVM-EXEC-FAST loop; hits nbe_steps=2^24 before 2^30)",
+        "asan_ok": true,
+        "ubsan_ok": true,
+        "pin_ok": true,
+        "three_way_code_parity": false,
+        "three_way_full_parity": false
+      }
+    ]
+  },
+  "part_b_mutants": {
+    "total": 25,
+    "c99_killed": 25,
+    "c99_kill_bps": 10000,
+    "rust_killed": 25,
+    "rust_kill_bps": 10000,
+    "c99_results": [
+      {
+        "id": "M001",
+        "target_component": "check_le",
+        "designated_exploits": [
+          "E001",
+          "E030"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E001",
+          "E030"
+        ],
+        "probes": [
+          {
+            "exploit": "E001",
+            "exit": 0,
+            "line": "OK caf233a096b0b407f0074977dea415cc9e922add6a5a508a4245752e6bf6aef1 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E030",
+            "exit": 0,
+            "line": "OK 8ac32ff78ec5ca2f2700bb00603af23f06c4cce1463c5c04c8f0ab93cf4e53c0 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M002",
+        "target_component": "conv",
+        "designated_exploits": [
+          "E002",
+          "E037",
+          "E046"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E002",
+          "E037",
+          "E046"
+        ],
+        "probes": [
+          {
+            "exploit": "E002",
+            "exit": 0,
+            "line": "OK 709399f36992c5d178d4a43b91e3c0297d7e23599284a03d733ff7ad610d9d4a 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E037",
+            "exit": 0,
+            "line": "OK ae9bdd924925c123f7cb95bfd5fc5046d1f314c1b0db709ef7d5117d73e7fb81 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E046",
+            "exit": 0,
+            "line": "OK 67de6e70311857ca5d96a16b42aa3cf357a5c508979bfaffc755012973c7852f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M003",
+        "target_component": "check_le",
+        "designated_exploits": [
+          "E003",
+          "E004"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E003"
+        ],
+        "probes": [
+          {
+            "exploit": "E003",
+            "exit": 0,
+            "line": "OK 6c1a7e8c93395c53503ca4dd0cfa43381e94adde0993588a346bdfa4632518d5 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E004",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "id": "M004",
+        "target_component": "level_ops",
+        "designated_exploits": [
+          "E015",
+          "E016",
+          "E022"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E015",
+          "E016",
+          "E022"
+        ],
+        "probes": [
+          {
+            "exploit": "E015",
+            "exit": 0,
+            "line": "OK c9ca431d244cfa4a85331175bc928229290896104bd44487af3dd8e6d4ae7644 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E016",
+            "exit": 0,
+            "line": "OK b02ea0e29d12e8b265ae1291cbd3070aae1fca96f1b6f64d2d2f419817644dd7 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E022",
+            "exit": 0,
+            "line": "OK 07df4738c05924c773fd6debb16480089035d1824d18198fb892ccc0618e9f36 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M005",
+        "target_component": "level_max",
+        "designated_exploits": [
+          "E025"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E025"
+        ],
+        "probes": [
+          {
+            "exploit": "E025",
+            "exit": 0,
+            "line": "OK 0fcd6efef45ef09eb3f0b616285228b78197e875c96247e36e08b406105e6aa8 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M006",
+        "target_component": "level_max",
+        "designated_exploits": [
+          "E026"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E026"
+        ],
+        "probes": [
+          {
+            "exploit": "E026",
+            "exit": 0,
+            "line": "OK b040936a9b7d7703b8e2b5883b5b18cdd681ee2689efbc396ce835d4db743e91 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M007",
+        "target_component": "eval_const",
+        "designated_exploits": [
+          "E027",
+          "E043"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E027"
+        ],
+        "probes": [
+          {
+            "exploit": "E027",
+            "exit": 0,
+            "line": "OK 33bbd6b1baff8d26a8d8d55b14394e5e997d0f9fa077ce7ff8459723b678ae0b 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E043",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "id": "M008",
+        "target_component": "infer_lift",
+        "designated_exploits": [
+          "E030"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E030"
+        ],
+        "probes": [
+          {
+            "exploit": "E030",
+            "exit": 0,
+            "line": "OK 8ac32ff78ec5ca2f2700bb00603af23f06c4cce1463c5c04c8f0ab93cf4e53c0 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M009",
+        "target_component": "infer_lift",
+        "designated_exploits": [
+          "E028",
+          "E029"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E028",
+          "E029"
+        ],
+        "probes": [
+          {
+            "exploit": "E028",
+            "exit": 0,
+            "line": "OK 2187bf40a1d6a05b356ca03e4abd452e81e64756b7c2e6b0e6452f7410644c8c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E029",
+            "exit": 0,
+            "line": "OK bbeb658ec77901533117855c3f8e5938097a3e855f3c40c811a935f4f36b3965 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M010",
+        "target_component": "conv_lift",
+        "designated_exploits": [
+          "E034"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E034"
+        ],
+        "probes": [
+          {
+            "exploit": "E034",
+            "exit": 0,
+            "line": "OK 1cfe2a4deea00fba6f1f7b615d98dc63b24c0fbb7a025146296ab30c02a5fe76 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M011",
+        "target_component": "conv_def",
+        "designated_exploits": [
+          "E042",
+          "E043"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E042",
+          "E043"
+        ],
+        "probes": [
+          {
+            "exploit": "E042",
+            "exit": 0,
+            "line": "OK 0c9fe3625f3dd07bff1bc478ee7b48ab1ee43fc55fb1b8e296befd607ab9ed8c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E043",
+            "exit": 0,
+            "line": "OK 11a854416ef082e19c95c638db0fbeeb87fa56c25a693aa3cabfbe85e831161f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M012",
+        "target_component": "do_bool_rec",
+        "designated_exploits": [
+          "E052"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E052"
+        ],
+        "probes": [
+          {
+            "exploit": "E052",
+            "exit": 0,
+            "line": "OK acebf47e503dd01d8779f641b9d37b64aadd07266cac6eba50dfe491c0ae5b6b 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M013",
+        "target_component": "infer_iw",
+        "designated_exploits": [
+          "E059",
+          "E060",
+          "E061"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E059",
+          "E060",
+          "E061"
+        ],
+        "probes": [
+          {
+            "exploit": "E059",
+            "exit": 0,
+            "line": "OK c8c8e41916fc96f9f51dbdc0251432a5cdca2ba70769c3a5b89ed12f117d866c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E060",
+            "exit": 0,
+            "line": "OK 47f82e9e484e1330d1b4382e48ef5ac9992889db8e391c6adc04a561c7c8e023 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E061",
+            "exit": 0,
+            "line": "OK dbdbff0c65a431ae0c04a4d9399b1623f3af1a4679e442f0a8327b9e242dd9d2 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M014",
+        "target_component": "infer_iw",
+        "designated_exploits": [
+          "E062"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E062"
+        ],
+        "probes": [
+          {
+            "exploit": "E062",
+            "exit": 0,
+            "line": "OK 756b977a8eb7f35e0b5a3c9529143eec6e547858b2eb4094512c1dd3e8ce5d13 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M015",
+        "target_component": "infer_iw_rec",
+        "designated_exploits": [
+          "E063"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E063"
+        ],
+        "probes": [
+          {
+            "exploit": "E063",
+            "exit": 0,
+            "line": "OK 9c1568dd2c7980da0d7f1c8a13b217db959db705917f37a4502a60d8db77d6d9 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M016",
+        "target_component": "infer_j_f",
+        "designated_exploits": [
+          "E076"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E076"
+        ],
+        "probes": [
+          {
+            "exploit": "E076",
+            "exit": 0,
+            "line": "OK c55039564d60669c62e9dc33d18cc4c88dfbd5302ff31849c4098bcaff003520 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M017",
+        "target_component": "infer_idf",
+        "designated_exploits": [
+          "E074",
+          "E075"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E074",
+          "E075"
+        ],
+        "probes": [
+          {
+            "exploit": "E074",
+            "exit": 0,
+            "line": "OK 00c1985b7c5a19297da43946f3b5949ad9fe1da8332dac2c0a3f7da6e5528ef7 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E075",
+            "exit": 0,
+            "line": "OK 9134c5eefdcf48156635c301710ed8155e485d5e7ddbc5e7ba73bc4b5dbd1c1c 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M018",
+        "target_component": "conv_idf",
+        "designated_exploits": [
+          "E080"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E080"
+        ],
+        "probes": [
+          {
+            "exploit": "E080",
+            "exit": 0,
+            "line": "OK 7b47dc467a60c44e491b80d48d8c424b5d35ea690d8b4d3807b31bbba8168568 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M019",
+        "target_component": "infer_k_s",
+        "designated_exploits": [
+          "E081",
+          "E082"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E081",
+          "E082"
+        ],
+        "probes": [
+          {
+            "exploit": "E081",
+            "exit": 0,
+            "line": "OK 0f93c6c917d82ab8deedb8080263bb1e711e51d68fc5fc71a5f91f749af3e5b2 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E082",
+            "exit": 0,
+            "line": "OK afa53237830a80449e56397a4fb173bb779250fc5e8ab99b8eeca5b568ff5345 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M020",
+        "target_component": "infer_binrec_step",
+        "designated_exploits": [
+          "E087",
+          "E088"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E088"
+        ],
+        "probes": [
+          {
+            "exploit": "E087",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          },
+          {
+            "exploit": "E088",
+            "exit": 0,
+            "line": "OK d09c44f287268508bda2ce30a4dadfb955ef7dc3610e225d3b240fd427f4544f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M021",
+        "target_component": "infer_ax_len_zero",
+        "designated_exploits": [
+          "E116"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E116"
+        ],
+        "probes": [
+          {
+            "exploit": "E116",
+            "exit": 0,
+            "line": "OK 1f6b4980237f85a6c14328e491d6e08fd46401e77489fdf986b6ac2091d5d116 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M022",
+        "target_component": "infer_ax_get_set_eq",
+        "designated_exploits": [
+          "E112"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E112"
+        ],
+        "probes": [
+          {
+            "exploit": "E112",
+            "exit": 0,
+            "line": "OK 692978378aff4941fe91e25363160bcbc87b2a6a4e130d565c130630cfbe48d4 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M023",
+        "target_component": "w64_sub_bout",
+        "designated_exploits": [
+          "E098"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E098"
+        ],
+        "probes": [
+          {
+            "exploit": "E098",
+            "exit": 0,
+            "line": "OK a577be98b258cbc3e74dd92ced87ce2da899282f9885dbea36534b8d987f5f9f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M024",
+        "target_component": "sym_silvm_step",
+        "designated_exploits": [
+          "E105",
+          "E106"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E105",
+          "E106"
+        ],
+        "probes": [
+          {
+            "exploit": "E105",
+            "exit": 0,
+            "line": "OK 95e297396c42877a943d8c4c3829eb08c4cfb4dd2d14186ac4d9f1f4acf5d0ba 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E106",
+            "exit": 0,
+            "line": "OK 18ba5ec5035c2715c1d69b99b38dc32903525c479333b1fbfe1c8d77a6861d30 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M025",
+        "target_component": "silvm_fast_path",
+        "designated_exploits": [
+          "E128"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E128"
+        ],
+        "probes": [
+          {
+            "exploit": "E128_wb_G049_ictx1",
+            "exit": 0,
+            "line": "OK 2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea 3 87",
+            "killed": true
+          }
+        ]
+      }
+    ],
+    "rust_results": [
+      {
+        "id": "M001",
+        "target_component": "check_le",
+        "designated_exploits": [
+          "E001",
+          "E030"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E001",
+          "E030"
+        ],
+        "probes": [
+          {
+            "exploit": "E001",
+            "exit": 0,
+            "line": "OK caf233a096b0b407f0074977dea415cc9e922add6a5a508a4245752e6bf6aef1 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E030",
+            "exit": 0,
+            "line": "OK 8ac32ff78ec5ca2f2700bb00603af23f06c4cce1463c5c04c8f0ab93cf4e53c0 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M002",
+        "target_component": "conv",
+        "designated_exploits": [
+          "E002",
+          "E037",
+          "E046"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E002",
+          "E037",
+          "E046"
+        ],
+        "probes": [
+          {
+            "exploit": "E002",
+            "exit": 0,
+            "line": "OK 709399f36992c5d178d4a43b91e3c0297d7e23599284a03d733ff7ad610d9d4a 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E037",
+            "exit": 0,
+            "line": "OK ae9bdd924925c123f7cb95bfd5fc5046d1f314c1b0db709ef7d5117d73e7fb81 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E046",
+            "exit": 0,
+            "line": "OK 67de6e70311857ca5d96a16b42aa3cf357a5c508979bfaffc755012973c7852f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M003",
+        "target_component": "check_le",
+        "designated_exploits": [
+          "E003",
+          "E004"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E003"
+        ],
+        "probes": [
+          {
+            "exploit": "E003",
+            "exit": 0,
+            "line": "OK 6c1a7e8c93395c53503ca4dd0cfa43381e94adde0993588a346bdfa4632518d5 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E004",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "id": "M004",
+        "target_component": "level_ops",
+        "designated_exploits": [
+          "E015",
+          "E016",
+          "E022"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E015",
+          "E016",
+          "E022"
+        ],
+        "probes": [
+          {
+            "exploit": "E015",
+            "exit": 0,
+            "line": "OK c9ca431d244cfa4a85331175bc928229290896104bd44487af3dd8e6d4ae7644 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E016",
+            "exit": 0,
+            "line": "OK b02ea0e29d12e8b265ae1291cbd3070aae1fca96f1b6f64d2d2f419817644dd7 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E022",
+            "exit": 0,
+            "line": "OK 07df4738c05924c773fd6debb16480089035d1824d18198fb892ccc0618e9f36 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M005",
+        "target_component": "level_max",
+        "designated_exploits": [
+          "E025"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E025"
+        ],
+        "probes": [
+          {
+            "exploit": "E025",
+            "exit": 0,
+            "line": "OK 0fcd6efef45ef09eb3f0b616285228b78197e875c96247e36e08b406105e6aa8 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M006",
+        "target_component": "level_max",
+        "designated_exploits": [
+          "E026"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E026"
+        ],
+        "probes": [
+          {
+            "exploit": "E026",
+            "exit": 0,
+            "line": "OK b040936a9b7d7703b8e2b5883b5b18cdd681ee2689efbc396ce835d4db743e91 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M007",
+        "target_component": "eval_const",
+        "designated_exploits": [
+          "E027",
+          "E043"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E027"
+        ],
+        "probes": [
+          {
+            "exploit": "E027",
+            "exit": 0,
+            "line": "OK 33bbd6b1baff8d26a8d8d55b14394e5e997d0f9fa077ce7ff8459723b678ae0b 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E043",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "id": "M008",
+        "target_component": "infer_lift",
+        "designated_exploits": [
+          "E030"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E030"
+        ],
+        "probes": [
+          {
+            "exploit": "E030",
+            "exit": 0,
+            "line": "OK 8ac32ff78ec5ca2f2700bb00603af23f06c4cce1463c5c04c8f0ab93cf4e53c0 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M009",
+        "target_component": "infer_lift",
+        "designated_exploits": [
+          "E028",
+          "E029"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E028",
+          "E029"
+        ],
+        "probes": [
+          {
+            "exploit": "E028",
+            "exit": 0,
+            "line": "OK 2187bf40a1d6a05b356ca03e4abd452e81e64756b7c2e6b0e6452f7410644c8c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E029",
+            "exit": 0,
+            "line": "OK bbeb658ec77901533117855c3f8e5938097a3e855f3c40c811a935f4f36b3965 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M010",
+        "target_component": "conv_lift",
+        "designated_exploits": [
+          "E034"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E034"
+        ],
+        "probes": [
+          {
+            "exploit": "E034",
+            "exit": 0,
+            "line": "OK 1cfe2a4deea00fba6f1f7b615d98dc63b24c0fbb7a025146296ab30c02a5fe76 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M011",
+        "target_component": "conv_def",
+        "designated_exploits": [
+          "E042",
+          "E043"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E042",
+          "E043"
+        ],
+        "probes": [
+          {
+            "exploit": "E042",
+            "exit": 0,
+            "line": "OK 0c9fe3625f3dd07bff1bc478ee7b48ab1ee43fc55fb1b8e296befd607ab9ed8c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E043",
+            "exit": 0,
+            "line": "OK 11a854416ef082e19c95c638db0fbeeb87fa56c25a693aa3cabfbe85e831161f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M012",
+        "target_component": "do_bool_rec",
+        "designated_exploits": [
+          "E052"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E052"
+        ],
+        "probes": [
+          {
+            "exploit": "E052",
+            "exit": 0,
+            "line": "OK acebf47e503dd01d8779f641b9d37b64aadd07266cac6eba50dfe491c0ae5b6b 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M013",
+        "target_component": "infer_iw",
+        "designated_exploits": [
+          "E059",
+          "E060",
+          "E061"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E059",
+          "E060",
+          "E061"
+        ],
+        "probes": [
+          {
+            "exploit": "E059",
+            "exit": 0,
+            "line": "OK c8c8e41916fc96f9f51dbdc0251432a5cdca2ba70769c3a5b89ed12f117d866c 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E060",
+            "exit": 0,
+            "line": "OK 47f82e9e484e1330d1b4382e48ef5ac9992889db8e391c6adc04a561c7c8e023 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E061",
+            "exit": 0,
+            "line": "OK dbdbff0c65a431ae0c04a4d9399b1623f3af1a4679e442f0a8327b9e242dd9d2 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M014",
+        "target_component": "infer_iw",
+        "designated_exploits": [
+          "E062"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E062"
+        ],
+        "probes": [
+          {
+            "exploit": "E062",
+            "exit": 0,
+            "line": "OK 756b977a8eb7f35e0b5a3c9529143eec6e547858b2eb4094512c1dd3e8ce5d13 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M015",
+        "target_component": "infer_iw_rec",
+        "designated_exploits": [
+          "E063"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E063"
+        ],
+        "probes": [
+          {
+            "exploit": "E063",
+            "exit": 0,
+            "line": "OK 9c1568dd2c7980da0d7f1c8a13b217db959db705917f37a4502a60d8db77d6d9 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M016",
+        "target_component": "infer_j_f",
+        "designated_exploits": [
+          "E076"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E076"
+        ],
+        "probes": [
+          {
+            "exploit": "E076",
+            "exit": 0,
+            "line": "OK c55039564d60669c62e9dc33d18cc4c88dfbd5302ff31849c4098bcaff003520 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M017",
+        "target_component": "infer_idf",
+        "designated_exploits": [
+          "E074",
+          "E075"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E074",
+          "E075"
+        ],
+        "probes": [
+          {
+            "exploit": "E074",
+            "exit": 0,
+            "line": "OK 00c1985b7c5a19297da43946f3b5949ad9fe1da8332dac2c0a3f7da6e5528ef7 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E075",
+            "exit": 0,
+            "line": "OK 9134c5eefdcf48156635c301710ed8155e485d5e7ddbc5e7ba73bc4b5dbd1c1c 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M018",
+        "target_component": "conv_idf",
+        "designated_exploits": [
+          "E080"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E080"
+        ],
+        "probes": [
+          {
+            "exploit": "E080",
+            "exit": 0,
+            "line": "OK 7b47dc467a60c44e491b80d48d8c424b5d35ea690d8b4d3807b31bbba8168568 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M019",
+        "target_component": "infer_k_s",
+        "designated_exploits": [
+          "E081",
+          "E082"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E081",
+          "E082"
+        ],
+        "probes": [
+          {
+            "exploit": "E081",
+            "exit": 0,
+            "line": "OK 0f93c6c917d82ab8deedb8080263bb1e711e51d68fc5fc71a5f91f749af3e5b2 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E082",
+            "exit": 0,
+            "line": "OK afa53237830a80449e56397a4fb173bb779250fc5e8ab99b8eeca5b568ff5345 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M020",
+        "target_component": "infer_binrec_step",
+        "designated_exploits": [
+          "E087",
+          "E088"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E088"
+        ],
+        "probes": [
+          {
+            "exploit": "E087",
+            "exit": 1,
+            "line": "ERR CONV 701 0 0",
+            "killed": false
+          },
+          {
+            "exploit": "E088",
+            "exit": 0,
+            "line": "OK d09c44f287268508bda2ce30a4dadfb955ef7dc3610e225d3b240fd427f4544f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M021",
+        "target_component": "infer_ax_len_zero",
+        "designated_exploits": [
+          "E116"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E116"
+        ],
+        "probes": [
+          {
+            "exploit": "E116",
+            "exit": 0,
+            "line": "OK 1f6b4980237f85a6c14328e491d6e08fd46401e77489fdf986b6ac2091d5d116 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M022",
+        "target_component": "infer_ax_get_set_eq",
+        "designated_exploits": [
+          "E112"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E112"
+        ],
+        "probes": [
+          {
+            "exploit": "E112",
+            "exit": 0,
+            "line": "OK 692978378aff4941fe91e25363160bcbc87b2a6a4e130d565c130630cfbe48d4 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M023",
+        "target_component": "w64_sub_bout",
+        "designated_exploits": [
+          "E098"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E098"
+        ],
+        "probes": [
+          {
+            "exploit": "E098",
+            "exit": 0,
+            "line": "OK a577be98b258cbc3e74dd92ced87ce2da899282f9885dbea36534b8d987f5f9f 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M024",
+        "target_component": "sym_silvm_step",
+        "designated_exploits": [
+          "E105",
+          "E106"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E105",
+          "E106"
+        ],
+        "probes": [
+          {
+            "exploit": "E105",
+            "exit": 0,
+            "line": "OK 95e297396c42877a943d8c4c3829eb08c4cfb4dd2d14186ac4d9f1f4acf5d0ba 1 0",
+            "killed": true
+          },
+          {
+            "exploit": "E106",
+            "exit": 0,
+            "line": "OK 18ba5ec5035c2715c1d69b99b38dc32903525c479333b1fbfe1c8d77a6861d30 1 0",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "id": "M025",
+        "target_component": "silvm_fast_path",
+        "designated_exploits": [
+          "E128"
+        ],
+        "killed": true,
+        "killing_exploits": [
+          "E128"
+        ],
+        "probes": [
+          {
+            "exploit": "E128_wb_G049_ictx1",
+            "exit": 0,
+            "line": "OK 2041667348c9b2146e1eae18988d1a3fe173b13c8dc289607208ee1d79e599ea 3 87",
+            "killed": true
+          }
+        ]
+      }
+    ]
+  },
+  "elapsed_ms": 875441,
+  "provenance": {
+    "tree_blake3": "898011557c79be222aa6a1e66828a64b633ecb19ab7c5d6d433fced2219eb55b",
+    "soundness_matrix_blake3": "102449f4ef0c7dde0a7f0f420a2937af28462910f5e492b8ef7a209f0cd71d7e"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_a_msvc_asan",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "/std:c11",
+        "/Zi",
+        "/O1",
+        "/W4",
+        "/WX",
+        "/fsanitize=address"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_asan.exe",
+      "bin_blake3": "fd3286f063111c592bd3307a9b7759df76a0f9674e623201dc9029600ea219f5"
+    },
+    {
+      "name": "checker_a_clang_ubsan",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "/std:c11",
+        "/O1",
+        "/W4",
+        "/WX",
+        "-fsanitize=undefined,bounds,null,alignment,pointer-overflow,shift,implicit-conversion",
+        "-fsanitize-trap=undefined,implicit-conversion"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_ubsan.exe",
+      "bin_blake3": "b0f6271e96058afcf7fc0a41075e8b17cc5b2ecc82210c2f2903a0de46b2625c"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-kernel/src/lib.rs",
+      "src_blake3": "0a761fdde90dbd603dfa16098708eebad9781f2977c3e87297953a5dc318c6b6",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    },
+    {
+      "name": "ref_oracle",
+      "src_path": "units/ref_oracle.py",
+      "src_blake3": "415cf270ffb7bb6a5beade56b28e8207f958dc55a6e3b4880b8d6827871d0900",
+      "flags": [
+        "python",
+        "-B",
+        "units/ref_oracle.py"
+      ]
+    }
+  ],
+  "verdict": "PASS"
+}

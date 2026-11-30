@@ -1,0 +1,891 @@
+{
+  "schema_version": 1,
+  "phase": "2b",
+  "suite": "run_bb3_genesis.py",
+  "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Bench-v3-Alpha Part B engineering & unbiased evolutionary finite-structure discovery receipt across the 5 pre-registered seeds 0..4; finite/fixed-width discovery metrics and Alien Cards are certified finite artifacts and prove nothing about open conjectures or zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "BENCH-V3.3",
+      "citation": "spec/BENCH_V3_CONTRACT.md (Section 3 Part-B 5-Seed Contract)"
+    },
+    {
+      "id": "ATLAS-V3.3",
+      "citation": "spec/ATLAS-v3.md (4-Plane Atlas, 4-State Alignment, 7-Field Alien Cards)"
+    },
+    {
+      "id": "DISCOVERY-V3.3",
+      "citation": "spec/DISCOVERY_V3.md (Unbiased 5-Family Evolution, Real SemSig-v3, PCbO & 3-Archive Pareto)"
+    }
+  ],
+  "anchor_probe_cid": "60d7817ba5fe96368d22b64ef8e5539a95fa453922f3e492b9f2e718dee7ff78",
+  "dynamic_probe_cid": "4089275f61701ec7aff7729bccd9ed33cc5f4ac9784b6d352199060ece7c3fe8",
+  "gpu_cpu_replay_exact": true,
+  "gpu_telemetry": {
+    "vram_peak_genesis_bytes": 1056784,
+    "vram_peak_lattice_bytes": 1345158,
+    "max_sync_genesis_ns": 13657500,
+    "max_sync_lattice_ns": 4787200
+  },
+  "aggregate_gates": {
+    "seeds_executed": 5,
+    "ablation_genesis_ring2_classes_total": 2560,
+    "ablation_random_ring2_classes_total": 709,
+    "ablation_genesis_holdouts_sum": 24,
+    "ablation_random_holdouts_sum": 11,
+    "ablation_ratio_q10": 3697,
+    "ablation_ge_2x_pass": true,
+    "null_control_total_trials": 20480,
+    "null_control_false_positives": 58,
+    "null_control_fp_bps": 28,
+    "null_control_under_1pct_pass": true,
+    "chunk_invariance_all_5_seeds_pass": true,
+    "holdouts_recovered_union": [
+      "HO-CSA32",
+      "HO-FREDKIN",
+      "HO-INET",
+      "HO-REV-CA",
+      "HO-SIGNED-DIGIT"
+    ],
+    "holdouts_recovered_union_count": 5,
+    "holdouts_ge_4_of_7_pass": true,
+    "per_seed_min_holdouts_top50": 4,
+    "verified_alien_novel_total": 69,
+    "verified_alien_novel_ge_1_pass": true,
+    "atlas_p1_edges_total": 330,
+    "atlas_p2_bridges_total": 240,
+    "atlas_p1_p2_populated_pass": true
+  },
+  "seeds": [
+    {
+      "seed_index": 0,
+      "seed_digest_hex": "94406ab46284ffac6f8d5430101796b888a021337b3fd2a23d3e9d30209f5778",
+      "seed_u64_hex": "0xacff8462b46a4094",
+      "logical_work_budget": 32768,
+      "evo_epochs": 16,
+      "genesis_emitted_total": 30651,
+      "genesis_gpsync_t2_total": 8011,
+      "last_candidates_blake3": "22890e8750aed51b2d6bd123fb59688d345b0bac5b35594f2a001df2013b5fb8",
+      "last_scores_blake3": "dbca97417b051f39891aafd91c144224c5cb6b7715edc2ed9ad67fca0b15ff10",
+      "ring2_admitted_archive_t": 50,
+      "ring2_cert_slab_merkle": "c5c828ff9caadfba4d7a943aacedc4873f8f1843011678752d221f96dc590b2a",
+      "ring2_cert_rn_c99": "988dd377a51e4410716a1e5bacea324ad7c9937a47fdf09eaefbe89c6b742da5",
+      "ring2_cert_rn_rust": "988dd377a51e4410716a1e5bacea324ad7c9937a47fdf09eaefbe89c6b742da5",
+      "ring2_cert_vm_steps": 111762,
+      "ring2_wal_seq": 1,
+      "atlas_state_digest": "cd1ac676ecaa2f16e031f78fd69da64009129c3ffae9e525d802e5a7300446f9",
+      "atlas_p1_edges_admitted": 66,
+      "atlas_p2_pcbo_concepts": 149,
+      "atlas_p2_bridges_admitted": 48,
+      "siv3_cas_check_clean": true,
+      "ablation": {
+        "genesis_ring2_novel_classes": 512,
+        "random_ring2_novel_classes": 124,
+        "genesis_top50_holdouts": 4,
+        "random_top50_holdouts": 2,
+        "random_holdouts_list": [
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "random_emitted_total": 27817,
+        "ratio_ge_2x_pass": true,
+        "ratio_q10": 4228
+      },
+      "null_control": {
+        "total_null_trials": 4096,
+        "false_positives": 13,
+        "fp_bps": 31,
+        "under_1pct_pass": true
+      },
+      "chunk_invariance": {
+        "chunk_b": 2048,
+        "chunk_b_div_4": 512,
+        "sublaunches_b": 1,
+        "sublaunches_b_div_4": 4,
+        "candidates_blake3_b": "f1f37614ad02489af9be62cbb2b853ed56f7bf80750c9b83d48e8be3c3086a74",
+        "candidates_blake3_b4": "f1f37614ad02489af9be62cbb2b853ed56f7bf80750c9b83d48e8be3c3086a74",
+        "scores_blake3_b": "61896b859ced873c084f9dad46f19ee15aec99034a540ea7b47dc72b074a0376",
+        "scores_blake3_b4": "61896b859ced873c084f9dad46f19ee15aec99034a540ea7b47dc72b074a0376",
+        "bit_exact_equal": true
+      },
+      "posthoc_alignment": {
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "top50_archive_t_count": 50,
+        "state_counts": {
+          "CLASSICAL_EXACT": 2,
+          "CLASSICAL_VARIANT": 33,
+          "UNRESOLVED_CANDIDATE": 0,
+          "[VERIFIED_ALIEN_NOVEL]": 15
+        },
+        "holdouts_recovered_top50": [
+          "HO-FREDKIN",
+          "HO-SIGNED-DIGIT",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "holdouts_recovered_top50_count": 4,
+        "alien_card_count": 15,
+        "p4_tags_ingested": 50
+      },
+      "mtraj": {
+        "record_count": 114,
+        "total_mtraj_bytes": 18304,
+        "delta_mdl_positive_joined": 50,
+        "delta_mdl_negative_joined": 64
+      }
+    },
+    {
+      "seed_index": 1,
+      "seed_digest_hex": "1e3eb375a11f62d9abcb29cab1eb29aea20957190cf8d0ea78a51c6020d4964f",
+      "seed_u64_hex": "0xd9621fa175b33e1e",
+      "logical_work_budget": 32768,
+      "evo_epochs": 16,
+      "genesis_emitted_total": 30519,
+      "genesis_gpsync_t2_total": 8463,
+      "last_candidates_blake3": "d2f346ee6967af8b70deff9649d557d80b1f3aac02f02b6b461e68e2713231c4",
+      "last_scores_blake3": "63a310430abd8516a0e5e1052bc61d8a1255411d1b18ccf7ca702101f2cf78c8",
+      "ring2_admitted_archive_t": 50,
+      "ring2_cert_slab_merkle": "8807cd1e4d50324cd551f922c2028bd73f28aff534964fb711f9ca1133ee4b79",
+      "ring2_cert_rn_c99": "2ebe4b1be2bdcdd27f4aa3058195be9a20ba247a76383ab08bd8ca55770b191d",
+      "ring2_cert_rn_rust": "2ebe4b1be2bdcdd27f4aa3058195be9a20ba247a76383ab08bd8ca55770b191d",
+      "ring2_cert_vm_steps": 99956,
+      "ring2_wal_seq": 1,
+      "atlas_state_digest": "4e378b227b94d5037c8ee74020fa87955827a51cced632dc817b2a226764649f",
+      "atlas_p1_edges_admitted": 66,
+      "atlas_p2_pcbo_concepts": 120,
+      "atlas_p2_bridges_admitted": 48,
+      "siv3_cas_check_clean": true,
+      "ablation": {
+        "genesis_ring2_novel_classes": 512,
+        "random_ring2_novel_classes": 167,
+        "genesis_top50_holdouts": 5,
+        "random_top50_holdouts": 2,
+        "random_holdouts_list": [
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "random_emitted_total": 27839,
+        "ratio_ge_2x_pass": true,
+        "ratio_q10": 3139
+      },
+      "null_control": {
+        "total_null_trials": 4096,
+        "false_positives": 12,
+        "fp_bps": 29,
+        "under_1pct_pass": true
+      },
+      "chunk_invariance": {
+        "chunk_b": 2048,
+        "chunk_b_div_4": 512,
+        "sublaunches_b": 1,
+        "sublaunches_b_div_4": 4,
+        "candidates_blake3_b": "d03418f7d600de59d60992cbf3cc182142cd27a1ff6c860a2559f49a1e73f071",
+        "candidates_blake3_b4": "d03418f7d600de59d60992cbf3cc182142cd27a1ff6c860a2559f49a1e73f071",
+        "scores_blake3_b": "292832af18d71c909fdba74f9903608d28dc48be3a6d57c288888b8ce346ed27",
+        "scores_blake3_b4": "292832af18d71c909fdba74f9903608d28dc48be3a6d57c288888b8ce346ed27",
+        "bit_exact_equal": true
+      },
+      "posthoc_alignment": {
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "top50_archive_t_count": 50,
+        "state_counts": {
+          "CLASSICAL_EXACT": 5,
+          "CLASSICAL_VARIANT": 36,
+          "UNRESOLVED_CANDIDATE": 0,
+          "[VERIFIED_ALIEN_NOVEL]": 9
+        },
+        "holdouts_recovered_top50": [
+          "HO-FREDKIN",
+          "HO-CSA32",
+          "HO-SIGNED-DIGIT",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "holdouts_recovered_top50_count": 5,
+        "alien_card_count": 9,
+        "p4_tags_ingested": 50
+      },
+      "mtraj": {
+        "record_count": 114,
+        "total_mtraj_bytes": 18304,
+        "delta_mdl_positive_joined": 50,
+        "delta_mdl_negative_joined": 64
+      }
+    },
+    {
+      "seed_index": 2,
+      "seed_digest_hex": "90da5d1679f048625dfb348fd37cba972db78e230dad6fa355fe6e650170af7c",
+      "seed_u64_hex": "0x6248f079165dda90",
+      "logical_work_budget": 32768,
+      "evo_epochs": 16,
+      "genesis_emitted_total": 30783,
+      "genesis_gpsync_t2_total": 8270,
+      "last_candidates_blake3": "c0661fe4b946d971406d76900af6014f7c89130681c9ceed0bd3f42c5038b48c",
+      "last_scores_blake3": "53ee7cd2422c3cceab82f63adf5689828c02ef9b190aafde865d02c96a84e899",
+      "ring2_admitted_archive_t": 50,
+      "ring2_cert_slab_merkle": "8754c5e6b6fae1c219d75f3d187d32f3377d418a1e866f3b6e87d97f9d03993d",
+      "ring2_cert_rn_c99": "853fb1c375ae93c007633616c4c3326481a74cb4e4b7ea6bd7129a19f73a3cd6",
+      "ring2_cert_rn_rust": "853fb1c375ae93c007633616c4c3326481a74cb4e4b7ea6bd7129a19f73a3cd6",
+      "ring2_cert_vm_steps": 96592,
+      "ring2_wal_seq": 1,
+      "atlas_state_digest": "afed3d596fc485364f4ea478cc91ea7330daeb77e849dfe6228e7385710e21b0",
+      "atlas_p1_edges_admitted": 66,
+      "atlas_p2_pcbo_concepts": 122,
+      "atlas_p2_bridges_admitted": 48,
+      "siv3_cas_check_clean": true,
+      "ablation": {
+        "genesis_ring2_novel_classes": 512,
+        "random_ring2_novel_classes": 147,
+        "genesis_top50_holdouts": 5,
+        "random_top50_holdouts": 2,
+        "random_holdouts_list": [
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "random_emitted_total": 27833,
+        "ratio_ge_2x_pass": true,
+        "ratio_q10": 3566
+      },
+      "null_control": {
+        "total_null_trials": 4096,
+        "false_positives": 8,
+        "fp_bps": 19,
+        "under_1pct_pass": true
+      },
+      "chunk_invariance": {
+        "chunk_b": 2048,
+        "chunk_b_div_4": 512,
+        "sublaunches_b": 1,
+        "sublaunches_b_div_4": 4,
+        "candidates_blake3_b": "8643c1d9840883538ea13e0a0ae01b05347c2965aa544d404a5f64a62ef4e23e",
+        "candidates_blake3_b4": "8643c1d9840883538ea13e0a0ae01b05347c2965aa544d404a5f64a62ef4e23e",
+        "scores_blake3_b": "d449b3652ce0bcde0614e1d49e184e6c9e03c879638fd3676d3004be9e4afa23",
+        "scores_blake3_b4": "d449b3652ce0bcde0614e1d49e184e6c9e03c879638fd3676d3004be9e4afa23",
+        "bit_exact_equal": true
+      },
+      "posthoc_alignment": {
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "top50_archive_t_count": 50,
+        "state_counts": {
+          "CLASSICAL_EXACT": 5,
+          "CLASSICAL_VARIANT": 31,
+          "UNRESOLVED_CANDIDATE": 0,
+          "[VERIFIED_ALIEN_NOVEL]": 14
+        },
+        "holdouts_recovered_top50": [
+          "HO-FREDKIN",
+          "HO-CSA32",
+          "HO-SIGNED-DIGIT",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "holdouts_recovered_top50_count": 5,
+        "alien_card_count": 14,
+        "p4_tags_ingested": 50
+      },
+      "mtraj": {
+        "record_count": 114,
+        "total_mtraj_bytes": 18304,
+        "delta_mdl_positive_joined": 50,
+        "delta_mdl_negative_joined": 64
+      }
+    },
+    {
+      "seed_index": 3,
+      "seed_digest_hex": "4c0a882d84b1f873f2a7ee7645bb49a72864d678695fe48f40481750a3d5833a",
+      "seed_u64_hex": "0x73f8b1842d880a4c",
+      "logical_work_budget": 32768,
+      "evo_epochs": 16,
+      "genesis_emitted_total": 30725,
+      "genesis_gpsync_t2_total": 7840,
+      "last_candidates_blake3": "1d3385f5fc862d2e3339d176420414e9a469377420e1f092184361b352d13829",
+      "last_scores_blake3": "0ac31f9cd504ae603e48dfce38809eda126918379c83f294e3f1ef8d64296ac4",
+      "ring2_admitted_archive_t": 50,
+      "ring2_cert_slab_merkle": "0d354afb1a5026a73a05aa667a9d5090c288e91ad0daafddc9ad7721a4942b16",
+      "ring2_cert_rn_c99": "2ead01018a22602adbfa3b3383b2aecd467ca04271d1150412a23b4cf0b5ea66",
+      "ring2_cert_rn_rust": "2ead01018a22602adbfa3b3383b2aecd467ca04271d1150412a23b4cf0b5ea66",
+      "ring2_cert_vm_steps": 89778,
+      "ring2_wal_seq": 1,
+      "atlas_state_digest": "8492982fcd649917ffa54305c6979b151c8c0950648c9940eab9058e8b2c2bd8",
+      "atlas_p1_edges_admitted": 66,
+      "atlas_p2_pcbo_concepts": 141,
+      "atlas_p2_bridges_admitted": 48,
+      "siv3_cas_check_clean": true,
+      "ablation": {
+        "genesis_ring2_novel_classes": 512,
+        "random_ring2_novel_classes": 139,
+        "genesis_top50_holdouts": 5,
+        "random_top50_holdouts": 3,
+        "random_holdouts_list": [
+          "HO-POST-LUK3",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "random_emitted_total": 27800,
+        "ratio_ge_2x_pass": true,
+        "ratio_q10": 3771
+      },
+      "null_control": {
+        "total_null_trials": 4096,
+        "false_positives": 9,
+        "fp_bps": 21,
+        "under_1pct_pass": true
+      },
+      "chunk_invariance": {
+        "chunk_b": 2048,
+        "chunk_b_div_4": 512,
+        "sublaunches_b": 1,
+        "sublaunches_b_div_4": 4,
+        "candidates_blake3_b": "d0a165cf565fe5d34b84ca1d12189f56dbb0446c6f8ebcff6773709c809a1645",
+        "candidates_blake3_b4": "d0a165cf565fe5d34b84ca1d12189f56dbb0446c6f8ebcff6773709c809a1645",
+        "scores_blake3_b": "4258fa90545dd35049282d4402a55b3db5382f96637fc2469be9e851f93bae94",
+        "scores_blake3_b4": "4258fa90545dd35049282d4402a55b3db5382f96637fc2469be9e851f93bae94",
+        "bit_exact_equal": true
+      },
+      "posthoc_alignment": {
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "top50_archive_t_count": 50,
+        "state_counts": {
+          "CLASSICAL_EXACT": 3,
+          "CLASSICAL_VARIANT": 32,
+          "UNRESOLVED_CANDIDATE": 0,
+          "[VERIFIED_ALIEN_NOVEL]": 15
+        },
+        "holdouts_recovered_top50": [
+          "HO-FREDKIN",
+          "HO-CSA32",
+          "HO-SIGNED-DIGIT",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "holdouts_recovered_top50_count": 5,
+        "alien_card_count": 15,
+        "p4_tags_ingested": 50
+      },
+      "mtraj": {
+        "record_count": 114,
+        "total_mtraj_bytes": 18304,
+        "delta_mdl_positive_joined": 50,
+        "delta_mdl_negative_joined": 64
+      }
+    },
+    {
+      "seed_index": 4,
+      "seed_digest_hex": "a5f863f3c5390baf8c0c5036c5adb6300a85523d1d9c0a724889acc9ee3c48a8",
+      "seed_u64_hex": "0xaf0b39c5f363f8a5",
+      "logical_work_budget": 32768,
+      "evo_epochs": 16,
+      "genesis_emitted_total": 30812,
+      "genesis_gpsync_t2_total": 8387,
+      "last_candidates_blake3": "9ba7546984e533d9286385da57a808ec291f5b4122c503c4bfd5629aa0877ff4",
+      "last_scores_blake3": "69350636794e53110437d64b35b2016685c6ac94409337521242d2b17b5db2e1",
+      "ring2_admitted_archive_t": 50,
+      "ring2_cert_slab_merkle": "1ea3b2cae68b1fb526833fd9cd172af0dc23ae9defbe44e3f3af4209275f8734",
+      "ring2_cert_rn_c99": "91960064871bc25b63203ccf4260de3401157c6ec11fbe31cac749bc8095a4e6",
+      "ring2_cert_rn_rust": "91960064871bc25b63203ccf4260de3401157c6ec11fbe31cac749bc8095a4e6",
+      "ring2_cert_vm_steps": 96230,
+      "ring2_wal_seq": 1,
+      "atlas_state_digest": "87c3a90ab6344e9dcacadaba8ac478d01a2aa8f33ff4aa0b3f13c783aefb55cd",
+      "atlas_p1_edges_admitted": 66,
+      "atlas_p2_pcbo_concepts": 120,
+      "atlas_p2_bridges_admitted": 48,
+      "siv3_cas_check_clean": true,
+      "ablation": {
+        "genesis_ring2_novel_classes": 512,
+        "random_ring2_novel_classes": 132,
+        "genesis_top50_holdouts": 5,
+        "random_top50_holdouts": 2,
+        "random_holdouts_list": [
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "random_emitted_total": 27896,
+        "ratio_ge_2x_pass": true,
+        "ratio_q10": 3971
+      },
+      "null_control": {
+        "total_null_trials": 4096,
+        "false_positives": 16,
+        "fp_bps": 39,
+        "under_1pct_pass": true
+      },
+      "chunk_invariance": {
+        "chunk_b": 2048,
+        "chunk_b_div_4": 512,
+        "sublaunches_b": 1,
+        "sublaunches_b_div_4": 4,
+        "candidates_blake3_b": "cb1d80e5bd6bacdc97d4e84cebf93021a91eae66f334e7d98c3ea64819731549",
+        "candidates_blake3_b4": "cb1d80e5bd6bacdc97d4e84cebf93021a91eae66f334e7d98c3ea64819731549",
+        "scores_blake3_b": "4bd6b056e7b96d09cf7e64c77c76f97a22aa3664a62e719b4092c43e16066152",
+        "scores_blake3_b4": "4bd6b056e7b96d09cf7e64c77c76f97a22aa3664a62e719b4092c43e16066152",
+        "bit_exact_equal": true
+      },
+      "posthoc_alignment": {
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "top50_archive_t_count": 50,
+        "state_counts": {
+          "CLASSICAL_EXACT": 4,
+          "CLASSICAL_VARIANT": 30,
+          "UNRESOLVED_CANDIDATE": 0,
+          "[VERIFIED_ALIEN_NOVEL]": 16
+        },
+        "holdouts_recovered_top50": [
+          "HO-FREDKIN",
+          "HO-CSA32",
+          "HO-SIGNED-DIGIT",
+          "HO-REV-CA",
+          "HO-INET"
+        ],
+        "holdouts_recovered_top50_count": 5,
+        "alien_card_count": 16,
+        "p4_tags_ingested": 50
+      },
+      "mtraj": {
+        "record_count": 114,
+        "total_mtraj_bytes": 18304,
+        "delta_mdl_positive_joined": 50,
+        "delta_mdl_negative_joined": 64
+      }
+    }
+  ],
+  "sample_alien_cards": [
+    {
+      "alignment_verdict": {
+        "checked_clone_depth": 3,
+        "checked_n_max": 16,
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "hamming_gap_bits": 468,
+        "nearest_classical_id": "CL-GROUP-S3",
+        "separation_model_cid": "801538b1518e8cfb05beed083c46c309c3658c1ed79c0b2e936b3ff1e40028ae",
+        "state": "[VERIFIED_ALIEN_NOVEL]"
+      },
+      "atlas_neighborhood": {
+        "bridge_flow_q10": 8372,
+        "fca_hub_depth": 0,
+        "p1_children": [],
+        "p1_parents": [
+          "020bfbf165175cc56223a405e9e00d97da6a9cc3bcd3e79f0defa1ed410ec3ef",
+          "02680e5b75a2a89bcbf3cf960281a3d8821ef1b3d0b70e45ddaee9f2e271f698",
+          "0c56e51bde7a5265701ce971560dfcde752ea495462d900c6cf69968694defa9",
+          "0ed421d5b77178279858e17212564875da974cc2d0c20f1f8dc3ea73a1e65ba4",
+          "1728b8db0797708c47e75825533872cfb1227009c51ac294c3f87d3543e28da0",
+          "18ac24cc8b410e0eb581f6800a9fa342e7dbbf9bfa79a36d05804b55b2710f01",
+          "327973cad5c3aafb27bf2814b18c0fdc0640cbbb2c833f96a8346e98f999dfd6",
+          "44916d2667fab0032f9b305a845b956561621ac287cb2924d2dc0151eddbc3e6",
+          "4f9d787592212a6e13dae5496ce554157dda492754ede615e63eb5cb686b9ee0",
+          "56e5f5472b431f1f04d4e07225658c1158ca4d1c69d25f0ac9ea416613bfae0c",
+          "5bbc8c85685d51ba48fce85c038830074c82114ae57522bc0e2c8b0e957d2a3f",
+          "753a501491c9dcb7514ed829b5c75ebbfc89b52b6663ce08276d762647212217",
+          "8b7cf291392294c6201726d439954f8c0c086088a257f3a9e258f64200a4b071",
+          "8cdb6bb9b60ee0978b1666750244c27c9e136cfd364bdf1c499a971a7da60456",
+          "8e2fed650a9791669ce39531b5d0e5cae2ad5a909bd16575ba2a6c900ab65547",
+          "903b67ca34f38cfa6e039c56da74eb9da690a9ca43d1d7da840a786f3a68a2e8",
+          "922cd851fa1eaba29a616c1de7a5ccdc48e3be110901eb686e75f9913c943750",
+          "c863d8313458733d86b85f7b67e5462ad3ef8c3231b934afa32d607f1469e022",
+          "e6da24ec403489942c4ec1b82de5199af6a735905757a4c27354e9b6f9a9cff7",
+          "f222bfe84877be749f6e59bb6d46511477fbb51a011f2f25068327a1b3a0b809",
+          "fd340b0b230698db0e26e2a4b19b6a8eec8a35e0f8b04c276cadf7a049c4af34"
+        ],
+        "p2_bridges": [
+          {
+            "kind": "Interp",
+            "proof_cid": "df9597ff2976a0741f5a08f57c94a1789e75fc70d27b480af51a22069d0fc3f4",
+            "target_cid": "1497c51e7142fffc0b4bc8449eb3de9320c910cbde13976eccd15077591c1470"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "3d71a464302318315b2b0241075ad2f6357ca75c1e7c83b1f2e6b80617a421fd",
+            "target_cid": "753a501491c9dcb7514ed829b5c75ebbfc89b52b6663ce08276d762647212217"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "1ccccbb623c1676bfc6e8645328a8ea92d78d3d6c7fa1b53df4933b61f416f6a",
+            "target_cid": "8b7cf291392294c6201726d439954f8c0c086088a257f3a9e258f64200a4b071"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "30f76671994e848e61700ff9ac3b8324feab42270f923cdf042030d091e12ed7",
+            "target_cid": "8b7cf291392294c6201726d439954f8c0c086088a257f3a9e258f64200a4b071"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "1a7e6948617f2a7d2d2b8d9bee7d858852dd8df75008de5f2ecf4f9f17b28036",
+            "target_cid": "e4730d936a897b83490ceeb3b60a1515a5f6045b64e6d5711ec28d3b0015fbf2"
+          }
+        ]
+      },
+      "identity": {
+        "axiom_mask": 0,
+        "canon_class_cid": "f41e5174c2ae04036c0b7a8fc5b675fda1af15c84c4ce2db78eded2436f20c89",
+        "caps": 0,
+        "claim_cid": "f41e5174c2ae04036c0b7a8fc5b675fda1af15c84c4ce2db78eded2436f20c89",
+        "epoch": 1,
+        "proof_cid": "616458c03c70cea76e29aa08a46e62e7b19e70606175256b63514ade93342648",
+        "tcb_epoch": 1
+      },
+      "provenance": {
+        "discovery_seed_hex": "acff8462b46a4094",
+        "paper_inputs": [
+          {
+            "citation": "spec/ATLAS-v3.md (4-Plane Atlas & 4-State Alignment)",
+            "id": "ATLAS-v3.3"
+          },
+          {
+            "citation": "spec/BENCH_V3_CONTRACT.md (7 Blinded Holdouts)",
+            "id": "BENCH-v3.3"
+          }
+        ],
+        "ring2_rn_c99": "988dd377a51e4410716a1e5bacea324ad7c9937a47fdf09eaefbe89c6b742da5",
+        "ring2_rn_rust": "988dd377a51e4410716a1e5bacea324ad7c9937a47fdf09eaefbe89c6b742da5",
+        "scope_disclaimer": "Post-hoc alignment and 7-field [VERIFIED_ALIEN_NOVEL] cards are certified against the pinned finite n<=16 clone-depth<=3 classical corpus; finite or fixed-width checks are engineering/classification data and prove nothing about open conjectures or zeta zeros.",
+        "slab_merkle_root": "c5c828ff9caadfba4d7a943aacedc4873f8f1843011678752d221f96dc590b2a"
+      },
+      "semsig_profile": {
+        "anchor_bits_hex": "56f050003c482602245d4906a21040a54fa224a2264124a2dac3839807bf923c48a0e9cfd2d744b8295740eef22703c32ef68cdf188f4a98076a7ffd182dc4cc",
+        "anchor_probe_cid": "60d7817ba5fe96368d22b64ef8e5539a95fa453922f3e492b9f2e718dee7ff78",
+        "dynamic_bits_hex": "eca0f59110de27a40de7166e140cec74438c215099a928ca4c55800fd50cb83d7f5f5d410234f74e0d636909ef1652f607a40e2c7c04850189af68bf18402004",
+        "dynamic_probe_cid": "4089275f61701ec7aff7729bccd9ed33cc5f4ac9784b6d352199060ece7c3fe8",
+        "neg_inv_lsh": [
+          9132770212067740820,
+          12613203677144050749,
+          14755578976462976237,
+          14970572468262487866,
+          14553935547429145367,
+          7750605733333812083,
+          4446941362896448464,
+          17444924802751127295,
+          10219675893334806273,
+          2432244943989209310,
+          1581595427962513676,
+          7576298887441415795,
+          9719741057945602297,
+          10874787899813657602,
+          14252609767134573239,
+          5031220662323977092
+        ],
+        "sat_popcount": 449
+      },
+      "structure_spec": {
+        "canon_index_key": "b5f4cc41cb65431215c44a0f8ac23ce23cbd268220d33889288f85c680b2c63a",
+        "def_mask_hex": "ffffffff",
+        "eff_depth_q10": 1120,
+        "family": "TRACE",
+        "item_node_count": 81,
+        "op_count": 1,
+        "sort_count": 3
+      },
+      "witness_model": {
+        "carrier_size": 8,
+        "is_non_constant": true,
+        "model_cid": "c3ff9525f8c8c19679b7f0c3fb84f342f6ab4c895c0d667771d4eadd4da17f2a",
+        "operation_tables_hex": "0801010200000100010103",
+        "witness_proof_cid": "616458c03c70cea76e29aa08a46e62e7b19e70606175256b63514ade93342648"
+      }
+    },
+    {
+      "alignment_verdict": {
+        "checked_clone_depth": 3,
+        "checked_n_max": 16,
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "hamming_gap_bits": 481,
+        "nearest_classical_id": "CL-QUANDLE-R5",
+        "separation_model_cid": "b3ab49aa0a2740120c5006cf535de178ade3e2def92b6ce0b4893eb7d219bbc9",
+        "state": "[VERIFIED_ALIEN_NOVEL]"
+      },
+      "atlas_neighborhood": {
+        "bridge_flow_q10": 15326,
+        "fca_hub_depth": 0,
+        "p1_children": [],
+        "p1_parents": [
+          "02ec17f5c38019d7848c4a668f9848c3011a4a42ad2a8ab007b61d765cc13bc6",
+          "08e55b7550edbd9ef37ff5ec72834b70ff9c3481a8e830ba7a49c8964b72a4da",
+          "1dc23f95fb40f81c6ec300d7da41405c144fa2883766f86f103635c5fb1982b8",
+          "26619f650895138efcde36dff11d8074ae06c42cde8cfc4a843a63cdb25a4450",
+          "2ac38905699ea937773031c9a14e70ef9e856786f1a7cb06c3e372765fa1ac10",
+          "2be35bb83e6112bfc810ae701f41e08179b42e405644ba048a65e41ab5528c75",
+          "3428c83b81c9d31ee9eca8d18664a598f680ae7e755a29c4d4c1022ba0c4c2ff",
+          "5182c4834d1fcc4de088a01a90fa212bbbfc92fd586a5f012a9789e0aff2b201",
+          "5bbc8c85685d51ba48fce85c038830074c82114ae57522bc0e2c8b0e957d2a3f",
+          "815feec1f8421ad08a442280a35e8cc96cfe5f209c1693a1057a1d8d8a3625b1",
+          "9bc2d3bee8e297bf2b406c2dc230a8573e048cf7c5fccfedb1472b2b5c51635a",
+          "a1524f92279a694c1669059b9321f50f76ff4b092b293203a4b35359fee4b5c9",
+          "ab0254a5b80dc61f373d092db46af9a32493fdec31f82a9dab467ee11352e4a2",
+          "c9f201b236c099edff6a7226da45c24b99cc27bf2a7a96ac60ee6c4a1601393c",
+          "d01089593962bbcc53bc86062c3bed4259c16d901ced50b92ef204862e7a3983",
+          "d0e07c304753bc1d6d9a7fe21773a9739f5f591f8a5da81f7e7199720d4ba643",
+          "df7973cc0e84b5e81ddb9d2ac35f6977a1b8cfbe02f3f070f7b3124f6711256f",
+          "e034b48c3eefca3beaa1b99d2cb2f13b98e9875e7a0fb22e01197d2a82233617",
+          "e15d4aaab77763800bce450fcc5c590946bde83aae848c14db56dfcbb648af28",
+          "f0dd588d8f7161df4e6beb07993087bb5bb86c3b3a213a858042dd38c687fba1"
+        ],
+        "p2_bridges": [
+          {
+            "kind": "Interp",
+            "proof_cid": "7c357663f986e9fc73bfa67b3582151df45823ab911841ff3f28917efd2d7997",
+            "target_cid": "26619f650895138efcde36dff11d8074ae06c42cde8cfc4a843a63cdb25a4450"
+          }
+        ]
+      },
+      "identity": {
+        "axiom_mask": 0,
+        "canon_class_cid": "06115e09b63b808255998bb227a24ca5d4c6c74f8bee53fe995cd67b5dbce480",
+        "caps": 0,
+        "claim_cid": "06115e09b63b808255998bb227a24ca5d4c6c74f8bee53fe995cd67b5dbce480",
+        "epoch": 1,
+        "proof_cid": "7c256fac30d3add7b43ca2bb9efd98e8e9a9a9bbe87c947bed7bfad87bda13e9",
+        "tcb_epoch": 1
+      },
+      "provenance": {
+        "discovery_seed_hex": "d9621fa175b33e1e",
+        "paper_inputs": [
+          {
+            "citation": "spec/ATLAS-v3.md (4-Plane Atlas & 4-State Alignment)",
+            "id": "ATLAS-v3.3"
+          },
+          {
+            "citation": "spec/BENCH_V3_CONTRACT.md (7 Blinded Holdouts)",
+            "id": "BENCH-v3.3"
+          }
+        ],
+        "ring2_rn_c99": "2ebe4b1be2bdcdd27f4aa3058195be9a20ba247a76383ab08bd8ca55770b191d",
+        "ring2_rn_rust": "2ebe4b1be2bdcdd27f4aa3058195be9a20ba247a76383ab08bd8ca55770b191d",
+        "scope_disclaimer": "Post-hoc alignment and 7-field [VERIFIED_ALIEN_NOVEL] cards are certified against the pinned finite n<=16 clone-depth<=3 classical corpus; finite or fixed-width checks are engineering/classification data and prove nothing about open conjectures or zeta zeros.",
+        "slab_merkle_root": "8807cd1e4d50324cd551f922c2028bd73f28aff534964fb711f9ca1133ee4b79"
+      },
+      "semsig_profile": {
+        "anchor_bits_hex": "bfc78f0c6b26b21553f37fae6b9dc0763eeb423eb7588a7bc3ced79adf01e1d6ebfb241dac1b6f5ab5eb4a9e1d226f72b03527ba64c4dedbf4792be8be2446ff",
+        "anchor_probe_cid": "60d7817ba5fe96368d22b64ef8e5539a95fa453922f3e492b9f2e718dee7ff78",
+        "dynamic_bits_hex": "6c200910211a8187c8a53476012863b3e30400404d5944da551f8041e13c28abdc5d69238e3aba4e2d0b3929fd9eb2e6c5622e2c6a04d12df56e69ef590023c8",
+        "dynamic_probe_cid": "4089275f61701ec7aff7729bccd9ed33cc5f4ac9784b6d352199060ece7c3fe8",
+        "neg_inv_lsh": [
+          2622912903444168146,
+          9041310493008579056,
+          10983006115683091889,
+          11206226808707522128,
+          5313557133489916765,
+          8255579661810381025,
+          11314369652894581642,
+          384528093077493538,
+          7530783953927823890,
+          14186632410774189743,
+          659256620317645569,
+          15439884429582313250,
+          3075994911842075392,
+          617587083620072854,
+          9687214299948437137,
+          9411265987715519614
+        ],
+        "sat_popcount": 511
+      },
+      "structure_spec": {
+        "canon_index_key": "68787823f73fd607ee3eb24f96612d0229b60cb1e1b540f014963d2b23c1c343",
+        "def_mask_hex": "ffffffff",
+        "eff_depth_q10": 1024,
+        "family": "CA_LOCAL",
+        "item_node_count": 81,
+        "op_count": 1,
+        "sort_count": 64
+      },
+      "witness_model": {
+        "carrier_size": 8,
+        "is_non_constant": true,
+        "model_cid": "67fed68a4725e92ff0004d90e70683ff37a01c2b2d89fd480f39d3d386f16152",
+        "operation_tables_hex": "0801010000000101010001",
+        "witness_proof_cid": "7c256fac30d3add7b43ca2bb9efd98e8e9a9a9bbe87c947bed7bfad87bda13e9"
+      }
+    },
+    {
+      "alignment_verdict": {
+        "checked_clone_depth": 3,
+        "checked_n_max": 16,
+        "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+        "hamming_gap_bits": 459,
+        "nearest_classical_id": "CL-GROUP-V4",
+        "separation_model_cid": "6a8fb2f92e33b217fd79c657762c2e103deb096b76e824d671297b84ae2014e6",
+        "state": "[VERIFIED_ALIEN_NOVEL]"
+      },
+      "atlas_neighborhood": {
+        "bridge_flow_q10": 14242,
+        "fca_hub_depth": 0,
+        "p1_children": [],
+        "p1_parents": [
+          "067923bede1dbce4f3032e85ae766c5b78e3401c57740ed168118b26002164c8",
+          "15637d7b8860a5aed5005bc9ab1b4ba56d07d88653742b2c5c8e0a213c8f3b0c",
+          "1eeb648c83b1118c7ee50925c4bea4a5b1553589b96a7cb4896fd01d468ff552",
+          "23685f402380ea7030f7c95aa908e903a2c51186c6e5b7393546996aa153c923",
+          "2b6e634f984242f171e8aaefed6f6834bff0490901b4eb8c67471386d4bd920f",
+          "4dcbb0d0dfb9e7b16cdb4d776640bf15e078e2b661c2045d046d9cb70aa50766",
+          "564c14b5a7b0229f2407672723ae9530c12cb794e2ed316edc58bf48a7476ce4",
+          "6e02844582133199f7b388311d01a03d97441b84afcaf0bea1f79d9e95170be7",
+          "72b3de915bd7bbf7aa17c960fac9654c54a096e0a3b31b45473b84bb2d5a2a55",
+          "753a501491c9dcb7514ed829b5c75ebbfc89b52b6663ce08276d762647212217",
+          "922cd851fa1eaba29a616c1de7a5ccdc48e3be110901eb686e75f9913c943750",
+          "a31ef0162652f3d25f4123774bb9c6712c6f28b1639b342c24b0e6cf7387e8be",
+          "aa9087c32dcfc54f77072c3945662c0c060c32b21edfb169014a98ec834e11e5",
+          "b730ce174862317291e9326f330df743b1067734d5417db9f6e0c276231dd54c",
+          "d0e07c304753bc1d6d9a7fe21773a9739f5f591f8a5da81f7e7199720d4ba643",
+          "d763ea23c83ed0ce4fdfceaa53987bcdc602e72e4a2ac264a1e71b63ef5aa339",
+          "d98fb1f98ccb7b7d2eb3dbc5a67501f2af648357ff9c6fe637c298db43bca2fb",
+          "de37ee33253364ea1df887a0feaf6a2d41b11057bece1657a285d89e4b28f6fd"
+        ],
+        "p2_bridges": [
+          {
+            "kind": "Interp",
+            "proof_cid": "4e9c6cb7aaf586db8f617a33a0e5b53d36c01fe59dc55b035dab5d5e42f87c63",
+            "target_cid": "12b17ab24474a66661a2fa1038d92b67f0c4cafae2d09e5b1271595911726524"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "1a3b1378a4f326ddeac6f3d07743ad53c92c870a786f78b080f08993774bf332",
+            "target_cid": "2b6e634f984242f171e8aaefed6f6834bff0490901b4eb8c67471386d4bd920f"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "027e671b139fcaf9a4483f1602ac8fdbf3e7e8623a1901cfca1f483b3e8f9197",
+            "target_cid": "2dedc8ed7179f36b4806c50b678db52e686c0b70ebb06b2d0205218ff2caa66c"
+          },
+          {
+            "kind": "Interp",
+            "proof_cid": "1ca36dbf29f150c60b0023d4d15f812195294974306d71960d87656b4bbee721",
+            "target_cid": "a5cd8fafaf5efbf7cc6df686d763f0f8f60a61d8770c89ab8ae5bec46525a315"
+          }
+        ]
+      },
+      "identity": {
+        "axiom_mask": 0,
+        "canon_class_cid": "49c91400435fd37084d7f883a5aeef62a9329ca4dc7f17827d98ab82e7a51879",
+        "caps": 0,
+        "claim_cid": "49c91400435fd37084d7f883a5aeef62a9329ca4dc7f17827d98ab82e7a51879",
+        "epoch": 1,
+        "proof_cid": "88e3d8c36c8ad54bf0f30e5b64ed4c5389127fd9d8aa31b5257bcc4170d49018",
+        "tcb_epoch": 1
+      },
+      "provenance": {
+        "discovery_seed_hex": "6248f079165dda90",
+        "paper_inputs": [
+          {
+            "citation": "spec/ATLAS-v3.md (4-Plane Atlas & 4-State Alignment)",
+            "id": "ATLAS-v3.3"
+          },
+          {
+            "citation": "spec/BENCH_V3_CONTRACT.md (7 Blinded Holdouts)",
+            "id": "BENCH-v3.3"
+          }
+        ],
+        "ring2_rn_c99": "853fb1c375ae93c007633616c4c3326481a74cb4e4b7ea6bd7129a19f73a3cd6",
+        "ring2_rn_rust": "853fb1c375ae93c007633616c4c3326481a74cb4e4b7ea6bd7129a19f73a3cd6",
+        "scope_disclaimer": "Post-hoc alignment and 7-field [VERIFIED_ALIEN_NOVEL] cards are certified against the pinned finite n<=16 clone-depth<=3 classical corpus; finite or fixed-width checks are engineering/classification data and prove nothing about open conjectures or zeta zeros.",
+        "slab_merkle_root": "8754c5e6b6fae1c219d75f3d187d32f3377d418a1e866f3b6e87d97f9d03993d"
+      },
+      "semsig_profile": {
+        "anchor_bits_hex": "ef6f830c6f86111549bb57b44f9db4775eed6206de88da7a934a5f081f67f1f8bb51539e455d660b665ceed506182cfd9788bc786c98c9b57be5126a9c6bc64f",
+        "anchor_probe_cid": "60d7817ba5fe96368d22b64ef8e5539a95fa453922f3e492b9f2e718dee7ff78",
+        "dynamic_bits_hex": "0aa96860304e2183af5110c604608e82b024a011051550d8654a48173815ad9cdc5d69238e3aba4e2d0b3929fd9eb2e6c5622e2c6a04d12df56e69ef590023c8",
+        "dynamic_probe_cid": "4089275f61701ec7aff7729bccd9ed33cc5f4ac9784b6d352199060ece7c3fe8",
+        "neg_inv_lsh": [
+          17631867535817411778,
+          7239393270797945888,
+          5936582219245431705,
+          13951270469210773062,
+          17864206462618490721,
+          7742462515259679586,
+          2831449793393867858,
+          15835226995581192470,
+          11172148181363804108,
+          15117689061043872012,
+          17831761462733360658,
+          8806743076674209274,
+          3075994911842075392,
+          617587083620072854,
+          9687214299948437137,
+          6468903389756749594
+        ],
+        "sat_popcount": 492
+      },
+      "structure_spec": {
+        "canon_index_key": "de57df14ecaf35d42780a82ef30fe76bd181bb410b3e5c2c318a562d445ecb3c",
+        "def_mask_hex": "ffffffff",
+        "eff_depth_q10": 1024,
+        "family": "CA_LOCAL",
+        "item_node_count": 81,
+        "op_count": 1,
+        "sort_count": 64
+      },
+      "witness_model": {
+        "carrier_size": 8,
+        "is_non_constant": true,
+        "model_cid": "d7ed9961f70728c93c406685ad4004d24580b36f42733a98e737d6e0e2a8a9b3",
+        "operation_tables_hex": "0801010001000000010101",
+        "witness_proof_cid": "88e3d8c36c8ad54bf0f30e5b64ed4c5389127fd9d8aa31b5257bcc4170d49018"
+      }
+    }
+  ],
+  "elapsed_ns": 892637034200,
+  "provenance": {
+    "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    },
+    {
+      "name": "hsaco_bb3_genesis",
+      "src_path": "kernels/bb3_genesis.hip",
+      "src_blake3": "2cb1f44fcf6d1c075af904165d49fda44d0c3d5756818c33640349ae98e27890",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_genesis.hsaco",
+      "bin_blake3": "258f2a05a55aa96b798f138b9333b9a9182c785793a7cee2102340a5f44b3b8a"
+    },
+    {
+      "name": "hsaco_bb3_lattice_bridge",
+      "src_path": "kernels/bb3_lattice_bridge.hip",
+      "src_blake3": "f1809f3bd42079c18ad564fdb7649327c5c4e474ceafe99642a6e2d884e14fb3",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_lattice_bridge.hsaco",
+      "bin_blake3": "b237d2fc0a268a8db9554c30b376fe10d45a76b0c067f07face2098256a571c4"
+    }
+  ],
+  "verdict": "PASS"
+}

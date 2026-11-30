@@ -1,0 +1,483 @@
+{
+  "note": "Finite-width / bounded-prime-power positivity certificates over Z say NOTHING about the zeros of zeta(s) or L(s, chi) over Q; function-field Weil RH over F_q is a classical theorem for curves and claims no route to RH over Q.",
+  "paper_inputs_unformalised": [
+    "Weil (1948, Sur les courbes algebriques et les varietes qui s'en deduisent)",
+    "Weil (1952, Medd. Lunds Univ. Mat. Sem., Tome Suppl., 252-265)"
+  ],
+  "device": "AMD Radeon RX 7900 XTX",
+  "apex3a_archimedean_note": "Sobolev_H1_regularized_twin_see_summit4_for_unapproximated_barner_weil",
+  "gpu_launches": 3,
+  "gpu_kernel_wall_us": 320281,
+  "cpu_differential_mismatches": 0,
+  "python_exact_int_ldlt_mismatches": 0,
+  "total_wall_ms": 138883,
+  "unified_arena_nodes_total": 794,
+  "apex3a_carry_dictionary_65535_and_s512_weil32_twin": {
+    "elements_sieved_side_by_side": 65535,
+    "f2x_monic_irreducibles_deg_1_to_15": 4720,
+    "z_primes_up_to_65535": 6542,
+    "gauss_necklace_identities_verified": 15,
+    "f2x_zero_oscillation_von_mangoldt_shells_verified": 15,
+    "f2x_higher_shell_mobius_annihilations_verified": 14,
+    "shell_by_shell_comparison": [
+      {
+        "degree_shell_m": 1,
+        "shell_size": 2,
+        "f2x_irreducibles_I2_m": 2,
+        "z_primes_in_shell": 2,
+        "f2x_von_mangoldt_sum": 2,
+        "f2x_mobius_shell_sum": -2,
+        "z_mobius_shell_sum": -2
+      },
+      {
+        "degree_shell_m": 2,
+        "shell_size": 4,
+        "f2x_irreducibles_I2_m": 1,
+        "z_primes_in_shell": 2,
+        "f2x_von_mangoldt_sum": 4,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -1
+      },
+      {
+        "degree_shell_m": 3,
+        "shell_size": 8,
+        "f2x_irreducibles_I2_m": 2,
+        "z_primes_in_shell": 2,
+        "f2x_von_mangoldt_sum": 8,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 1
+      },
+      {
+        "degree_shell_m": 4,
+        "shell_size": 16,
+        "f2x_irreducibles_I2_m": 3,
+        "z_primes_in_shell": 5,
+        "f2x_von_mangoldt_sum": 16,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -3
+      },
+      {
+        "degree_shell_m": 5,
+        "shell_size": 32,
+        "f2x_irreducibles_I2_m": 6,
+        "z_primes_in_shell": 7,
+        "f2x_von_mangoldt_sum": 32,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 3
+      },
+      {
+        "degree_shell_m": 6,
+        "shell_size": 64,
+        "f2x_irreducibles_I2_m": 9,
+        "z_primes_in_shell": 13,
+        "f2x_von_mangoldt_sum": 64,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -1
+      },
+      {
+        "degree_shell_m": 7,
+        "shell_size": 128,
+        "f2x_irreducibles_I2_m": 18,
+        "z_primes_in_shell": 23,
+        "f2x_von_mangoldt_sum": 128,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 1
+      },
+      {
+        "degree_shell_m": 8,
+        "shell_size": 256,
+        "f2x_irreducibles_I2_m": 30,
+        "z_primes_in_shell": 43,
+        "f2x_von_mangoldt_sum": 256,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -3
+      },
+      {
+        "degree_shell_m": 9,
+        "shell_size": 512,
+        "f2x_irreducibles_I2_m": 56,
+        "z_primes_in_shell": 75,
+        "f2x_von_mangoldt_sum": 512,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 0
+      },
+      {
+        "degree_shell_m": 10,
+        "shell_size": 1024,
+        "f2x_irreducibles_I2_m": 99,
+        "z_primes_in_shell": 137,
+        "f2x_von_mangoldt_sum": 1024,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 11
+      },
+      {
+        "degree_shell_m": 11,
+        "shell_size": 2048,
+        "f2x_irreducibles_I2_m": 186,
+        "z_primes_in_shell": 255,
+        "f2x_von_mangoldt_sum": 2048,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -26
+      },
+      {
+        "degree_shell_m": 12,
+        "shell_size": 4096,
+        "f2x_irreducibles_I2_m": 335,
+        "z_primes_in_shell": 464,
+        "f2x_von_mangoldt_sum": 4096,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 41
+      },
+      {
+        "degree_shell_m": 13,
+        "shell_size": 8192,
+        "f2x_irreducibles_I2_m": 630,
+        "z_primes_in_shell": 872,
+        "f2x_von_mangoldt_sum": 8192,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -54
+      },
+      {
+        "degree_shell_m": 14,
+        "shell_size": 16384,
+        "f2x_irreducibles_I2_m": 1161,
+        "z_primes_in_shell": 1612,
+        "f2x_von_mangoldt_sum": 16384,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": 58
+      },
+      {
+        "degree_shell_m": 15,
+        "shell_size": 32768,
+        "f2x_irreducibles_I2_m": 2182,
+        "z_primes_in_shell": 3030,
+        "f2x_von_mangoldt_sum": 32768,
+        "f2x_mobius_shell_sum": 0,
+        "z_mobius_shell_sum": -12
+      }
+    ],
+    "s512_32x32_explicit_formula_twin_matrices": [
+      {
+        "label": "Z_carried_zeta_q1",
+        "side": "carried_Z",
+        "active_prime_powers": 3330,
+        "max_prime_power_in_support": 30103,
+        "certified_pd": 1,
+        "min_pivot_lo_s512_num": 30776788101713862056487329072571659461071400751123523869247,
+        "max_schur_diag_width_bitlen": 18
+      },
+      {
+        "label": "Z_carried_Dirichlet_chi4",
+        "side": "carried_Z",
+        "active_prime_powers": 3316,
+        "max_prime_power_in_support": 30103,
+        "certified_pd": 1,
+        "min_pivot_lo_s512_num": 29815699354650369115371999263615311552338387829699858693097,
+        "max_schur_diag_width_bitlen": 21
+      },
+      {
+        "label": "F2x_carryless_E1_y2_y_x3_g1",
+        "side": "carryless_F2x_curve",
+        "genus": 1,
+        "N1": 3,
+        "N2": 9,
+        "shells_summed": 14,
+        "certified_pd": 1,
+        "min_pivot_lo_s512_num": 233426460486758238689019001450650197328856129201108472,
+        "max_schur_diag_width_bitlen": 92
+      },
+      {
+        "label": "F2x_carryless_C2_y2_y_x5_x_g2",
+        "side": "carryless_F2x_curve",
+        "genus": 2,
+        "N1": 5,
+        "N2": 9,
+        "shells_summed": 14,
+        "certified_pd": 1,
+        "min_pivot_lo_s512_num": 6010240636193421713275220051619760998446989961388340426,
+        "max_schur_diag_width_bitlen": 87
+      }
+    ],
+    "s512_pivots_bit_identical_gpu_cpu_py": 128,
+    "node_ids": [
+      790,
+      791
+    ]
+  },
+  "apex3b_artin_schreier_4096_weil_rh": {
+    "curves_tested": 4096,
+    "exact_integer_weil_rh_certified": 4096,
+    "critical_circle_trace_bounds_n1_to_8_certified": 4096,
+    "field_tower_subfield_trace_certified": 4096,
+    "poincare_duality_direct_point_count_certified": 4096,
+    "poincare_duality_curves_skipped": 0,
+    "poincare_duality_method": "direct N_{g+1} over F_{q^{g+1}} (flat F_{2^{m(g+1)}} carry-less counter, absolute-trace test Tr(f(x)) = 0 lifts x to 2 points, +1 at infinity) vs Newton/functional-equation prediction (g=1: s_2 = -c_1 s_1 - 2 q; g=2: c_3 = q c_1; g=3: c_4 = q c_2, s_4 = -c_1 s_3 - c_2 s_2 - c_3 s_1 - 4 q c_2); no shortcut flags anywhere",
+    "direct_count_fields_by_family": {
+      "F_2^2=F_4_g1": 8,
+      "F_2^3=F_8_g2": 32,
+      "F_2^4=F_16_g3": 128,
+      "F_4^2=F_16_g1": 192,
+      "F_4^3=F_64_g2": 556,
+      "F_4^4=F_256_g3": 556,
+      "F_8^2=F_64_g1": 448,
+      "F_8^3=F_512_g2": 432,
+      "F_8^4=F_4096_g3": 432,
+      "F_16^2=F_256_g1": 512,
+      "F_16^3=F_4096_g2": 512,
+      "F_16^4=F_65536_g3": 288
+    },
+    "flat_counter_matches_legacy_tower_counters_curves": 4096,
+    "flat_field_selfchecks_passed_curves": 4096,
+    "python_independent_direct_recount_curves": 4096,
+    "python_independent_direct_count_mismatches": 0,
+    "python_independent_poincare_mismatches": 0,
+    "family_breakdown": {
+      "F_2_g1": 8,
+      "F_2_g2": 32,
+      "F_2_g3": 128,
+      "F_4_g1": 192,
+      "F_4_g2": 556,
+      "F_4_g3": 556,
+      "F_8_g1": 448,
+      "F_8_g2": 432,
+      "F_8_g3": 432,
+      "F_16_g1": 512,
+      "F_16_g2": 512,
+      "F_16_g3": 288
+    },
+    "sample_curves": [
+      {
+        "curve_idx": 0,
+        "q": 2,
+        "genus": 1,
+        "deg_f": 3,
+        "coeffs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "N1": 3,
+        "N2": 9,
+        "N3": 0,
+        "N4": 0,
+        "N_direct_g_plus_1": 9,
+        "weil_poly_c1_c2_c3": [
+          0,
+          2,
+          0
+        ],
+        "disc_H": 8,
+        "y_sym_min": 8
+      },
+      {
+        "curve_idx": 2,
+        "q": 2,
+        "genus": 1,
+        "deg_f": 3,
+        "coeffs": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "N1": 5,
+        "N2": 5,
+        "N3": 0,
+        "N4": 0,
+        "N_direct_g_plus_1": 5,
+        "weil_poly_c1_c2_c3": [
+          2,
+          2,
+          0
+        ],
+        "disc_H": 4,
+        "y_sym_min": 4
+      },
+      {
+        "curve_idx": 8,
+        "q": 2,
+        "genus": 2,
+        "deg_f": 5,
+        "coeffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "N1": 3,
+        "N2": 5,
+        "N3": 9,
+        "N4": 0,
+        "N_direct_g_plus_1": 9,
+        "weil_poly_c1_c2_c3": [
+          0,
+          0,
+          0
+        ],
+        "disc_H": 16,
+        "y_sym_min": 8
+      },
+      {
+        "curve_idx": 40,
+        "q": 2,
+        "genus": 3,
+        "deg_f": 7,
+        "coeffs": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "N1": 3,
+        "N2": 5,
+        "N3": 3,
+        "N4": 17,
+        "N_direct_g_plus_1": 17,
+        "weil_poly_c1_c2_c3": [
+          0,
+          0,
+          -2
+        ],
+        "disc_H": 756,
+        "y_sym_min": 12
+      },
+      {
+        "curve_idx": 168,
+        "q": 4,
+        "genus": 1,
+        "deg_f": 3,
+        "coeffs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "N1": 9,
+        "N2": 9,
+        "N3": 0,
+        "N4": 0,
+        "N_direct_g_plus_1": 9,
+        "weil_poly_c1_c2_c3": [
+          4,
+          4,
+          0
+        ],
+        "disc_H": 0,
+        "y_sym_min": 0
+      },
+      {
+        "curve_idx": 500,
+        "q": 4,
+        "genus": 2,
+        "deg_f": 5,
+        "coeffs": [
+          1,
+          1,
+          3,
+          2,
+          3,
+          3
+        ],
+        "N1": 7,
+        "N2": 21,
+        "N3": 73,
+        "N4": 0,
+        "N_direct_g_plus_1": 73,
+        "weil_poly_c1_c2_c3": [
+          2,
+          4,
+          8
+        ],
+        "disc_H": 20,
+        "y_sym_min": 20
+      },
+      {
+        "curve_idx": 1500,
+        "q": 8,
+        "genus": 1,
+        "deg_f": 3,
+        "coeffs": [
+          3,
+          7,
+          0,
+          1
+        ],
+        "N1": 5,
+        "N2": 65,
+        "N3": 0,
+        "N4": 0,
+        "N_direct_g_plus_1": 65,
+        "weil_poly_c1_c2_c3": [
+          -4,
+          8,
+          0
+        ],
+        "disc_H": 16,
+        "y_sym_min": 16
+      },
+      {
+        "curve_idx": 2800,
+        "q": 16,
+        "genus": 1,
+        "deg_f": 3,
+        "coeffs": [
+          5,
+          4,
+          0,
+          2
+        ],
+        "N1": 21,
+        "N2": 273,
+        "N3": 0,
+        "N4": 0,
+        "N_direct_g_plus_1": 273,
+        "weil_poly_c1_c2_c3": [
+          4,
+          16,
+          0
+        ],
+        "disc_H": 48,
+        "y_sym_min": 48
+      },
+      {
+        "curve_idx": 4095,
+        "q": 16,
+        "genus": 3,
+        "deg_f": 7,
+        "coeffs": [
+          4,
+          5,
+          1,
+          0,
+          15,
+          1,
+          1,
+          3
+        ],
+        "N1": 21,
+        "N2": 289,
+        "N3": 4113,
+        "N4": 65921,
+        "N_direct_g_plus_1": 65921,
+        "weil_poly_c1_c2_c3": [
+          4,
+          24,
+          80
+        ],
+        "disc_H": 97536,
+        "y_sym_min": 128
+      }
+    ],
+    "node_ids": [
+      792,
+      793
+    ]
+  }
+}

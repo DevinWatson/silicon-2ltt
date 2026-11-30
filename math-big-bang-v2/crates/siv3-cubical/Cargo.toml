@@ -1,0 +1,22 @@
+[workspace]
+
+[package]
+name = "siv3-cubical"
+version = "0.1.0"
+edition = "2024"
+autobins = false
+
+[lib]
+name = "siv3_cubical"
+path = "src/lib.rs"
+
+[[bin]]
+name = "siv3-cubical"
+path = "src/bin/siv3_cubical.rs"
+
+[dependencies]
+
+[profile.release]
+overflow-checks = true
+panic = "abort"
+opt-level = 3

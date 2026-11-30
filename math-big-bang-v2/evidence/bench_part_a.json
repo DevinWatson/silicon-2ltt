@@ -1,0 +1,2937 @@
+{
+  "schema_version": 1,
+  "phase": "2a",
+  "suite": "bench/run_bench_part_a.py",
+  "runs_per_thread_config": 5,
+  "host_ccx_masks": {
+    "ccx0_hex": "0xff",
+    "ccx1_hex": "0xff00"
+  },
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+  "scope_disclaimer": "Bench-v3-Alpha Part A verification-engine benchmark receipt (Phase 2A). Speedup ratios, memory footprints, streaming node throughput, and finite/fixed-width reflective proof certificates are engineering metrics and prove nothing about open conjectures or Riemann zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "BENCH-V3.3",
+      "citation": "spec/BENCH_V3_CONTRACT.md (Section 1 Measurement Protocol & Section 2 Part-A Tracks A1-A3)"
+    },
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md (Part-A Gate-1 Anti-Vacuity & Gate-3 Mutants SM-01..SM-08)"
+    },
+    {
+      "id": "2LTT-SILICON-A-V3.3",
+      "citation": "spec/2LTT-SILICON-A.md (Module-A Core Type Theory, NbE & SilVM-0 Reflective Laws)"
+    },
+    {
+      "id": "LRAT-2017",
+      "citation": "Cruz-Filipe, Heule, Hunt, Kaufmann, Schneider-Kamp (CADE 2017), Efficient Certified RAT Verification"
+    }
+  ],
+  "contract_gates": {
+    "a1_gpsync_T1_c99_speedup_gt_50x": true,
+    "a1_gpsync_T1_c99_ram_lt_10pct_both": true,
+    "a1_gpsync_T8_c99_speedup_gt_50x": true,
+    "a1_gpsync_T8_c99_ram_lt_10pct_both": true,
+    "a1_s1024_T1_c99_speedup_gt_50x": true,
+    "a1_s1024_T1_c99_ram_lt_10pct_both": true,
+    "a1_s1024_T8_c99_speedup_gt_50x": true,
+    "a1_s1024_T8_c99_ram_lt_10pct_both": true,
+    "a1_lrat_T1_c99_speedup_gt_50x": true,
+    "a1_lrat_T1_c99_ram_lt_10pct_both": true,
+    "a1_lrat_T8_c99_speedup_gt_50x": true,
+    "a1_lrat_T8_c99_ram_lt_10pct_both": true,
+    "a2_total_item_nodes_ge_10m": true,
+    "a2_exceeds_64mb_lru_cache": true,
+    "a2_all_slabs_parity_ok": true,
+    "a2_T1_c99_under_200mb_cap": true,
+    "a2_T1_rust_under_200mb_cap": true,
+    "a2_T8_c99_under_200mb_cap": true,
+    "a2_T8_rust_under_200mb_cap": true,
+    "a2_leanexport_ok": true,
+    "a2_nanoda_ok": true,
+    "a3_cas_check_clean": true,
+    "a3_all_runs_parity_ok": true,
+    "contract_min_5_runs": true
+  },
+  "failed_gates": [],
+  "summary_gates": {
+    "track_a1": [
+      {
+        "workload": "A1-GPSYNC",
+        "T1": {
+          "c99_median_ns": 420604500,
+          "rust_median_ns": 897013000,
+          "lean_median_ns": 50592986600,
+          "c99_peak_job_bytes": 104517632,
+          "c99_peak_ws_bytes": 72015872,
+          "rust_peak_job_bytes": 115228672,
+          "rust_peak_ws_bytes": 112418816,
+          "lean_peak_job_bytes": 2828820480,
+          "lean_peak_ws_bytes": 2643316736,
+          "c99_speedup_x100": 12028,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 369,
+          "c99_ram_ws_bps": 272,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 5640,
+          "rust_ram_job_bps": 407,
+          "rust_ram_ws_bps": 425
+        },
+        "T8": {
+          "c99_median_ns": 408678300,
+          "rust_median_ns": 867861900,
+          "lean_median_ns": 54619472400,
+          "c99_peak_job_bytes": 104493056,
+          "c99_peak_ws_bytes": 71991296,
+          "rust_peak_job_bytes": 115093504,
+          "rust_peak_ws_bytes": 112414720,
+          "lean_peak_job_bytes": 2855501824,
+          "lean_peak_ws_bytes": 2669813760,
+          "c99_speedup_x100": 13364,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 366,
+          "c99_ram_ws_bps": 270,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 6293,
+          "rust_ram_job_bps": 403,
+          "rust_ram_ws_bps": 422
+        }
+      },
+      {
+        "workload": "A1-S1024",
+        "T1": {
+          "c99_median_ns": 1438637700,
+          "rust_median_ns": 3671662900,
+          "lean_median_ns": 139812262800,
+          "c99_peak_job_bytes": 126947328,
+          "c99_peak_ws_bytes": 106541056,
+          "rust_peak_job_bytes": 122511360,
+          "rust_peak_ws_bytes": 107335680,
+          "lean_peak_job_bytes": 4718706688,
+          "lean_peak_ws_bytes": 4524670976,
+          "c99_speedup_x100": 9718,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 269,
+          "c99_ram_ws_bps": 235,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 3807,
+          "rust_ram_job_bps": 259,
+          "rust_ram_ws_bps": 237
+        },
+        "T8": {
+          "c99_median_ns": 1414673600,
+          "rust_median_ns": 3570163900,
+          "lean_median_ns": 94595395700,
+          "c99_peak_job_bytes": 126947328,
+          "c99_peak_ws_bytes": 106496000,
+          "rust_peak_job_bytes": 122531840,
+          "rust_peak_ws_bytes": 107286528,
+          "lean_peak_job_bytes": 4731420672,
+          "lean_peak_ws_bytes": 4532371456,
+          "c99_speedup_x100": 6686,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 268,
+          "c99_ram_ws_bps": 235,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 2649,
+          "rust_ram_job_bps": 259,
+          "rust_ram_ws_bps": 236
+        }
+      },
+      {
+        "workload": "A1-LRAT",
+        "T1": {
+          "c99_median_ns": 747026100,
+          "rust_median_ns": 1636486000,
+          "lean_median_ns": 78244643700,
+          "c99_peak_job_bytes": 138182656,
+          "c99_peak_ws_bytes": 99049472,
+          "rust_peak_job_bytes": 94191616,
+          "rust_peak_ws_bytes": 74305536,
+          "lean_peak_job_bytes": 3043549184,
+          "lean_peak_ws_bytes": 2864582656,
+          "c99_speedup_x100": 10474,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 454,
+          "c99_ram_ws_bps": 345,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 4781,
+          "rust_ram_job_bps": 309,
+          "rust_ram_ws_bps": 259
+        },
+        "T8": {
+          "c99_median_ns": 743163100,
+          "rust_median_ns": 1631850500,
+          "lean_median_ns": 54495403200,
+          "c99_peak_job_bytes": 138178560,
+          "c99_peak_ws_bytes": 99057664,
+          "rust_peak_job_bytes": 94224384,
+          "rust_peak_ws_bytes": 74473472,
+          "lean_peak_job_bytes": 3083599872,
+          "lean_peak_ws_bytes": 2896384000,
+          "c99_speedup_x100": 7332,
+          "c99_speedup_gt_50x": true,
+          "c99_ram_job_bps": 449,
+          "c99_ram_ws_bps": 342,
+          "c99_ram_under_10pct_both": true,
+          "rust_speedup_x100": 3339,
+          "rust_ram_job_bps": 306,
+          "rust_ram_ws_bps": 257
+        }
+      }
+    ],
+    "track_a2": {
+      "total_item_nodes": 10000000,
+      "total_slab_bytes": 74088448,
+      "exceeds_64mb_lru_cache": true,
+      "both_under_200mb_cap": true,
+      "T1_under_200mb_cap": true,
+      "T8_under_200mb_cap": true,
+      "max_c99_peak_job_bytes": 19656704,
+      "max_c99_peak_ws_bytes": 18210816,
+      "max_rust_peak_job_bytes": 17162240,
+      "max_rust_peak_ws_bytes": 19013632,
+      "T1_c99_median_ns": 7063811400,
+      "T1_rust_median_ns": 8758080600,
+      "T1_lean_median_ns": 63974385500,
+      "T1_c99_per_node_speedup_x100": 90566,
+      "T8_c99_median_ns": 1537070200,
+      "T8_rust_median_ns": 1918870500,
+      "T8_lean_median_ns": 52186678700,
+      "T8_c99_per_node_speedup_x100": 339520,
+      "leanexport_ok": true,
+      "nanoda_ok": true
+    },
+    "track_a3": {
+      "slabs_per_batch": 5,
+      "batch_nodes": 689925,
+      "batch_items": 1008,
+      "batch_vm_steps": 13295021,
+      "median_wall_ns": 6709909200,
+      "ns_per_slab": 1341981840,
+      "nodes_per_sec": 102821,
+      "items_per_sec": 150,
+      "vm_steps_per_sec": 1981401,
+      "cas_check_clean": true,
+      "all_runs_parity_ok": true
+    }
+  },
+  "tracks": {
+    "A1_GPSYNC": {
+      "corpus": {
+        "pos_slab": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\a1_gpsync_pos.slab",
+        "pos_raw": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\gpsync_pos_1024.json",
+        "pos_meta": {
+          "prog_len": 90,
+          "target_words": 10332,
+          "vm_steps_ref": 144545,
+          "gas_lit": 144609,
+          "imports": 737,
+          "units": 2,
+          "zone_a_len": 311296,
+          "claim_cid": "783dd4626692f920e1b97f84a223e92c57b507ea68de1f1adaa2254d8e8e7ee3",
+          "merkle_root": "1b0b4905c44523916d05802fb183d6622a3387d8d188040b7a7e0200b825a258"
+        },
+        "antivac_metas": [
+          {
+            "id": "ANTI-VAC-GPSYNC-1",
+            "claim_cid": "0aafb06686ca7db7a10f4725fc0efb46af22402fdcbd49b4ecfebcf8bc7ade26",
+            "merkle_root": "da93f7b5c55cd8ea42885ddf1c465a9939ffa6ff16abff9a83642cddf75be723"
+          },
+          {
+            "id": "ANTI-VAC-GPSYNC-2",
+            "claim_cid": "bb49dd786b190dedcb19a01e31dd5baac64b42836ab21fc98d3a6b73aea9c0f6",
+            "merkle_root": "f609f77ff5582d0dc45a7af7c9768772a0cd284f1290ffbe4311cfee96fd670c"
+          },
+          {
+            "id": "ANTI-VAC-GPSYNC-3",
+            "claim_cid": "453be5f5d3f84ed61eaa73407db2f631a1005ec01bdf3e408b61248fb77b261f",
+            "merkle_root": "49f5b4880cfa7c9a17194f35d40dc2bd1e358712ea970724ab0cf81a53041e8a"
+          }
+        ],
+        "parity": {
+          "A1-GPSYNC-POS": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\a1_gpsync_pos.slab",
+            "sha256": "5b46598e818cb0da60d66905ba9b570d87212cb81dbe0f26f68d08af4ceea102",
+            "byte_len": 311296,
+            "r_n": "bd6a0d81b004bb2997abd5bae6b7d944c80487bdc6f50c16b72875c259eb3d57",
+            "units": 2,
+            "vm_steps": 144545,
+            "parity_ok": true,
+            "c99_duration_ns": 468558100,
+            "rust_duration_ns": 942672600,
+            "c99_peak_job_bytes": 104472576,
+            "rust_peak_job_bytes": 115036160,
+            "c99_peak_ws_bytes": 72011776,
+            "rust_peak_ws_bytes": 112205824
+          },
+          "ANTI-VAC-GPSYNC-1": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_1.slab",
+            "sha256": "1da24e29162260388e311e0ec23906cd11e152dccdf813eee10fb8a7cd2e64f3",
+            "byte_len": 12288,
+            "r_n": "a09f549a4b6f978b21ad33420c31ac3a79bb389cfe556895a7aab07d59e15ebc",
+            "units": 1,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 63647800,
+            "rust_duration_ns": 73920300,
+            "c99_peak_job_bytes": 14905344,
+            "rust_peak_job_bytes": 7892992,
+            "c99_peak_ws_bytes": 12353536,
+            "rust_peak_ws_bytes": 8794112
+          },
+          "ANTI-VAC-GPSYNC-2": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_2.slab",
+            "sha256": "ac8520f446b4881161f775031bdb8cd314b49809bf86bb80775d2db0630f5eb6",
+            "byte_len": 12288,
+            "r_n": "fc7635507c74cf334bd78c324639d2ff4e0b7e1272e28aedf9a22649933cea9e",
+            "units": 1,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 62788900,
+            "rust_duration_ns": 61830600,
+            "c99_peak_job_bytes": 14884864,
+            "rust_peak_job_bytes": 7966720,
+            "c99_peak_ws_bytes": 12378112,
+            "rust_peak_ws_bytes": 8945664
+          },
+          "ANTI-VAC-GPSYNC-3": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_3.slab",
+            "sha256": "7921b9800564d24693d8e8820103ec8d411041c7edb1a89606b8313ad6252669",
+            "byte_len": 12288,
+            "r_n": "1d6b729b8d048b0831ec7790e2042878ab942fa1b2aad49e093c3d7cfdf35137",
+            "units": 1,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 58530800,
+            "rust_duration_ns": 60987900,
+            "c99_peak_job_bytes": 14901248,
+            "rust_peak_job_bytes": 7819264,
+            "c99_peak_ws_bytes": 12361728,
+            "rust_peak_ws_bytes": 8724480
+          }
+        },
+        "lean_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\A1GPSync.lean",
+        "lean_axioms": {
+          "axioms_by_theorem": {
+            "A1GPSync.a1_gpsync_spec": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "missing_theorems": [],
+          "has_sorryAx": false,
+          "has_trustCompiler": false,
+          "clean": true
+        }
+      },
+      "threads": {
+        "T1": {
+          "c99": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                451493800,
+                420604500,
+                441241300,
+                415006100,
+                404363500
+              ],
+              "min_ns": 404363500,
+              "p25_ns": 415006100,
+              "median_ns": 420604500,
+              "p75_ns": 441241300,
+              "max_ns": 451493800,
+              "iqr_ns": 26235200
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                104476672,
+                104488960,
+                104517632,
+                104456192,
+                104505344
+              ],
+              "min": 104456192,
+              "median": 104488960,
+              "max": 104517632
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                71966720,
+                71958528,
+                71966720,
+                72015872,
+                71974912
+              ],
+              "min": 71958528,
+              "median": 71966720,
+              "max": 72015872
+            }
+          },
+          "rust": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                902143600,
+                909717600,
+                875092100,
+                897013000,
+                845559400
+              ],
+              "min_ns": 845559400,
+              "p25_ns": 875092100,
+              "median_ns": 897013000,
+              "p75_ns": 902143600,
+              "max_ns": 909717600,
+              "iqr_ns": 27051500
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                115191808,
+                115183616,
+                115228672,
+                115216384,
+                115187712
+              ],
+              "min": 115183616,
+              "median": 115191808,
+              "max": 115228672
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                112418816,
+                112406528,
+                112381952,
+                112377856,
+                112381952
+              ],
+              "min": 112377856,
+              "median": 112381952,
+              "max": 112418816
+            }
+          },
+          "lean": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                54264620200,
+                53402686700,
+                50592986600,
+                49321933900,
+                48754524400
+              ],
+              "min_ns": 48754524400,
+              "p25_ns": 49321933900,
+              "median_ns": 50592986600,
+              "p75_ns": 53402686700,
+              "max_ns": 54264620200,
+              "iqr_ns": 4080752800
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                2828718080,
+                2828820480,
+                2828611584,
+                2828795904,
+                2828378112
+              ],
+              "min": 2828378112,
+              "median": 2828718080,
+              "max": 2828820480
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                2643181568,
+                2643292160,
+                2643152896,
+                2643316736,
+                2643271680
+              ],
+              "min": 2643152896,
+              "median": 2643271680,
+              "max": 2643316736
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 50592986600,
+            "siv3_median_ns": 420604500,
+            "speedup_numerator": 50592986600,
+            "speedup_denominator": 420604500,
+            "speedup_floor": 120,
+            "speedup_x100": 12028,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 2828718080,
+            "siv3_peak_job_bytes": 104517632,
+            "job_ram_bps": 369,
+            "job_ram_reduction_x100": 2706,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2643271680,
+            "siv3_peak_ws_bytes": 72015872,
+            "ws_ram_bps": 272,
+            "ws_ram_reduction_x100": 3670,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 50592986600,
+            "siv3_median_ns": 897013000,
+            "speedup_numerator": 50592986600,
+            "speedup_denominator": 897013000,
+            "speedup_floor": 56,
+            "speedup_x100": 5640,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 2828718080,
+            "siv3_peak_job_bytes": 115228672,
+            "job_ram_bps": 407,
+            "job_ram_reduction_x100": 2454,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2643271680,
+            "siv3_peak_ws_bytes": 112418816,
+            "ws_ram_bps": 425,
+            "ws_ram_reduction_x100": 2351,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          }
+        },
+        "T8": {
+          "c99": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                396350900,
+                401676800,
+                437860700,
+                416174500,
+                408678300
+              ],
+              "min_ns": 396350900,
+              "p25_ns": 401676800,
+              "median_ns": 408678300,
+              "p75_ns": 416174500,
+              "max_ns": 437860700,
+              "iqr_ns": 14497700
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                104493056,
+                104452096,
+                104484864,
+                104443904,
+                104464384
+              ],
+              "min": 104443904,
+              "median": 104464384,
+              "max": 104493056
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                71925760,
+                71983104,
+                71954432,
+                71991296,
+                71966720
+              ],
+              "min": 71925760,
+              "median": 71966720,
+              "max": 71991296
+            }
+          },
+          "rust": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                871047800,
+                866403200,
+                867861900,
+                886670400,
+                853614800
+              ],
+              "min_ns": 853614800,
+              "p25_ns": 866403200,
+              "median_ns": 867861900,
+              "p75_ns": 871047800,
+              "max_ns": 886670400,
+              "iqr_ns": 4644600
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                114913280,
+                114835456,
+                115093504,
+                114909184,
+                114835456
+              ],
+              "min": 114835456,
+              "median": 114909184,
+              "max": 115093504
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                112414720,
+                112168960,
+                112246784,
+                112361472,
+                112263168
+              ],
+              "min": 112168960,
+              "median": 112263168,
+              "max": 112414720
+            }
+          },
+          "lean": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                52049051100,
+                56285652100,
+                56379601000,
+                54619472400,
+                53329078400
+              ],
+              "min_ns": 52049051100,
+              "p25_ns": 53329078400,
+              "median_ns": 54619472400,
+              "p75_ns": 56285652100,
+              "max_ns": 56379601000,
+              "iqr_ns": 2956573700
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                2851557376,
+                2851598336,
+                2847977472,
+                2848813056,
+                2855501824
+              ],
+              "min": 2847977472,
+              "median": 2851557376,
+              "max": 2855501824
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                2666143744,
+                2663186432,
+                2662998016,
+                2663407616,
+                2669813760
+              ],
+              "min": 2662998016,
+              "median": 2663407616,
+              "max": 2669813760
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 54619472400,
+            "siv3_median_ns": 408678300,
+            "speedup_numerator": 54619472400,
+            "speedup_denominator": 408678300,
+            "speedup_floor": 133,
+            "speedup_x100": 13364,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 2851557376,
+            "siv3_peak_job_bytes": 104493056,
+            "job_ram_bps": 366,
+            "job_ram_reduction_x100": 2728,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2663407616,
+            "siv3_peak_ws_bytes": 71991296,
+            "ws_ram_bps": 270,
+            "ws_ram_reduction_x100": 3699,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 54619472400,
+            "siv3_median_ns": 867861900,
+            "speedup_numerator": 54619472400,
+            "speedup_denominator": 867861900,
+            "speedup_floor": 62,
+            "speedup_x100": 6293,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 2851557376,
+            "siv3_peak_job_bytes": 115093504,
+            "job_ram_bps": 403,
+            "job_ram_reduction_x100": 2477,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2663407616,
+            "siv3_peak_ws_bytes": 112414720,
+            "ws_ram_bps": 422,
+            "ws_ram_reduction_x100": 2369,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          }
+        }
+      }
+    },
+    "A1_S1024": {
+      "corpus": {
+        "pos_slab": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\a1_s1024_pos.slab",
+        "factors_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\s1024_pos_factors.json",
+        "raw_i16_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\s1024_pos_matrix.i16",
+        "pos_meta": {
+          "prog_len": 138,
+          "target_words": 1053712,
+          "gas_lit": 10000000,
+          "imports": 1410,
+          "units": 3,
+          "zone_a_len": 8941568,
+          "claim_cid": "0ac493bf12400af83d7f0bc0395e686e7101f6378f83e37a4479d475b8c51352",
+          "soundness_cid": "2401d05c01c121b1bcc9dc2e5af57d1259ca6236224b23c149508eff51cbba4f",
+          "merkle_root": "8e4c1924a65fc0d2996b853b763f5f8967599a0ce950725cb9fbaabcbbd6a141",
+          "matrix_stats": {
+            "n": 1024,
+            "band": 3,
+            "non_diag_dom_rows": 1024,
+            "max_abs_entry": 6,
+            "nonzero_entries": 7156,
+            "total_words": 1053712
+          }
+        },
+        "antivac_metas": [
+          {
+            "id": "ANTI-VAC-S1024-1",
+            "claim_cid": "aca517fc1eeaa64027358bdeccac0ba5b55880b185edcbb2c3263492f76f312b",
+            "merkle_root": "58df0c179671e7e66a5b36f5e12d06acbc3ed60b5f84c66167e6689cf1b5218f",
+            "zone_a_len": 28672
+          },
+          {
+            "id": "ANTI-VAC-S1024-2",
+            "claim_cid_asym": "0d0dda80de87e8dc6c68524b45559c92a73aed6a59ebf6a4abd3a4b6f73fccd9",
+            "claim_cid_wrap": "76d7bd29d59595a1695d4edf83e35741c7f287381c9839cbf0a0a3535befaf9f",
+            "merkle_root": "80ff6aa7e0426d17b7ba4c6aab58d271f0061e62a694be5ae0de2728283d20c8",
+            "zone_a_len": 36864
+          }
+        ],
+        "parity": {
+          "A1-S1024-POS": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\a1_s1024_pos.slab",
+            "sha256": "4364ffe827e2761cabdb6083d27628d401956cfb9df144e6288ef3065e828ac7",
+            "byte_len": 8941568,
+            "r_n": "1eaf8b2200a5561bce6e12117f0a5d8f7f6d1c886ddb033089f1a2a803b9895f",
+            "units": 3,
+            "vm_steps": 9067179,
+            "parity_ok": true,
+            "c99_duration_ns": 1525488300,
+            "rust_duration_ns": 3680186900,
+            "c99_peak_job_bytes": 126935040,
+            "rust_peak_job_bytes": 122339328,
+            "c99_peak_ws_bytes": 106442752,
+            "rust_peak_ws_bytes": 105304064
+          },
+          "ANTI-VAC-S1024-1": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\anti_vac_s1024_1.slab",
+            "sha256": "1f9aa887a6018a84f92160005add8e23ff33c782e3848726c28050c8021de1f4",
+            "byte_len": 28672,
+            "r_n": "eb8da87a8ab16bfca50a1c18025c08bd67582ccba8a6235a8ca862ba458432f6",
+            "units": 1,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 55966700,
+            "rust_duration_ns": 90209600,
+            "c99_peak_job_bytes": 26648576,
+            "rust_peak_job_bytes": 14385152,
+            "c99_peak_ws_bytes": 21000192,
+            "rust_peak_ws_bytes": 14000128
+          },
+          "ANTI-VAC-S1024-2": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\anti_vac_s1024_2.slab",
+            "sha256": "f525cae91a7d14475c5011354db296e7f7f09297fa053b881f65bad93524e097",
+            "byte_len": 36864,
+            "r_n": "8eba0fcf37420a4a26a2bbc2ca83ce59be74b7d4fe6d9c6ae495dc254c47f1f0",
+            "units": 2,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 67775800,
+            "rust_duration_ns": 104561900,
+            "c99_peak_job_bytes": 26640384,
+            "rust_peak_job_bytes": 13651968,
+            "c99_peak_ws_bytes": 21053440,
+            "rust_peak_ws_bytes": 12353536
+          }
+        },
+        "lean_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\A1S1024.lean",
+        "lean_axioms": {
+          "axioms_by_theorem": {
+            "A1S1024.a1_s1024_spec": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "missing_theorems": [],
+          "has_sorryAx": false,
+          "has_trustCompiler": false,
+          "clean": true
+        }
+      },
+      "threads": {
+        "T1": {
+          "c99": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1485740500,
+                1420582100,
+                1433600300,
+                1438637700,
+                1446318300
+              ],
+              "min_ns": 1420582100,
+              "p25_ns": 1433600300,
+              "median_ns": 1438637700,
+              "p75_ns": 1446318300,
+              "max_ns": 1485740500,
+              "iqr_ns": 12718000
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                126939136,
+                126926848,
+                126939136,
+                126947328,
+                126910464
+              ],
+              "min": 126910464,
+              "median": 126939136,
+              "max": 126947328
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                106541056,
+                106471424,
+                106496000,
+                106508288,
+                106496000
+              ],
+              "min": 106471424,
+              "median": 106496000,
+              "max": 106541056
+            }
+          },
+          "rust": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                3671662900,
+                3698805400,
+                3644630400,
+                3685631300,
+                3594278700
+              ],
+              "min_ns": 3594278700,
+              "p25_ns": 3644630400,
+              "median_ns": 3671662900,
+              "p75_ns": 3685631300,
+              "max_ns": 3698805400,
+              "iqr_ns": 41000900
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                122511360,
+                122478592,
+                122482688,
+                122454016,
+                122437632
+              ],
+              "min": 122437632,
+              "median": 122478592,
+              "max": 122511360
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                107335680,
+                107315200,
+                107294720,
+                107307008,
+                107311104
+              ],
+              "min": 107294720,
+              "median": 107311104,
+              "max": 107335680
+            }
+          },
+          "lean": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                138086896900,
+                140841879400,
+                141845662100,
+                139812262800,
+                138685853200
+              ],
+              "min_ns": 138086896900,
+              "p25_ns": 138685853200,
+              "median_ns": 139812262800,
+              "p75_ns": 140841879400,
+              "max_ns": 141845662100,
+              "iqr_ns": 2156026200
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                4718690304,
+                4718370816,
+                4718706688,
+                4718379008,
+                4718358528
+              ],
+              "min": 4718358528,
+              "median": 4718379008,
+              "max": 4718706688
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                4524556288,
+                4524625920,
+                4524404736,
+                4524670976,
+                4524339200
+              ],
+              "min": 4524339200,
+              "median": 4524556288,
+              "max": 4524670976
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 139812262800,
+            "siv3_median_ns": 1438637700,
+            "speedup_numerator": 139812262800,
+            "speedup_denominator": 1438637700,
+            "speedup_floor": 97,
+            "speedup_x100": 9718,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 4718379008,
+            "siv3_peak_job_bytes": 126947328,
+            "job_ram_bps": 269,
+            "job_ram_reduction_x100": 3716,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 4524556288,
+            "siv3_peak_ws_bytes": 106541056,
+            "ws_ram_bps": 235,
+            "ws_ram_reduction_x100": 4246,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 139812262800,
+            "siv3_median_ns": 3671662900,
+            "speedup_numerator": 139812262800,
+            "speedup_denominator": 3671662900,
+            "speedup_floor": 38,
+            "speedup_x100": 3807,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 4718379008,
+            "siv3_peak_job_bytes": 122511360,
+            "job_ram_bps": 259,
+            "job_ram_reduction_x100": 3851,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 4524556288,
+            "siv3_peak_ws_bytes": 107335680,
+            "ws_ram_bps": 237,
+            "ws_ram_reduction_x100": 4215,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false
+          }
+        },
+        "T8": {
+          "c99": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1414673600,
+                1426403600,
+                1391000900,
+                1395727900,
+                1434319600
+              ],
+              "min_ns": 1391000900,
+              "p25_ns": 1395727900,
+              "median_ns": 1414673600,
+              "p75_ns": 1426403600,
+              "max_ns": 1434319600,
+              "iqr_ns": 30675700
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                126947328,
+                126943232,
+                126943232,
+                126926848,
+                126914560
+              ],
+              "min": 126914560,
+              "median": 126943232,
+              "max": 126947328
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                106430464,
+                106442752,
+                106442752,
+                106438656,
+                106496000
+              ],
+              "min": 106430464,
+              "median": 106442752,
+              "max": 106496000
+            }
+          },
+          "rust": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                3636014800,
+                3698972900,
+                3560171000,
+                3515393600,
+                3570163900
+              ],
+              "min_ns": 3515393600,
+              "p25_ns": 3560171000,
+              "median_ns": 3570163900,
+              "p75_ns": 3636014800,
+              "max_ns": 3698972900,
+              "iqr_ns": 75843800
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                122531840,
+                122343424,
+                122331136,
+                122351616,
+                122359808
+              ],
+              "min": 122331136,
+              "median": 122351616,
+              "max": 122531840
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                106549248,
+                107286528,
+                107245568,
+                107241472,
+                107278336
+              ],
+              "min": 106549248,
+              "median": 107245568,
+              "max": 107286528
+            }
+          },
+          "lean": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                94595395700,
+                97306839900,
+                87218162200,
+                89776587000,
+                98981187800
+              ],
+              "min_ns": 87218162200,
+              "p25_ns": 89776587000,
+              "median_ns": 94595395700,
+              "p75_ns": 97306839900,
+              "max_ns": 98981187800,
+              "iqr_ns": 7530252900
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                4731420672,
+                4729221120,
+                4729995264,
+                4728451072,
+                4729155584
+              ],
+              "min": 4728451072,
+              "median": 4729221120,
+              "max": 4731420672
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                4531171328,
+                4530995200,
+                4532371456,
+                4532158464,
+                4530782208
+              ],
+              "min": 4530782208,
+              "median": 4531171328,
+              "max": 4532371456
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 94595395700,
+            "siv3_median_ns": 1414673600,
+            "speedup_numerator": 94595395700,
+            "speedup_denominator": 1414673600,
+            "speedup_floor": 66,
+            "speedup_x100": 6686,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 4729221120,
+            "siv3_peak_job_bytes": 126947328,
+            "job_ram_bps": 268,
+            "job_ram_reduction_x100": 3725,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 4531171328,
+            "siv3_peak_ws_bytes": 106496000,
+            "ws_ram_bps": 235,
+            "ws_ram_reduction_x100": 4254,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 94595395700,
+            "siv3_median_ns": 3570163900,
+            "speedup_numerator": 94595395700,
+            "speedup_denominator": 3570163900,
+            "speedup_floor": 26,
+            "speedup_x100": 2649,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 4729221120,
+            "siv3_peak_job_bytes": 122531840,
+            "job_ram_bps": 259,
+            "job_ram_reduction_x100": 3859,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 4531171328,
+            "siv3_peak_ws_bytes": 107286528,
+            "ws_ram_bps": 236,
+            "ws_ram_reduction_x100": 4223,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false
+          }
+        }
+      }
+    },
+    "A1_LRAT": {
+      "corpus": {
+        "cnf_path": "E:\\math-big-bang-v2\\bench_corpus\\sat_comp\\unsat_100k.cnf",
+        "lrat_path": "E:\\math-big-bang-v2\\bench_corpus\\sat_comp\\unsat_100k.lrat",
+        "lrat_dels": 70,
+        "pos_slab": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\a1_lrat_pos.slab",
+        "av1_slab": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\anti_vac_lrat_1.slab",
+        "pos_meta": {
+          "cnf_family": "php76_154_core_plus_100k_tseitin3reg_fabric",
+          "core_clauses": 154,
+          "fabric_clauses": 100000,
+          "orig_clauses": 100154,
+          "lrat_steps": 525,
+          "prog_len": 107,
+          "target_words": 409060,
+          "gas_lit": 24000000,
+          "imports": 815,
+          "units": 3,
+          "zone_a_len": 3555328,
+          "soundness_cid": "3e5adf8daee0b6ba3578dcc036cec979b8d9ab7a7050be807746323f6fcd261d",
+          "claim_cid": "c647a054caaf367a51662cc0a7c905d7a328fa90e39508e93698bb2662599429",
+          "merkle_root": "ffb954de2d0a1ce877ecc21b2ba58db74cc652f24468aa5439113d5de850ce68",
+          "stats": {
+            "num_vars": 37563,
+            "num_orig_clauses": 100154,
+            "num_lrat_steps": 525,
+            "orig_words": 400490,
+            "lrat_words": 8554,
+            "tot_lrat_lits": 2053,
+            "tot_lrat_hints": 5451,
+            "total_words": 409060
+          }
+        },
+        "antivac_meta": {
+          "name": "ANTI-VAC-LRAT-1",
+          "claim_cid": "8f50ca49d665763c973f8bca0ed8d7e3fd22faa1c37e0b53e429ecd316666d26",
+          "merkle_root": "bd3fc078d751a48b5b194a27570546b9caa77bf5c279dffab7f90badbd71e83a",
+          "sat_clauses": [
+            [
+              1,
+              -2
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "orig_words": 9
+        },
+        "parity": {
+          "A1-LRAT-POS": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\a1_lrat_pos.slab",
+            "sha256": "2358b076849d20577ed0ba934224dd3d441775e44caf5b8c26a7b7e0f8300fea",
+            "byte_len": 3555328,
+            "r_n": "45192f3fee8b58b682856ee01d9f855d78ae40af1875302fb40641e26c28fd40",
+            "units": 3,
+            "vm_steps": 4083297,
+            "parity_ok": true,
+            "c99_duration_ns": 815562600,
+            "rust_duration_ns": 1749986800,
+            "c99_peak_job_bytes": 138158080,
+            "rust_peak_job_bytes": 94085120,
+            "c99_peak_ws_bytes": 99053568,
+            "rust_peak_ws_bytes": 74059776
+          },
+          "ANTI-VAC-LRAT-1": {
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\anti_vac_lrat_1.slab",
+            "sha256": "cb0f9e71d6fefb83c961302993e4de29f8d3e404f8a716686913a50b632a34dd",
+            "byte_len": 12288,
+            "r_n": "f8cb31fd375d6a0733a0c67e5812657901330497a8be29586df9a35a128a2efd",
+            "units": 1,
+            "vm_steps": 0,
+            "parity_ok": true,
+            "c99_duration_ns": 33126000,
+            "rust_duration_ns": 41832500,
+            "c99_peak_job_bytes": 14860288,
+            "rust_peak_job_bytes": 8134656,
+            "c99_peak_ws_bytes": 12398592,
+            "rust_peak_ws_bytes": 8888320
+          }
+        },
+        "lean_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\A1LRAT.lean",
+        "lean_axioms": {
+          "axioms_by_theorem": {
+            "A1LRAT.a1_lrat_spec": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          "missing_theorems": [],
+          "has_sorryAx": false,
+          "has_trustCompiler": false,
+          "clean": true
+        }
+      },
+      "threads": {
+        "T1": {
+          "c99": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                772269200,
+                741422500,
+                745078500,
+                747026100,
+                757948200
+              ],
+              "min_ns": 741422500,
+              "p25_ns": 745078500,
+              "median_ns": 747026100,
+              "p75_ns": 757948200,
+              "max_ns": 772269200,
+              "iqr_ns": 12869700
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                138092544,
+                138182656,
+                138145792,
+                138129408,
+                138141696
+              ],
+              "min": 138092544,
+              "median": 138141696,
+              "max": 138182656
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                99049472,
+                98983936,
+                99045376,
+                99000320,
+                99033088
+              ],
+              "min": 98983936,
+              "median": 99033088,
+              "max": 99049472
+            }
+          },
+          "rust": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1627978400,
+                1641387300,
+                1640476900,
+                1636486000,
+                1629787800
+              ],
+              "min_ns": 1627978400,
+              "p25_ns": 1629787800,
+              "median_ns": 1636486000,
+              "p75_ns": 1640476900,
+              "max_ns": 1641387300,
+              "iqr_ns": 10689100
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                94171136,
+                94191616,
+                94183424,
+                94183424,
+                94134272
+              ],
+              "min": 94134272,
+              "median": 94183424,
+              "max": 94191616
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                74244096,
+                74248192,
+                74240000,
+                74276864,
+                74305536
+              ],
+              "min": 74240000,
+              "median": 74248192,
+              "max": 74305536
+            }
+          },
+          "lean": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                75959192500,
+                78363208700,
+                78244643700,
+                79820198100,
+                77991345500
+              ],
+              "min_ns": 75959192500,
+              "p25_ns": 77991345500,
+              "median_ns": 78244643700,
+              "p75_ns": 78363208700,
+              "max_ns": 79820198100,
+              "iqr_ns": 371863200
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                3043549184,
+                3042131968,
+                3043487744,
+                3043500032,
+                3042279424
+              ],
+              "min": 3042131968,
+              "median": 3043487744,
+              "max": 3043549184
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                2864582656,
+                2863804416,
+                2864578560,
+                2864295936,
+                2863910912
+              ],
+              "min": 2863804416,
+              "median": 2864295936,
+              "max": 2864582656
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 78244643700,
+            "siv3_median_ns": 747026100,
+            "speedup_numerator": 78244643700,
+            "speedup_denominator": 747026100,
+            "speedup_floor": 104,
+            "speedup_x100": 10474,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 3043487744,
+            "siv3_peak_job_bytes": 138182656,
+            "job_ram_bps": 454,
+            "job_ram_reduction_x100": 2202,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2864295936,
+            "siv3_peak_ws_bytes": 99049472,
+            "ws_ram_bps": 345,
+            "ws_ram_reduction_x100": 2891,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 78244643700,
+            "siv3_median_ns": 1636486000,
+            "speedup_numerator": 78244643700,
+            "speedup_denominator": 1636486000,
+            "speedup_floor": 47,
+            "speedup_x100": 4781,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 3043487744,
+            "siv3_peak_job_bytes": 94191616,
+            "job_ram_bps": 309,
+            "job_ram_reduction_x100": 3231,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2864295936,
+            "siv3_peak_ws_bytes": 74305536,
+            "ws_ram_bps": 259,
+            "ws_ram_reduction_x100": 3854,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false
+          }
+        },
+        "T8": {
+          "c99": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                754198000,
+                738758000,
+                743163100,
+                738558500,
+                749695400
+              ],
+              "min_ns": 738558500,
+              "p25_ns": 738758000,
+              "median_ns": 743163100,
+              "p75_ns": 749695400,
+              "max_ns": 754198000,
+              "iqr_ns": 10937400
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                138133504,
+                138170368,
+                138178560,
+                138149888,
+                138121216
+              ],
+              "min": 138121216,
+              "median": 138149888,
+              "max": 138178560
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                99016704,
+                98934784,
+                99057664,
+                99028992,
+                99041280
+              ],
+              "min": 98934784,
+              "median": 99028992,
+              "max": 99057664
+            }
+          },
+          "rust": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1693111600,
+                1631850500,
+                1611310900,
+                1620349400,
+                1632612700
+              ],
+              "min_ns": 1611310900,
+              "p25_ns": 1620349400,
+              "median_ns": 1631850500,
+              "p75_ns": 1632612700,
+              "max_ns": 1693111600,
+              "iqr_ns": 12263300
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                94195712,
+                94224384,
+                94109696,
+                94179328,
+                94175232
+              ],
+              "min": 94109696,
+              "median": 94179328,
+              "max": 94224384
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                74461184,
+                74395648,
+                74301440,
+                74444800,
+                74473472
+              ],
+              "min": 74301440,
+              "median": 74444800,
+              "max": 74473472
+            }
+          },
+          "lean": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                53774360800,
+                52237032300,
+                54495403200,
+                57153459000,
+                55132297500
+              ],
+              "min_ns": 52237032300,
+              "p25_ns": 53774360800,
+              "median_ns": 54495403200,
+              "p75_ns": 55132297500,
+              "max_ns": 57153459000,
+              "iqr_ns": 1357936700
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                3075293184,
+                3076149248,
+                3078242304,
+                3077435392,
+                3083599872
+              ],
+              "min": 3075293184,
+              "median": 3077435392,
+              "max": 3083599872
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                2885816320,
+                2891685888,
+                2894176256,
+                2892742656,
+                2896384000
+              ],
+              "min": 2885816320,
+              "median": 2892742656,
+              "max": 2896384000
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 54495403200,
+            "siv3_median_ns": 743163100,
+            "speedup_numerator": 54495403200,
+            "speedup_denominator": 743163100,
+            "speedup_floor": 73,
+            "speedup_x100": 7332,
+            "pass_speedup_gt_50x": true,
+            "lean_peak_job_bytes": 3077435392,
+            "siv3_peak_job_bytes": 138178560,
+            "job_ram_bps": 449,
+            "job_ram_reduction_x100": 2227,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2892742656,
+            "siv3_peak_ws_bytes": 99057664,
+            "ws_ram_bps": 342,
+            "ws_ram_reduction_x100": 2920,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": true
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 54495403200,
+            "siv3_median_ns": 1631850500,
+            "speedup_numerator": 54495403200,
+            "speedup_denominator": 1631850500,
+            "speedup_floor": 33,
+            "speedup_x100": 3339,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 3077435392,
+            "siv3_peak_job_bytes": 94224384,
+            "job_ram_bps": 306,
+            "job_ram_reduction_x100": 3266,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 2892742656,
+            "siv3_peak_ws_bytes": 74473472,
+            "ws_ram_bps": 257,
+            "ws_ram_reduction_x100": 3884,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false
+          }
+        }
+      }
+    },
+    "A2_10M": {
+      "corpus": {
+        "num_slabs": 40,
+        "items_per_slab": 500,
+        "nodes_per_item": 500,
+        "total_item_nodes": 10000000,
+        "total_import_nodes": 2420,
+        "total_verified_dag_nodes": 10002420,
+        "total_slab_bytes": 74088448,
+        "exceeds_64mb_lru_cache": true,
+        "all_slabs_parity_ok": true,
+        "max_c99_peak_job_bytes": 19656704,
+        "max_c99_peak_ws_bytes": 18210816,
+        "max_rust_peak_job_bytes": 17162240,
+        "max_rust_peak_ws_bytes": 19013632,
+        "both_under_200mb_cap": true,
+        "slabs": [
+          {
+            "slab_idx": 0,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_00.slab",
+            "sha256": "8011d8d3def48c3b835bd8db6450a4f9087f137584e378a7604c4b828b951cb3",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "e61bee5d9ed7394ea3d98edb222d66d3bf0131a524e67649804094ada4332ff6",
+            "parity_ok": true,
+            "c99_duration_ns": 220482600,
+            "rust_duration_ns": 250043500,
+            "c99_peak_job_bytes": 19607552,
+            "rust_peak_job_bytes": 16961536,
+            "c99_peak_ws_bytes": 17076224,
+            "rust_peak_ws_bytes": 18776064
+          },
+          {
+            "slab_idx": 1,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_01.slab",
+            "sha256": "97557715e6e8b2b0e9f0b716461def04dd7c2846aadc0933911e20c016d6b8ec",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "cb7892a3935525024dfef44c8bf3e7e2877db1e0368b79927eddf805a5f6ef6d",
+            "parity_ok": true,
+            "c99_duration_ns": 181716100,
+            "rust_duration_ns": 223225800,
+            "c99_peak_job_bytes": 19582976,
+            "rust_peak_job_bytes": 16875520,
+            "c99_peak_ws_bytes": 17080320,
+            "rust_peak_ws_bytes": 18755584
+          },
+          {
+            "slab_idx": 2,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_02.slab",
+            "sha256": "e3e889cfcd0db47bda650e45eda3283c8aad81870fc5949849a5a94bf344d1a5",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "bfc5f1835b7af36afe17f09c239e4f5cbcc9a35252f5fec90f8db8251a4be2a5",
+            "parity_ok": true,
+            "c99_duration_ns": 191608600,
+            "rust_duration_ns": 226037400,
+            "c99_peak_job_bytes": 19070976,
+            "rust_peak_job_bytes": 16834560,
+            "c99_peak_ws_bytes": 18210816,
+            "rust_peak_ws_bytes": 18726912
+          },
+          {
+            "slab_idx": 3,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_03.slab",
+            "sha256": "0e819830032a26c97bf72580464a95f9069681e5bc8beb2f18709fcd966fba0d",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "10d512caab821d515e7bd4e92d2ce4cd0b184e6283b90c6b7f74dcf7bae08b96",
+            "parity_ok": true,
+            "c99_duration_ns": 196167200,
+            "rust_duration_ns": 228827200,
+            "c99_peak_job_bytes": 19095552,
+            "rust_peak_job_bytes": 16994304,
+            "c99_peak_ws_bytes": 18124800,
+            "rust_peak_ws_bytes": 18726912
+          },
+          {
+            "slab_idx": 4,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_04.slab",
+            "sha256": "1e84c28d3c6436e91a58c49948a6ab1d56d2fd4508a6bad139d8ddf127043f22",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "7d3d1ad883f7e827548183143962c04c55e60a7f3866ca4dbc4d4151441f0ee9",
+            "parity_ok": true,
+            "c99_duration_ns": 182847100,
+            "rust_duration_ns": 221985200,
+            "c99_peak_job_bytes": 19095552,
+            "rust_peak_job_bytes": 17121280,
+            "c99_peak_ws_bytes": 18182144,
+            "rust_peak_ws_bytes": 18845696
+          },
+          {
+            "slab_idx": 5,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_05.slab",
+            "sha256": "2661e26ea394920a281adce4a7449422d3eb8818241aaf5337aaee6eb3a39052",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "eefc94a98597c9dc0f0ede4ece5bf8aad3be8df677195f6fc2649354ac6defe1",
+            "parity_ok": true,
+            "c99_duration_ns": 177999200,
+            "rust_duration_ns": 221129100,
+            "c99_peak_job_bytes": 19111936,
+            "rust_peak_job_bytes": 16826368,
+            "c99_peak_ws_bytes": 18194432,
+            "rust_peak_ws_bytes": 18685952
+          },
+          {
+            "slab_idx": 6,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_06.slab",
+            "sha256": "a2aec50f51cebc78a2a2c8b746f55044d76426698d574a63a40419e592459616",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "ed865606be41ba0d22ea5fa53bc77e4c635c611e9dfbef337dd22b6e66e0b2df",
+            "parity_ok": true,
+            "c99_duration_ns": 181320400,
+            "rust_duration_ns": 221729500,
+            "c99_peak_job_bytes": 19116032,
+            "rust_peak_job_bytes": 16830464,
+            "c99_peak_ws_bytes": 18153472,
+            "rust_peak_ws_bytes": 18685952
+          },
+          {
+            "slab_idx": 7,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_07.slab",
+            "sha256": "67add5e8dcddecb7c8200e9382236296fdcb6b67da2320b8f4018200d1b326f4",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "092238a5367a26de2c9fb58e4717afcfbae84ab3f3fdc7524494c13ae11db5b4",
+            "parity_ok": true,
+            "c99_duration_ns": 188330200,
+            "rust_duration_ns": 226289400,
+            "c99_peak_job_bytes": 19611648,
+            "rust_peak_job_bytes": 17076224,
+            "c99_peak_ws_bytes": 17063936,
+            "rust_peak_ws_bytes": 18788352
+          },
+          {
+            "slab_idx": 8,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_08.slab",
+            "sha256": "45051f39c6a126a8ce1407d27b401177de7db5f6bb71d5fb2aa8d0e971d9869d",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "f6a0e5ebf96730ad4d7a289c8c71ed901a3e3d758a1c15db6f4f36c5241a0cf7",
+            "parity_ok": true,
+            "c99_duration_ns": 183326800,
+            "rust_duration_ns": 225794800,
+            "c99_peak_job_bytes": 19075072,
+            "rust_peak_job_bytes": 17072128,
+            "c99_peak_ws_bytes": 17162240,
+            "rust_peak_ws_bytes": 18788352
+          },
+          {
+            "slab_idx": 9,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_09.slab",
+            "sha256": "ebf19f4f4855c087e59a2682f11b949d63a831592663149c89a8710781331d17",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "14548c3a57786f1d57272ca5404eca8c91a738ac8848822130984f124a280a69",
+            "parity_ok": true,
+            "c99_duration_ns": 199443000,
+            "rust_duration_ns": 230928800,
+            "c99_peak_job_bytes": 19087360,
+            "rust_peak_job_bytes": 16834560,
+            "c99_peak_ws_bytes": 17145856,
+            "rust_peak_ws_bytes": 18771968
+          },
+          {
+            "slab_idx": 10,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_10.slab",
+            "sha256": "8343bc6c11c67a54db38b013f5c00f0bc71be08d55cf8f9ecc782710cb0426a3",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "130c8fd8deaa8e80f7379191e6365452dd5c6a5df1a2210d6675413df3690b3c",
+            "parity_ok": true,
+            "c99_duration_ns": 185751300,
+            "rust_duration_ns": 228574600,
+            "c99_peak_job_bytes": 19099648,
+            "rust_peak_job_bytes": 17072128,
+            "c99_peak_ws_bytes": 17084416,
+            "rust_peak_ws_bytes": 18800640
+          },
+          {
+            "slab_idx": 11,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_11.slab",
+            "sha256": "6d2658e9fc5d1d43fdacd1867bdf81b48053b82d6fafc5c51414efdf599a7f3c",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "c3803b70ad7a5172452149afd725f649a6a026b5412eefe677b5250271ec8a33",
+            "parity_ok": true,
+            "c99_duration_ns": 184099800,
+            "rust_duration_ns": 224812200,
+            "c99_peak_job_bytes": 19087360,
+            "rust_peak_job_bytes": 17051648,
+            "c99_peak_ws_bytes": 17162240,
+            "rust_peak_ws_bytes": 18841600
+          },
+          {
+            "slab_idx": 12,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_12.slab",
+            "sha256": "956da5a5ee8b4bc89d860a12f17d22d30e9095a5417e032d12a7a6a63dc47c45",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "395cece909510453ddc4f17722440ee82ac8761e9d1d36335e511a73023300c4",
+            "parity_ok": true,
+            "c99_duration_ns": 190560300,
+            "rust_duration_ns": 225709400,
+            "c99_peak_job_bytes": 19058688,
+            "rust_peak_job_bytes": 16826368,
+            "c99_peak_ws_bytes": 17154048,
+            "rust_peak_ws_bytes": 18833408
+          },
+          {
+            "slab_idx": 13,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_13.slab",
+            "sha256": "2b312fc7c98ba3f629918c8f0d8d410e7565db87676738f4b49c6ae4ceb3630b",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "3490bc335b5259f19e0423dd8bbc8659035677a77bc965a3d4909d95da54f09b",
+            "parity_ok": true,
+            "c99_duration_ns": 179150400,
+            "rust_duration_ns": 222333700,
+            "c99_peak_job_bytes": 19111936,
+            "rust_peak_job_bytes": 16818176,
+            "c99_peak_ws_bytes": 17133568,
+            "rust_peak_ws_bytes": 18731008
+          },
+          {
+            "slab_idx": 14,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_14.slab",
+            "sha256": "4a571c52213eb928c28480070d9fa162416097229a0abadb97d1afb79865bf1f",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "f36632730e2c73acbc7249cac911625f78b0ff7f751f62942758584970e82fe7",
+            "parity_ok": true,
+            "c99_duration_ns": 176169900,
+            "rust_duration_ns": 218797500,
+            "c99_peak_job_bytes": 19103744,
+            "rust_peak_job_bytes": 16998400,
+            "c99_peak_ws_bytes": 17108992,
+            "rust_peak_ws_bytes": 18767872
+          },
+          {
+            "slab_idx": 15,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_15.slab",
+            "sha256": "7c8dfda88f980de58d5faf0029afed6e045475d67f9593752cc8bd00fbbecd89",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "d611dfa8a81d06b5cbb3662c62a6ee79c2657b423992b91b13e984e6941224ab",
+            "parity_ok": true,
+            "c99_duration_ns": 193498200,
+            "rust_duration_ns": 229350500,
+            "c99_peak_job_bytes": 19058688,
+            "rust_peak_job_bytes": 16842752,
+            "c99_peak_ws_bytes": 17121280,
+            "rust_peak_ws_bytes": 18714624
+          },
+          {
+            "slab_idx": 16,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_16.slab",
+            "sha256": "48af039b51c15c017d63e9c115100d48c9c2727f9f2ac8f050bb2de240e09efb",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "ae343c52926fa18f0435ad2d491de1e2c74bc3224b3c9a78ba5f7b8dc9cdf999",
+            "parity_ok": true,
+            "c99_duration_ns": 182643900,
+            "rust_duration_ns": 226384200,
+            "c99_peak_job_bytes": 19132416,
+            "rust_peak_job_bytes": 17018880,
+            "c99_peak_ws_bytes": 17178624,
+            "rust_peak_ws_bytes": 18780160
+          },
+          {
+            "slab_idx": 17,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_17.slab",
+            "sha256": "0f2daca8bc41dba992c5150cef0e991837ce5d0db61b4d79735b050ac54c6bcf",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "382022613342370597db65c584ddb01a325808100650bd06e3255bb8d0e56249",
+            "parity_ok": true,
+            "c99_duration_ns": 199101600,
+            "rust_duration_ns": 230433500,
+            "c99_peak_job_bytes": 18112512,
+            "rust_peak_job_bytes": 16982016,
+            "c99_peak_ws_bytes": 16846848,
+            "rust_peak_ws_bytes": 18825216
+          },
+          {
+            "slab_idx": 18,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_18.slab",
+            "sha256": "5786ff84e9abcb9e7bc6f174208cc831d026f30f745e8e05624589a802aa7b1b",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "364ad2f8a16f034c95cdc6ce969b55bcc487c6bd63dccb1eff518313a4b7a8c7",
+            "parity_ok": true,
+            "c99_duration_ns": 194224100,
+            "rust_duration_ns": 228930400,
+            "c99_peak_job_bytes": 19652608,
+            "rust_peak_job_bytes": 16945152,
+            "c99_peak_ws_bytes": 17133568,
+            "rust_peak_ws_bytes": 18804736
+          },
+          {
+            "slab_idx": 19,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_19.slab",
+            "sha256": "de1b4080affb8c1c029bcbbe1ce172ff85882b6137456c22c12ab863fedaa37f",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "153c6374ad7ae924dbda1681add7ae5418e198cfc826eee38f75ad86fa647d00",
+            "parity_ok": true,
+            "c99_duration_ns": 187410500,
+            "rust_duration_ns": 231399700,
+            "c99_peak_job_bytes": 19628032,
+            "rust_peak_job_bytes": 16936960,
+            "c99_peak_ws_bytes": 17051648,
+            "rust_peak_ws_bytes": 18825216
+          },
+          {
+            "slab_idx": 20,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_20.slab",
+            "sha256": "7e6ad0aafa53ad3d802d244c6e45eb194aa25d02249d29f7d59acd82aeb2246f",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "7d7f5ca3a955355920920ad20bd9c5b4d6e5e64363d950bc24875f20a206ef48",
+            "parity_ok": true,
+            "c99_duration_ns": 194944700,
+            "rust_duration_ns": 235880600,
+            "c99_peak_job_bytes": 19652608,
+            "rust_peak_job_bytes": 16941056,
+            "c99_peak_ws_bytes": 17039360,
+            "rust_peak_ws_bytes": 18784256
+          },
+          {
+            "slab_idx": 21,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_21.slab",
+            "sha256": "dbc26728b0903706b3fe31c7f70b3a1230e8ec29b4ac56f93ef80253b087c9b4",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "b46a9c4cb581a0474327ce7c91e7e1462dd2f26cb33afa68e33f94dcbe2b9d6c",
+            "parity_ok": true,
+            "c99_duration_ns": 189741400,
+            "rust_duration_ns": 235792800,
+            "c99_peak_job_bytes": 19611648,
+            "rust_peak_job_bytes": 16916480,
+            "c99_peak_ws_bytes": 17096704,
+            "rust_peak_ws_bytes": 18849792
+          },
+          {
+            "slab_idx": 22,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_22.slab",
+            "sha256": "2c3674c5704394f71c0888dfae0529cbc5f28c75cc0c72afd6885b2ca76c42ea",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "58e5f75f0bed5e699624b7956215a083860eb6a0ba58f8a3517af17794f2d3fe",
+            "parity_ok": true,
+            "c99_duration_ns": 205427900,
+            "rust_duration_ns": 234442600,
+            "c99_peak_job_bytes": 19611648,
+            "rust_peak_job_bytes": 17162240,
+            "c99_peak_ws_bytes": 17145856,
+            "rust_peak_ws_bytes": 19013632
+          },
+          {
+            "slab_idx": 23,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_23.slab",
+            "sha256": "fc82bf9fa31a2cd6d6c9630d7d553414fa149f3d9554c2a73b7a8ec970ba4725",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "91efc5c3965a30e6e10947f197d5bf1e6eccd6cef36ee9f74d0515669b80b279",
+            "parity_ok": true,
+            "c99_duration_ns": 179611300,
+            "rust_duration_ns": 235660300,
+            "c99_peak_job_bytes": 19611648,
+            "rust_peak_job_bytes": 17158144,
+            "c99_peak_ws_bytes": 17129472,
+            "rust_peak_ws_bytes": 18890752
+          },
+          {
+            "slab_idx": 24,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_24.slab",
+            "sha256": "b5f5c65375f97ba5cb609416344a47dc5756c6831545bac987a458f897a5b39e",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "b757606e1437fcdbf3bed5287bded0f31029501580888c55480b5f637071f864",
+            "parity_ok": true,
+            "c99_duration_ns": 181869500,
+            "rust_duration_ns": 229298500,
+            "c99_peak_job_bytes": 19636224,
+            "rust_peak_job_bytes": 16822272,
+            "c99_peak_ws_bytes": 17059840,
+            "rust_peak_ws_bytes": 18706432
+          },
+          {
+            "slab_idx": 25,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_25.slab",
+            "sha256": "2dc79061e02a9327ca825544f9eae076faa4cd983c5bd36c7ca118b457bb3806",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "dec78c680ce585da43b0122c82fd02e6b14daee8d1a837327bf579ac3c02dcda",
+            "parity_ok": true,
+            "c99_duration_ns": 195770500,
+            "rust_duration_ns": 231648400,
+            "c99_peak_job_bytes": 19636224,
+            "rust_peak_job_bytes": 16879616,
+            "c99_peak_ws_bytes": 17092608,
+            "rust_peak_ws_bytes": 18784256
+          },
+          {
+            "slab_idx": 26,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_26.slab",
+            "sha256": "cf9eb886e49858e28cfe21a2e29ec9fc5e592097b69908e88a4f08de292133d8",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "ce4c605e5a51b3cde7919b2e773f8997adc949f171985866d4a771d7aa7a500a",
+            "parity_ok": true,
+            "c99_duration_ns": 187927200,
+            "rust_duration_ns": 232603400,
+            "c99_peak_job_bytes": 19632128,
+            "rust_peak_job_bytes": 17035264,
+            "c99_peak_ws_bytes": 17051648,
+            "rust_peak_ws_bytes": 18939904
+          },
+          {
+            "slab_idx": 27,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_27.slab",
+            "sha256": "f324489206ba46bb0221bbef65db8d884b2080b3d481e9ad275304a5bb4ef218",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "71f7301371e8ce810bbb6f5d90c6bfb5e008ab0dda5971370dc3f796741aee65",
+            "parity_ok": true,
+            "c99_duration_ns": 185406500,
+            "rust_duration_ns": 224408400,
+            "c99_peak_job_bytes": 19636224,
+            "rust_peak_job_bytes": 17027072,
+            "c99_peak_ws_bytes": 17031168,
+            "rust_peak_ws_bytes": 18911232
+          },
+          {
+            "slab_idx": 28,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_28.slab",
+            "sha256": "abc3bbae5fad49716d5aadf85f8dc032937d3798e463017df539b83d0f664d01",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "ee18e6c0c94daf52dac640d9e71a140154ce4e93da74c84f5836dd8aa4fd0b0d",
+            "parity_ok": true,
+            "c99_duration_ns": 185610200,
+            "rust_duration_ns": 227550500,
+            "c99_peak_job_bytes": 19652608,
+            "rust_peak_job_bytes": 17068032,
+            "c99_peak_ws_bytes": 17055744,
+            "rust_peak_ws_bytes": 18898944
+          },
+          {
+            "slab_idx": 29,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_29.slab",
+            "sha256": "93cfee08e889ee2b1dc377336dec53a2b08537432b765f38581e23bc93e32bd6",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "96b774e1561bf30a23d9044dc1d7cfe0e78d2915617fc69a9cb9f40cf7bdc47b",
+            "parity_ok": true,
+            "c99_duration_ns": 188069600,
+            "rust_duration_ns": 227667900,
+            "c99_peak_job_bytes": 19611648,
+            "rust_peak_job_bytes": 17014784,
+            "c99_peak_ws_bytes": 17121280,
+            "rust_peak_ws_bytes": 18833408
+          },
+          {
+            "slab_idx": 30,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_30.slab",
+            "sha256": "ce53250305cde43bd25174aa69167cc84761eba0c225e0751b0b37d2226ece9c",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "dbe934e7e04b16a19f47c2f2afd1e4a29d53608082564cffb9b6f7ad239ccdcd",
+            "parity_ok": true,
+            "c99_duration_ns": 208901600,
+            "rust_duration_ns": 243486200,
+            "c99_peak_job_bytes": 19640320,
+            "rust_peak_job_bytes": 16850944,
+            "c99_peak_ws_bytes": 17096704,
+            "rust_peak_ws_bytes": 18767872
+          },
+          {
+            "slab_idx": 31,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_31.slab",
+            "sha256": "aee573a18456f44814c97454941a126e1a6d6130b723f3ff396d34c21c7c823b",
+            "byte_len": 1851392,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "b10f3de7275397ce4f048db21f9f16b7cb6e96829b33ef2a5007400d37256da8",
+            "parity_ok": true,
+            "c99_duration_ns": 201438300,
+            "rust_duration_ns": 258014600,
+            "c99_peak_job_bytes": 19623936,
+            "rust_peak_job_bytes": 16859136,
+            "c99_peak_ws_bytes": 17104896,
+            "rust_peak_ws_bytes": 18718720
+          },
+          {
+            "slab_idx": 32,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_32.slab",
+            "sha256": "08e489d47e514316bbccb083033803071f2eb81aa0bfb7ed4f5172f418d31bc6",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "6105b889511117ca3c78360db7a81402763cb20cddc65bf583627a532eced55a",
+            "parity_ok": true,
+            "c99_duration_ns": 192032300,
+            "rust_duration_ns": 230560200,
+            "c99_peak_job_bytes": 19619840,
+            "rust_peak_job_bytes": 16945152,
+            "c99_peak_ws_bytes": 17088512,
+            "rust_peak_ws_bytes": 18907136
+          },
+          {
+            "slab_idx": 33,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_33.slab",
+            "sha256": "b1d537ac939b357b0e26205d2079f5203017cba6eae0f0e1a646ebe468a672bd",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "a660ee27d23a683b189fd1e9b8a343a92593fb9e794845bb45de74851c3bbd7d",
+            "parity_ok": true,
+            "c99_duration_ns": 192012100,
+            "rust_duration_ns": 232368900,
+            "c99_peak_job_bytes": 19628032,
+            "rust_peak_job_bytes": 16932864,
+            "c99_peak_ws_bytes": 17092608,
+            "rust_peak_ws_bytes": 18903040
+          },
+          {
+            "slab_idx": 34,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_34.slab",
+            "sha256": "7b4d1b483a866ccd68c0f28558f03b1c6283ad2b694d312011936c2ac6fbb31a",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "8b1ebb35c286d1a18897bdc78ee36951a9ba77e123a22589e63b4d1673ea3643",
+            "parity_ok": true,
+            "c99_duration_ns": 190771700,
+            "rust_duration_ns": 233846400,
+            "c99_peak_job_bytes": 19619840,
+            "rust_peak_job_bytes": 17051648,
+            "c99_peak_ws_bytes": 17080320,
+            "rust_peak_ws_bytes": 18874368
+          },
+          {
+            "slab_idx": 35,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_35.slab",
+            "sha256": "f8d06e9be4a88bb2e9ac395a3dd03aa700b40ddcee48dfe728a2c3a4f9094874",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "ae388f761e136133e6fe7018dbe87aecb3aca03dbc3df40a1ce9e6c201ea9f7d",
+            "parity_ok": true,
+            "c99_duration_ns": 183698900,
+            "rust_duration_ns": 228154200,
+            "c99_peak_job_bytes": 19628032,
+            "rust_peak_job_bytes": 16875520,
+            "c99_peak_ws_bytes": 17121280,
+            "rust_peak_ws_bytes": 18878464
+          },
+          {
+            "slab_idx": 36,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_36.slab",
+            "sha256": "c04ad72f40fb27c2e0a911cea65f8091c361ae7fcfd85588585f1f821c169dd3",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "9b4c5a445e85b013e7bb500c50bff6de60201daa7de330558c08cdbd59187dbf",
+            "parity_ok": true,
+            "c99_duration_ns": 199383800,
+            "rust_duration_ns": 235324300,
+            "c99_peak_job_bytes": 19632128,
+            "rust_peak_job_bytes": 17104896,
+            "c99_peak_ws_bytes": 17055744,
+            "rust_peak_ws_bytes": 18849792
+          },
+          {
+            "slab_idx": 37,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_37.slab",
+            "sha256": "c05bbe12874426c56ac4755ba00eed713de48285a25a2871c99676b26d7195f9",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "4ba825a69baf2f2c878bfd2d45a8053478ac98723e22ff8d6e0e56c9ab3372dc",
+            "parity_ok": true,
+            "c99_duration_ns": 181153200,
+            "rust_duration_ns": 229710000,
+            "c99_peak_job_bytes": 19648512,
+            "rust_peak_job_bytes": 17100800,
+            "c99_peak_ws_bytes": 17133568,
+            "rust_peak_ws_bytes": 18845696
+          },
+          {
+            "slab_idx": 38,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_38.slab",
+            "sha256": "5559efa16b882e1b37715676c2e359e6456676805d49e508251e42373e1739dd",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "99453a48cb94811a8d36c6dfe0a115109d92ec5a45954400bccc56905ed38484",
+            "parity_ok": true,
+            "c99_duration_ns": 190069600,
+            "rust_duration_ns": 231644100,
+            "c99_peak_job_bytes": 19652608,
+            "rust_peak_job_bytes": 17100800,
+            "c99_peak_ws_bytes": 17088512,
+            "rust_peak_ws_bytes": 18874368
+          },
+          {
+            "slab_idx": 39,
+            "path": "E:\\math-big-bang-v2\\bench_corpus\\slab_10m\\a2_slab_39.slab",
+            "sha256": "8d52b34afd33110367d9c2553167153a579b69e1d94422eb5d01499183a472e0",
+            "byte_len": 1855488,
+            "units": 500,
+            "item_nodes": 250000,
+            "r_n": "3392aa20c0426fe2886b259db43db4a9bbbcd10fa5c892b22b2dbc42558c9452",
+            "parity_ok": true,
+            "c99_duration_ns": 201033400,
+            "rust_duration_ns": 241528200,
+            "c99_peak_job_bytes": 19656704,
+            "rust_peak_job_bytes": 17104896,
+            "c99_peak_ws_bytes": 17125376,
+            "rust_peak_ws_bytes": 18890752
+          }
+        ],
+        "lean_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\a2_10m\\A2DagBaseline.lean",
+        "olean_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\a2_10m\\A2DagBaseline.olean",
+        "export_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\a2_10m\\A2DagBaseline.export",
+        "nanoda_cfg_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\a2_10m\\nanoda_a2_cfg.json",
+        "lean_chains": 200,
+        "lean_total_nodes": 100000,
+        "lean_axioms": {
+          "axioms_by_theorem": {
+            "A2DagBaseline.a2_dag_all": [
+              "propext",
+              "Quot.sound"
+            ]
+          },
+          "missing_theorems": [],
+          "has_sorryAx": false,
+          "has_trustCompiler": false,
+          "clean": true
+        },
+        "leanexport_ok": true,
+        "nanoda_ok": true,
+        "nanoda_note": "Checked 1042 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]",
+        "v4check_format_comparable": false,
+        "v4check_note": "Pinned legacy v4check.exe (silicon-big-bang-20261118) uses pre-v3.3 wire format; not comparable to SLIR v3.3 or Lean4export 3.1.0."
+      },
+      "threads": {
+        "T1": {
+          "c99": {
+            "threads": 1,
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "under_200mb_cap": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                7209664200,
+                7246151700,
+                6903826900,
+                7063811400,
+                6774074600
+              ],
+              "min_ns": 6774074600,
+              "p25_ns": 6903826900,
+              "median_ns": 7063811400,
+              "p75_ns": 7209664200,
+              "max_ns": 7246151700,
+              "iqr_ns": 305837300
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                19685376,
+                19697664,
+                19697664,
+                19693568,
+                19697664
+              ],
+              "min": 19685376,
+              "median": 19697664,
+              "max": 19697664
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                18190336,
+                18214912,
+                18210816,
+                18165760,
+                18190336
+              ],
+              "min": 18165760,
+              "median": 18190336,
+              "max": 18214912
+            }
+          },
+          "rust": {
+            "threads": 1,
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "under_200mb_cap": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                8735305100,
+                9158129500,
+                8758080600,
+                8873112000,
+                8672736700
+              ],
+              "min_ns": 8672736700,
+              "p25_ns": 8735305100,
+              "median_ns": 8758080600,
+              "p75_ns": 8873112000,
+              "max_ns": 9158129500,
+              "iqr_ns": 137806900
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                17108992,
+                17104896,
+                17117184,
+                17092608,
+                17108992
+              ],
+              "min": 17092608,
+              "median": 17108992,
+              "max": 17117184
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                18862080,
+                18857984,
+                18857984,
+                18857984,
+                18866176
+              ],
+              "min": 18857984,
+              "median": 18857984,
+              "max": 18866176
+            }
+          },
+          "lean": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                70822519400,
+                63974385500,
+                69715909600,
+                58690537100,
+                58126451000
+              ],
+              "min_ns": 58126451000,
+              "p25_ns": 58690537100,
+              "median_ns": 63974385500,
+              "p75_ns": 69715909600,
+              "max_ns": 70822519400,
+              "iqr_ns": 11025372500
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                1926025216,
+                1925566464,
+                1925431296,
+                1925464064,
+                1925566464
+              ],
+              "min": 1925431296,
+              "median": 1925566464,
+              "max": 1926025216
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                1731260416,
+                1731248128,
+                1731092480,
+                1731129344,
+                1731174400
+              ],
+              "min": 1731092480,
+              "median": 1731174400,
+              "max": 1731260416
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 63974385500,
+            "siv3_median_ns": 7063811400,
+            "speedup_numerator": 63974385500,
+            "speedup_denominator": 7063811400,
+            "speedup_floor": 9,
+            "speedup_x100": 905,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 1925566464,
+            "siv3_peak_job_bytes": 19697664,
+            "job_ram_bps": 102,
+            "job_ram_reduction_x100": 9775,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 1731174400,
+            "siv3_peak_ws_bytes": 18214912,
+            "ws_ram_bps": 105,
+            "ws_ram_reduction_x100": 9504,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false,
+            "per_node_speedup_x100": 90566,
+            "nodes_per_sec": 1415666
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 63974385500,
+            "siv3_median_ns": 8758080600,
+            "speedup_numerator": 63974385500,
+            "speedup_denominator": 8758080600,
+            "speedup_floor": 7,
+            "speedup_x100": 730,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 1925566464,
+            "siv3_peak_job_bytes": 17117184,
+            "job_ram_bps": 88,
+            "job_ram_reduction_x100": 11249,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 1731174400,
+            "siv3_peak_ws_bytes": 18866176,
+            "ws_ram_bps": 108,
+            "ws_ram_reduction_x100": 9176,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false,
+            "per_node_speedup_x100": 73046,
+            "nodes_per_sec": 1141802
+          },
+          "nanoda_bin": {
+            "threads": 1,
+            "affinity_mask_hex": "0x0001",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                2816882300,
+                2722318400,
+                2723407900,
+                2677186200,
+                2706170500
+              ],
+              "min_ns": 2677186200,
+              "p25_ns": 2706170500,
+              "median_ns": 2722318400,
+              "p75_ns": 2723407900,
+              "max_ns": 2816882300,
+              "iqr_ns": 17237400
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                39768064,
+                39759872,
+                39751680,
+                39776256,
+                39739392
+              ],
+              "min": 39739392,
+              "median": 39759872,
+              "max": 39776256
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                31928320,
+                31887360,
+                31907840,
+                31916032,
+                31928320
+              ],
+              "min": 31887360,
+              "median": 31916032,
+              "max": 31928320
+            }
+          },
+          "nanoda_per_node_speedup_vs_c99_x100": 3853,
+          "nanoda_per_node_speedup_vs_rust_x100": 3108
+        },
+        "T8": {
+          "c99": {
+            "threads": 8,
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "under_200mb_cap": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1374011000,
+                1702033800,
+                1350835300,
+                1750721100,
+                1537070200
+              ],
+              "min_ns": 1350835300,
+              "p25_ns": 1374011000,
+              "median_ns": 1537070200,
+              "p75_ns": 1702033800,
+              "max_ns": 1750721100,
+              "iqr_ns": 328022800
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                157171712,
+                157245440,
+                157339648,
+                157380608,
+                157200384
+              ],
+              "min": 157171712,
+              "median": 157245440,
+              "max": 157380608
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                142262272,
+                142168064,
+                142184448,
+                142266368,
+                142241792
+              ],
+              "min": 142168064,
+              "median": 142241792,
+              "max": 142266368
+            }
+          },
+          "rust": {
+            "threads": 8,
+            "os_cache_mode": "file_flag_no_buffering",
+            "all_exit_zero": true,
+            "under_200mb_cap": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                1893685400,
+                1810087600,
+                1918870500,
+                1963268500,
+                2266952800
+              ],
+              "min_ns": 1810087600,
+              "p25_ns": 1893685400,
+              "median_ns": 1918870500,
+              "p75_ns": 1963268500,
+              "max_ns": 2266952800,
+              "iqr_ns": 69583100
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                136462336,
+                136482816,
+                136556544,
+                136495104,
+                136552448
+              ],
+              "min": 136462336,
+              "median": 136495104,
+              "max": 136556544
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                150827008,
+                150798336,
+                150904832,
+                151183360,
+                150642688
+              ],
+              "min": 150642688,
+              "median": 150827008,
+              "max": 151183360
+            }
+          },
+          "lean": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                47226497800,
+                50815110500,
+                52186678700,
+                55811075000,
+                53455063400
+              ],
+              "min_ns": 47226497800,
+              "p25_ns": 50815110500,
+              "median_ns": 52186678700,
+              "p75_ns": 53455063400,
+              "max_ns": 55811075000,
+              "iqr_ns": 2639952900
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                1648947200,
+                1658490880,
+                1654374400,
+                1649549312,
+                1643335680
+              ],
+              "min": 1643335680,
+              "median": 1649549312,
+              "max": 1658490880
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                1454034944,
+                1450307584,
+                1450565632,
+                1449906176,
+                1446649856
+              ],
+              "min": 1446649856,
+              "median": 1450307584,
+              "max": 1454034944
+            }
+          },
+          "comparison_c99_vs_lean": {
+            "lean_median_ns": 52186678700,
+            "siv3_median_ns": 1537070200,
+            "speedup_numerator": 52186678700,
+            "speedup_denominator": 1537070200,
+            "speedup_floor": 33,
+            "speedup_x100": 3395,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 1649549312,
+            "siv3_peak_job_bytes": 157380608,
+            "job_ram_bps": 954,
+            "job_ram_reduction_x100": 1048,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 1450307584,
+            "siv3_peak_ws_bytes": 142266368,
+            "ws_ram_bps": 980,
+            "ws_ram_reduction_x100": 1019,
+            "pass_ws_ram_lt_10pct": true,
+            "pass_all": false,
+            "per_node_speedup_x100": 339520,
+            "nodes_per_sec": 6505883
+          },
+          "comparison_rust_vs_lean": {
+            "lean_median_ns": 52186678700,
+            "siv3_median_ns": 1918870500,
+            "speedup_numerator": 52186678700,
+            "speedup_denominator": 1918870500,
+            "speedup_floor": 27,
+            "speedup_x100": 2719,
+            "pass_speedup_gt_50x": false,
+            "lean_peak_job_bytes": 1649549312,
+            "siv3_peak_job_bytes": 136556544,
+            "job_ram_bps": 827,
+            "job_ram_reduction_x100": 1207,
+            "pass_job_ram_lt_10pct": true,
+            "lean_peak_ws_bytes": 1450307584,
+            "siv3_peak_ws_bytes": 151183360,
+            "ws_ram_bps": 1042,
+            "ws_ram_reduction_x100": 959,
+            "pass_ws_ram_lt_10pct": false,
+            "pass_all": false,
+            "per_node_speedup_x100": 271965,
+            "nodes_per_sec": 5211399
+          },
+          "nanoda_bin": {
+            "threads": 8,
+            "affinity_mask_hex": "0x5555",
+            "os_cache_mode": "cold_process_os_cached",
+            "all_exit_zero": true,
+            "timing": {
+              "runs": 5,
+              "per_run_ns": [
+                2722953700,
+                2743549700,
+                2788994800,
+                2885635300,
+                2902162500
+              ],
+              "min_ns": 2722953700,
+              "p25_ns": 2743549700,
+              "median_ns": 2788994800,
+              "p75_ns": 2885635300,
+              "max_ns": 2902162500,
+              "iqr_ns": 142085600
+            },
+            "peak_job_memory_bytes": {
+              "per_run": [
+                39862272,
+                39477248,
+                39342080,
+                39424000,
+                40017920
+              ],
+              "min": 39342080,
+              "median": 39477248,
+              "max": 40017920
+            },
+            "peak_working_set_bytes": {
+              "per_run": [
+                32239616,
+                32059392,
+                31485952,
+                32088064,
+                32149504
+              ],
+              "min": 31485952,
+              "median": 32088064,
+              "max": 32239616
+            }
+          },
+          "nanoda_per_node_speedup_vs_c99_x100": 18144,
+          "nanoda_per_node_speedup_vs_rust_x100": 14534
+        }
+      }
+    },
+    "A3_QUORUM": {
+      "track": "A3-QUORUM",
+      "ccx_c99_mask_hex": "0x00ff",
+      "ccx_rust_mask_hex": "0xff00",
+      "os_cache_mode": "file_flag_no_buffering",
+      "cas_root": "E:\\math-big-bang-v2\\bench_corpus\\cas_a3",
+      "cas_check_verified_clean": true,
+      "runs": 5,
+      "batch_slabs": 5,
+      "batch_nodes": 689925,
+      "batch_items": 1008,
+      "batch_vm_steps": 13295021,
+      "batch_bytes": 16510976,
+      "min_ns": 6691822700,
+      "p25_ns": 6693289100,
+      "median_ns": 6709909200,
+      "p75_ns": 6715830300,
+      "max_ns": 6780396400,
+      "iqr_ns": 22541200,
+      "median_nodes_per_sec": 102821,
+      "median_items_per_sec": 150,
+      "median_vm_steps_per_sec": 1981401,
+      "median_ns_per_slab": 1341981840,
+      "c99_max_peak_job_memory_bytes": 139190272,
+      "c99_max_peak_working_set_bytes": 106622976,
+      "rust_max_peak_job_memory_bytes": 122540032,
+      "rust_max_peak_working_set_bytes": 112345088,
+      "per_run": [
+        {
+          "run_index": 0,
+          "total_quorum_ns": 6715830300,
+          "verify_parallel_wall_ns": 6572099900,
+          "cas_wal_commit_ns": 142265200,
+          "slabs": 5,
+          "nodes": 689925,
+          "units": 1008,
+          "vm_steps": 13295021,
+          "bytes": 16510976,
+          "nodes_per_sec": 102731,
+          "items_per_sec": 150,
+          "vm_steps_per_sec": 1979654,
+          "ns_per_slab": 1343166060,
+          "c99_peak_job_memory_bytes": 139182080,
+          "c99_peak_working_set_bytes": 106622976,
+          "rust_peak_job_memory_bytes": 122400768,
+          "rust_peak_working_set_bytes": 112254976,
+          "cas_check_clean": true,
+          "committed_cids_count": 5
+        },
+        {
+          "run_index": 1,
+          "total_quorum_ns": 6780396400,
+          "verify_parallel_wall_ns": 6672833300,
+          "cas_wal_commit_ns": 105762900,
+          "slabs": 5,
+          "nodes": 689925,
+          "units": 1008,
+          "vm_steps": 13295021,
+          "bytes": 16510976,
+          "nodes_per_sec": 101752,
+          "items_per_sec": 148,
+          "vm_steps_per_sec": 1960802,
+          "ns_per_slab": 1356079280,
+          "c99_peak_job_memory_bytes": 139169792,
+          "c99_peak_working_set_bytes": 106561536,
+          "rust_peak_job_memory_bytes": 122540032,
+          "rust_peak_working_set_bytes": 112263168,
+          "cas_check_clean": true,
+          "committed_cids_count": 5
+        },
+        {
+          "run_index": 2,
+          "total_quorum_ns": 6693289100,
+          "verify_parallel_wall_ns": 6583561200,
+          "cas_wal_commit_ns": 108452900,
+          "slabs": 5,
+          "nodes": 689925,
+          "units": 1008,
+          "vm_steps": 13295021,
+          "bytes": 16510976,
+          "nodes_per_sec": 103077,
+          "items_per_sec": 150,
+          "vm_steps_per_sec": 1986321,
+          "ns_per_slab": 1338657820,
+          "c99_peak_job_memory_bytes": 139165696,
+          "c99_peak_working_set_bytes": 106483712,
+          "rust_peak_job_memory_bytes": 122363904,
+          "rust_peak_working_set_bytes": 112345088,
+          "cas_check_clean": true,
+          "committed_cids_count": 5
+        },
+        {
+          "run_index": 3,
+          "total_quorum_ns": 6691822700,
+          "verify_parallel_wall_ns": 6583395000,
+          "cas_wal_commit_ns": 107100800,
+          "slabs": 5,
+          "nodes": 689925,
+          "units": 1008,
+          "vm_steps": 13295021,
+          "bytes": 16510976,
+          "nodes_per_sec": 103099,
+          "items_per_sec": 150,
+          "vm_steps_per_sec": 1986756,
+          "ns_per_slab": 1338364540,
+          "c99_peak_job_memory_bytes": 139182080,
+          "c99_peak_working_set_bytes": 106582016,
+          "rust_peak_job_memory_bytes": 122277888,
+          "rust_peak_working_set_bytes": 112222208,
+          "cas_check_clean": true,
+          "committed_cids_count": 5
+        },
+        {
+          "run_index": 4,
+          "total_quorum_ns": 6709909200,
+          "verify_parallel_wall_ns": 6583335500,
+          "cas_wal_commit_ns": 124943200,
+          "slabs": 5,
+          "nodes": 689925,
+          "units": 1008,
+          "vm_steps": 13295021,
+          "bytes": 16510976,
+          "nodes_per_sec": 102821,
+          "items_per_sec": 150,
+          "vm_steps_per_sec": 1981401,
+          "ns_per_slab": 1341981840,
+          "c99_peak_job_memory_bytes": 139190272,
+          "c99_peak_working_set_bytes": 106582016,
+          "rust_peak_job_memory_bytes": 122482688,
+          "rust_peak_working_set_bytes": 112234496,
+          "cas_check_clean": true,
+          "committed_cids_count": 5
+        }
+      ]
+    }
+  },
+  "total_wall_ns": 3902846509700,
+  "artifacts": [
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,1852 @@
+{
+  "alien_discovery_dossier": {
+    "blake3": "191f391560f48ac0ab801787e64989daea82e43604c5aa4c6aece977f820feb5",
+    "bytes": 63099,
+    "markdown_violations": 0,
+    "path": "hunts/hunt_c_alien/ALIEN_DISCOVERY_DOSSIER.md"
+  },
+  "artifacts": [
+    {
+      "bin_blake3": "feb72a703b721d61c33cf2d03482ccebcbcb76037a4d15d74aa6a0b6f198f041",
+      "bin_bytes": 16168,
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_wmma_int8.hsaco",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "name": "bb3_wmma_int8_hsaco",
+      "src_blake3": "31c7e37c36a8db21bec02152151c44594b21bee07e4927733364cb561d716161",
+      "src_path": "kernels/bb3_wmma_int8.hip"
+    },
+    {
+      "bin_blake3": "258f2a05a55aa96b798f138b9333b9a9182c785793a7cee2102340a5f44b3b8a",
+      "bin_bytes": 107672,
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_genesis.hsaco",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "name": "bb3_genesis_hsaco",
+      "src_blake3": "2cb1f44fcf6d1c075af904165d49fda44d0c3d5756818c33640349ae98e27890",
+      "src_path": "kernels/bb3_genesis.hip"
+    },
+    {
+      "bin_blake3": "8f70c004be680799fd8f18ccbe90aa1e27295a48138be755baa586f3f72465d2",
+      "bin_bytes": 21584,
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_egraph.hsaco",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "name": "bb3_egraph_hsaco",
+      "src_blake3": "7680635df56e3dac6e21845b4a4d00f89a17d7c1cef85e1c5525e756f14b1829",
+      "src_path": "kernels/bb3_egraph.hip"
+    },
+    {
+      "bin_blake3": "b237d2fc0a268a8db9554c30b376fe10d45a76b0c067f07face2098256a571c4",
+      "bin_bytes": 14336,
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_lattice_bridge.hsaco",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "name": "bb3_lattice_bridge_hsaco",
+      "src_blake3": "f1809f3bd42079c18ad564fdb7649327c5c4e474ceafe99642a6e2d884e14fb3",
+      "src_path": "kernels/bb3_lattice_bridge.hip"
+    },
+    {
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "bin_bytes": 247739,
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-static"
+      ],
+      "name": "checker_mod_a_c99_o2",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "src_path": "check/siv3_check.c"
+    },
+    {
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "bin_bytes": 505344,
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "name": "checker_mod_a_rust_release",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "src_path": "crates/siv3-cli/src/main.rs"
+    },
+    {
+      "bin_blake3": "0d8032dacc132adb287064990b09b8607a08ba6cbd68d9d6a15dee1dbd52de44",
+      "bin_bytes": 455565,
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99_b\\siv3_cubical_gcc_o2.exe",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-static"
+      ],
+      "name": "checker_mod_b_cubical_c99_o2",
+      "src_blake3": "c1ee17cc606517f84de9d0edb4dd9857a0856b4eca602fd52fa8109277a0d1c4",
+      "src_path": "check_b/siv3_cubical_check.c"
+    },
+    {
+      "bin_blake3": "1da23bb6337302d6f2a821051f3ade31d5484fa301c1fac93aee449f04b6908f",
+      "bin_bytes": 811008,
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target-cubical\\release\\siv3-cubical.exe",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--manifest-path",
+        "crates/siv3-cubical/Cargo.toml"
+      ],
+      "name": "checker_mod_b_cubical_rust_release",
+      "src_blake3": "17ed6df6a33bd2f602fac0d710ee86aeda54faa8ae2abc2dc17fa8b795a98fe0",
+      "src_path": "crates/siv3-cubical/src/lib.rs"
+    },
+    {
+      "bin_blake3": "9a132878a687b5eb2f46da99c7a99fff7ba7fd127155b5ef3d23f3ab96cb77dc",
+      "bin_bytes": 2208448,
+      "bin_path": "E:\\math-big-bang-v2\\train_out\\hunt_c\\prover_hunt_c_v2.mweights",
+      "flags": [
+        "pure_integer_int8_perceptron_fine_tune"
+      ],
+      "name": "prover_hunt_c_v2_mweights",
+      "src_blake3": "f09a871f2cdb4ff01757b664a6728eae667d63bde388b665c41f6800c8fb34b9",
+      "src_path": "hunts/hunt_c_alien/retrain_int8.py"
+    },
+    {
+      "bin_blake3": "7645fac4c0ee229acf62b2d43f3b1613d826f00d333ca28f422d36e54380ddf6",
+      "bin_bytes": 2208448,
+      "bin_path": "E:\\math-big-bang-v2\\train_out\\hunt_c\\falsifier_hunt_c_v2.mweights",
+      "flags": [
+        "pure_integer_int8_perceptron_fine_tune"
+      ],
+      "name": "falsifier_hunt_c_v2_mweights",
+      "src_blake3": "f09a871f2cdb4ff01757b664a6728eae667d63bde388b665c41f6800c8fb34b9",
+      "src_path": "hunts/hunt_c_alien/retrain_int8.py"
+    },
+    {
+      "bin_blake3": "068f15cd6909f13a73f4e06fc929e2934e6f14d44f2376a125866b630a3d5bcb",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T01_A01_modA_order10.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T01_A01_modA_order10_periodicity",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "23d8368dddaef3fd79c71b794f76c927c9bc9f8355ccfc031644b76b63487230",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T02_A01_modB_bisim5.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T02_A01_modB_im_bisim_5cycle",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "7671c3dfcbaa6255590254e33b29fef7f2f791f7210314527b6ed636a6aeec13",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T03_A02_modA_order6.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T03_A02_modA_order6_periodicity",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "461db951d9678afc49ede3350e676a7f997dbcfb29b3568d0146fe4ce4bca08f",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T04_A02_modB_bisim6.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T04_A02_modB_im_bisim_6cycle",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "20b6aca4dc4004594c9bbd053d52c88ce1cc5baf29f923ff768634bac35236d8",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T05_A03_modA_order2.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T05_A03_modA_involution_period2",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "d10e376012d83a79eb3b107536219dc561ebbc9919986d581a6ff33cf7b56253",
+      "bin_bytes": 24576,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T06_A03_modB_ua.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T06_A03_modB_univalence_ua_s1",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "7d2ac0ac662e02952b2b1f3bef8f809ad3824d24536ff94e6fff6ca9cb53c09b",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T07_A04_modA_mass2d.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T07_A04_modA_spacetime_mass",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "684daa025e07431f5e412e249d94bb865ea770eccca309e6b26d53f56b53e7c1",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T08_A04_modA_order3.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T08_A04_modA_order3_periodicity",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "2ae696ae2c4455c6d220e0d097549147adf9bca5b9d16fcb185e46e31e1c3383",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T09_A04_modB_setquot.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T09_A04_modB_setquot_descent",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "a8c0304195e0cdf19068b08c8912dbdc76c0a102f02a90e5775b699fbacc3bfc",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T10_A04_modB_bisim3.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T10_A04_modB_im_bisim_3cycle",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "4fee80c9486eab894773eb9b13395b73684ebfbce9c8d135127e64e7dfb9b37e",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T11_A05_modA_mass2d.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T11_A05_modA_spacetime_mass",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "99a21e3f505186151e18b5f1ed1fdfeaadc1b34d9b88df7ac3daafb76d0152a8",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T12_A05_modB_setquot.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T12_A05_modB_setquot_descent",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "e681ed0a8fd7f6370ce37955bf594855e994c6944805f813e63352fe7b95fbb2",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T13_A06_modA_order2.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T13_A06_modA_aswap3_order2",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "bc26fa158849daa4de839ccc221e73c0715627810c3fb817f6f3677c8c3ad95b",
+      "bin_bytes": 24576,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T14_A06_modB_ua.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T14_A06_modB_aswap3_ua_s1",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "70b7f55b4d6957f8dc79705b458a8bba50cac31f06481eb3a69573e31b0cabb6",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T15_A07_modA_order2.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T15_A07_modA_rainbow_order2",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "469415f6e7263d3e7d1a5802449ced266cc024be6b1a0d94fea50586d5e96e56",
+      "bin_bytes": 12288,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T16_A08_modA_band.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T16_A08_modA_lsd_band_monoid",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "5b42c9d47eda63caeaca1e3b0c11304588603bd81ed905373bdd432a759b604b",
+      "bin_bytes": 8192,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T17_A09_modA_p6.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T17_A09_modA_chiral_p6_bounded",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "16f5cdeb182ba96b25237361de7c518622a0007b076d2227b2576ac51515a8f4",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T18_A09_modB_p6_bisim.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T18_A09_modB_chiral_p6_bisim",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "100ebe25523a59712ca5a3e906d385acc1a2f96e9fef7a711f9fd56dc7133301",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T19_A09_modB_p2_bisim.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T19_A09_modB_chiral_p2_bisim",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "ceb697ec598f46e5cf9639e7f19bf3b650b9cd549965ffec0e368b7ae9be14d7",
+      "bin_bytes": 8192,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T20_A10_modA_p8.slab",
+      "flags": [
+        "module_A",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T20_A10_modA_chiral_p8_bounded",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    },
+    {
+      "bin_blake3": "a171d1bdba58aa97dfe5af9b78acf96f1aa3b2c816c50706ef1daa85ef5a6910",
+      "bin_bytes": 4096,
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T21_A10_modB_p8_bisim.slab",
+      "flags": [
+        "module_B",
+        "axiom_mask_0x0000",
+        "opposite_ccx_c99_eq_rust"
+      ],
+      "name": "T21_A10_modB_chiral_p8_bisim",
+      "src_blake3": "dd063b65e69d040dcf1528d1ac2217e4a59436ce048ee31eb52fbef7a7d28aeb",
+      "src_path": "hunts/hunt_c_alien/prove_alien_theorems.py"
+    }
+  ],
+  "gates": {
+    "c1_expanded_corpus_covers_256_eca_and_16_bool2": true,
+    "c1_phase2b_rule184_and_rule226_reclassified_classical": true,
+    "c2_all_4_seeds_ring2_committed_and_cas_clean": true,
+    "c2_epochs_ge_64_and_gpu_evals_ge_250000": true,
+    "c2_four_kernel_replay_and_chunk_invariance_v1_and_v2": true,
+    "c2_gpu_vram_within_6gb_slot_limit": true,
+    "c2_hsaco_isa_zero_fp_zero_scratch": true,
+    "c2_posthoc_isolated_true_aliens_ge_10": true,
+    "c2_pure_int8_online_retraining_pass": true,
+    "c2_two_zero_search_sleep_cycles_pass": true,
+    "c3_dossier_written_and_zero_gemini_rule2_violations": true,
+    "c3_universal_infinite_theorems_ge_5_distinct_true_aliens": true,
+    "step0_mechanism_card_written_and_clean": true
+  },
+  "hunt_id": "hunt_c_alien",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "mechanism_card": {
+    "blake3": "f6a2185a7b56bdfb68955bc57890e802803c0861a05facd1bec0c9f8d7b6a1a7",
+    "bytes": 12200,
+    "markdown_violations": 0,
+    "path": "hunts/hunt_c_alien/MECHANISM_CARD.md"
+  },
+  "objective_c1_expanded_posthoc_filter": {
+    "classical_corpus_count": 457,
+    "classical_corpus_sha256": "ab37a8147045f0b050462c9eb4d9334cc02a09fa4527db9dac0ee4bd07a6be29",
+    "filter_script": "hunts/hunt_c_alien/posthoc_expanded.py",
+    "filter_script_blake3": "6894b6c6ec2711df3fa4ba24adadf520deb379e94f160ce205bdd159b4fc4006",
+    "isolation_mode": "isolated_child_subprocess_after_ring2_close",
+    "phase2b_audit": {
+      "new_true_alien_total": 39,
+      "old_alien_total": 69,
+      "old_reclassified_to_classical": 35,
+      "reclassified_breakdown": {
+        "CLASSICAL_EXACT:CL-AFFINE-F2-3": 6,
+        "CLASSICAL_EXACT:CL-ECA-184": 5,
+        "CLASSICAL_EXACT:CL-ECA-226": 5,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-0132": 1,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-0231": 3,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-1023": 1,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-2013": 1,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-2301": 1,
+        "CLASSICAL_EXACT:CL-SYM-POPCOUNT-3201": 1,
+        "CLASSICAL_EXACT:CL-TWOS-COMP-NEG": 4,
+        "CLASSICAL_VARIANT:CL-FREDKIN-NPN": 3,
+        "CLASSICAL_VARIANT:CL-LATTICE-B2-MEET": 2,
+        "CLASSICAL_VARIANT:CL-TOFFOLI-NPN": 2
+      },
+      "seed0_rule184": [
+        "CLASSICAL_EXACT",
+        "CL-ECA-184"
+      ],
+      "seed0_rule226": [
+        "CLASSICAL_EXACT",
+        "CL-ECA-226"
+      ]
+    },
+    "programmatic_counts": {
+      "binary_bool_ops": 16,
+      "fredkin_npn_variants": 288,
+      "invertible_affine_f2_3": 1344,
+      "peres_npn_variants": 1152,
+      "sym_popcount_perms": 24,
+      "toffoli_npn_variants": 576,
+      "wolfram_eca_rules": 256
+    }
+  },
+  "objective_c2_gpu_wmma_selfplay_hunt": {
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "elapsed_ns": 558468492800,
+    "hip_runtime_version": 60551382,
+    "hsaco_audits": [
+      {
+        "amdgcn_violations": 0,
+        "bin_blake3": "feb72a703b721d61c33cf2d03482ccebcbcb76037a4d15d74aa6a0b6f198f041",
+        "bin_bytes": 16168,
+        "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_wmma_int8.hsaco",
+        "name": "bb3_wmma_int8",
+        "src_blake3": "31c7e37c36a8db21bec02152151c44594b21bee07e4927733364cb561d716161",
+        "src_path": "kernels/bb3_wmma_int8.hip"
+      },
+      {
+        "amdgcn_violations": 0,
+        "bin_blake3": "258f2a05a55aa96b798f138b9333b9a9182c785793a7cee2102340a5f44b3b8a",
+        "bin_bytes": 107672,
+        "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_genesis.hsaco",
+        "name": "bb3_genesis",
+        "src_blake3": "2cb1f44fcf6d1c075af904165d49fda44d0c3d5756818c33640349ae98e27890",
+        "src_path": "kernels/bb3_genesis.hip"
+      },
+      {
+        "amdgcn_violations": 0,
+        "bin_blake3": "8f70c004be680799fd8f18ccbe90aa1e27295a48138be755baa586f3f72465d2",
+        "bin_bytes": 21584,
+        "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_egraph.hsaco",
+        "name": "bb3_egraph",
+        "src_blake3": "7680635df56e3dac6e21845b4a4d00f89a17d7c1cef85e1c5525e756f14b1829",
+        "src_path": "kernels/bb3_egraph.hip"
+      },
+      {
+        "amdgcn_violations": 0,
+        "bin_blake3": "b237d2fc0a268a8db9554c30b376fe10d45a76b0c067f07face2098256a571c4",
+        "bin_bytes": 14336,
+        "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_lattice_bridge.hsaco",
+        "name": "bb3_lattice_bridge",
+        "src_blake3": "f1809f3bd42079c18ad564fdb7649327c5c4e474ceafe99642a6e2d884e14fb3",
+        "src_path": "kernels/bb3_lattice_bridge.hip"
+      }
+    ],
+    "online_int8_retraining": {
+      "anti_collusion_pass": true,
+      "arithmetic": "100pct_pure_integer_zero_float",
+      "base_falsifier_blake3": "289dd4bf234dd3db52b4bfaada9af4144e2c958e0bafec709fc79c9a2d810d50",
+      "base_prover_blake3": "3db9a45298cf926f9b370527a3cced9dabf9599850b451afff8ee2f526958624",
+      "dataset": {
+        "neg_records": 320,
+        "pos_records": 160,
+        "shard_count": 4,
+        "total_records": 480,
+        "total_samples": 960
+      },
+      "elapsed_ns": 76359917500,
+      "falsifier_finetune": {
+        "epochs_run": 8,
+        "margin_violations_final": 172,
+        "margin_violations_init": 146,
+        "updates_applied": 8
+      },
+      "heldout_val_accuracy": {
+        "final_falsifier_val_bps": 10000,
+        "final_prover_val_bps": 10000,
+        "init_falsifier_val_bps": 10000,
+        "init_prover_val_bps": 10000
+      },
+      "heldout_val_samples": 192,
+      "prover_finetune": {
+        "epochs_run": 8,
+        "margin_violations_final": 21,
+        "margin_violations_init": 22,
+        "updates_applied": 8
+      },
+      "retrained_falsifier_blake3": "7645fac4c0ee229acf62b2d43f3b1613d826f00d333ca28f422d36e54380ddf6",
+      "retrained_falsifier_bytes": 2208448,
+      "retrained_falsifier_params": 2198560,
+      "retrained_falsifier_path": "E:\\math-big-bang-v2\\train_out\\hunt_c\\falsifier_hunt_c_v2.mweights",
+      "retrained_prover_blake3": "9a132878a687b5eb2f46da99c7a99fff7ba7fd127155b5ef3d23f3ab96cb77dc",
+      "retrained_prover_bytes": 2208448,
+      "retrained_prover_params": 2198560,
+      "retrained_prover_path": "E:\\math-big-bang-v2\\train_out\\hunt_c\\prover_hunt_c_v2.mweights",
+      "schema": "HUNT_C_ONLINE_RETRAIN_INT8_V1",
+      "train_samples": 768,
+      "verdict": "PASS",
+      "weights_genuinely_updated": true
+    },
+    "peak_vram_bytes": 3190912,
+    "posthoc_expanded": {
+      "aggregate_holdout_hits": {
+        "HO-CSA32": 5,
+        "HO-FREDKIN": 10,
+        "HO-INET": 152,
+        "HO-MUL5": 0,
+        "HO-POST-LUK3": 1,
+        "HO-REV-CA": 80,
+        "HO-SIGNED-DIGIT": 38
+      },
+      "aggregate_state_counts": {
+        "CLASSICAL_EXACT": 116,
+        "CLASSICAL_VARIANT": 395,
+        "UNRESOLVED_CANDIDATE": 0,
+        "[VERIFIED_TRUE_ALIEN]": 129
+      },
+      "classical_corpus_count": 457,
+      "classical_corpus_sha256": "ab37a8147045f0b050462c9eb4d9334cc02a09fa4527db9dac0ee4bd07a6be29",
+      "per_seed": [
+        {
+          "holdout_hit_counts": {
+            "HO-CSA32": 1,
+            "HO-FREDKIN": 4,
+            "HO-INET": 36,
+            "HO-MUL5": 0,
+            "HO-POST-LUK3": 0,
+            "HO-REV-CA": 18,
+            "HO-SIGNED-DIGIT": 9
+          },
+          "posthoc_out_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\posthoc\\seed_0_expanded_p4.json",
+          "seed_index": 0,
+          "state_counts": {
+            "CLASSICAL_EXACT": 31,
+            "CLASSICAL_VARIANT": 99,
+            "UNRESOLVED_CANDIDATE": 0,
+            "[VERIFIED_TRUE_ALIEN]": 30
+          },
+          "total_entries": 160,
+          "true_alien_count": 30
+        },
+        {
+          "holdout_hit_counts": {
+            "HO-CSA32": 1,
+            "HO-FREDKIN": 3,
+            "HO-INET": 40,
+            "HO-MUL5": 0,
+            "HO-POST-LUK3": 1,
+            "HO-REV-CA": 23,
+            "HO-SIGNED-DIGIT": 10
+          },
+          "posthoc_out_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\posthoc\\seed_1_expanded_p4.json",
+          "seed_index": 1,
+          "state_counts": {
+            "CLASSICAL_EXACT": 31,
+            "CLASSICAL_VARIANT": 102,
+            "UNRESOLVED_CANDIDATE": 0,
+            "[VERIFIED_TRUE_ALIEN]": 27
+          },
+          "total_entries": 160,
+          "true_alien_count": 27
+        },
+        {
+          "holdout_hit_counts": {
+            "HO-CSA32": 1,
+            "HO-FREDKIN": 1,
+            "HO-INET": 36,
+            "HO-MUL5": 0,
+            "HO-POST-LUK3": 0,
+            "HO-REV-CA": 19,
+            "HO-SIGNED-DIGIT": 9
+          },
+          "posthoc_out_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\posthoc\\seed_2_expanded_p4.json",
+          "seed_index": 2,
+          "state_counts": {
+            "CLASSICAL_EXACT": 32,
+            "CLASSICAL_VARIANT": 88,
+            "UNRESOLVED_CANDIDATE": 0,
+            "[VERIFIED_TRUE_ALIEN]": 40
+          },
+          "total_entries": 160,
+          "true_alien_count": 40
+        },
+        {
+          "holdout_hit_counts": {
+            "HO-CSA32": 2,
+            "HO-FREDKIN": 2,
+            "HO-INET": 40,
+            "HO-MUL5": 0,
+            "HO-POST-LUK3": 0,
+            "HO-REV-CA": 20,
+            "HO-SIGNED-DIGIT": 10
+          },
+          "posthoc_out_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\posthoc\\seed_3_expanded_p4.json",
+          "seed_index": 3,
+          "state_counts": {
+            "CLASSICAL_EXACT": 22,
+            "CLASSICAL_VARIANT": 106,
+            "UNRESOLVED_CANDIDATE": 0,
+            "[VERIFIED_TRUE_ALIEN]": 32
+          },
+          "total_entries": 160,
+          "true_alien_count": 32
+        }
+      ],
+      "top_classical_reclassifications": {
+        "CL-AFFINE-F2-3": 16,
+        "CL-CSA32-SWAPPED": 3,
+        "CL-ECA-184": 4,
+        "CL-ECA-226": 4,
+        "CL-FIELD-GF4-MUL": 7,
+        "CL-FREDKIN-CSWAP": 5,
+        "CL-FREDKIN-NPN": 12,
+        "CL-GROUP-Z3": 6,
+        "CL-HEYTING-G4": 16,
+        "CL-KLEENE-K3": 5,
+        "CL-LUKASIEWICZ-3": 11,
+        "CL-MONOID-ZMUL3": 6,
+        "CL-REV2-ECA-053": 3,
+        "CL-REV2-ECA-234": 3,
+        "CL-RING-Z3": 16,
+        "CL-RING-Z4": 23,
+        "CL-SEMIGROUP3-08": 3,
+        "CL-SEMIGROUP3-13": 3,
+        "CL-SEMIGROUP3-20": 52,
+        "CL-SEMIGROUP3-21": 17,
+        "CL-SEMIGROUP3-22": 5,
+        "CL-SEMILAT4-FAN": 10,
+        "CL-SEMILAT4-FORK": 10,
+        "CL-SHIFTREG-ID": 22,
+        "CL-SYM-POPCOUNT-0132": 3,
+        "CL-SYM-POPCOUNT-2130": 3,
+        "CL-TOFFOLI-NPN": 18,
+        "CL-TWOS-COMP-NEG": 29,
+        "HO-INET": 91,
+        "HO-REV-CA": 41
+      },
+      "unique_true_aliens_by_family_stratum": {
+        "CA_LOCAL:S3": 15,
+        "PL_DYADIC:S0": 34,
+        "PL_DYADIC:S1": 29,
+        "PL_DYADIC:S2": 12,
+        "TRACE:S3": 12,
+        "TypedStruct:S1": 17,
+        "TypedStruct:S3": 4
+      },
+      "unique_true_aliens_global": 123
+    },
+    "replay_and_chunk_invariance_v1": {
+      "all_4_kernels_bit_exact": true,
+      "egraph_replay_blake3": "2110fbd2ded531cc0fcb96cb469a8cae2329f279c6066ccf3c4665c605e547dd",
+      "genesis_chunk_b_eq_b4_blake3": "f1906bcf34085e0f357aded137b09551f4bf8100eaae646066324c3d4acc250b",
+      "genesis_replay_blake3": "1d7e97b577272b0f91a0dc53aabf4c3a27467fb4ba55af2459afacb9e8c50d3b",
+      "label": "v1",
+      "lattice_replay_blake3": "feb573701057c61573584aaf9f880d9aed16f59313aee020b854e88756c3f368",
+      "wmma_falsifier_blake3": "7614b6164a5ffcae86cb1d913708f8cbf37450d8c89823efb4fb0d7e133b0287",
+      "wmma_gpu_eq_cpu_and_chunk_exact": true,
+      "wmma_prover_blake3": "ea5b551795f0657e4b5ea5975df363cc3c66438518a27dd794d0a5436ebc979b",
+      "wmma_sublaunches_B": 8,
+      "wmma_sublaunches_B4": 32
+    },
+    "replay_and_chunk_invariance_v2": {
+      "all_4_kernels_bit_exact": true,
+      "egraph_replay_blake3": "2110fbd2ded531cc0fcb96cb469a8cae2329f279c6066ccf3c4665c605e547dd",
+      "genesis_chunk_b_eq_b4_blake3": "00d6a223bb515f1bb5419640d39297322144046ad0678cb34e41223c82997d7f",
+      "genesis_replay_blake3": "ff4bb83852f950b262a0fcd61e503b5ee95c7fa95e3ca5fdd8cd87712e21ada7",
+      "label": "v2",
+      "lattice_replay_blake3": "f9f55e06ff7113ea5cb6f46692b7c2bcb43a9131e51ac159e2bf7703c471719e",
+      "wmma_falsifier_blake3": "daafb35a86f8ba52d6180a300f3e8f6becacf0b2ee02549b8e79d3d7b90f7c05",
+      "wmma_gpu_eq_cpu_and_chunk_exact": true,
+      "wmma_prover_blake3": "a181c9096d5a45dfc01a28de9a61ad5d7fa011f4d04945cade8c53210d349c8c",
+      "wmma_sublaunches_B": 8,
+      "wmma_sublaunches_B4": 32
+    },
+    "seeds": [
+      {
+        "atlas_p1_edges_admitted": 120,
+        "atlas_p2_bridges_admitted": 97,
+        "atlas_p2_pcbo_concepts": 378,
+        "atlas_state_digest": "10298e09e644bc1a24475bee870ae432d246da3da95f8cfd997151233129cdba",
+        "emitted_total": 77610,
+        "epochs_total": 20,
+        "gpsync_t2_total": 26377,
+        "gpu_evals_total": 81920,
+        "mtraj_stage_b_neg": 80,
+        "mtraj_stage_b_pos": 160,
+        "ring2_admitted_theories": 160,
+        "ring2_rn_c99": "81721b3aa0bacfba1b79f62da1cf099c3a0f0fef9504a32d6b7dfd2f82a0a61c",
+        "ring2_rn_rust": "81721b3aa0bacfba1b79f62da1cf099c3a0f0fef9504a32d6b7dfd2f82a0a61c",
+        "ring2_slab_merkle": "32c5e063f8a3cd4e68c395d8d492f938e6c66788bcf86532a0274c31d4b66a7f",
+        "ring2_vm_steps": 286202,
+        "ring2_wal_seq": 1,
+        "seed_digest_hex": "94406ab46284ffac6f8d5430101796b888a021337b3fd2a23d3e9d30209f5778",
+        "seed_index": 0,
+        "seed_u64_hex": "0xacff8462b46a4094",
+        "siv3_cas_check_clean": true,
+        "snapshot_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\snapshots\\seed_0_snapshot.json",
+        "stage_a_pinned_batch_cid": "d2f981373932534ea71d9b9be78dea1fc9a4823376f4cafc1186a06898b028c4",
+        "stage_b_pinned_batch_cid": "90192811d2f2a320f6b85451bd3237ddc18768b043f494fb9273f1f02ebdf685",
+        "unique_gate_t_structs": 7068,
+        "wmma_sublaunches": 152
+      },
+      {
+        "atlas_p1_edges_admitted": 120,
+        "atlas_p2_bridges_admitted": 97,
+        "atlas_p2_pcbo_concepts": 498,
+        "atlas_state_digest": "65d4c25425401be753dc952f063cc0704e68f26b7420fe88cb5906756d4896d6",
+        "emitted_total": 77217,
+        "epochs_total": 20,
+        "gpsync_t2_total": 24809,
+        "gpu_evals_total": 81920,
+        "mtraj_stage_b_neg": 80,
+        "mtraj_stage_b_pos": 160,
+        "ring2_admitted_theories": 160,
+        "ring2_rn_c99": "5cb5ec8d721e2f00426767eaa9da628f47d587e4953e9c5fc648be18ad750674",
+        "ring2_rn_rust": "5cb5ec8d721e2f00426767eaa9da628f47d587e4953e9c5fc648be18ad750674",
+        "ring2_slab_merkle": "e239ec976f2096f23a1c7aa72065e2ffae6594a465de5efe57e375cc2e844d0f",
+        "ring2_vm_steps": 318284,
+        "ring2_wal_seq": 1,
+        "seed_digest_hex": "1e3eb375a11f62d9abcb29cab1eb29aea20957190cf8d0ea78a51c6020d4964f",
+        "seed_index": 1,
+        "seed_u64_hex": "0xd9621fa175b33e1e",
+        "siv3_cas_check_clean": true,
+        "snapshot_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\snapshots\\seed_1_snapshot.json",
+        "stage_a_pinned_batch_cid": "d9287e249d22097008716f476a539bde76dbe612d7e58a4c061ea7ed7e52f871",
+        "stage_b_pinned_batch_cid": "bb8cad1537d7bbe46afe019f864bfccd6e3c8d4cfef0d04b74205c446924a62e",
+        "unique_gate_t_structs": 6405,
+        "wmma_sublaunches": 152
+      },
+      {
+        "atlas_p1_edges_admitted": 120,
+        "atlas_p2_bridges_admitted": 97,
+        "atlas_p2_pcbo_concepts": 383,
+        "atlas_state_digest": "c517a1fc5ab7d7e4391d626a84adaedf9efa810a29e748e57d696ff594f97d0b",
+        "emitted_total": 77491,
+        "epochs_total": 20,
+        "gpsync_t2_total": 26418,
+        "gpu_evals_total": 81920,
+        "mtraj_stage_b_neg": 80,
+        "mtraj_stage_b_pos": 160,
+        "ring2_admitted_theories": 160,
+        "ring2_rn_c99": "8a7c29719e9ec1a86c2877ce9417fac953025b6b34682d6ceb9bf2d950e4b91e",
+        "ring2_rn_rust": "8a7c29719e9ec1a86c2877ce9417fac953025b6b34682d6ceb9bf2d950e4b91e",
+        "ring2_slab_merkle": "22c1aeb1b81e46dbb2e9d70677969a5f14ea5e6864833472cb97d182c90bf801",
+        "ring2_vm_steps": 297316,
+        "ring2_wal_seq": 1,
+        "seed_digest_hex": "90da5d1679f048625dfb348fd37cba972db78e230dad6fa355fe6e650170af7c",
+        "seed_index": 2,
+        "seed_u64_hex": "0x6248f079165dda90",
+        "siv3_cas_check_clean": true,
+        "snapshot_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\snapshots\\seed_2_snapshot.json",
+        "stage_a_pinned_batch_cid": "487b58de70415c7f341d173faf4bd4e4fb95366dae02e35b5585a65f0441ffc7",
+        "stage_b_pinned_batch_cid": "45e786b96ed22bc7b79abc2f984d735a45947a1f589939e3ac116a270df73702",
+        "unique_gate_t_structs": 7216,
+        "wmma_sublaunches": 152
+      },
+      {
+        "atlas_p1_edges_admitted": 120,
+        "atlas_p2_bridges_admitted": 97,
+        "atlas_p2_pcbo_concepts": 381,
+        "atlas_state_digest": "b9a6687887ea2b5fd99aa80a9d39b99ccbce73f6461f4de17025e0d8800b8030",
+        "emitted_total": 77727,
+        "epochs_total": 20,
+        "gpsync_t2_total": 25341,
+        "gpu_evals_total": 81920,
+        "mtraj_stage_b_neg": 80,
+        "mtraj_stage_b_pos": 160,
+        "ring2_admitted_theories": 160,
+        "ring2_rn_c99": "176f30ed29f6d2a7a3a5e0dc2c32a711ed860c66a91d3e2fbafb555ee58c5cb1",
+        "ring2_rn_rust": "176f30ed29f6d2a7a3a5e0dc2c32a711ed860c66a91d3e2fbafb555ee58c5cb1",
+        "ring2_slab_merkle": "4b9e2efedf05372fd2b844a4592151b4895704a2529d049312280d65f4d4b2c3",
+        "ring2_vm_steps": 310780,
+        "ring2_wal_seq": 1,
+        "seed_digest_hex": "4c0a882d84b1f873f2a7ee7645bb49a72864d678695fe48f40481750a3d5833a",
+        "seed_index": 3,
+        "seed_u64_hex": "0x73f8b1842d880a4c",
+        "siv3_cas_check_clean": true,
+        "snapshot_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\snapshots\\seed_3_snapshot.json",
+        "stage_a_pinned_batch_cid": "b42819e99d864671bb5ceba2a1d6713d414597cdd4d3fae628588397585e4426",
+        "stage_b_pinned_batch_cid": "ffbd08c86b61849910006320abe73f4e046d0d9f8ec713552783538211a7d902",
+        "unique_gate_t_structs": 6640,
+        "wmma_sublaunches": 152
+      }
+    ],
+    "sleep_consolidation_cycle_1": {
+      "all_claim_cids_identical": true,
+      "all_opposite_ccx_c99_eq_rust": true,
+      "delta_mdl_nodes": 2080,
+      "search_launches": 0,
+      "total_egraph_steps_saved": 8,
+      "total_nodes_after": 6480,
+      "total_nodes_before": 8560
+    },
+    "sleep_consolidation_cycle_2": {
+      "all_claim_cids_identical": true,
+      "all_opposite_ccx_c99_eq_rust": true,
+      "delta_mdl_nodes": 1664,
+      "search_launches": 0,
+      "total_egraph_steps_saved": 8,
+      "total_nodes_after": 5184,
+      "total_nodes_before": 6848
+    },
+    "slot_vram_limit_bytes": 6442450944,
+    "totals": {
+      "atlas_p1_edges_total": 480,
+      "atlas_p2_bridges_total": 388,
+      "evolutionary_epochs": 80,
+      "gpu_candidate_evaluations": 327680,
+      "ring2_admitted_theories": 640,
+      "seeds": 4,
+      "sleep_total_delta_mdl_nodes": 3744,
+      "sleep_total_egraph_steps_saved": 16,
+      "wmma_sublaunches_total": 608
+    }
+  },
+  "objective_c3_universal_infinite_theorems": {
+    "all_audits_zero_axioms_zero_dead_slices_zero_free_hyps": true,
+    "all_opposite_ccx_c99_eq_rust": true,
+    "distinct_alien_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10"
+    ],
+    "distinct_true_aliens_proved": 10,
+    "elapsed_ns": 11573151100,
+    "module_a_slabs": 11,
+    "module_b_cubical_slabs": 10,
+    "theorems": [
+      {
+        "alien_canon_class_cid": "e75fdc391c53d7580bfd0e97d9ee258b8ada0ad16358b605a27d7970316ba368",
+        "alien_family_stratum": "CA_LOCAL:S3",
+        "alien_id": "A01",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "8289e269b39623df425a11c0f61e7b1ab72989ba7d419706e300e2a90fdf54f8",
+          "8e9540a721288fb047e3354b2df5cebf7a63cc657a93b37ebeab47dcfdd2bcd0",
+          "a65d2d40a7fba9b8d1269bc6b59e955ec5c94b13503811ec8b7d13da0deedcfc",
+          "7854e4810df96275871e6aadaeee79279729596f99288ea3ce4eca980042fc9c",
+          "09d563ff2848c1f76834cd575f514862627897a83efa761b49cc1bf48391aa6f",
+          "51250abd78e4dfb0b040a3238c3537c1f83ce4b46911bb90356bfb9f6f0ac2bf"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "48df4f803f6c30335251a3a5397d368abb3473a2b2c01975a4f85a2f12294909",
+        "module": "A",
+        "item_count": 6,
+        "item_names": [
+          "T01_A01_modA_order10_periodicity_order_10_closure",
+          "T01_A01_modA_order10_periodicity_forall_n_order_10_periodicity",
+          "T01_A01_modA_order10_periodicity_not_order_1_witness",
+          "T01_A01_modA_order10_periodicity_not_order_2_witness",
+          "T01_A01_modA_order10_periodicity_not_order_5_witness",
+          "T01_A01_modA_order10_periodicity_non_affine_gf2_witness"
+        ],
+        "nonce": "247f517661fdd4e3fa4adcf63bd6bc3e",
+        "parity_exact": true,
+        "r_n": "6cc4f6201f23ad8194a10456375a19479219cf14caf810f19cb5e5c65507a3e2",
+        "slab_blake3": "068f15cd6909f13a73f4e06fc929e2934e6f14d44f2376a125866b630a3d5bcb",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T01_A01_modA_order10.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T01_A01_modA_order10_periodicity",
+        "vm_steps": 0,
+        "wall_ns": 27339100
+      },
+      {
+        "alien_canon_class_cid": "e75fdc391c53d7580bfd0e97d9ee258b8ada0ad16358b605a27d7970316ba368",
+        "alien_family_stratum": "CA_LOCAL:S3",
+        "alien_id": "A01",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "c901f4091c8c342a0bb359ceaf72d05316145ed10b1ef634f98a20b794132fde"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "e6f956b3f2eddb2f430479483767a0f1f7a251d6fe773a64a995713957d4a843",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T02_A01_modB_im_bisim_5cycle_im_bisim_orbit_cycle_p5"
+        ],
+        "nonce": "5d1aa9ae258cd3bebcde4aa2c492af66",
+        "parity_exact": true,
+        "r_n": "8864df26a7695c45dce9a5b833af624beb5215542bd43e1dcdaa64d6640ed481",
+        "slab_blake3": "23d8368dddaef3fd79c71b794f76c927c9bc9f8355ccfc031644b76b63487230",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T02_A01_modB_bisim5.slab",
+        "theorem_family": "CUBICAL_STREAM_IM_BISIM_BIT3",
+        "theorem_id": "T02_A01_modB_im_bisim_5cycle",
+        "vm_steps": 0,
+        "wall_ns": 68699100
+      },
+      {
+        "alien_canon_class_cid": "eccf96caa5fb9f8b98ca316b140df4b7fa820df135f8fef839dba8856ba1e68d",
+        "alien_family_stratum": "CA_LOCAL:S3",
+        "alien_id": "A02",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "d5d68f9fb9ff368aeaeaa8e2020fd2b2997e6f4179053348e8d8190096df310c",
+          "a7fca65358239540fa7ffa8c920d4a50842a9df2f4e460ea00e35b9b3e29b4c4",
+          "3d15be8ea91a3b133078bff258ead0c048a75267589a14732da5d26c847108d8",
+          "bd935c49aeb3739125cce1ba9b39726d84a3181e9d990796d4c125c3ad89c8ef",
+          "e6acb8da856888c14d8b4033d3967028a0e5e669da2d5fce6dc07226eb52aecf",
+          "8b2cf7ca1c7f425a93be6c7977a2f25d22825a842ff992093f4ee1fc4a6c7bef"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "666d4b5e1cf40a88f93409c673715dd9617d7fc11afff2a5e713221b13bad5b5",
+        "module": "A",
+        "item_count": 6,
+        "item_names": [
+          "T03_A02_modA_order6_periodicity_order_6_closure",
+          "T03_A02_modA_order6_periodicity_forall_n_order_6_periodicity",
+          "T03_A02_modA_order6_periodicity_not_order_1_witness",
+          "T03_A02_modA_order6_periodicity_not_order_2_witness",
+          "T03_A02_modA_order6_periodicity_not_order_3_witness",
+          "T03_A02_modA_order6_periodicity_non_affine_gf2_witness"
+        ],
+        "nonce": "c171bd5422c9fd86551b3dc1405ebb4c",
+        "parity_exact": true,
+        "r_n": "9fe64281675074c83b9edcf5879938e3f14707ba5c1b9485d64e9435266a28f3",
+        "slab_blake3": "7671c3dfcbaa6255590254e33b29fef7f2f791f7210314527b6ed636a6aeec13",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T03_A02_modA_order6.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T03_A02_modA_order6_periodicity",
+        "vm_steps": 0,
+        "wall_ns": 26042800
+      },
+      {
+        "alien_canon_class_cid": "eccf96caa5fb9f8b98ca316b140df4b7fa820df135f8fef839dba8856ba1e68d",
+        "alien_family_stratum": "CA_LOCAL:S3",
+        "alien_id": "A02",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "c1d06a55c3b15049992b3f76f035ea885fb31e300bf865ffea141a516bbf121e"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "690f7fbad6f526bdc3fcda77c9edb6475f75d9cc32929d1f1a2d56b9ce4dc31d",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T04_A02_modB_im_bisim_6cycle_im_bisim_orbit_cycle_p6"
+        ],
+        "nonce": "29af4e97b7b8592170a8f5d06a1a8660",
+        "parity_exact": true,
+        "r_n": "2f43ee366a6c7be4aab6bf8d8cf4406bb5f42a5003c9dabb81fb1bad5336c1dd",
+        "slab_blake3": "461db951d9678afc49ede3350e676a7f997dbcfb29b3568d0146fe4ce4bca08f",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T04_A02_modB_bisim6.slab",
+        "theorem_family": "CUBICAL_STREAM_IM_BISIM_BIT3",
+        "theorem_id": "T04_A02_modB_im_bisim_6cycle",
+        "vm_steps": 0,
+        "wall_ns": 69094600
+      },
+      {
+        "alien_canon_class_cid": "a980e1381840080851edf840c9e5648698dc4f97ead08f5421bc2ccc7e3439a5",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A03",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "f2330911a7187318cabe5d7d6a864bc77663a5e2cfb34c281514f8646b7d0239",
+          "d09dadbed08d72fd9a9585dd24aba0e5a7bf0923c4c37e850ae7a56a14eb9580",
+          "c361fb141b287cad56db2675c90c4d049b3407dbdd9b00790d5b8af66a1fd9a3",
+          "191d441465f93f38fd4535d4d4a6cec29b8353c35ea28c0fa19fd0243dc6b3b8"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "4e6b132f64e935e23501d0c574cdca74c395dfb66974aa19c38dd925ce2ae62b",
+        "module": "A",
+        "item_count": 4,
+        "item_names": [
+          "T05_A03_modA_involution_period2_order_2_closure",
+          "T05_A03_modA_involution_period2_forall_n_order_2_periodicity",
+          "T05_A03_modA_involution_period2_not_order_1_witness",
+          "T05_A03_modA_involution_period2_non_affine_gf2_witness"
+        ],
+        "nonce": "9f3b655a75867618af62d2a50860198c",
+        "parity_exact": true,
+        "r_n": "9b38ef917e6ef6fd24bf3d7ce53c3f97667edb5341d1def840c68a851973b41f",
+        "slab_blake3": "20b6aca4dc4004594c9bbd053d52c88ce1cc5baf29f923ff768634bac35236d8",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T05_A03_modA_order2.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T05_A03_modA_involution_period2",
+        "vm_steps": 0,
+        "wall_ns": 24276000
+      },
+      {
+        "alien_canon_class_cid": "a980e1381840080851edf840c9e5648698dc4f97ead08f5421bc2ccc7e3439a5",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A03",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "b0f451bcb21e373f08fd5e5e410415adf235721acd0a4fa855c211ce00d24897",
+          "7bd8cbc4659a86d8b683e2211cdf9e21a35c49e3cd9675fc020a67e6eba90b67",
+          "3eb1b23dac0c84400269ea174285fe959b5a68393bf58a147ddbcfcd20d037fc"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "cafbe5d212ac668630f5b636a3b17bbfdc1608748a2983e670ea266a3f4f708e",
+        "module": "B",
+        "item_count": 3,
+        "item_names": [
+          "T06_A03_modB_univalence_ua_s1_cubical_equiv",
+          "T06_A03_modB_univalence_ua_s1_ua_transport_computes_f",
+          "T06_A03_modB_univalence_ua_s1_alien_s1_monodromy_nontrivial"
+        ],
+        "nonce": "d92afcdef27c23aa424aeea222feaa82",
+        "parity_exact": true,
+        "r_n": "cda7e3d1b742cb612733b6c36c431bbd694bdfd0db24b4486034b39dfd17d380",
+        "slab_blake3": "d10e376012d83a79eb3b107536219dc561ebbc9919986d581a6ff33cf7b56253",
+        "slab_bytes": 24576,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T06_A03_modB_ua.slab",
+        "theorem_family": "CUBICAL_UNIVALENCE_UA_MONODROMY",
+        "theorem_id": "T06_A03_modB_univalence_ua_s1",
+        "vm_steps": 0,
+        "wall_ns": 978974600
+      },
+      {
+        "alien_canon_class_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A04",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "0fad0dc670ce9fa44fab9656b4923ddb3b27db8bf05ecf75c43928ba911a92ba",
+          "25e489c40f484cc40f6739a795b5116f302691621d3bb6f36ae3c8e6be92d868",
+          "ee7740802db7ff75571d27f686757e750feb7a0a3dad6f8e4526f7a563d9811b"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "0f953fce687b2ad4afdd3b2febacb1245e652e76b1c88e27b170b55411fd7189",
+        "module": "A",
+        "item_count": 3,
+        "item_names": [
+          "T07_A04_modA_spacetime_mass_cell_forall_t_mass_conservation",
+          "T07_A04_modA_spacetime_mass_spacetime_2d_mass_conservation",
+          "T07_A04_modA_spacetime_mass_non_affine_gf2_witness"
+        ],
+        "nonce": "120b8a75ef613c490c0d7abe9b8262a2",
+        "parity_exact": true,
+        "r_n": "33c91abde86bb19d504b4dc10888afbba24d20eee264f6d7339a1f043add6756",
+        "slab_blake3": "7d2ac0ac662e02952b2b1f3bef8f809ad3824d24536ff94e6fff6ca9cb53c09b",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T07_A04_modA_mass2d.slab",
+        "theorem_family": "MOD_A_CA_SPACETIME_MASS_CONSERVATION",
+        "theorem_id": "T07_A04_modA_spacetime_mass",
+        "vm_steps": 0,
+        "wall_ns": 26753100
+      },
+      {
+        "alien_canon_class_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A04",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "71bda9b31bccc9d6f01895f880b87ac2de1991a0e062414b6d651f160a66f9a6",
+          "80e6abc5362966f0c5f92b9b1fb612fe91eed23783730ef0944e7a5e97fa5b31",
+          "28b8edd190c5bb487cfff7284d308295f50c9f0ac51b79ad26d563466e1c4693",
+          "ee7740802db7ff75571d27f686757e750feb7a0a3dad6f8e4526f7a563d9811b"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "175530b61b7c0efcc98b8d6ce790ca4bee3d6a74574b6c5aebdddbd98b007a7e",
+        "module": "A",
+        "item_count": 4,
+        "item_names": [
+          "T08_A04_modA_order3_periodicity_order_3_closure",
+          "T08_A04_modA_order3_periodicity_forall_n_order_3_periodicity",
+          "T08_A04_modA_order3_periodicity_not_order_1_witness",
+          "T08_A04_modA_order3_periodicity_non_affine_gf2_witness"
+        ],
+        "nonce": "ee72a77c5c0a58c60c8e26b39deae80d",
+        "parity_exact": true,
+        "r_n": "9619bd4894998dd55ad68bde99afc5681f1211006027c5993427c40473a65a8b",
+        "slab_blake3": "684daa025e07431f5e412e249d94bb865ea770eccca309e6b26d53f56b53e7c1",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T08_A04_modA_order3.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T08_A04_modA_order3_periodicity",
+        "vm_steps": 0,
+        "wall_ns": 33465100
+      },
+      {
+        "alien_canon_class_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A04",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "01412048e46c09e1cefc46c3040437032956c2af2b726edc519f9f933ce0dae6",
+          "13b1ef45a46f90f86f36bd22f2f4800714b5eb2d54356cb94193449818900e21",
+          "d2f6128117a76ca347529014e75a06de9a29a0bcf26de84c406d4888f4e37a75"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "f1fa650f67e07945e7b421d900100e69f1f5eded08d8408f89fcb58fe73444db",
+        "module": "B",
+        "item_count": 3,
+        "item_names": [
+          "T09_A04_modB_setquot_descent_setquot_step_invariance",
+          "T09_A04_modB_setquot_descent_setquot_forall_n_invariance",
+          "T09_A04_modB_setquot_descent_setquot_observable_forall_n"
+        ],
+        "nonce": "f2f4d103a22218197b11c082ddcdbb32",
+        "parity_exact": true,
+        "r_n": "52238fa98c24229f3fefed410b9f44efa204dd27dbd52fbd7f319bc3ffe249e1",
+        "slab_blake3": "2ae696ae2c4455c6d220e0d097549147adf9bca5b9d16fcb185e46e31e1c3383",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T09_A04_modB_setquot.slab",
+        "theorem_family": "CUBICAL_SETQUOT_CONSERVATION_DESCENT",
+        "theorem_id": "T09_A04_modB_setquot_descent",
+        "vm_steps": 0,
+        "wall_ns": 242156100
+      },
+      {
+        "alien_canon_class_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A04",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "3365bffc1797d6deb9df16ec13931ecfa5840839c57957e99ce2ddbb02765842"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "2d3f3eb8705f6a3b364a32f278ae0404c9a1b8cf590ebe04b629ad05b22ce6fc",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T10_A04_modB_im_bisim_3cycle_im_bisim_orbit_cycle_p3"
+        ],
+        "nonce": "9f11c48e40dbe6fc921e4e19eb6d7cfc",
+        "parity_exact": true,
+        "r_n": "12ac7fdca5a21de8c29217a620e75ad2cf4e90901720518cde2bf0d39e1f12ce",
+        "slab_blake3": "a8c0304195e0cdf19068b08c8912dbdc76c0a102f02a90e5775b699fbacc3bfc",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T10_A04_modB_bisim3.slab",
+        "theorem_family": "CUBICAL_STREAM_IM_BISIM_BIT3",
+        "theorem_id": "T10_A04_modB_im_bisim_3cycle",
+        "vm_steps": 0,
+        "wall_ns": 29247000
+      },
+      {
+        "alien_canon_class_cid": "e984166767394e6def012df5a46e08bb6353fc062fdec5f7e02d137fd33f99c4",
+        "alien_family_stratum": "TypedStruct:S3",
+        "alien_id": "A05",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "74874b7462da71d93302316848f74d3f77a1de3e2ed7077a0ef862bd3d011c02",
+          "7cf7c2b0e283024936c9ec14632d50ec79f6192a34c726afd5d55a217bd15c3b",
+          "ce27ccc804362471a12716e949463c29d01c95b36d45ea3fce901d34e46ad70a"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "6e615c67df05287d4e8a29ee2fc1a9d930faf36905b9e0ac2676a2492968bf83",
+        "module": "A",
+        "item_count": 3,
+        "item_names": [
+          "T11_A05_modA_spacetime_mass_cell_forall_t_mass_conservation",
+          "T11_A05_modA_spacetime_mass_spacetime_2d_mass_conservation",
+          "T11_A05_modA_spacetime_mass_non_affine_gf2_witness"
+        ],
+        "nonce": "fdfe6d48a1f5eca47496e91ae2c0d1bc",
+        "parity_exact": true,
+        "r_n": "56292915a8818057b46fa0fb1ada2d54530c55eab47a827cbd2a52c79a1c24c4",
+        "slab_blake3": "4fee80c9486eab894773eb9b13395b73684ebfbce9c8d135127e64e7dfb9b37e",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T11_A05_modA_mass2d.slab",
+        "theorem_family": "MOD_A_CA_SPACETIME_MASS_CONSERVATION",
+        "theorem_id": "T11_A05_modA_spacetime_mass",
+        "vm_steps": 0,
+        "wall_ns": 28201700
+      },
+      {
+        "alien_canon_class_cid": "e984166767394e6def012df5a46e08bb6353fc062fdec5f7e02d137fd33f99c4",
+        "alien_family_stratum": "TypedStruct:S3",
+        "alien_id": "A05",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "2c1920d03c50ed4583bdaf37fda1041938eaa19380580081edab1f30b685e14d",
+          "65458ec4b08ebec946abb9638d15d367d6d6a9e955c4446e89a364a0ae574b0a",
+          "5ddd1094295c19d39e60896350649abdff69e72e8ba06f405981aea1e8674c06"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "b9267ea02a43595150cddef36308b43e3933ea28465356fa9566f8c2748ae67c",
+        "module": "B",
+        "item_count": 3,
+        "item_names": [
+          "T12_A05_modB_setquot_descent_setquot_step_invariance",
+          "T12_A05_modB_setquot_descent_setquot_forall_n_invariance",
+          "T12_A05_modB_setquot_descent_setquot_observable_forall_n"
+        ],
+        "nonce": "2ece70e084db3ea011bdc07fbd67028b",
+        "parity_exact": true,
+        "r_n": "07668726039f4545420c9c4abd73801cec90a2859ca8ff384ffa7ac0de87be65",
+        "slab_blake3": "99a21e3f505186151e18b5f1ed1fdfeaadc1b34d9b88df7ac3daafb76d0152a8",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T12_A05_modB_setquot.slab",
+        "theorem_family": "CUBICAL_SETQUOT_CONSERVATION_DESCENT",
+        "theorem_id": "T12_A05_modB_setquot_descent",
+        "vm_steps": 0,
+        "wall_ns": 249887500
+      },
+      {
+        "alien_canon_class_cid": "f020ff9050c23f9320bde5a5a9de385ef754b016f17f40070c4822db1fc42a49",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A06",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "7db39bf4bc9ec6a9bf9c43cc4f33291a8bb68c6a80925ecde4c8beb3528abfab",
+          "f500c8e058d45ae1a7fe0bc0c0f97646dc7ff0fa314ef41007db559a6935c5ad",
+          "c4e617d3c2285e2cfef9b3324792b4f7d1cab59b77403118fab8902e53c0a9b4",
+          "f33ca63794055559f252884c4da24dbbba895af7eed5edf8d2f8459ec237b89a"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "69aca77691c1bb6893e60274adc68b290081b318d9f203d4c019b956d3424672",
+        "module": "A",
+        "item_count": 4,
+        "item_names": [
+          "T13_A06_modA_aswap3_order2_order_2_closure",
+          "T13_A06_modA_aswap3_order2_forall_n_order_2_periodicity",
+          "T13_A06_modA_aswap3_order2_not_order_1_witness",
+          "T13_A06_modA_aswap3_order2_non_affine_gf2_witness"
+        ],
+        "nonce": "30e366e701dc0246b861932620d5758f",
+        "parity_exact": true,
+        "r_n": "f5b2f2cd4ecfa60ec2f08e24df01eda161511ba558ebad62122a079f63278ed4",
+        "slab_blake3": "e681ed0a8fd7f6370ce37955bf594855e994c6944805f813e63352fe7b95fbb2",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T13_A06_modA_order2.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T13_A06_modA_aswap3_order2",
+        "vm_steps": 0,
+        "wall_ns": 23634900
+      },
+      {
+        "alien_canon_class_cid": "f020ff9050c23f9320bde5a5a9de385ef754b016f17f40070c4822db1fc42a49",
+        "alien_family_stratum": "TRACE:S3",
+        "alien_id": "A06",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "b0f451bcb21e373f08fd5e5e410415adf235721acd0a4fa855c211ce00d24897",
+          "1eb7f93fee2c0ab24c97b4a71af08a2aa884b7f70cb7307e3cb9ad72f508a566",
+          "3eb1b23dac0c84400269ea174285fe959b5a68393bf58a147ddbcfcd20d037fc"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "4237cf4818c8cdd7d4d9061baf2d2cd4bb2a99c1902782fb0c0c28a870312bda",
+        "module": "B",
+        "item_count": 3,
+        "item_names": [
+          "T14_A06_modB_aswap3_ua_s1_cubical_equiv",
+          "T14_A06_modB_aswap3_ua_s1_ua_transport_computes_f",
+          "T14_A06_modB_aswap3_ua_s1_alien_s1_monodromy_nontrivial"
+        ],
+        "nonce": "216b2ebfde74cbb8732b68ffdea3190a",
+        "parity_exact": true,
+        "r_n": "289a1e74c4dcf92da74676368cfb210fc4e7fb54589e1f84f2df7f54790d9f51",
+        "slab_blake3": "bc26fa158849daa4de839ccc221e73c0715627810c3fb817f6f3677c8c3ad95b",
+        "slab_bytes": 24576,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T14_A06_modB_ua.slab",
+        "theorem_family": "CUBICAL_UNIVALENCE_UA_MONODROMY",
+        "theorem_id": "T14_A06_modB_aswap3_ua_s1",
+        "vm_steps": 0,
+        "wall_ns": 978617400
+      },
+      {
+        "alien_canon_class_cid": "c2fe1c040c55c460733c3f2e970782115b7638fc12c9193a73338e9fa2382bf8",
+        "alien_family_stratum": "TypedStruct:S3",
+        "alien_id": "A07",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "edd7f1f757fb24eb4ca1490651a481abb82ace7a0a2438081da5e8bb2fd94ffb",
+          "519cccb6cf4f205446f6369d1efd88ca78aa90db7d395d3466aa8648519f5203",
+          "2f1a16d62943f85cb3371031e8054a9c8a9b7eda8ef5a5f220aa6d7fde7ab2da",
+          "0159c253ffd7c839e2867759035fe7e38ce03d27a88b870b612596ab944e2866"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "ffcc3232db88d23816deda3d0df413bf88ac3e9743b125ff3bc054b20f3966ef",
+        "module": "A",
+        "item_count": 4,
+        "item_names": [
+          "T15_A07_modA_rainbow_order2_order_2_closure",
+          "T15_A07_modA_rainbow_order2_forall_n_order_2_periodicity",
+          "T15_A07_modA_rainbow_order2_not_order_1_witness",
+          "T15_A07_modA_rainbow_order2_non_affine_gf2_witness"
+        ],
+        "nonce": "cd87f16a62fb521cefe6b2d4c1110dcc",
+        "parity_exact": true,
+        "r_n": "b407e83ec9ec7b480c2dfe0a787ff3f6d160cebccc9de17465814194d89798ee",
+        "slab_blake3": "70b7f55b4d6957f8dc79705b458a8bba50cac31f06481eb3a69573e31b0cabb6",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T15_A07_modA_order2.slab",
+        "theorem_family": "MOD_A_ORDER_D_ITERATION_PERIODICITY",
+        "theorem_id": "T15_A07_modA_rainbow_order2",
+        "vm_steps": 0,
+        "wall_ns": 23325400
+      },
+      {
+        "alien_canon_class_cid": "8edd42d06d055ecd3aa252e40c0dedfbd43880543ba64a6a85d1ce62df0fcd7a",
+        "alien_family_stratum": "TypedStruct:S1",
+        "alien_id": "A08",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "25b78e3f757eb91d43f240245f31fc6287d5a3f39696026b100b02055b8a8658",
+          "b37fa597fe04e330dac7da0771d4a0aed61cafa500d44c0fb6a5b566418f0a29",
+          "d5c77b33eb5e6a49c7a9cc10202d15ae8cc04ff55b1139375b1f86a8cfff731c",
+          "1d43aea155024e04be453f0c70e768c2fed50534cd63d4da0e528ee0286363f3",
+          "e2435ee4b36f0026cd50e4a50bb4a83fa7d890273c6a7f5a297380e8af9c3e8b",
+          "cc152bfc9c252f0afdf084bee58504388ab2481e8d181146f80e2857a7f3e19a",
+          "0bf298e17649021ea89523581dac634679604d1e601d53ae6b359c59b955f232",
+          "6149627acc336d085d4afbdbbe7b9e36a22516695807def044710e3748e8bc9b"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "c7e474baee8267d82e4b285db90f184a157f012afc6348fd0347ffd2cd3d2557",
+        "module": "A",
+        "item_count": 8,
+        "item_names": [
+          "T16_A08_modA_lsd_band_monoid_op0_involution",
+          "T16_A08_modA_lsd_band_monoid_op1_idempotent",
+          "T16_A08_modA_lsd_band_monoid_op1_unit_0",
+          "T16_A08_modA_lsd_band_monoid_op1_associative",
+          "T16_A08_modA_lsd_band_monoid_op1_left_self_distributive",
+          "T16_A08_modA_lsd_band_monoid_op1_non_commutative_witness",
+          "T16_A08_modA_lsd_band_monoid_op2_forall_n_x_power_period_2_pre_2",
+          "T16_A08_modA_lsd_band_monoid_op2_non_associative_witness"
+        ],
+        "nonce": "3ee015898931ad27783ace7760f243ed",
+        "parity_exact": true,
+        "r_n": "5e340f36607eaa2c37c2ed8ccbe760ecec5dfae1d05ac515ce172a60c42fb0ec",
+        "slab_blake3": "469415f6e7263d3e7d1a5802449ced266cc024be6b1a0d94fea50586d5e96e56",
+        "slab_bytes": 12288,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T16_A08_modA_band.slab",
+        "theorem_family": "MOD_A_MULTIOP_NONCLASSICAL_BAND_MONOID_N4",
+        "theorem_id": "T16_A08_modA_lsd_band_monoid",
+        "vm_steps": 0,
+        "wall_ns": 50505200
+      },
+      {
+        "alien_canon_class_cid": "7fafc75fc58dc65bbe10b25d52892f5b19d3d868d23dcbd238fa07d1202dc2f6",
+        "alien_family_stratum": "PL_DYADIC:S1",
+        "alien_id": "A09",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "71f60a7a160968566ee84a219e0b1f2a094bec4485924f933d0c785c740042b6",
+          "8fae3e6a56fa986e38a1894fe160b6bc04d6af2b6b18b0b142666db6696ab723"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "d4615bcb5ee17f6ea7a0f84603bf91cddd862fe1ee5d0e115a55e9c10b7303d6",
+        "module": "A",
+        "item_count": 2,
+        "item_names": [
+          "T17_A09_modA_chiral_p6_bounded_forall_n_exact_orbit",
+          "T17_A09_modA_chiral_p6_bounded_forall_n_global_boundedness"
+        ],
+        "nonce": "62edf7ac03b566317a1f1f50312808e4",
+        "parity_exact": true,
+        "r_n": "d719fc7136f829d29cc7309aa93219f58788253352c26bbe3ce27ff0a2f087de",
+        "slab_blake3": "5b42c9d47eda63caeaca1e3b0c11304588603bd81ed905373bdd432a759b604b",
+        "slab_bytes": 8192,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T17_A09_modA_p6.slab",
+        "theorem_family": "MOD_A_PL_DYADIC_FORALL_N_BOUNDED",
+        "theorem_id": "T17_A09_modA_chiral_p6_bounded",
+        "vm_steps": 0,
+        "wall_ns": 28413200
+      },
+      {
+        "alien_canon_class_cid": "7fafc75fc58dc65bbe10b25d52892f5b19d3d868d23dcbd238fa07d1202dc2f6",
+        "alien_family_stratum": "PL_DYADIC:S1",
+        "alien_id": "A09",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "e24bb34cca7a8d21e769a12d23a279844acfca7a90df058c7a31dbc4339278cd"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "1656c26df39307afabeaf10f8d000c3044f626e0d8c850c88b931e391e9b505d",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T18_A09_modB_chiral_p6_bisim_pl_dyadic_im_bisim_p6"
+        ],
+        "nonce": "1cea52bc26bf5590bfd3b5ea1d68342c",
+        "parity_exact": true,
+        "r_n": "d42c726fbdb373e1e8f7cecc1bd427b206543c079af31d3324b3453192676cde",
+        "slab_blake3": "16f5cdeb182ba96b25237361de7c518622a0007b076d2227b2576ac51515a8f4",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T18_A09_modB_p6_bisim.slab",
+        "theorem_family": "CUBICAL_PL_DYADIC_STREAM_IM_BISIM",
+        "theorem_id": "T18_A09_modB_chiral_p6_bisim",
+        "vm_steps": 0,
+        "wall_ns": 35804500
+      },
+      {
+        "alien_canon_class_cid": "7fafc75fc58dc65bbe10b25d52892f5b19d3d868d23dcbd238fa07d1202dc2f6",
+        "alien_family_stratum": "PL_DYADIC:S1",
+        "alien_id": "A09",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "c3498df40f71d4fed9ddc5e4a6eed8ff4d4129dda7a6f70f8616d617262a4609"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "9235f410f2ac6365eeb323e71336f5e81b8f05f02151507990424c8ece367b3e",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T19_A09_modB_chiral_p2_bisim_pl_dyadic_im_bisim_p2"
+        ],
+        "nonce": "003736f6d0e9716984714127ca061373",
+        "parity_exact": true,
+        "r_n": "e5d65d6450b264ff76ae5ec68cfd555a06acabab6c10800c64f8494319cd6f01",
+        "slab_blake3": "100ebe25523a59712ca5a3e906d385acc1a2f96e9fef7a711f9fd56dc7133301",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T19_A09_modB_p2_bisim.slab",
+        "theorem_family": "CUBICAL_PL_DYADIC_STREAM_IM_BISIM",
+        "theorem_id": "T19_A09_modB_chiral_p2_bisim",
+        "vm_steps": 0,
+        "wall_ns": 33775900
+      },
+      {
+        "alien_canon_class_cid": "7ee7c9f174736837ee44f614dc99df03960def50a7c390358bf9b24f6636b615",
+        "alien_family_stratum": "PL_DYADIC:S1",
+        "alien_id": "A10",
+        "axiom_mask": 0,
+        "caps": 0,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "ad7579f05c7260edb61e2bc3e66319bbb705c2f45a50c91c0a832acb747737e0",
+          "cbc7f6576632f799d403a0500cd4c7b9ccabeef00330abef6aeecc75b01d1509"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "f94503cc2ca7b03536ecd7c7dcfa18eb28c8b6ca3a645577361aff5daecd8235",
+        "module": "A",
+        "item_count": 2,
+        "item_names": [
+          "T20_A10_modA_chiral_p8_bounded_forall_n_exact_orbit",
+          "T20_A10_modA_chiral_p8_bounded_forall_n_global_boundedness"
+        ],
+        "nonce": "d83e69a8843af28fd4b110724b458b09",
+        "parity_exact": true,
+        "r_n": "a1c3aefcece762b183095f8a49645e1a61c0a25ab32310d28f455b968612e7af",
+        "slab_blake3": "ceb697ec598f46e5cf9639e7f19bf3b650b9cd549965ffec0e368b7ae9be14d7",
+        "slab_bytes": 8192,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T20_A10_modA_p8.slab",
+        "theorem_family": "MOD_A_PL_DYADIC_FORALL_N_BOUNDED",
+        "theorem_id": "T20_A10_modA_chiral_p8_bounded",
+        "vm_steps": 0,
+        "wall_ns": 29260300
+      },
+      {
+        "alien_canon_class_cid": "7ee7c9f174736837ee44f614dc99df03960def50a7c390358bf9b24f6636b615",
+        "alien_family_stratum": "PL_DYADIC:S1",
+        "alien_id": "A10",
+        "axiom_mask": 0,
+        "caps": 1,
+        "ccx_c99": "0x00ff",
+        "ccx_rust": "0xff00",
+        "claim_cids": [
+          "cb9f11d523aa3f1bdeaa2cffbe938939fff98b0906567ff679ba2dd6f2c44c13"
+        ],
+        "dead_slices": 0,
+        "free_prop_hyp_items": 0,
+        "merkle_root": "86c631772f3bbf99cf2065bacf8609b0c6ec741066cdaf48e988a23d5db13f94",
+        "module": "B",
+        "item_count": 1,
+        "item_names": [
+          "T21_A10_modB_chiral_p8_bisim_pl_dyadic_im_bisim_p8"
+        ],
+        "nonce": "22932ef21c8d0889f35c929f09644de5",
+        "parity_exact": true,
+        "r_n": "039a739c10aeacca40d6e5dbae477a46790376caedba2639d7541d0dffbc5c37",
+        "slab_blake3": "a171d1bdba58aa97dfe5af9b78acf96f1aa3b2c816c50706ef1daa85ef5a6910",
+        "slab_bytes": 4096,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_c\\universal_theorems\\T21_A10_modB_p8_bisim.slab",
+        "theorem_family": "CUBICAL_PL_DYADIC_STREAM_IM_BISIM",
+        "theorem_id": "T21_A10_modB_chiral_p8_bisim",
+        "vm_steps": 0,
+        "wall_ns": 42709400
+      }
+    ],
+    "top_10_alien_identities": [
+      {
+        "alien_id": "A01",
+        "bridge_flow_q10": 15564,
+        "canon_class_cid": "e75fdc391c53d7580bfd0e97d9ee258b8ada0ad16358b605a27d7970316ba368",
+        "claim_cid": "e75fdc391c53d7580bfd0e97d9ee258b8ada0ad16358b605a27d7970316ba368",
+        "eff_depth_q10": 1280,
+        "family": "CA_LOCAL",
+        "mdl_gain_q10": 18283,
+        "p1_children_count": 3,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 1,
+        "proof_cid": "921842764c33643a421450a0a5e5368b5549a9dfe22c0b884e20d27eee99d25f",
+        "seed_index": 3,
+        "stratum": 3,
+        "title": "Order-10 Non-Affine 3-Cell Reversible CA (5-Cycle x 2-Cycle)"
+      },
+      {
+        "alien_id": "A02",
+        "bridge_flow_q10": 15504,
+        "canon_class_cid": "eccf96caa5fb9f8b98ca316b140df4b7fa820df135f8fef839dba8856ba1e68d",
+        "claim_cid": "eccf96caa5fb9f8b98ca316b140df4b7fa820df135f8fef839dba8856ba1e68d",
+        "eff_depth_q10": 1280,
+        "family": "CA_LOCAL",
+        "mdl_gain_q10": 18271,
+        "p1_children_count": 3,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 1,
+        "proof_cid": "1a02b8ddb7f3efce393a5179d5ff44058edd6d8147ad7fee030eb5698dde4ddb",
+        "seed_index": 3,
+        "stratum": 3,
+        "title": "Antipodal-Core Order-6 3-Cell Reversible CA ((0 7)(1 6 2 5 3 4))"
+      },
+      {
+        "alien_id": "A03",
+        "bridge_flow_q10": 15504,
+        "canon_class_cid": "a980e1381840080851edf840c9e5648698dc4f97ead08f5421bc2ccc7e3439a5",
+        "claim_cid": "a980e1381840080851edf840c9e5648698dc4f97ead08f5421bc2ccc7e3439a5",
+        "eff_depth_q10": 1280,
+        "family": "TRACE",
+        "mdl_gain_q10": 17439,
+        "p1_children_count": 3,
+        "p1_parents_count": 6,
+        "p2_bridges_count": 1,
+        "proof_cid": "5ec7025379d9b32ed235a2759531fc18b967e2597297714da07d510cfd2bf5ff",
+        "seed_index": 0,
+        "stratum": 3,
+        "title": "Hybrid Toffoli+Fredkin Mixed-Distance Involution ((0 4)(5 6))"
+      },
+      {
+        "alien_id": "A04",
+        "bridge_flow_q10": 15488,
+        "canon_class_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "claim_cid": "3a9acf50cbd8ab7a39ce4a2810c89a29fad064b2adc20964e42163668c76c43b",
+        "eff_depth_q10": 1280,
+        "family": "TRACE",
+        "mdl_gain_q10": 17435,
+        "p1_children_count": 0,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 0,
+        "proof_cid": "757ad64c6558e2f1f393c3ff1ec09ace738d3a2ddcdedf35afee9deaef54d525",
+        "seed_index": 0,
+        "stratum": 3,
+        "title": "Weight-Conserving Non-Affine Order-3 3-Cycle Gate ((3 5 6))"
+      },
+      {
+        "alien_id": "A05",
+        "bridge_flow_q10": 15050,
+        "canon_class_cid": "e984166767394e6def012df5a46e08bb6353fc062fdec5f7e02d137fd33f99c4",
+        "claim_cid": "e984166767394e6def012df5a46e08bb6353fc062fdec5f7e02d137fd33f99c4",
+        "eff_depth_q10": 1024,
+        "family": "TypedStruct",
+        "mdl_gain_q10": 20525,
+        "p1_children_count": 3,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 1,
+        "proof_cid": "347dfd4a7aacee8c9b35da31b7b4ab1f06aa2bd929efae0a0a51ccae0416d11a",
+        "seed_index": 0,
+        "stratum": 3,
+        "title": "Weight-Stratified Asymmetric Double-CSWAP Involution ((2 4)(5 6))"
+      },
+      {
+        "alien_id": "A06",
+        "bridge_flow_q10": 14784,
+        "canon_class_cid": "f020ff9050c23f9320bde5a5a9de385ef754b016f17f40070c4822db1fc42a49",
+        "claim_cid": "f020ff9050c23f9320bde5a5a9de385ef754b016f17f40070c4822db1fc42a49",
+        "eff_depth_q10": 1280,
+        "family": "TRACE",
+        "mdl_gain_q10": 17259,
+        "p1_children_count": 0,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 2,
+        "proof_cid": "08afac1d24e10109051059e7ae4db0ca318cd621f54436997e9e77fe1b146714",
+        "seed_index": 3,
+        "stratum": 3,
+        "title": "Antipodal 3-Bit Swap Involution ASWAP-3 (Single d=3 Swap (1 6))"
+      },
+      {
+        "alien_id": "A07",
+        "bridge_flow_q10": 11498,
+        "canon_class_cid": "c2fe1c040c55c460733c3f2e970782115b7638fc12c9193a73338e9fa2382bf8",
+        "claim_cid": "c2fe1c040c55c460733c3f2e970782115b7638fc12c9193a73338e9fa2382bf8",
+        "eff_depth_q10": 1280,
+        "family": "TypedStruct",
+        "mdl_gain_q10": 17973,
+        "p1_children_count": 0,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 1,
+        "proof_cid": "83c5d752b9ae28541deb749697649d5ba928debf317ff0996463678d2782c486",
+        "seed_index": 3,
+        "stratum": 3,
+        "title": "Rainbow Triple-Distance Involution ((0 2)(1 7)(3 4), d=1,2,3)"
+      },
+      {
+        "alien_id": "A08",
+        "bridge_flow_q10": 10668,
+        "canon_class_cid": "8edd42d06d055ecd3aa252e40c0dedfbd43880543ba64a6a85d1ce62df0fcd7a",
+        "claim_cid": "8edd42d06d055ecd3aa252e40c0dedfbd43880543ba64a6a85d1ce62df0fcd7a",
+        "eff_depth_q10": 1536,
+        "family": "TypedStruct",
+        "mdl_gain_q10": 20574,
+        "p1_children_count": 3,
+        "p1_parents_count": 3,
+        "p2_bridges_count": 0,
+        "proof_cid": "2b6d45a3ee4d59c00d5d04e76b2d007a7efe6233d97edcb6b431054f860a52a6",
+        "seed_index": 2,
+        "stratum": 1,
+        "title": "4-Element Left-Self-Distributive Band-Monoid + Involution + Non-Assoc Magma"
+      },
+      {
+        "alien_id": "A09",
+        "bridge_flow_q10": 10668,
+        "canon_class_cid": "7fafc75fc58dc65bbe10b25d52892f5b19d3d868d23dcbd238fa07d1202dc2f6",
+        "claim_cid": "7fafc75fc58dc65bbe10b25d52892f5b19d3d868d23dcbd238fa07d1202dc2f6",
+        "eff_depth_q10": 1280,
+        "family": "PL_DYADIC",
+        "mdl_gain_q10": 16357,
+        "p1_children_count": 0,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 13,
+        "proof_cid": "c6d176d9af6b6bdeb9aa8650a3fbeacf07a8b2767184fdca85faa60f69b10cc8",
+        "seed_index": 3,
+        "stratum": 1,
+        "title": "Chiral Period-6 / Period-2 Piecewise-Dyadic XOR-Coupled Map (13 P2 Bridges)"
+      },
+      {
+        "alien_id": "A10",
+        "bridge_flow_q10": 10668,
+        "canon_class_cid": "7ee7c9f174736837ee44f614dc99df03960def50a7c390358bf9b24f6636b615",
+        "claim_cid": "7ee7c9f174736837ee44f614dc99df03960def50a7c390358bf9b24f6636b615",
+        "eff_depth_q10": 1280,
+        "family": "PL_DYADIC",
+        "mdl_gain_q10": 16357,
+        "p1_children_count": 0,
+        "p1_parents_count": 0,
+        "p2_bridges_count": 1,
+        "proof_cid": "1e9d1ef2963abf4bcea12ed7c7be465ff5fb4c6356231ab355ac814662bd26de",
+        "seed_index": 2,
+        "stratum": 1,
+        "title": "High-Period Chiral Period-8 / Period-6 Piecewise-Dyadic XOR-Coupled Map"
+      }
+    ],
+    "total_theorem_slabs": 21,
+    "total_verified_items": 64
+  },
+  "paper_inputs": [
+    {
+      "citation": "S. Wolfram (1983), Statistical mechanics of cellular automata, Rev. Mod. Phys. 55(3), 601-644 (Elementary Cellular Automata 0..255, including Rules 184 and 226)",
+      "id": "WOLFRAM-1983"
+    },
+    {
+      "citation": "E. Fredkin & T. Toffoli (1982), Conservative logic, Int. J. Theor. Phys. 21, 219-253 (Fredkin CSWAP, Toffoli CCNOT, conservative 3-bit reversible gates)",
+      "id": "FREDKIN-TOFFOLI-1982"
+    },
+    {
+      "citation": "A. Peres (1985), Reversible logic and quantum computers, Phys. Rev. A 32, 3266-3276 (Peres gate and reversible 3-bit gate taxonomy)",
+      "id": "PERES-1985"
+    },
+    {
+      "citation": "C. Cohen, T. Coquand, S. Huber, A. Mortberg (2018), Cubical Type Theory: A constructive interpretation of the univalence axiom, FLAP 4(10), 3127-3170",
+      "id": "CCHM-2018"
+    },
+    {
+      "citation": "B. Ganter & R. Wille (1999), Formal Concept Analysis: Mathematical Foundations, Springer (Plane-2 FCA concept lattice bridge extraction)",
+      "id": "GANTER-WILLE-1999"
+    },
+    {
+      "citation": "B. Weisfeiler & A. Leman (1968), The reduction of a graph to canonical form and the algebra which appears therein (1-WL canonical graph isomorphism)",
+      "id": "WEISFEILER-LEMAN-1968"
+    },
+    {
+      "citation": "N. Kimura (1958), The structure of idempotent semigroups (I), Pacific J. Math. 8(2), 257-275 (Non-commutative bands and left-self-distributive idempotent monoids)",
+      "id": "KIMURA-1958"
+    },
+    {
+      "citation": "R. Tarjan (1972), Depth-first search and linear graph algorithms, SIAM J. Comput. 1(2), 146-160 (Plane-1 SCC condensation)",
+      "id": "TARJAN-1972"
+    }
+  ],
+  "schema": "HUNT_C_ALIEN_FRONTIER_V1",
+  "schema_version": 1,
+  "scope_disclaimer": "Live RX 7900 XTX Frontier Hunt C (Deep Unbiased Alien Math Hunt) certified receipt and discovery dossier. GPU INT8 WMMA and Genesis/E-Graph/Lattice-Bridge evaluations screen finite candidate structures only and NEVER certify theorems. Every admitted Atlas theory (640 across 4 seeds), Sleep/Consolidation proof compression (2 cycles, 3744 nodes saved), and graduated universal infinite theorem (21 closed slabs / 64 items across 10/10 distinct [VERIFIED_TRUE_ALIEN] structures) is machine-checked strictly by opposite-L3-CCX dual-vendor C99 == Rust parity (siv3_check_gcc_o2.exe == siv3.exe for Module A caps=0; siv3_cubical_gcc_o2.exe == siv3-cubical.exe for Module B Cubical caps=1) at axiom_mask = 0x0000 with fresh 128-bit CSPRNG nonces, zero dead slices, and zero undischarged free hypotheses. Post-hoc classical taxonomy separation (457 SHA-256-pinned entries including all 256 Wolfram ECAs, all 16 binary Boolean ops, Fredkin/Toffoli/Peres NPN variants, all 1344 AGL(3,2) affine maps, all 24 symmetric popcount permutations, and all 7 Phase-2B holdouts) ran strictly as an isolated child subprocess AFTER Ring-2 certification closed. Finite discovery cards, Atlas bridges, and theorems about these finite-domain and piecewise-dyadic alien structures say NOTHING about the Riemann Hypothesis, P vs NP, or any open Millennium Problem.",
+  "tree_blake3": "31b8bbde886040ee34ce6e44d2a2289097083635e49f887ea7cd6a38770b58a2",
+  "verdict": "PASS"
+}

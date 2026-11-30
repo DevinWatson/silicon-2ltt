@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: C99 checkers compile & G001.slab R_N parity
+        working-directory: math-big-bang-v2
+        run: |
+          gcc -std=c99 -O2 -Wall -Wextra -Werror -o /tmp/siv3_check check/siv3_check.c
+          gcc -std=c99 -O2 -Wall -Wextra -Werror -o /tmp/siv3_cubical_check check_b/siv3_cubical_check.c
+          OUT_A=$(/tmp/siv3_check verify units/golden/G001.slab --nonce 00000000000000000000000000000000)
+          OUT_B=$(/tmp/siv3_cubical_check verify units/golden/G001.slab --nonce 00000000000000000000000000000000)
+          echo "Module A: $OUT_A"
+          echo "Module B: $OUT_B"
+          test "$OUT_A" = "$OUT_B"
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Rust workspace & siv3-cubical release tests
+        working-directory: math-big-bang-v2
+        env:
+          CARGO_TARGET_DIR: /tmp/siv3-cargo-target
+        run: |
+          cargo test --workspace --release
+          cargo test --manifest-path crates/siv3-cubical/Cargo.toml --release
+
+      - name: Python verifier self-test & causal feature invariance
+        working-directory: math-big-bang-v2
+        run: |
+          python3 -B verify_v3.py --self-test
+          python3 -B -m unittest -v tests/test_causal_feature_invariance.py
+
+      - name: Install elan & build Lean 4.36.0 metatheory
+        working-directory: math-big-bang-v2/metatheory_lean4
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake build --wfail

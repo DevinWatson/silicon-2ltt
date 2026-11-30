@@ -1,0 +1,408 @@
+{
+  "note": "Fixed-width / bounded-support Barner-Weil positivity certificates (here N = 4 at h = 1/4 and N = 6 at h = 1/3, where 100% of prime powers in the B-spline support satisfy p^m <= 16) say NOTHING about the zeros of zeta(s) or L(s, chi) over Q; no route to RH or GRH is claimed. Lean theorems quantify over integer-scaled matrices W in [Lo_Lean, Hi_Lean] and nonzero integer vectors c.",
+  "cpu_differential_mismatches": 0,
+  "summit": "Summit 6 -- Zero-Dependency In-Lean Certified Explicit-Formula Lag Assembly",
+  "lean_file": "lean/Summit6CertifiedLagAssemblyVerify.lean",
+  "lean_file_bytes": 208010,
+  "lean_file_sha256": "d72b47a9a5e1dfe1e3e5b2658626df466ffef1c9545e3570bcd668950f6ba77a",
+  "test_olean_path": "E:\\silicon-big-bang-20261118\\bin\\Summit6CertifiedLagAssemblyVerify.olean",
+  "test_olean_bytes": 6472176,
+  "imports": [
+    "BigBangScratchVerify",
+    "Frontier3LDLTCheckerVerify"
+  ],
+  "forbidden_token_counts_in_code": {
+    "sorry": 0,
+    "axiom": 0,
+    "Mathlib": 0,
+    "Nat.": 0,
+    "Int.": 0,
+    "Classical": 0,
+    "Quot.sound": 0,
+    "decide": 0,
+    "native_decide": 0,
+    "ofReduceBool": 0,
+    "_sparseCasesOn": 0
+  },
+  "python_source_zero_float_audit": {
+    "numeric_float_literal_tokens": 0,
+    "banned_float_patterns": {
+      "np_float": 0,
+      "float_call": 0,
+      "double_kw": 0
+    }
+  },
+  "lean_compilation": {
+    "exit_code": 0,
+    "diagnostic_chars": 0,
+    "compile_wall_ms": 333695,
+    "leanchecker_replay_ok": true,
+    "extraction_wall_ms": 8628
+  },
+  "axiom_audit": {
+    "total_theorems_checked": 115,
+    "zero_axiom_theorems": 44,
+    "propext_only_theorems": 71,
+    "quot_sound_theorems": 0,
+    "classical_choice_theorems": 0,
+    "sorry_theorems": 0,
+    "of_reduce_bool_theorems": 0
+  },
+  "second_kernel_and_export_audit": {
+    "available": true,
+    "secondary_lean_compile_ms": 265327,
+    "secondary_leanchecker_replay_ok": true,
+    "nanoda_rust_kernel_exit_code": 0,
+    "nanoda_checked_declarations": 904,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "bs6_sparseCasesOn_in_export": 0,
+    "bs6_eq_def_in_export": 0
+  },
+  "in_lean_scales": {
+    "internal_series_scale_bits": 32,
+    "assembled_box_scale_bits": 24,
+    "reference_s1024_comparison_bits": 464
+  },
+  "in_lean_prime_power_mangoldt_table": {
+    "n_max": 16,
+    "prime_powers_verified_in_lean": 10,
+    "omitted_prime_powers_in_support": 0,
+    "entries": [
+      {
+        "n": 2,
+        "p": 2,
+        "e": 1,
+        "invsqrt_lo_2p32": 3037000499,
+        "invsqrt_hi_2p32": 3037000500
+      },
+      {
+        "n": 3,
+        "p": 3,
+        "e": 1,
+        "invsqrt_lo_2p32": 2479700524,
+        "invsqrt_hi_2p32": 2479700525
+      },
+      {
+        "n": 4,
+        "p": 2,
+        "e": 2,
+        "invsqrt_lo_2p32": 2147483648,
+        "invsqrt_hi_2p32": 2147483649
+      },
+      {
+        "n": 5,
+        "p": 5,
+        "e": 1,
+        "invsqrt_lo_2p32": 1920767766,
+        "invsqrt_hi_2p32": 1920767767
+      },
+      {
+        "n": 7,
+        "p": 7,
+        "e": 1,
+        "invsqrt_lo_2p32": 1623345050,
+        "invsqrt_hi_2p32": 1623345051
+      },
+      {
+        "n": 8,
+        "p": 2,
+        "e": 3,
+        "invsqrt_lo_2p32": 1518500249,
+        "invsqrt_hi_2p32": 1518500250
+      },
+      {
+        "n": 9,
+        "p": 3,
+        "e": 2,
+        "invsqrt_lo_2p32": 1431655765,
+        "invsqrt_hi_2p32": 1431655766
+      },
+      {
+        "n": 11,
+        "p": 11,
+        "e": 1,
+        "invsqrt_lo_2p32": 1294981364,
+        "invsqrt_hi_2p32": 1294981365
+      },
+      {
+        "n": 13,
+        "p": 13,
+        "e": 1,
+        "invsqrt_lo_2p32": 1191209600,
+        "invsqrt_hi_2p32": 1191209601
+      },
+      {
+        "n": 16,
+        "p": 2,
+        "e": 4,
+        "invsqrt_lo_2p32": 1073741824,
+        "invsqrt_hi_2p32": 1073741825
+      }
+    ]
+  },
+  "in_lean_transcendental_constants_464_check": {
+    "constants_checked": 18,
+    "mismatches": 0,
+    "constants": {
+      "ln2": {
+        "lean_lo_2p32": 2977044422,
+        "lean_hi_2p32": 2977044516,
+        "width_ulps_2p32": 94,
+        "contains_464bit_ref": true
+      },
+      "pi": {
+        "lean_lo_2p32": 13493037632,
+        "lean_hi_2p32": 13493037776,
+        "width_ulps_2p32": 144,
+        "contains_464bit_ref": true
+      },
+      "lnpi": {
+        "lean_lo_2p32": 4916577286,
+        "lean_hi_2p32": 4916577538,
+        "width_ulps_2p32": 252,
+        "contains_464bit_ref": true
+      },
+      "gamma": {
+        "lean_lo_2p32": 2479122267,
+        "lean_hi_2p32": 2479122558,
+        "width_ulps_2p32": 291,
+        "contains_464bit_ref": true
+      },
+      "ln3": {
+        "lean_lo_2p32": 4718503738,
+        "lean_hi_2p32": 4718503944,
+        "width_ulps_2p32": 206,
+        "contains_464bit_ref": true
+      },
+      "ln5": {
+        "lean_lo_2p32": 6912483096,
+        "lean_hi_2p32": 6912483302,
+        "width_ulps_2p32": 206,
+        "contains_464bit_ref": true
+      },
+      "ln7": {
+        "lean_lo_2p32": 8357620286,
+        "lean_hi_2p32": 8357620586,
+        "width_ulps_2p32": 300,
+        "contains_464bit_ref": true
+      },
+      "ln11": {
+        "lean_lo_2p32": 10298881562,
+        "lean_hi_2p32": 10298881956,
+        "width_ulps_2p32": 394,
+        "contains_464bit_ref": true
+      },
+      "ln13": {
+        "lean_lo_2p32": 11016373396,
+        "lean_hi_2p32": 11016373790,
+        "width_ulps_2p32": 394,
+        "contains_464bit_ref": true
+      },
+      "ln17": {
+        "lean_lo_2p32": 12168558452,
+        "lean_hi_2p32": 12168558846,
+        "width_ulps_2p32": 394,
+        "contains_464bit_ref": true
+      },
+      "psi0": {
+        "lean_lo_2p32": -18156774994,
+        "lean_hi_2p32": -18156774349,
+        "width_ulps_2p32": 645,
+        "contains_464bit_ref": true
+      },
+      "psi1": {
+        "lean_lo_2p32": -4663737290,
+        "lean_hi_2p32": -4663736645,
+        "width_ulps_2p32": 645,
+        "contains_464bit_ref": true
+      },
+      "S3a0": {
+        "lean_lo_2p32": 34716150838,
+        "lean_hi_2p32": 34716150849,
+        "width_ulps_2p32": 11,
+        "contains_464bit_ref": true
+      },
+      "S3a1": {
+        "lean_lo_2p32": 1423414758,
+        "lean_hi_2p32": 1423414770,
+        "width_ulps_2p32": 12,
+        "contains_464bit_ref": true
+      },
+      "S4a0": {
+        "lean_lo_2p32": 68843947745,
+        "lean_hi_2p32": 68843947756,
+        "width_ulps_2p32": 11,
+        "contains_464bit_ref": true
+      },
+      "S4a1": {
+        "lean_lo_2p32": 884195628,
+        "lean_hi_2p32": 884195640,
+        "width_ulps_2p32": 12,
+        "contains_464bit_ref": true
+      },
+      "y4": {
+        "lean_lo_2p32": 3790295332,
+        "lean_hi_2p32": 3790295338,
+        "width_ulps_2p32": 6,
+        "contains_464bit_ref": true
+      },
+      "y3": {
+        "lean_lo_2p32": 3635611322,
+        "lean_hi_2p32": 3635611330,
+        "width_ulps_2p32": 8,
+        "contains_464bit_ref": true
+      }
+    }
+  },
+  "barner_weil_464_containment_verification": {
+    "true_464_in_lean_box_entries_verified": "100%",
+    "true_464_in_lean_box_entries_checked": 156,
+    "true_464_in_lean_box_entries_passed": 156,
+    "true_464_in_lean_box_mismatches": 0,
+    "symmetry_mismatches": 0,
+    "negative_control_perturbed_box": "REJECTED_B0",
+    "reference_diagnostics": {
+      "h_inv_4": {
+        "nref_pp": 512,
+        "n_prime_powers_evaluated": 117,
+        "max_ref_width_ulps_2p464": 1
+      },
+      "h_inv_3": {
+        "nref_pp": 512,
+        "n_prime_powers_evaluated": 117,
+        "max_ref_width_ulps_2p464": 1
+      }
+    },
+    "assembled_operators": [
+      {
+        "matrix_id": "h4n4_m4",
+        "family": "m4",
+        "conductor_q": 4,
+        "parity_a": 1,
+        "tent_step_h_reciprocal": 4,
+        "dimension": 4,
+        "lean_theorem": "SiliconBigBang.bs6_chi4_in_lean_assembled_weil_pd",
+        "entries_verified": 16,
+        "max_entry_width_ulps_2p24": 993,
+        "min_containment_margin_ulps_2p464": 951326025779875598468329113776796408019598093535179228309039167129991186936447162893120626667623799564819107569984780758865770936039840,
+        "lean_diagonal_lag0_iv_2p24": [
+          2513115,
+          2514108
+        ]
+      },
+      {
+        "matrix_id": "h4n4_m3",
+        "family": "m3",
+        "conductor_q": 3,
+        "parity_a": 1,
+        "tent_step_h_reciprocal": 4,
+        "dimension": 4,
+        "lean_theorem": "SiliconBigBang.bs6_chi3_in_lean_assembled_weil_pd",
+        "entries_verified": 16,
+        "max_entry_width_ulps_2p24": 993,
+        "min_containment_margin_ulps_2p464": 950227331278117974103330047779158335560320020905369132691885745785218335321764400509265235466105769543480821506411339808509276449546116,
+        "lean_diagonal_lag0_iv_2p24": [
+          1708697,
+          1709690
+        ]
+      },
+      {
+        "matrix_id": "h4n4_5",
+        "family": "5",
+        "conductor_q": 5,
+        "parity_a": 0,
+        "tent_step_h_reciprocal": 4,
+        "dimension": 4,
+        "lean_theorem": "SiliconBigBang.bs6_chi5_in_lean_assembled_weil_pd",
+        "entries_verified": 16,
+        "max_entry_width_ulps_2p24": 2244,
+        "min_containment_margin_ulps_2p464": 2061860734929768807856856837097064404737993449865084653056151760155676314993518957141690883812676623116740169507006826951350330909479352,
+        "lean_diagonal_lag0_iv_2p24": [
+          2613825,
+          2615404
+        ]
+      },
+      {
+        "matrix_id": "h3n6_m4",
+        "family": "m4",
+        "conductor_q": 4,
+        "parity_a": 1,
+        "tent_step_h_reciprocal": 3,
+        "dimension": 6,
+        "lean_theorem": "SiliconBigBang.bs6_chi4_n6_in_lean_assembled_weil_pd",
+        "entries_verified": 36,
+        "max_entry_width_ulps_2p24": 181,
+        "min_containment_margin_ulps_2p464": 109456848262735356710202108775800687520212629641000480805175556410750361202819124354881089411914398534980231329892148832189685582299125,
+        "lean_diagonal_lag0_iv_2p24": [
+          2396807,
+          2396988
+        ]
+      },
+      {
+        "matrix_id": "h3n6_m3",
+        "family": "m3",
+        "conductor_q": 3,
+        "parity_a": 1,
+        "tent_step_h_reciprocal": 3,
+        "dimension": 6,
+        "lean_theorem": "SiliconBigBang.bs6_chi3_n6_in_lean_assembled_weil_pd",
+        "entries_verified": 36,
+        "max_entry_width_ulps_2p24": 180,
+        "min_containment_margin_ulps_2p464": 111154242928933407406378140079350750993572447265986929052696887411126633925201745133738478296070399375035412813153413901642518249635268,
+        "lean_diagonal_lag0_iv_2p24": [
+          1324251,
+          1324431
+        ]
+      },
+      {
+        "matrix_id": "h3n6_5",
+        "family": "5",
+        "conductor_q": 5,
+        "parity_a": 0,
+        "tent_step_h_reciprocal": 3,
+        "dimension": 6,
+        "lean_theorem": "SiliconBigBang.bs6_chi5_n6_in_lean_assembled_weil_pd",
+        "entries_verified": 36,
+        "max_entry_width_ulps_2p24": 365,
+        "min_containment_margin_ulps_2p464": 398796036273149757072436806424901308709668232857025607928448034743539117462793975240353074676615917058456389064169630552303370744805989,
+        "lean_diagonal_lag0_iv_2p24": [
+          2300889,
+          2301196
+        ]
+      }
+    ]
+  },
+  "end_to_end_lean_positivity_theorems": [
+    "SiliconBigBang.bs6_chi4_in_lean_assembled_weil_pd",
+    "SiliconBigBang.bs6_chi3_in_lean_assembled_weil_pd",
+    "SiliconBigBang.bs6_chi5_in_lean_assembled_weil_pd",
+    "SiliconBigBang.bs6_chi4_n6_in_lean_assembled_weil_pd",
+    "SiliconBigBang.bs6_chi3_n6_in_lean_assembled_weil_pd",
+    "SiliconBigBang.bs6_chi5_n6_in_lean_assembled_weil_pd"
+  ],
+  "universal_soundness_theorems": [
+    "SiliconBigBang.bs6_iv_add_sound",
+    "SiliconBigBang.bs6_iv_sub_sound",
+    "SiliconBigBang.bs6_iv_neg_sound",
+    "SiliconBigBang.bs6_iv_scale_nonneg_sound",
+    "SiliconBigBang.bs6_iv_mul_nonneg_sound",
+    "SiliconBigBang.bs6_iv_mul_nonneg_scaled_sound",
+    "SiliconBigBang.bs6_rat_floor_ceil_chk_sound",
+    "SiliconBigBang.bs6_isqrt_bracket_sound",
+    "SiliconBigBang.bs6_inv_sqrt_bracket_sound",
+    "SiliconBigBang.bs6_alt_series_bracket_sound",
+    "SiliconBigBang.bs6_geom_series_pos_bracket_sound",
+    "SiliconBigBang.bs6_interval_gram_bridge_cert"
+  ],
+  "paper_inputs": [
+    "A. Weil (1952), Sur les formules explicites de la theorie des nombres premiers, Comm. Sem. Math. Univ. Lund, 252-265.",
+    "K. Barner (1981), On A. Weil's explicit formula, J. Reine Angew. Math. 323, 139-152.",
+    "Euler-Maclaurin remainder sign theorem for completely monotone summands (remainder has sign of and magnitude bounded by first omitted Bernoulli term).",
+    "C. F. Gauss (1813), Disquisitiones generales circa seriem infinitam, quarter-integer digamma evaluation psi(1/4), psi(3/4).",
+    "J. Machin (1706), pi/4 = 4 arctan(1/5) - arctan(1/239)."
+  ],
+  "scope_note": "Fixed-width / bounded-support Barner-Weil positivity certificates (here N = 4 at h = 1/4 and N = 6 at h = 1/3, where 100% of prime powers in the B-spline support satisfy p^m <= 16) say NOTHING about the zeros of zeta(s) or L(s, chi) over Q; no route to RH or GRH is claimed. Lean theorems quantify over integer-scaled matrices W in [Lo_Lean, Hi_Lean] and nonzero integer vectors c.",
+  "total_wall_ms": 1256301
+}

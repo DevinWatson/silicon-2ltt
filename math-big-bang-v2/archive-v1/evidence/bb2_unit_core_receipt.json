@@ -1,0 +1,637 @@
+{
+ "schema": "bb2_unit_core_receipt_v1",
+ "format": "SLIR v1.0 / Item-Core-0 (core_isa_version 1)",
+ "lean_files_used": 0,
+ "floats_used": 0,
+ "float_token_scan": {
+  "unit_core0.py": 0,
+  "build_core_universe_units.py": 0,
+  "bb2_unit_check.c": 0
+ },
+ "pack": "E:/math-big-bang-v2/units/bb2_core_universe.mpak",
+ "pack_bytes": 812480,
+ "pack_sha256": "aec2f6f89451b178200a5e94a5c5064a8941ee201691191ee8e5b9689b882cd7",
+ "content_merkle_root": "dcc6223fc9404dc845c3f83bb06099f1cef633ccc5e8c718a551d8668b6046b9",
+ "file_mac": "488cbb7e4efefcae67058c3e44c154a5bcd8f409a5f8e030f85279b1e696dfae",
+ "checker_exe": "E:/math-big-bang-v2/bin/bb2_unit_check.exe",
+ "checker_c99_loc": 488,
+ "compile": "gcc -std=c99 -O3 -Wall -Wextra -Werror -static",
+ "item_count": 40,
+ "node_count": 50472,
+ "subst_facts": 24073,
+ "axiom_mask_pack": "0x0000000000000000",
+ "all_items_axiom_mask_zero": true,
+ "python_verdict": "OK nodes=50472 items=40 axiom_mask=0x0000000000000000",
+ "c99_verdict": "OK nodes=50472 items=40 axiom_mask=0x0000000000000000",
+ "valid_pack_disagreements": 0,
+ "ten_required_laws": {
+  "bb2_monoid_id_unique": "verified",
+  "bb2_group_left_cancel": "verified",
+  "bb2_group_right_cancel": "verified",
+  "bb2_group_inv_unique": "verified",
+  "bb2_group_inv_inv": "verified",
+  "bb2_group_inv_mul": "verified",
+  "bb2_lattice_idemp_meet": "verified",
+  "bb2_lattice_idemp_join": "verified",
+  "bb2_heyting_double_neg_intro": "verified",
+  "bb2_heyting_triple_neg": "verified"
+ },
+ "six_bridges": {
+  "bb2_group_to_quandle": "verified, axiom_mask=0",
+  "bb2_semilattice_to_poset": "verified, axiom_mask=0",
+  "bb2_preorder_to_category": "verified, axiom_mask=0",
+  "bb2_galois_induces_closure": "verified, axiom_mask=0",
+  "bb2_hom_kernel_is_congruence": "verified, axiom_mask=0",
+  "bb2_heyting_double_neg_closure": "verified, axiom_mask=0"
+ },
+ "helper_lemmas": [
+  "bb2_group_rinv",
+  "bb2_group_rid",
+  "bb2_group_inv_e"
+ ],
+ "psync_items": 8,
+ "u64_items": 9,
+ "cayley_items": 4,
+ "adversarial_attacks": 30,
+ "adversarial_rejected_by_both": 30,
+ "adversarial_disagreements": 0,
+ "adversarial_code_mismatches": 0,
+ "adversarial": [
+  {
+   "name": "00_valid_baseline",
+   "expected_code": 0,
+   "python": "OK nodes=477 items=13 axiom_mask=0x0000000000000008",
+   "c99": "OK nodes=477 items=13 axiom_mask=0x0000000000000008"
+  },
+  {
+   "name": "01_type_in_type_Sort1_in_Sort1",
+   "expected_code": 17,
+   "python": "REJECT code=17",
+   "c99": "REJECT code=17"
+  },
+  {
+   "name": "02_cyclic_child_eq_self",
+   "expected_code": 12,
+   "python": "REJECT code=12",
+   "c99": "REJECT code=12"
+  },
+  {
+   "name": "03a_out_of_bounds_node_ref",
+   "expected_code": 12,
+   "python": "REJECT code=12",
+   "c99": "REJECT code=12"
+  },
+  {
+   "name": "03b_out_of_bounds_item_index",
+   "expected_code": 13,
+   "python": "REJECT code=13",
+   "c99": "REJECT code=13"
+  },
+  {
+   "name": "03c_out_of_range_context_index",
+   "expected_code": 13,
+   "python": "REJECT code=13",
+   "c99": "REJECT code=13"
+  },
+  {
+   "name": "04_ill_typed_APP_domain_mismatch",
+   "expected_code": 16,
+   "python": "REJECT code=16",
+   "c99": "REJECT code=16"
+  },
+  {
+   "name": "05_forged_CAST_target",
+   "expected_code": 16,
+   "python": "REJECT code=16",
+   "c99": "REJECT code=16"
+  },
+  {
+   "name": "06_forged_EQ_TRANS_premises_swapped",
+   "expected_code": 16,
+   "python": "REJECT code=16",
+   "c99": "REJECT code=16"
+  },
+  {
+   "name": "07_forged_REFL_val_not_lhs",
+   "expected_code": 16,
+   "python": "REJECT code=16",
+   "c99": "REJECT code=16"
+  },
+  {
+   "name": "08a_forged_PSYNC_invariant_missing_state",
+   "expected_code": 22,
+   "python": "REJECT code=22",
+   "c99": "REJECT code=22"
+  },
+  {
+   "name": "08b_forged_COMM_machine_output_bit_flip",
+   "expected_code": 21,
+   "python": "REJECT code=21",
+   "c99": "REJECT code=21"
+  },
+  {
+   "name": "08c_forged_PSYNC_output_disagreement",
+   "expected_code": 22,
+   "python": "REJECT code=22",
+   "c99": "REJECT code=22"
+  },
+  {
+   "name": "09_forged_U64_ALU_result",
+   "expected_code": 23,
+   "python": "REJECT code=23",
+   "c99": "REJECT code=23"
+  },
+  {
+   "name": "10_forged_axiom_mask_zero",
+   "expected_code": 19,
+   "python": "REJECT code=19",
+   "c99": "REJECT code=19"
+  },
+  {
+   "name": "11_bitflip_payload_mac_mismatch",
+   "expected_code": 6,
+   "python": "REJECT code=6",
+   "c99": "REJECT code=6"
+  },
+  {
+   "name": "12a_truncated_unaligned",
+   "expected_code": 5,
+   "python": "REJECT code=5",
+   "c99": "REJECT code=5"
+  },
+  {
+   "name": "12b_truncated_header",
+   "expected_code": 1,
+   "python": "REJECT code=1",
+   "c99": "REJECT code=1"
+  },
+  {
+   "name": "12c_bad_magic_resealed",
+   "expected_code": 2,
+   "python": "REJECT code=2",
+   "c99": "REJECT code=2"
+  },
+  {
+   "name": "13_duplicate_SORT_level",
+   "expected_code": 14,
+   "python": "REJECT code=14",
+   "c99": "REJECT code=14"
+  },
+  {
+   "name": "14_forged_SUBST_fact",
+   "expected_code": 15,
+   "python": "REJECT code=15",
+   "c99": "REJECT code=15"
+  },
+  {
+   "name": "15_forged_signature_cid",
+   "expected_code": 20,
+   "python": "REJECT code=20",
+   "c99": "REJECT code=20"
+  },
+  {
+   "name": "16_nonzero_flags",
+   "expected_code": 11,
+   "python": "REJECT code=11",
+   "c99": "REJECT code=11"
+  },
+  {
+   "name": "17_unknown_tag",
+   "expected_code": 10,
+   "python": "REJECT code=10",
+   "c99": "REJECT code=10"
+  },
+  {
+   "name": "18_open_root_free_variable",
+   "expected_code": 27,
+   "python": "REJECT code=27",
+   "c99": "REJECT code=27"
+  },
+  {
+   "name": "19_forged_COMM_law_on_non_commutative",
+   "expected_code": 21,
+   "python": "REJECT code=21",
+   "c99": "REJECT code=21"
+  },
+  {
+   "name": "20_forged_certified_law_mask",
+   "expected_code": 21,
+   "python": "REJECT code=21",
+   "c99": "REJECT code=21"
+  },
+  {
+   "name": "21_CONST_forward_reference",
+   "expected_code": 13,
+   "python": "REJECT code=13",
+   "c99": "REJECT code=13"
+  },
+  {
+   "name": "22_forged_LAM_pi_annotation",
+   "expected_code": 16,
+   "python": "REJECT code=16",
+   "c99": "REJECT code=16"
+  },
+  {
+   "name": "23_cyclic_judgement_premise",
+   "expected_code": 12,
+   "python": "REJECT code=12",
+   "c99": "REJECT code=12"
+  },
+  {
+   "name": "25_root_type_swapped",
+   "expected_code": 18,
+   "python": "REJECT code=18",
+   "c99": "REJECT code=18"
+  }
+ ],
+ "fuzz_cases": 1500,
+ "fuzz_accepted_benign": 48,
+ "fuzz_rejected": 1452,
+ "fuzz_disagreements": 0,
+ "timings_ms": {
+  "build": 464,
+  "python_verify": 350,
+  "c99_verify_incl_process": 171
+ },
+ "tag_histogram": {
+  "SORT": 3,
+  "BVAR": 21,
+  "FVAR": 112,
+  "CONST": 5,
+  "PI": 5070,
+  "LAM": 1449,
+  "APP": 11417,
+  "EQ": 2919,
+  "REFL": 205,
+  "EQ_SYM": 230,
+  "EQ_TRANS": 1132,
+  "CONGR_APP": 272,
+  "CONGR_ARG": 545,
+  "CAST": 49,
+  "AND": 124,
+  "AND_INTRO": 216,
+  "IFF": 421,
+  "IFF_MP": 172,
+  "IFF_MPR": 126,
+  "PIRR": 51,
+  "SUBST": 24073,
+  "BIN_SCAN": 6,
+  "BIN_EQV": 6,
+  "U64_LIT": 17,
+  "U64_STMT": 9,
+  "CAYLEY": 4,
+  "J_SORT": 2,
+  "J_FVAR": 112,
+  "J_CONST": 5,
+  "J_PI": 331,
+  "J_LAM": 235,
+  "J_APP": 693,
+  "J_EQ": 50,
+  "J_REFL": 36,
+  "J_SYM": 30,
+  "J_TRANS": 121,
+  "J_CGARG": 68,
+  "J_CGAPP": 33,
+  "J_CAST": 6,
+  "J_AND": 20,
+  "J_ANDI": 20,
+  "J_IFF": 2,
+  "J_IFFMP": 14,
+  "J_IFFMPR": 11,
+  "J_PROOFP": 5,
+  "J_PIRR": 5,
+  "J_PSYNC": 6,
+  "J_U64": 9,
+  "J_CAYLEY": 4
+ },
+ "units": [
+  {
+   "index": 0,
+   "name": "bb2_group_rinv",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "85d538a9fa625c85994ee2c1a2dac7a6ac7e9fece675e665d48f49a5117b1f57",
+   "body_cid": "ad123e60fb8f875d365ffc2d2f87f4e63563565f18c715238cc271bec168c226"
+  },
+  {
+   "index": 1,
+   "name": "bb2_group_rid",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "57c71119d1b4ff940e0b8d55d8f812a68b55e94a3f79550203475eaee7717b65",
+   "body_cid": "0e70d9b67dfe166c405bb8a3b362eb3d7dd7a7abdf5e95e7d6b4104ad340c177"
+  },
+  {
+   "index": 2,
+   "name": "bb2_monoid_id_unique",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "463aaef8be89f90b856f6b4d5a663f3cbb27542ada6a14cf6d95314eb1f10753",
+   "body_cid": "261bfbda459a6e3097182dd162bad3bc6fcad9992a54ae526765116eb6799aa9"
+  },
+  {
+   "index": 3,
+   "name": "bb2_group_inv_unique",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "b79a6600dab82d54e253e6ee6945a20f393a22455d18f4da702b2a50aea3f92d",
+   "body_cid": "f2b61d477ff9e00d2b65893ab50d8eb4fdf354429143e75f47c8f9793319573b"
+  },
+  {
+   "index": 4,
+   "name": "bb2_group_inv_inv",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "8a2b97e0987043519b1be233dfaa97ff96617ccafa78b9a04df829fa75eb9852",
+   "body_cid": "4406f54c228ab9c6873802121458a3c9b25f33df0409d9ea047c89b016be7835"
+  },
+  {
+   "index": 5,
+   "name": "bb2_group_inv_mul",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "1137fc03637415793f58a7fd670b136255b5bf76e2b8d85e4820d4f71b6b7dd1",
+   "body_cid": "bb609d1ed244fb915327b1eaf33068c4bfee1d51d876987b4b561a948d4f6ae2"
+  },
+  {
+   "index": 6,
+   "name": "bb2_group_inv_e",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "c6c2f6a6a48947ac13b4194b1d5d8b94bc1528dde973501db007c16056f7d0a7",
+   "body_cid": "8481de117f2180dc7fcafb179edc385096029e8bc8ca03540bfd3dee48828d58"
+  },
+  {
+   "index": 7,
+   "name": "bb2_group_left_cancel",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "4e3169bcd47012f532ffb779ab17469cdcb368ab38e7d0455f9912f6bec318f4",
+   "body_cid": "434bdad437f7523b8a40a269c06c9a965c739946630045e2e0343a029d5eff5d"
+  },
+  {
+   "index": 8,
+   "name": "bb2_group_right_cancel",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "fad19557e2484fcf6af7349d130569e6d5593d08753ca5d496e9533677c1981b",
+   "body_cid": "6e33086d49ed2913b013faa0e2285a73e9e43011cdbec5dadffd48fb6f5c59aa"
+  },
+  {
+   "index": 9,
+   "name": "bb2_lattice_idemp_meet",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f9764742993f6ef565259211800abfe2ab356a6f46a4c5b948cfc06106eaa861",
+   "body_cid": "6aeb15f0addf2411b9bdde5f2cdd4ada7d4b298421c67c4c12ad880e5409d8dd"
+  },
+  {
+   "index": 10,
+   "name": "bb2_lattice_idemp_join",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "ae7d1a62dbfd2135655aa49ac0e59e83fd33c32d038db3ea12fcba66edd8c110",
+   "body_cid": "9e1287ae8fd16fef036c002a311c579d1e936f93f70acc5ccb8ef8d42ca915cd"
+  },
+  {
+   "index": 11,
+   "name": "bb2_heyting_double_neg_intro",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "ef107552c3278deb235e7e76f3514325452caa6684d228c6769bef7215665bd4",
+   "body_cid": "af96f0006dd80e6b65d6e4e563f8dcce46998a8ce36abe6c9a8d422b413f9db3"
+  },
+  {
+   "index": 12,
+   "name": "bb2_heyting_triple_neg",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "15477d628604f31298fed0a416aec2d4a29045a2bf78c1140879c7aea075e420",
+   "body_cid": "3d7d1fca727a72c9a76c74398d279cb553881a4e734a10658a487fa763d253b8"
+  },
+  {
+   "index": 13,
+   "name": "bb2_heyting_double_neg_closure",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "2641b9caa19054f87da57e4cef5dd229f7c86e52637c4dea8143e713ae5b16b7",
+   "body_cid": "3778c495cba6cbd28077735b69656ee715e3602e9daf5e701d29079b302d2e0f"
+  },
+  {
+   "index": 14,
+   "name": "bb2_group_to_quandle",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f2c5109f32cae982c9d174ed446a2a3d369c93285301002ce2f683c35afdc7b8",
+   "body_cid": "f70114555295c63d3482518b0c22a8437b5311e98815d9cd0b48944343c45737"
+  },
+  {
+   "index": 15,
+   "name": "bb2_semilattice_to_poset",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f343bb682eea6554fe3283bf1dddb83ee0b31f1bd49862ee71e8d54355df7da7",
+   "body_cid": "0bd6b6c98c35e4ae074bedd61a469f8442ed318444d815e9f128f2afce9684c8"
+  },
+  {
+   "index": 16,
+   "name": "bb2_preorder_to_category",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f9964b7ac2910d1d5e7e2831ada803405e9030d443cb6f675dc06ccc5f56322a",
+   "body_cid": "bbcb6abe951ec59aef016363b77a4f6b0db3f465ae1f492c8f08071063ce4ed6"
+  },
+  {
+   "index": 17,
+   "name": "bb2_galois_induces_closure",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "44929d1f44f35751ea661c33f9d25f80adac7692d44ba9d08a2d5b27596df005",
+   "body_cid": "b19d03fc913863843ef7d1cc5a6e8af3cca7b6cb083e49a3077a506c25d30685"
+  },
+  {
+   "index": 18,
+   "name": "bb2_hom_kernel_is_congruence",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "ff48570b3dceeca3aaa68aeeb84476f9734fdfd257f6a6d9d6c59ae52c337d12",
+   "body_cid": "f3210937c22a013d868157531ea6438cefb6449268aaa56bba7ef366b808fa58"
+  },
+  {
+   "index": 19,
+   "name": "bb2_psync_add_comm",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 1,
+   "signature_cid": "11f402776e30c7d01aa6eb92036dc203f3c9051d1150a76e4498aa0900f7b02d",
+   "body_cid": "50241cd7b58f5e7594fe1765812bc047c749d5454e7c423866f0949d04193f28"
+  },
+  {
+   "index": 20,
+   "name": "bb2_psync_add_id",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "c5f76f16ecd4832833b49d3592e784627fb47f08e5eac1ae7e80d33d5d03195b",
+   "body_cid": "550dfa7a2402ba9f558b850c66cdabe84678f80a06de28d5afd258659ea67718"
+  },
+  {
+   "index": 21,
+   "name": "bb2_psync_xor_comm",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 1,
+   "signature_cid": "bdaa511e91757a40d36882498be76e290b0b7e97d1d39706f97a1a9e994961a7",
+   "body_cid": "f748ad0210926a1e673e1e14bdadd4f50e68f742e197685d1caacba083938a73"
+  },
+  {
+   "index": 22,
+   "name": "bb2_psync_xor_nilpotent",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "073f52dd225107d5a792c378dc55d327cc9e49329f8574eb82f36a7f40f72628",
+   "body_cid": "eebb6cd2815b33c3994f86602fdc5e097aa3a737eae98de376ca8f2625ed8cae"
+  },
+  {
+   "index": 23,
+   "name": "bb2_psync_and_comm",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 1,
+   "signature_cid": "5fea44d70ec762dac8b5112d99fe4b34a96f77903920e08c7ffdb4aaf25ef6cc",
+   "body_cid": "bb05de6fcad50170c149c7fabd111f849064dfa119abcce62d31f5849719c986"
+  },
+  {
+   "index": 24,
+   "name": "bb2_psync_and_idemp",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "23696cd1279273b79fea05ac4b8bacb7905dfa269d006851ef6cf04c5bf57749",
+   "body_cid": "c0a4cc361d2ae1ddd50a5c0e22466e22084d7b162b5796a88a74ae908de032ff"
+  },
+  {
+   "index": 25,
+   "name": "bb2_psync_xor_id",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "23696cd1279273b79fea05ac4b8bacb7905dfa269d006851ef6cf04c5bf57749",
+   "body_cid": "c0a4cc361d2ae1ddd50a5c0e22466e22084d7b162b5796a88a74ae908de032ff"
+  },
+  {
+   "index": 26,
+   "name": "bb2_psync_and_annih",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "073f52dd225107d5a792c378dc55d327cc9e49329f8574eb82f36a7f40f72628",
+   "body_cid": "eebb6cd2815b33c3994f86602fdc5e097aa3a737eae98de376ca8f2625ed8cae"
+  },
+  {
+   "index": 27,
+   "name": "bb2_u64_add_wrap",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "70f939ef8adafb0e2075981873793eeb7ae894675759e3682db262eb0377c34d",
+   "body_cid": "ef3dcf5674dcb6f56816d82998e87f79cf01fad36aa4ab96396de0e1e7aa2d43"
+  },
+  {
+   "index": 28,
+   "name": "bb2_u64_sub_wrap",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "3d55655a83bd6f1f8539df7160648ab0fc8c19d37447eb9ce99b4b20a9897d92",
+   "body_cid": "2de89f4e8f2a86a19db16258eedfbafc0067f0ca3a00a5f98470d51bf3209147"
+  },
+  {
+   "index": 29,
+   "name": "bb2_u64_mul",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "deff1e7f9c69187589442101e017e8d2248b26829bf1431028db4758cf672ef6",
+   "body_cid": "0803d7713c5e3404a3bee8524ac8c05b294fe3a9e7752aef6d1bff246fc7f2e6"
+  },
+  {
+   "index": 30,
+   "name": "bb2_u64_xor",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "3fbd797135af095e45aff596148cb07579d23f8f11cb3d0aade29b66b4fe637e",
+   "body_cid": "82d3498821ae85aa47432c9e33c10e8b36ab4b67193eab4ff6c85d2cd5d2a3d4"
+  },
+  {
+   "index": 31,
+   "name": "bb2_u64_shl",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "6cabb6429265561deccdad5ae1e88d1c2d7003c483e784d39ea1c26124c94c77",
+   "body_cid": "db379722fa7cbd2e3d3e5839c85a92530fedd7e8797055fee792cee3166a8df5"
+  },
+  {
+   "index": 32,
+   "name": "bb2_u64_shr",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f8853d462a490fa615310e33b3c92d24b2d51ba48a917c28000a33e614f8d93b",
+   "body_cid": "f8e44e90c8355546288a1dad8bcb5b042697655b0dfb79d5122d4e37cd139e9b"
+  },
+  {
+   "index": 33,
+   "name": "bb2_u64_lt",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "1ee18fcc48f1de3269a3e084d1bb40440ea2a54615b98e0f7aadd982aa0963ca",
+   "body_cid": "6987a347cbc7aa8040906f6c40b3fa87c4f9e7c2ca7674b6e631a395668a0c4e"
+  },
+  {
+   "index": 34,
+   "name": "bb2_u64_clmul",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "1505e542d7b7bac13870d67b1d3fa010e62a83c00f56b893e4127d16f185030a",
+   "body_cid": "46498d4e068b7a6b06abe0363ba74c7e6f47c26c527bde48e3df4c8283dc3662"
+  },
+  {
+   "index": 35,
+   "name": "bb2_u64_clmul_big",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "883395459d9bc58fa87a1a7e750af840751eec2be8717438f721d008ed762464",
+   "body_cid": "70ddff3be21586881fad85fa9fb945db5c8b41ec31afaaa4ec42ccb99cd3b793"
+  },
+  {
+   "index": 36,
+   "name": "bb2_cayley_z2",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "c75bc30e2a5f398765541537ec10b06678e16860f20ac5e705548b00a28a6e7c",
+   "body_cid": "628b68247f05c25656d40bdebe92b75d4b4346f76201d9f163ffaee98c7eba33"
+  },
+  {
+   "index": 37,
+   "name": "bb2_cayley_z3",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "f8e5bb34ef0683609d46ad56c623715f672c3bb560a926276bd7bb17b544e056",
+   "body_cid": "133d743d6a5fd521fc76890d9a172f9be9112f08929dba4d8e7036020fe8e381"
+  },
+  {
+   "index": 38,
+   "name": "bb2_cayley_klein4",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "7cd5ead2c8b7fd0436b098ab0c52d9ed569bccc667784945917c9a41b9d7fa14",
+   "body_cid": "b744951ddb2cf5c7459300b29676b01d1a5f1e5eb93a0f25f1958c433f4a8682"
+  },
+  {
+   "index": 39,
+   "name": "bb2_cayley_z4",
+   "axiom_mask": "0x0000000000000000",
+   "law_mask": 0,
+   "signature_cid": "ba5ce19a1e988e0fa871ae28664d216dc3b2a5e924b2f899356209a8e02306f9",
+   "body_cid": "77cba9087cac29e381ea58a1b263bb186a4ece060deb272444e916676818cbac"
+  }
+ ],
+ "not_implemented": [
+  "PAIR/FST/SND (Sigma)",
+  "BIT0/BIT1/MUX/BIN_ZERO/BIN_ONE as separate nodes (table-form BIN_SCAN subsumes them)",
+  "BITREL_AXIOM_CERT",
+  "GALOIS_CERT",
+  "HOM_CONGRUENCE_CERT (the Galois/hom theorems are proved symbolically instead)",
+  "Lawvere-Tierney meet-preservation of double negation (closure operator proved: extensive, monotone, idempotent)"
+ ]
+}

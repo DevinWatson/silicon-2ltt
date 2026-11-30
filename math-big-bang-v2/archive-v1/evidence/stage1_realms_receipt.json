@@ -1,0 +1,5341 @@
+{
+ "stage": "stage1_realms",
+ "owner": "bb2-stage1-realms",
+ "device": "AMD Radeon RX 7900 XTX",
+ "hip_runtime_version_int": 60551382,
+ "build": {
+  "hipcc_rc": 0,
+  "hipcc_warning_lines": 0,
+  "gpp_rc": 0,
+  "gpp_warning_lines": 0,
+  "hsaco_bytes": 120408,
+  "cpu_exe_bytes": 631157
+ },
+ "gpu_window_1": {
+  "launches": 164,
+  "wall_us": 1846379,
+  "max_launch_wall_us": 23885
+ },
+ "gpu_window_2": {
+  "launches": 12,
+  "wall_us": 7744,
+  "max_launch_wall_us": 1648
+ },
+ "phases": [
+  {
+   "name": "census n=2 mode=0",
+   "kind": "1A",
+   "threads": 16,
+   "launches": 1,
+   "wall_us": 10198,
+   "hash": "7305329504038747281"
+  },
+  {
+   "name": "census n=2 mode=1",
+   "kind": "1A",
+   "threads": 4,
+   "launches": 1,
+   "wall_us": 237,
+   "hash": "616049169749947929"
+  },
+  {
+   "name": "census n=3 mode=0",
+   "kind": "1A",
+   "threads": 512,
+   "launches": 1,
+   "wall_us": 123,
+   "hash": "16146436922183795787"
+  },
+  {
+   "name": "census n=3 mode=1",
+   "kind": "1A",
+   "threads": 64,
+   "launches": 1,
+   "wall_us": 150,
+   "hash": "17383590837383954002"
+  },
+  {
+   "name": "census n=4 mode=0",
+   "kind": "1A",
+   "threads": 65536,
+   "launches": 1,
+   "wall_us": 151,
+   "hash": "16971195167170517007"
+  },
+  {
+   "name": "census n=4 mode=1",
+   "kind": "1A",
+   "threads": 4096,
+   "launches": 1,
+   "wall_us": 270,
+   "hash": "489752048938340947"
+  },
+  {
+   "name": "census n=5 mode=1",
+   "kind": "1A",
+   "threads": 1048576,
+   "launches": 1,
+   "wall_us": 484,
+   "hash": "2480518906717129553"
+  },
+  {
+   "name": "census n=2 mode=3",
+   "kind": "1A",
+   "threads": 2,
+   "launches": 1,
+   "wall_us": 266,
+   "hash": "2625883566067840707"
+  },
+  {
+   "name": "census n=3 mode=3",
+   "kind": "1A",
+   "threads": 8,
+   "launches": 1,
+   "wall_us": 127,
+   "hash": "10388953948410278947"
+  },
+  {
+   "name": "census n=4 mode=3",
+   "kind": "1A",
+   "threads": 64,
+   "launches": 1,
+   "wall_us": 160,
+   "hash": "1749789372999668840"
+  },
+  {
+   "name": "census n=5 mode=3",
+   "kind": "1A",
+   "threads": 1024,
+   "launches": 1,
+   "wall_us": 110,
+   "hash": "4158951483924170222"
+  },
+  {
+   "name": "census n=6 mode=3",
+   "kind": "1A",
+   "threads": 32768,
+   "launches": 1,
+   "wall_us": 119,
+   "hash": "15052996412922892656"
+  },
+  {
+   "name": "poset ternary n=3",
+   "kind": "1A",
+   "threads": 27,
+   "launches": 1,
+   "wall_us": 249,
+   "found": 19,
+   "hash": "3611246801026425075"
+  },
+  {
+   "name": "poset ternary n=4",
+   "kind": "1A",
+   "threads": 729,
+   "launches": 1,
+   "wall_us": 123,
+   "found": 219,
+   "hash": "5391649886397642104"
+  },
+  {
+   "name": "poset ternary n=5",
+   "kind": "1A",
+   "threads": 59049,
+   "launches": 1,
+   "wall_us": 185,
+   "found": 4231,
+   "hash": "4532452747030096269"
+  },
+  {
+   "name": "poset ternary n=6",
+   "kind": "1A",
+   "threads": 14348907,
+   "launches": 1,
+   "wall_us": 6166,
+   "found": 130023,
+   "hash": "5925510937495346690"
+  },
+  {
+   "name": "magma n=2 all",
+   "kind": "1B",
+   "threads": 16,
+   "launches": 1,
+   "wall_us": 884,
+   "found": 16,
+   "req": 0,
+   "hash": "8588969451682380151"
+  },
+  {
+   "name": "magma n=3 all",
+   "kind": "1B",
+   "threads": 19683,
+   "launches": 1,
+   "wall_us": 416,
+   "found": 19683,
+   "req": 0,
+   "hash": "8559282585214715692"
+  },
+  {
+   "name": "magma n=2 assoc",
+   "kind": "1B",
+   "threads": 16,
+   "launches": 1,
+   "wall_us": 299,
+   "found": 8,
+   "req": 1,
+   "hash": "12182823140019973158"
+  },
+  {
+   "name": "magma n=3 assoc",
+   "kind": "1B",
+   "threads": 19683,
+   "launches": 1,
+   "wall_us": 184,
+   "found": 113,
+   "req": 1,
+   "hash": "847610512444993361"
+  },
+  {
+   "name": "magma n=4 assoc",
+   "kind": "1B",
+   "threads": 4294967296,
+   "launches": 16,
+   "wall_us": 313253,
+   "found": 3492,
+   "req": 1,
+   "hash": "9327645677683778516"
+  },
+  {
+   "name": "magma n=4 quasi",
+   "kind": "1B",
+   "threads": 4294967296,
+   "launches": 16,
+   "wall_us": 255333,
+   "found": 576,
+   "req": 192,
+   "hash": "2497116213278723867"
+  },
+  {
+   "name": "magma n=4 quandle",
+   "kind": "1B",
+   "threads": 4294967296,
+   "launches": 16,
+   "wall_us": 206838,
+   "found": 36,
+   "req": 580,
+   "hash": "5649891394174232122"
+  },
+  {
+   "name": "magma n=4 group",
+   "kind": "1B",
+   "threads": 4294967296,
+   "launches": 16,
+   "wall_us": 281386,
+   "found": 16,
+   "req": 33,
+   "hash": "154339005661908805"
+  },
+  {
+   "name": "latin batch n=2",
+   "kind": "1B",
+   "threads": 1,
+   "launches": 1,
+   "wall_us": 159,
+   "found": 1,
+   "hash": "9794312552972752088"
+  },
+  {
+   "name": "latin batch n=3",
+   "kind": "1B",
+   "threads": 1,
+   "launches": 1,
+   "wall_us": 122,
+   "found": 1,
+   "hash": "14758561217364105577"
+  },
+  {
+   "name": "latin batch n=4",
+   "kind": "1B",
+   "threads": 4,
+   "launches": 1,
+   "wall_us": 151,
+   "found": 4,
+   "hash": "4156787518312848036"
+  },
+  {
+   "name": "latin batch n=5",
+   "kind": "1B",
+   "threads": 56,
+   "launches": 1,
+   "wall_us": 226,
+   "found": 56,
+   "hash": "709150910468144463"
+  },
+  {
+   "name": "latin batch n=6",
+   "kind": "1B",
+   "threads": 9408,
+   "launches": 1,
+   "wall_us": 648,
+   "found": 9408,
+   "hash": "3956252011584871377"
+  },
+  {
+   "name": "ring enum n=2 ring",
+   "kind": "1B",
+   "threads": 16,
+   "launches": 1,
+   "wall_us": 1591,
+   "found": 2,
+   "req": 3298535931939,
+   "hash": "8038163692050584224"
+  },
+  {
+   "name": "ring enum n=3 ring",
+   "kind": "1B",
+   "threads": 19683,
+   "launches": 1,
+   "wall_us": 341,
+   "found": 3,
+   "req": 3298535931939,
+   "hash": "2590371505444435043"
+  },
+  {
+   "name": "ring enum n=4 ring",
+   "kind": "1B",
+   "threads": 8589934592,
+   "launches": 64,
+   "wall_us": 760090,
+   "found": 32,
+   "req": 3298535931939,
+   "hash": "755913790589409123"
+  },
+  {
+   "name": "ring enum n=2 distrib",
+   "kind": "1B",
+   "threads": 16,
+   "launches": 1,
+   "wall_us": 155,
+   "found": 2,
+   "req": 3298534883363,
+   "hash": "8038163692050584224"
+  },
+  {
+   "name": "ring enum n=3 distrib",
+   "kind": "1B",
+   "threads": 19683,
+   "launches": 1,
+   "wall_us": 175,
+   "found": 3,
+   "req": 3298534883363,
+   "hash": "2590371505444435043"
+  },
+  {
+   "name": "ring bilinear batch n=5",
+   "kind": "1B",
+   "threads": 5,
+   "launches": 1,
+   "wall_us": 531,
+   "found": 5,
+   "hash": "5229322767702410521"
+  },
+  {
+   "name": "ring bilinear batch n=6",
+   "kind": "1B",
+   "threads": 6,
+   "launches": 1,
+   "wall_us": 687,
+   "found": 6,
+   "hash": "8974319631124467068"
+  },
+  {
+   "name": "pair product n=2 semiring",
+   "kind": "1B",
+   "threads": 64,
+   "launches": 1,
+   "wall_us": 142,
+   "found": 8,
+   "req": 38482908020747,
+   "hash": "3296738942689386343"
+  },
+  {
+   "name": "pair product n=3 semiring",
+   "kind": "1B",
+   "threads": 12769,
+   "launches": 1,
+   "wall_us": 209,
+   "found": 129,
+   "req": 38482908020747,
+   "hash": "10998822969803760272"
+  },
+  {
+   "name": "pair product n=4 semiring",
+   "kind": "1B",
+   "threads": 12194064,
+   "launches": 1,
+   "wall_us": 3126,
+   "found": 6508,
+   "req": 38482908020747,
+   "hash": "16622419065122113846"
+  },
+  {
+   "name": "pair product n=2 semilat",
+   "kind": "1B",
+   "threads": 64,
+   "launches": 1,
+   "wall_us": 130,
+   "found": 4,
+   "req": 7340039,
+   "hash": "9577486801932843215"
+  },
+  {
+   "name": "pair product n=3 semilat",
+   "kind": "1B",
+   "threads": 12769,
+   "launches": 1,
+   "wall_us": 185,
+   "found": 81,
+   "req": 7340039,
+   "hash": "718518706614915467"
+  },
+  {
+   "name": "lattice two-operation screen n=2",
+   "kind": "1B",
+   "threads": 2,
+   "launches": 1,
+   "wall_us": 244,
+   "found": 2,
+   "hash": "5227079668753466484"
+  },
+  {
+   "name": "lattice two-operation screen n=3",
+   "kind": "1B",
+   "threads": 6,
+   "launches": 1,
+   "wall_us": 371,
+   "found": 6,
+   "hash": "2999395657444541178"
+  },
+  {
+   "name": "lattice two-operation screen n=4",
+   "kind": "1B",
+   "threads": 36,
+   "launches": 1,
+   "wall_us": 593,
+   "found": 36,
+   "hash": "820076503162194579"
+  },
+  {
+   "name": "lattice two-operation screen n=5",
+   "kind": "1B",
+   "threads": 380,
+   "launches": 1,
+   "wall_us": 1006,
+   "found": 380,
+   "hash": "5578560314013668263"
+  },
+  {
+   "name": "lattice two-operation screen n=6",
+   "kind": "1B",
+   "threads": 15,
+   "launches": 1,
+   "wall_us": 1648,
+   "found": 15,
+   "hash": "3082707494885168961"
+  }
+ ],
+ "relation_census": {
+  "n=2 mode=0": {
+   "rows": 16,
+   "property_counts": {
+    "REFLEXIVE": 4,
+    "SYMMETRIC": 8,
+    "ANTISYMMETRIC": 12,
+    "TRANSITIVE": 13,
+    "TOTAL": 12,
+    "EQUIVALENCE": 2,
+    "PREORDER": 4,
+    "POSET": 3,
+    "LATTICE": 2,
+    "DISTRIBUTIVE": 2,
+    "MODULAR": 2,
+    "BOOLEAN": 2,
+    "DAG": 3,
+    "TOURNAMENT": 2,
+    "UNDIRECTED_GRAPH": 2,
+    "TOTAL_ORDER": 2,
+    "IRREFLEXIVE": 4
+   }
+  },
+  "n=2 mode=1": {
+   "rows": 4,
+   "property_counts": {
+    "REFLEXIVE": 4,
+    "SYMMETRIC": 2,
+    "ANTISYMMETRIC": 3,
+    "TRANSITIVE": 4,
+    "TOTAL": 3,
+    "EQUIVALENCE": 2,
+    "PREORDER": 4,
+    "POSET": 3,
+    "LATTICE": 2,
+    "DISTRIBUTIVE": 2,
+    "MODULAR": 2,
+    "BOOLEAN": 2,
+    "DAG": 0,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 0,
+    "TOTAL_ORDER": 2,
+    "IRREFLEXIVE": 0
+   }
+  },
+  "n=3 mode=0": {
+   "rows": 512,
+   "property_counts": {
+    "REFLEXIVE": 64,
+    "SYMMETRIC": 64,
+    "ANTISYMMETRIC": 216,
+    "TRANSITIVE": 171,
+    "TOTAL": 216,
+    "EQUIVALENCE": 5,
+    "PREORDER": 29,
+    "POSET": 19,
+    "LATTICE": 6,
+    "DISTRIBUTIVE": 6,
+    "MODULAR": 6,
+    "BOOLEAN": 0,
+    "DAG": 25,
+    "TOURNAMENT": 8,
+    "UNDIRECTED_GRAPH": 8,
+    "TOTAL_ORDER": 6,
+    "IRREFLEXIVE": 64
+   }
+  },
+  "n=3 mode=1": {
+   "rows": 64,
+   "property_counts": {
+    "REFLEXIVE": 64,
+    "SYMMETRIC": 8,
+    "ANTISYMMETRIC": 27,
+    "TRANSITIVE": 29,
+    "TOTAL": 27,
+    "EQUIVALENCE": 5,
+    "PREORDER": 29,
+    "POSET": 19,
+    "LATTICE": 6,
+    "DISTRIBUTIVE": 6,
+    "MODULAR": 6,
+    "BOOLEAN": 0,
+    "DAG": 0,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 0,
+    "TOTAL_ORDER": 6,
+    "IRREFLEXIVE": 0
+   }
+  },
+  "n=4 mode=0": {
+   "rows": 65536,
+   "property_counts": {
+    "REFLEXIVE": 4096,
+    "SYMMETRIC": 1024,
+    "ANTISYMMETRIC": 11664,
+    "TRANSITIVE": 3994,
+    "TOTAL": 11664,
+    "EQUIVALENCE": 15,
+    "PREORDER": 355,
+    "POSET": 219,
+    "LATTICE": 36,
+    "DISTRIBUTIVE": 36,
+    "MODULAR": 36,
+    "BOOLEAN": 12,
+    "DAG": 543,
+    "TOURNAMENT": 64,
+    "UNDIRECTED_GRAPH": 64,
+    "TOTAL_ORDER": 24,
+    "IRREFLEXIVE": 4096
+   }
+  },
+  "n=4 mode=1": {
+   "rows": 4096,
+   "property_counts": {
+    "REFLEXIVE": 4096,
+    "SYMMETRIC": 64,
+    "ANTISYMMETRIC": 729,
+    "TRANSITIVE": 355,
+    "TOTAL": 729,
+    "EQUIVALENCE": 15,
+    "PREORDER": 355,
+    "POSET": 219,
+    "LATTICE": 36,
+    "DISTRIBUTIVE": 36,
+    "MODULAR": 36,
+    "BOOLEAN": 12,
+    "DAG": 0,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 0,
+    "TOTAL_ORDER": 24,
+    "IRREFLEXIVE": 0
+   }
+  },
+  "n=5 mode=1": {
+   "rows": 1048576,
+   "property_counts": {
+    "REFLEXIVE": 1048576,
+    "SYMMETRIC": 1024,
+    "ANTISYMMETRIC": 59049,
+    "TRANSITIVE": 6942,
+    "TOTAL": 59049,
+    "EQUIVALENCE": 52,
+    "PREORDER": 6942,
+    "POSET": 4231,
+    "LATTICE": 380,
+    "DISTRIBUTIVE": 240,
+    "MODULAR": 260,
+    "BOOLEAN": 0,
+    "DAG": 0,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 0,
+    "TOTAL_ORDER": 120,
+    "IRREFLEXIVE": 0
+   }
+  },
+  "n=2 mode=3": {
+   "rows": 2,
+   "property_counts": {
+    "REFLEXIVE": 0,
+    "SYMMETRIC": 2,
+    "ANTISYMMETRIC": 1,
+    "TRANSITIVE": 1,
+    "TOTAL": 1,
+    "EQUIVALENCE": 0,
+    "PREORDER": 0,
+    "POSET": 0,
+    "LATTICE": 0,
+    "DISTRIBUTIVE": 0,
+    "MODULAR": 0,
+    "BOOLEAN": 0,
+    "DAG": 1,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 2,
+    "TOTAL_ORDER": 0,
+    "IRREFLEXIVE": 2
+   }
+  },
+  "n=3 mode=3": {
+   "rows": 8,
+   "property_counts": {
+    "REFLEXIVE": 0,
+    "SYMMETRIC": 8,
+    "ANTISYMMETRIC": 1,
+    "TRANSITIVE": 1,
+    "TOTAL": 1,
+    "EQUIVALENCE": 0,
+    "PREORDER": 0,
+    "POSET": 0,
+    "LATTICE": 0,
+    "DISTRIBUTIVE": 0,
+    "MODULAR": 0,
+    "BOOLEAN": 0,
+    "DAG": 1,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 8,
+    "TOTAL_ORDER": 0,
+    "IRREFLEXIVE": 8
+   }
+  },
+  "n=4 mode=3": {
+   "rows": 64,
+   "property_counts": {
+    "REFLEXIVE": 0,
+    "SYMMETRIC": 64,
+    "ANTISYMMETRIC": 1,
+    "TRANSITIVE": 1,
+    "TOTAL": 1,
+    "EQUIVALENCE": 0,
+    "PREORDER": 0,
+    "POSET": 0,
+    "LATTICE": 0,
+    "DISTRIBUTIVE": 0,
+    "MODULAR": 0,
+    "BOOLEAN": 0,
+    "DAG": 1,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 64,
+    "TOTAL_ORDER": 0,
+    "IRREFLEXIVE": 64
+   }
+  },
+  "n=5 mode=3": {
+   "rows": 1024,
+   "property_counts": {
+    "REFLEXIVE": 0,
+    "SYMMETRIC": 1024,
+    "ANTISYMMETRIC": 1,
+    "TRANSITIVE": 1,
+    "TOTAL": 1,
+    "EQUIVALENCE": 0,
+    "PREORDER": 0,
+    "POSET": 0,
+    "LATTICE": 0,
+    "DISTRIBUTIVE": 0,
+    "MODULAR": 0,
+    "BOOLEAN": 0,
+    "DAG": 1,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 1024,
+    "TOTAL_ORDER": 0,
+    "IRREFLEXIVE": 1024
+   }
+  },
+  "n=6 mode=3": {
+   "rows": 32768,
+   "property_counts": {
+    "REFLEXIVE": 0,
+    "SYMMETRIC": 32768,
+    "ANTISYMMETRIC": 1,
+    "TRANSITIVE": 1,
+    "TOTAL": 1,
+    "EQUIVALENCE": 0,
+    "PREORDER": 0,
+    "POSET": 0,
+    "LATTICE": 0,
+    "DISTRIBUTIVE": 0,
+    "MODULAR": 0,
+    "BOOLEAN": 0,
+    "DAG": 1,
+    "TOURNAMENT": 0,
+    "UNDIRECTED_GRAPH": 32768,
+    "TOTAL_ORDER": 0,
+    "IRREFLEXIVE": 32768
+   }
+  }
+ },
+ "labeled_lattices": {
+  "4": 36,
+  "5": 380,
+  "6": 6390
+ },
+ "non_isomorphic_counts": {
+  "posets": {
+   "2": 2,
+   "3": 5,
+   "4": 16,
+   "5": 63,
+   "6": 318
+  },
+  "preorders_topologies": {
+   "2": 3,
+   "3": 9,
+   "4": 33,
+   "5": 139
+  },
+  "equivalences": {
+   "2": 2,
+   "3": 3,
+   "4": 5,
+   "5": 7
+  },
+  "lattices": {
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 5,
+   "6": 15
+  },
+  "modular_lattices": {
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 4,
+   "6": 8
+  },
+  "distributive_lattices": {
+   "2": 1,
+   "3": 1,
+   "4": 2,
+   "5": 3,
+   "6": 5
+  },
+  "boolean_lattices": {
+   "2": 1,
+   "3": 0,
+   "4": 1,
+   "5": 0,
+   "6": 0
+  },
+  "graphs": {
+   "2": 2,
+   "3": 4,
+   "4": 11,
+   "5": 34,
+   "6": 156
+  },
+  "tournaments": {
+   "3": 2,
+   "4": 4
+  },
+  "dags": {
+   "3": 6,
+   "4": 31
+  }
+ },
+ "isolated": {
+  "N5_nonmodular_lattice_relation_mask": 17584863,
+  "M3_modular_nondistributive_lattice_relation_mask": 17584735,
+  "H3_nonboolean_heyting_relation_mask": 311,
+  "S3_nonabelian_group_table": "012345103254240513351402425031534120"
+ },
+ "algebra_labeled_counts": {
+  "semigroups n=2": 8,
+  "groups n=2": 2,
+  "quasigroups n=2": 2,
+  "quandles n=2": 1,
+  "racks n=2": 2,
+  "semigroups n=3": 113,
+  "groups n=3": 3,
+  "quasigroups n=3": 12,
+  "quandles n=3": 5,
+  "racks n=3": 13,
+  "semigroups n=4": 3492,
+  "quasigroups n=4": 576,
+  "quandles n=4": 36,
+  "groups n=4": 16
+ },
+ "algebra_non_isomorphic": {
+  "groups n=2": {
+   "up_to_iso": 1,
+   "up_to_iso_or_anti_iso": 1
+  },
+  "groups n=3": {
+   "up_to_iso": 1,
+   "up_to_iso_or_anti_iso": 1
+  },
+  "quandles n=2": {
+   "up_to_iso": 1,
+   "up_to_iso_or_anti_iso": 1
+  },
+  "quandles n=3": {
+   "up_to_iso": 3,
+   "up_to_iso_or_anti_iso": 3
+  },
+  "racks n=2": {
+   "up_to_iso": 2,
+   "up_to_iso_or_anti_iso": 2
+  },
+  "racks n=3": {
+   "up_to_iso": 6,
+   "up_to_iso_or_anti_iso": 6
+  },
+  "quasigroups n=2": {
+   "up_to_iso": 1,
+   "up_to_iso_or_anti_iso": 1
+  },
+  "quasigroups n=3": {
+   "up_to_iso": 5,
+   "up_to_iso_or_anti_iso": 5
+  },
+  "quandles n=4": {
+   "up_to_iso": 7,
+   "up_to_iso_or_anti_iso": 7
+  },
+  "groups n=4": {
+   "up_to_iso": 2,
+   "up_to_iso_or_anti_iso": 2
+  },
+  "quasigroups n=4": {
+   "up_to_iso": 35,
+   "up_to_iso_or_anti_iso": 35
+  },
+  "semigroups n=2": {
+   "up_to_iso": 5,
+   "up_to_iso_or_anti_iso": 4
+  },
+  "semigroups n=3": {
+   "up_to_iso": 24,
+   "up_to_iso_or_anti_iso": 18
+  },
+  "semigroups n=4": {
+   "up_to_iso": 188,
+   "up_to_iso_or_anti_iso": 126
+  }
+ },
+ "loops": {
+  "n=2": {
+   "reduced_latin_squares": 1,
+   "loops_up_to_iso": 1,
+   "groups_up_to_iso": 1
+  },
+  "n=3": {
+   "reduced_latin_squares": 1,
+   "loops_up_to_iso": 1,
+   "groups_up_to_iso": 1
+  },
+  "n=4": {
+   "reduced_latin_squares": 4,
+   "loops_up_to_iso": 2,
+   "groups_up_to_iso": 2
+  },
+  "n=5": {
+   "reduced_latin_squares": 56,
+   "loops_up_to_iso": 6,
+   "groups_up_to_iso": 1
+  },
+  "n=6": {
+   "reduced_latin_squares": 9408,
+   "loops_up_to_iso": 109,
+   "groups_up_to_iso": 2
+  }
+ },
+ "non_associative_loops_up_to_iso": {
+  "n=4": 0,
+  "n=5": 5,
+  "n=6": 107
+ },
+ "rings": {
+  "n=2": {
+   "labeled_with_fixed_additive_tables": 2,
+   "rings": 2,
+   "commutative": 2,
+   "noncommutative": 0,
+   "with_identity": 1,
+   "mul_has_zero_and_const_square": 1
+  },
+  "n=3": {
+   "labeled_with_fixed_additive_tables": 3,
+   "rings": 2,
+   "commutative": 2,
+   "noncommutative": 0,
+   "with_identity": 1,
+   "mul_has_zero_and_const_square": 1
+  },
+  "n=4": {
+   "labeled_with_fixed_additive_tables": 32,
+   "rings": 11,
+   "commutative": 9,
+   "noncommutative": 2,
+   "with_identity": 4,
+   "mul_has_zero_and_const_square": 2
+  },
+  "n=5": {
+   "labeled_with_fixed_additive_tables": 5,
+   "rings": 2,
+   "commutative": 2,
+   "noncommutative": 0,
+   "with_identity": 1,
+   "mul_has_zero_and_const_square": 1
+  },
+  "n=6": {
+   "labeled_with_fixed_additive_tables": 6,
+   "rings": 4,
+   "commutative": 4,
+   "noncommutative": 0,
+   "with_identity": 1,
+   "mul_has_zero_and_const_square": 1
+  }
+ },
+ "semirings": {
+  "n=2": {
+   "labeled": 8,
+   "semirings": 4,
+   "commutative_mul": 4,
+   "idempotent_add": 2,
+   "with_identity": 2,
+   "additive_group_rings": 2,
+   "absorption_lattices_or_bounded": 1,
+   "tropical_like_idempotent_unital_commutative": 1
+  },
+  "n=3": {
+   "labeled": 129,
+   "semirings": 22,
+   "commutative_mul": 18,
+   "idempotent_add": 12,
+   "with_identity": 6,
+   "additive_group_rings": 2,
+   "absorption_lattices_or_bounded": 2,
+   "tropical_like_idempotent_unital_commutative": 3
+  },
+  "n=4": {
+   "labeled": 6508,
+   "semirings": 283,
+   "commutative_mul": 169,
+   "idempotent_add": 129,
+   "with_identity": 40,
+   "additive_group_rings": 11,
+   "absorption_lattices_or_bounded": 6,
+   "tropical_like_idempotent_unital_commutative": 16
+  }
+ },
+ "lattice_two_operation_screens": {
+  "n=2": {
+   "lattices": 2,
+   "distributive": 2,
+   "modular": 2,
+   "boolean": 2,
+   "bad": 0
+  },
+  "n=3": {
+   "lattices": 6,
+   "distributive": 6,
+   "modular": 6,
+   "boolean": 0,
+   "bad": 0
+  },
+  "n=4": {
+   "lattices": 36,
+   "distributive": 36,
+   "modular": 36,
+   "boolean": 12,
+   "bad": 0
+  },
+  "n=5": {
+   "lattices": 380,
+   "distributive": 240,
+   "modular": 260,
+   "boolean": 0,
+   "bad": 0
+  },
+  "n=6": {
+   "lattices": 15,
+   "distributive": 5,
+   "modular": 8,
+   "boolean": 0,
+   "bad": 0
+  }
+ },
+ "heyting_algebras_up_to_iso": {
+  "n=2": 1,
+  "n=3": 1,
+  "n=4": 2,
+  "n=5": 3,
+  "n=6": 5
+ },
+ "tropical_semiring_checks": {
+  "n=2": true,
+  "n=3": true,
+  "n=4": true,
+  "n=5": true,
+  "n=6": true
+ },
+ "perturbation": {
+  "abelian_group": {
+   "base": "Abelian group",
+   "kind": "single",
+   "base_axioms": [
+    "ASSOC",
+    "COMM",
+    "HAS_INV"
+   ],
+   "pool_size": 33248,
+   "base_members_in_pool": 87,
+   "smallest_base_member": {
+    "n": 2,
+    "tables": [
+     "0110"
+    ],
+    "satisfied": [
+     "ASSOC",
+     "COMM",
+     "HAS_LID",
+     "HAS_RID",
+     "HAS_INV",
+     "LEFT_CANCEL",
+     "RIGHT_CANCEL",
+     "MEDIAL",
+     "FLEXIBLE",
+     "MOUFANG",
+     "LEFT_ALT",
+     "RIGHT_ALT",
+     "JORDAN",
+     "INVOLUTIVE_LEFT",
+     "CONST_SQUARE"
+    ]
+   },
+   "realized_axiom_patterns": 8,
+   "nodes": [
+    {
+     "satisfied_base_axioms": [
+      "ASSOC",
+      "COMM",
+      "HAS_INV"
+     ],
+     "violated_base_axioms": [],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 3,
+      "4": 16,
+      "5": 6,
+      "6": 60
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "LEFT_CANCEL",
+       "RIGHT_CANCEL",
+       "MEDIAL",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "INVOLUTIVE_LEFT",
+       "CONST_SQUARE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "COMM",
+      "HAS_INV"
+     ],
+     "violated_base_axioms": [
+      "ASSOC"
+     ],
+     "labeled_count_by_n": {
+      "3": 30,
+      "6": 396
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "001012120"
+      ],
+      "satisfied": [
+       "COMM",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "FLEXIBLE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ASSOC",
+      "HAS_INV"
+     ],
+     "violated_base_axioms": [
+      "COMM"
+     ],
+     "labeled_count_by_n": {
+      "6": 20
+     },
+     "minimal_witness": {
+      "n": 6,
+      "tables": [
+       "012345103254240513351402425031534120"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "LEFT_CANCEL",
+       "RIGHT_CANCEL",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "HAS_INV"
+     ],
+     "violated_base_axioms": [
+      "ASSOC",
+      "COMM"
+     ],
+     "labeled_count_by_n": {
+      "3": 18,
+      "5": 2,
+      "6": 1332
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "012100210"
+      ],
+      "satisfied": [
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "JORDAN",
+       "CONST_SQUARE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ASSOC",
+      "COMM"
+     ],
+     "violated_base_axioms": [
+      "HAS_INV"
+     ],
+     "labeled_count_by_n": {
+      "2": 4,
+      "3": 60,
+      "4": 1124
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0000"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "NILPOTENT_DIAG",
+       "HAS_ZERO",
+       "CONST_SQUARE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "COMM"
+     ],
+     "violated_base_axioms": [
+      "ASSOC",
+      "HAS_INV"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 636,
+      "4": 80
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "1000"
+      ],
+      "satisfied": [
+       "COMM",
+       "FLEXIBLE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ASSOC"
+     ],
+     "violated_base_axioms": [
+      "COMM",
+      "HAS_INV"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 50,
+      "4": 2352
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0011"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "IDEM",
+       "HAS_RID",
+       "RIGHT_CANCEL",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [],
+     "violated_base_axioms": [
+      "ASSOC",
+      "COMM",
+      "HAS_INV"
+     ],
+     "labeled_count_by_n": {
+      "2": 6,
+      "3": 18886,
+      "4": 513,
+      "5": 48,
+      "6": 7600
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0010"
+      ],
+      "satisfied": [
+       "HAS_RID",
+       "RIGHT_SELF_DISTRIB",
+       "JORDAN",
+       "CONST_SQUARE"
+      ]
+     }
+    }
+   ],
+   "edges": [
+    {
+     "from": 4,
+     "to": 5,
+     "drops": "ASSOC"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "drops": "COMM"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "drops": "COMM"
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "drops": "ASSOC"
+    },
+    {
+     "from": 0,
+     "to": 2,
+     "drops": "COMM"
+    },
+    {
+     "from": 0,
+     "to": 4,
+     "drops": "HAS_INV"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "drops": "ASSOC"
+    },
+    {
+     "from": 1,
+     "to": 3,
+     "drops": "COMM"
+    },
+    {
+     "from": 1,
+     "to": 5,
+     "drops": "HAS_INV"
+    },
+    {
+     "from": 3,
+     "to": 7,
+     "drops": "HAS_INV"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "drops": "ASSOC"
+    },
+    {
+     "from": 2,
+     "to": 6,
+     "drops": "HAS_INV"
+    }
+   ],
+   "boundaries": [
+    {
+     "drop_axiom": "ASSOC",
+     "relaxed_class_size_in_pool": 513,
+     "strictly_larger": true,
+     "witness_pool_count": 426,
+     "minimal_separating_witness": {
+      "n": 3,
+      "tables": [
+       "001012120"
+      ],
+      "satisfied": [
+       "COMM",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "FLEXIBLE"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "COMM",
+     "relaxed_class_size_in_pool": 107,
+     "strictly_larger": true,
+     "witness_pool_count": 20,
+     "minimal_separating_witness": {
+      "n": 6,
+      "tables": [
+       "012345103254240513351402425031534120"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "LEFT_CANCEL",
+       "RIGHT_CANCEL",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "HAS_INV",
+     "relaxed_class_size_in_pool": 1275,
+     "strictly_larger": true,
+     "witness_pool_count": 1188,
+     "minimal_separating_witness": {
+      "n": 2,
+      "tables": [
+       "0000"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "NILPOTENT_DIAG",
+       "HAS_ZERO",
+       "CONST_SQUARE"
+      ]
+     }
+    }
+   ]
+  },
+  "quandle": {
+   "base": "Quandle",
+   "kind": "single",
+   "base_axioms": [
+    "IDEM",
+    "LEFT_SELF_DISTRIB",
+    "LEFT_CANCEL"
+   ],
+   "pool_size": 33248,
+   "base_members_in_pool": 42,
+   "smallest_base_member": {
+    "n": 2,
+    "tables": [
+     "0101"
+    ],
+    "satisfied": [
+     "ASSOC",
+     "IDEM",
+     "HAS_LID",
+     "LEFT_CANCEL",
+     "MEDIAL",
+     "LEFT_SELF_DISTRIB",
+     "RIGHT_SELF_DISTRIB",
+     "FLEXIBLE",
+     "MOUFANG",
+     "LEFT_ALT",
+     "RIGHT_ALT",
+     "JORDAN",
+     "INVOLUTIVE_LEFT"
+    ]
+   },
+   "realized_axiom_patterns": 8,
+   "nodes": [
+    {
+     "satisfied_base_axioms": [
+      "IDEM",
+      "LEFT_SELF_DISTRIB",
+      "LEFT_CANCEL"
+     ],
+     "violated_base_axioms": [],
+     "labeled_count_by_n": {
+      "2": 1,
+      "3": 5,
+      "4": 36
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0101"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "IDEM",
+       "HAS_LID",
+       "LEFT_CANCEL",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "INVOLUTIVE_LEFT"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "LEFT_SELF_DISTRIB",
+      "LEFT_CANCEL"
+     ],
+     "violated_base_axioms": [
+      "IDEM"
+     ],
+     "labeled_count_by_n": {
+      "2": 1,
+      "3": 8
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "1010"
+      ],
+      "satisfied": [
+       "LEFT_CANCEL",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "INVOLUTIVE_LEFT"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "IDEM",
+      "LEFT_CANCEL"
+     ],
+     "violated_base_axioms": [
+      "LEFT_SELF_DISTRIB"
+     ],
+     "labeled_count_by_n": {
+      "3": 3
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "012210102"
+      ],
+      "satisfied": [
+       "IDEM",
+       "HAS_LID",
+       "LEFT_CANCEL",
+       "INVOLUTIVE_LEFT"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "LEFT_CANCEL"
+     ],
+     "violated_base_axioms": [
+      "IDEM",
+      "LEFT_SELF_DISTRIB"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 200,
+      "4": 586,
+      "5": 56,
+      "6": 9408
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "HAS_LID",
+       "HAS_RID",
+       "HAS_INV",
+       "LEFT_CANCEL",
+       "RIGHT_CANCEL",
+       "MEDIAL",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "INVOLUTIVE_LEFT",
+       "CONST_SQUARE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "IDEM",
+      "LEFT_SELF_DISTRIB"
+     ],
+     "violated_base_axioms": [
+      "LEFT_CANCEL"
+     ],
+     "labeled_count_by_n": {
+      "2": 3,
+      "3": 58,
+      "4": 491
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "IDEM",
+       "HAS_LID",
+       "HAS_RID",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "HAS_ZERO"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "LEFT_SELF_DISTRIB"
+     ],
+     "violated_base_axioms": [
+      "IDEM",
+      "LEFT_CANCEL"
+     ],
+     "labeled_count_by_n": {
+      "2": 4,
+      "3": 153,
+      "4": 1084
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0000"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "NILPOTENT_DIAG",
+       "HAS_ZERO",
+       "CONST_SQUARE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "IDEM"
+     ],
+     "violated_base_axioms": [
+      "LEFT_SELF_DISTRIB",
+      "LEFT_CANCEL"
+     ],
+     "labeled_count_by_n": {
+      "3": 663,
+      "4": 112
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000010012"
+      ],
+      "satisfied": [
+       "IDEM",
+       "HAS_LID",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "HAS_ZERO"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [],
+     "violated_base_axioms": [
+      "IDEM",
+      "LEFT_SELF_DISTRIB",
+      "LEFT_CANCEL"
+     ],
+     "labeled_count_by_n": {
+      "2": 5,
+      "3": 18593,
+      "4": 1776
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0010"
+      ],
+      "satisfied": [
+       "HAS_RID",
+       "RIGHT_SELF_DISTRIB",
+       "JORDAN",
+       "CONST_SQUARE"
+      ]
+     }
+    }
+   ],
+   "edges": [
+    {
+     "from": 5,
+     "to": 7,
+     "drops": "LEFT_SELF_DISTRIB"
+    },
+    {
+     "from": 1,
+     "to": 3,
+     "drops": "LEFT_SELF_DISTRIB"
+    },
+    {
+     "from": 1,
+     "to": 5,
+     "drops": "LEFT_CANCEL"
+    },
+    {
+     "from": 3,
+     "to": 7,
+     "drops": "LEFT_CANCEL"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "drops": "IDEM"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "drops": "LEFT_SELF_DISTRIB"
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "drops": "IDEM"
+    },
+    {
+     "from": 0,
+     "to": 2,
+     "drops": "LEFT_SELF_DISTRIB"
+    },
+    {
+     "from": 0,
+     "to": 4,
+     "drops": "LEFT_CANCEL"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "drops": "IDEM"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "drops": "IDEM"
+    },
+    {
+     "from": 2,
+     "to": 6,
+     "drops": "LEFT_CANCEL"
+    }
+   ],
+   "boundaries": [
+    {
+     "drop_axiom": "IDEM",
+     "relaxed_class_size_in_pool": 51,
+     "strictly_larger": true,
+     "witness_pool_count": 9,
+     "minimal_separating_witness": {
+      "n": 2,
+      "tables": [
+       "1010"
+      ],
+      "satisfied": [
+       "LEFT_CANCEL",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "INVOLUTIVE_LEFT"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "LEFT_SELF_DISTRIB",
+     "relaxed_class_size_in_pool": 45,
+     "strictly_larger": true,
+     "witness_pool_count": 3,
+     "minimal_separating_witness": {
+      "n": 3,
+      "tables": [
+       "012210102"
+      ],
+      "satisfied": [
+       "IDEM",
+       "HAS_LID",
+       "LEFT_CANCEL",
+       "INVOLUTIVE_LEFT"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "LEFT_CANCEL",
+     "relaxed_class_size_in_pool": 594,
+     "strictly_larger": true,
+     "witness_pool_count": 552,
+     "minimal_separating_witness": {
+      "n": 2,
+      "tables": [
+       "0001"
+      ],
+      "satisfied": [
+       "ASSOC",
+       "COMM",
+       "IDEM",
+       "HAS_LID",
+       "HAS_RID",
+       "MEDIAL",
+       "LEFT_SELF_DISTRIB",
+       "RIGHT_SELF_DISTRIB",
+       "FLEXIBLE",
+       "MOUFANG",
+       "LEFT_ALT",
+       "RIGHT_ALT",
+       "JORDAN",
+       "HAS_ZERO"
+      ]
+     }
+    }
+   ]
+  },
+  "boolean_algebra": {
+   "base": "Boolean algebra (join, meet)",
+   "kind": "dual",
+   "base_axioms": [
+    "ADD_ASSOC",
+    "ADD_COMM",
+    "ADD_IDEM",
+    "MUL_ASSOC",
+    "MUL_COMM",
+    "MUL_IDEM",
+    "ABSORPTION",
+    "DISTRIB_L",
+    "BOUNDED",
+    "COMPLEMENTED"
+   ],
+   "pool_size": 7122,
+   "base_members_in_pool": 14,
+   "smallest_base_member": {
+    "n": 2,
+    "tables": [
+     "0001",
+     "0111"
+    ],
+    "satisfied": [
+     "ADD_ASSOC",
+     "ADD_COMM",
+     "ADD_IDEM",
+     "ADD_HAS_LID",
+     "ADD_HAS_RID",
+     "ADD_MEDIAL",
+     "ADD_LEFT_SELF_DISTRIB",
+     "ADD_RIGHT_SELF_DISTRIB",
+     "ADD_FLEXIBLE",
+     "ADD_MOUFANG",
+     "ADD_LEFT_ALT",
+     "ADD_RIGHT_ALT",
+     "ADD_JORDAN",
+     "ADD_HAS_ZERO",
+     "MUL_ASSOC",
+     "MUL_COMM",
+     "MUL_IDEM",
+     "MUL_HAS_LID",
+     "MUL_HAS_RID",
+     "MUL_MEDIAL",
+     "MUL_LEFT_SELF_DISTRIB",
+     "MUL_RIGHT_SELF_DISTRIB",
+     "MUL_FLEXIBLE",
+     "MUL_MOUFANG",
+     "MUL_LEFT_ALT",
+     "MUL_RIGHT_ALT",
+     "MUL_JORDAN",
+     "MUL_HAS_ZERO",
+     "DISTRIB_L",
+     "DISTRIB_R",
+     "ABSORPTION",
+     "DUAL_DISTRIB_L",
+     "DUAL_DISTRIB_R",
+     "ZERO_ANNIHILATES",
+     "HAS_ONE",
+     "BOUNDED",
+     "MODULAR_LAW",
+     "COMPLEMENTED"
+    ]
+   },
+   "realized_axiom_patterns": 22,
+   "nodes": [
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "DISTRIB_L",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "violated_base_axioms": [],
+     "labeled_count_by_n": {
+      "2": 2,
+      "4": 12
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "0111"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ABSORPTION",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW",
+       "COMPLEMENTED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "DISTRIB_L",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "ABSORPTION"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "4": 36
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110",
+       "0001"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW",
+       "COMPLEMENTED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "violated_base_axioms": [
+      "DISTRIB_L"
+     ],
+     "labeled_count_by_n": {
+      "5": 140,
+      "6": 6
+     },
+     "minimal_witness": {
+      "n": 5,
+      "tables": [
+       "0000001001002020003301234",
+       "0123411444242443443444444"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "ABSORPTION",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW",
+       "COMPLEMENTED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 6,
+      "4": 24,
+      "5": 240,
+      "6": 5
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "012112222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ABSORPTION",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 18,
+      "4": 96
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "0001"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 12,
+      "4": 168
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000001012",
+       "002012222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_IDEM",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "4": 48
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000011101220123",
+       "0003012322233333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "MUL_IDEM",
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 6,
+      "4": 240
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "012122222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 6,
+      "4": 252,
+      "5": 4,
+      "6": 2
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "012120201",
+       "000012021"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "DISTRIB_L",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "4": 48
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000011101220123",
+       "0123112323333333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "DISTRIB_L",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "6": 4
+     },
+     "minimal_witness": {
+      "n": 6,
+      "tables": [
+       "012345112345222355333355445545555555",
+       "000000011111012212012313011144012345"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "ABSORPTION",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "BOUNDED"
+     ],
+     "violated_base_axioms": [
+      "ABSORPTION",
+      "DISTRIB_L",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 12
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "010111012"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 6,
+      "4": 84
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "002112222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ABSORPTION",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 15,
+      "4": 36
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000010002",
+       "000010002"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "4": 108
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000000100020123",
+       "0003010300233333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_IDEM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 6,
+      "4": 228
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "012012222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_IDEM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "MUL_COMM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "4": 168
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000000100020123",
+       "0003011302233333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 30,
+      "4": 912
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "1111"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_NILPOTENT_DIAG",
+       "MUL_HAS_ZERO",
+       "MUL_CONST_SQUARE",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 39,
+      "4": 1960,
+      "5": 1,
+      "6": 4
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110",
+       "0000"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_NILPOTENT_DIAG",
+       "MUL_HAS_ZERO",
+       "MUL_CONST_SQUARE",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 12,
+      "4": 1296
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "012222222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_HAS_LID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "DISTRIB_L"
+     ],
+     "violated_base_axioms": [
+      "ADD_IDEM",
+      "MUL_COMM",
+      "MUL_IDEM",
+      "ABSORPTION",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "4": 792
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000000100020123",
+       "0003000301233333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_HAS_LID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_IDEM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "MUL_IDEM"
+     ],
+     "violated_base_axioms": [
+      "ABSORPTION",
+      "DISTRIB_L",
+      "BOUNDED",
+      "COMPLEMENTED"
+     ],
+     "labeled_count_by_n": {
+      "3": 30
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000010002",
+       "000011012"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "HAS_ONE"
+      ]
+     }
+    }
+   ],
+   "edges": [
+    {
+     "from": 0,
+     "to": 2,
+     "drops": "DISTRIB_L"
+    },
+    {
+     "from": 0,
+     "to": 3,
+     "drops": "COMPLEMENTED"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "drops": "ABSORPTION"
+    },
+    {
+     "from": 3,
+     "to": 10,
+     "drops": "DISTRIB_L"
+    },
+    {
+     "from": 2,
+     "to": 10,
+     "drops": "COMPLEMENTED"
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "drops": "ABSORPTION"
+    },
+    {
+     "from": 18,
+     "to": 20,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 1,
+     "to": 5,
+     "drops": "COMPLEMENTED"
+    },
+    {
+     "from": 8,
+     "to": 18,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 17,
+     "to": 19,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 5,
+     "to": 8,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 5,
+     "to": 14,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 4,
+     "to": 7,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 4,
+     "to": 11,
+     "drops": "DISTRIB_L"
+    },
+    {
+     "from": 4,
+     "to": 13,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 15,
+     "to": 16,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 15,
+     "to": 19,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 12,
+     "to": 15,
+     "drops": "ABSORPTION"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 7,
+     "to": 17,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 19,
+     "to": 20,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 14,
+     "to": 18,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 16,
+     "to": 20,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "drops": "ADD_IDEM"
+    },
+    {
+     "from": 13,
+     "to": 15,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 13,
+     "to": 17,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 13,
+     "to": 21,
+     "drops": "DISTRIB_L"
+    },
+    {
+     "from": 6,
+     "to": 9,
+     "drops": "MUL_IDEM"
+    },
+    {
+     "from": 6,
+     "to": 15,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 9,
+     "to": 19,
+     "drops": "BOUNDED"
+    },
+    {
+     "from": 11,
+     "to": 21,
+     "drops": "BOUNDED"
+    }
+   ],
+   "boundaries": [
+    {
+     "drop_axiom": "ADD_ASSOC",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "ADD_COMM",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "ADD_IDEM",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "MUL_ASSOC",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "MUL_COMM",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "MUL_IDEM",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "ABSORPTION",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "DISTRIB_L",
+     "relaxed_class_size_in_pool": 160,
+     "strictly_larger": true,
+     "witness_pool_count": 146,
+     "minimal_separating_witness": {
+      "n": 5,
+      "tables": [
+       "0000001001002020003301234",
+       "0123411444242443443444444"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "ABSORPTION",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW",
+       "COMPLEMENTED"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "BOUNDED",
+     "relaxed_class_size_in_pool": 14,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "COMPLEMENTED",
+     "relaxed_class_size_in_pool": 289,
+     "strictly_larger": true,
+     "witness_pool_count": 275,
+     "minimal_separating_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "012112222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ABSORPTION",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    }
+   ]
+  },
+  "commutative_ring": {
+   "base": "Commutative ring with identity",
+   "kind": "dual",
+   "base_axioms": [
+    "ADD_ASSOC",
+    "ADD_COMM",
+    "ADD_HAS_INV",
+    "MUL_ASSOC",
+    "MUL_COMM",
+    "HAS_ONE",
+    "DISTRIB_L",
+    "DISTRIB_R"
+   ],
+   "pool_size": 7122,
+   "base_members_in_pool": 86,
+   "smallest_base_member": {
+    "n": 2,
+    "tables": [
+     "0110",
+     "0001"
+    ],
+    "satisfied": [
+     "ADD_ASSOC",
+     "ADD_COMM",
+     "ADD_HAS_LID",
+     "ADD_HAS_RID",
+     "ADD_HAS_INV",
+     "ADD_LEFT_CANCEL",
+     "ADD_RIGHT_CANCEL",
+     "ADD_MEDIAL",
+     "ADD_FLEXIBLE",
+     "ADD_MOUFANG",
+     "ADD_LEFT_ALT",
+     "ADD_RIGHT_ALT",
+     "ADD_JORDAN",
+     "ADD_INVOLUTIVE_LEFT",
+     "ADD_CONST_SQUARE",
+     "MUL_ASSOC",
+     "MUL_COMM",
+     "MUL_IDEM",
+     "MUL_HAS_LID",
+     "MUL_HAS_RID",
+     "MUL_MEDIAL",
+     "MUL_LEFT_SELF_DISTRIB",
+     "MUL_RIGHT_SELF_DISTRIB",
+     "MUL_FLEXIBLE",
+     "MUL_MOUFANG",
+     "MUL_LEFT_ALT",
+     "MUL_RIGHT_ALT",
+     "MUL_JORDAN",
+     "MUL_HAS_ZERO",
+     "DISTRIB_L",
+     "DISTRIB_R",
+     "ZERO_ANNIHILATES",
+     "HAS_ONE",
+     "BOUNDED",
+     "MODULAR_LAW",
+     "COMPLEMENTED"
+    ]
+   },
+   "realized_axiom_patterns": 9,
+   "nodes": [
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_HAS_INV",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "HAS_ONE",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 6,
+      "4": 72,
+      "5": 4,
+      "6": 2
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110",
+       "0001"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW",
+       "COMPLEMENTED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "HAS_ONE",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV"
+     ],
+     "labeled_count_by_n": {
+      "2": 4,
+      "3": 48,
+      "4": 756,
+      "5": 240,
+      "6": 5
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "0001"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "HAS_ONE",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV",
+      "MUL_COMM"
+     ],
+     "labeled_count_by_n": {
+      "4": 96
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0000011101220123",
+       "0003012322233333"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "HAS_ONE",
+       "BOUNDED"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_HAS_INV",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "HAS_ONE"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 3,
+      "4": 64,
+      "5": 1,
+      "6": 4
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0110",
+       "0000"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_NILPOTENT_DIAG",
+       "MUL_HAS_ZERO",
+       "MUL_CONST_SQUARE",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV",
+      "HAS_ONE"
+     ],
+     "labeled_count_by_n": {
+      "2": 2,
+      "3": 75,
+      "4": 2952
+     },
+     "minimal_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "1111"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_NILPOTENT_DIAG",
+       "MUL_HAS_ZERO",
+       "MUL_CONST_SQUARE",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "ADD_HAS_INV",
+      "MUL_ASSOC",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "MUL_COMM",
+      "HAS_ONE"
+     ],
+     "labeled_count_by_n": {
+      "4": 24
+     },
+     "minimal_witness": {
+      "n": 4,
+      "tables": [
+       "0123103223013210",
+       "0000000001230123"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_HAS_LID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV",
+      "MUL_COMM",
+      "HAS_ONE"
+     ],
+     "labeled_count_by_n": {
+      "3": 24,
+      "4": 2544
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000011012",
+       "002112222"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_IDEM",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ABSORPTION",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM",
+      "HAS_ONE"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "labeled_count_by_n": {
+      "3": 24,
+      "5": 140,
+      "6": 10
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000010002",
+       "000011012"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "HAS_ONE"
+      ]
+     }
+    },
+    {
+     "satisfied_base_axioms": [
+      "ADD_ASSOC",
+      "ADD_COMM",
+      "MUL_ASSOC",
+      "MUL_COMM"
+     ],
+     "violated_base_axioms": [
+      "ADD_HAS_INV",
+      "HAS_ONE",
+      "DISTRIB_L",
+      "DISTRIB_R"
+     ],
+     "labeled_count_by_n": {
+      "3": 18
+     },
+     "minimal_witness": {
+      "n": 3,
+      "tables": [
+       "000010002",
+       "011111112"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO"
+      ]
+     }
+    }
+   ],
+   "edges": [
+    {
+     "from": 1,
+     "to": 2,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 1,
+     "to": 4,
+     "drops": "HAS_ONE"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "drops": "HAS_ONE"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "drops": "ADD_HAS_INV"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 0,
+     "to": 1,
+     "drops": "ADD_HAS_INV"
+    },
+    {
+     "from": 0,
+     "to": 3,
+     "drops": "HAS_ONE"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "drops": "ADD_HAS_INV"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "drops": "MUL_COMM"
+    },
+    {
+     "from": 2,
+     "to": 6,
+     "drops": "HAS_ONE"
+    }
+   ],
+   "boundaries": [
+    {
+     "drop_axiom": "ADD_ASSOC",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "ADD_COMM",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "ADD_HAS_INV",
+     "relaxed_class_size_in_pool": 1139,
+     "strictly_larger": true,
+     "witness_pool_count": 1053,
+     "minimal_separating_witness": {
+      "n": 2,
+      "tables": [
+       "0001",
+       "0001"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_IDEM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_MEDIAL",
+       "ADD_LEFT_SELF_DISTRIB",
+       "ADD_RIGHT_SELF_DISTRIB",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_HAS_ZERO",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_IDEM",
+       "MUL_HAS_LID",
+       "MUL_HAS_RID",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_HAS_ZERO",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "DUAL_DISTRIB_L",
+       "DUAL_DISTRIB_R",
+       "HAS_ONE",
+       "BOUNDED",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "MUL_ASSOC",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "MUL_COMM",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "HAS_ONE",
+     "relaxed_class_size_in_pool": 160,
+     "strictly_larger": true,
+     "witness_pool_count": 74,
+     "minimal_separating_witness": {
+      "n": 2,
+      "tables": [
+       "0110",
+       "0000"
+      ],
+      "satisfied": [
+       "ADD_ASSOC",
+       "ADD_COMM",
+       "ADD_HAS_LID",
+       "ADD_HAS_RID",
+       "ADD_HAS_INV",
+       "ADD_LEFT_CANCEL",
+       "ADD_RIGHT_CANCEL",
+       "ADD_MEDIAL",
+       "ADD_FLEXIBLE",
+       "ADD_MOUFANG",
+       "ADD_LEFT_ALT",
+       "ADD_RIGHT_ALT",
+       "ADD_JORDAN",
+       "ADD_INVOLUTIVE_LEFT",
+       "ADD_CONST_SQUARE",
+       "MUL_ASSOC",
+       "MUL_COMM",
+       "MUL_MEDIAL",
+       "MUL_LEFT_SELF_DISTRIB",
+       "MUL_RIGHT_SELF_DISTRIB",
+       "MUL_FLEXIBLE",
+       "MUL_MOUFANG",
+       "MUL_LEFT_ALT",
+       "MUL_RIGHT_ALT",
+       "MUL_JORDAN",
+       "MUL_NILPOTENT_DIAG",
+       "MUL_HAS_ZERO",
+       "MUL_CONST_SQUARE",
+       "DISTRIB_L",
+       "DISTRIB_R",
+       "ZERO_ANNIHILATES",
+       "MODULAR_LAW"
+      ]
+     }
+    },
+    {
+     "drop_axiom": "DISTRIB_L",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    },
+    {
+     "drop_axiom": "DISTRIB_R",
+     "relaxed_class_size_in_pool": 86,
+     "strictly_larger": false,
+     "witness_pool_count": 0,
+     "minimal_separating_witness": null
+    }
+   ]
+  }
+ },
+ "paper_inputs": [
+  "ring with cyclic additive group of order n is determined by c = 1*1 (bilinearity): used to enumerate rings of order 5 and 6",
+  "classical integer sequences (OEIS) used only as comparison targets for machine counts"
+ ],
+ "python_independent_rows_checked": 41834,
+ "checks": [
+  {
+   "check": "compiler_warnings_zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled EQUIVALENCE n=3 == 5",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "check": "labeled EQUIVALENCE n=4 == 15",
+   "ok": true,
+   "detail": "15"
+  },
+  {
+   "check": "labeled EQUIVALENCE n=5 == 52",
+   "ok": true,
+   "detail": "52"
+  },
+  {
+   "check": "labeled PREORDER n=3 == 29",
+   "ok": true,
+   "detail": "29"
+  },
+  {
+   "check": "labeled PREORDER n=4 == 355",
+   "ok": true,
+   "detail": "355"
+  },
+  {
+   "check": "labeled PREORDER n=5 == 6942",
+   "ok": true,
+   "detail": "6942"
+  },
+  {
+   "check": "labeled POSET n=3 == 19",
+   "ok": true,
+   "detail": "19"
+  },
+  {
+   "check": "labeled POSET n=4 == 219",
+   "ok": true,
+   "detail": "219"
+  },
+  {
+   "check": "labeled POSET n=5 == 4231",
+   "ok": true,
+   "detail": "4231"
+  },
+  {
+   "check": "labeled posets n=4 all-relations == 219",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled preorders n=4 all-relations == 355",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled equivalences n=4 all-relations == 15",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled DAGs n=3 == 25",
+   "ok": true,
+   "detail": "25"
+  },
+  {
+   "check": "labeled DAGs n=4 == 543",
+   "ok": true,
+   "detail": "543"
+  },
+  {
+   "check": "labeled tournaments n=4 == 64",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled graphs n=4 (all relations) == 64",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "poset ternary n=3..6 counts",
+   "ok": true,
+   "detail": "[19, 219, 4231, 130023]"
+  },
+  {
+   "check": "poset count ternary n=5 equals reflexive census n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "poset count ternary n=4 equals all-relation census n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "python vs gpu relation props n=2 mode=0 (16 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=2 mode=1 (4 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=3 mode=0 (512 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=3 mode=1 (64 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=4 mode=0 (65536 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=4 mode=1 (4096 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=5 mode=1 (1048576 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=2 mode=3 (2 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=3 mode=3 (8 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=4 mode=3 (64 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=5 mode=3 (1024 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu relation props n=6 mode=3 (32768 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=3 members are posets (python)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=3 lattice flags uniform per isomorphism class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=3 python lattice flags on class reps",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=3 class sizes equal n!/|Aut|",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=4 members are posets (python)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=4 lattice flags uniform per isomorphism class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=4 python lattice flags on class reps",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=4 class sizes equal n!/|Aut|",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=5 members are posets (python)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=5 lattice flags uniform per isomorphism class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=5 python lattice flags on class reps",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=5 class sizes equal n!/|Aut|",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=6 members are posets (python)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=6 lattice flags uniform per isomorphism class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "ternary n=6 python lattice flags on class reps",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "ternary n=6 class sizes equal n!/|Aut|",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "non-iso posets n=3..6 == 5,16,63,318",
+   "ok": true,
+   "detail": "{3: 5, 4: 16, 5: 63, 6: 318}"
+  },
+  {
+   "check": "graph mode census n=2 all 2 rows undirected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "graph mode census n=3 all 8 rows undirected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "graph mode census n=4 all 64 rows undirected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "graph mode census n=5 all 1024 rows undirected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "graph mode census n=6 all 32768 rows undirected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "non-isomorphic posets counts {'2': 2, '3': 5, '4': 16, '5': 63, '6': 318}",
+   "ok": true,
+   "detail": "{'2': 2, '3': 5, '4': 16, '5': 63, '6': 318}"
+  },
+  {
+   "check": "non-isomorphic preorders_topologies counts {'2': 3, '3': 9, '4': 33, '5': 139}",
+   "ok": true,
+   "detail": "{'2': 3, '3': 9, '4': 33, '5': 139}"
+  },
+  {
+   "check": "non-isomorphic equivalences counts {'2': 2, '3': 3, '4': 5, '5': 7}",
+   "ok": true,
+   "detail": "{'2': 2, '3': 3, '4': 5, '5': 7}"
+  },
+  {
+   "check": "non-isomorphic lattices counts {'2': 1, '3': 1, '4': 2, '5': 5, '6': 15}",
+   "ok": true,
+   "detail": "{'2': 1, '3': 1, '4': 2, '5': 5, '6': 15}"
+  },
+  {
+   "check": "non-isomorphic modular_lattices counts {'2': 1, '3': 1, '4': 2, '5': 4, '6': 8}",
+   "ok": true,
+   "detail": "{'2': 1, '3': 1, '4': 2, '5': 4, '6': 8}"
+  },
+  {
+   "check": "non-isomorphic distributive_lattices counts {'2': 1, '3': 1, '4': 2, '5': 3, '6': 5}",
+   "ok": true,
+   "detail": "{'2': 1, '3': 1, '4': 2, '5': 3, '6': 5}"
+  },
+  {
+   "check": "non-isomorphic graphs counts {'2': 2, '3': 4, '4': 11, '5': 34, '6': 156}",
+   "ok": true,
+   "detail": "{'2': 2, '3': 4, '4': 11, '5': 34, '6': 156}"
+  },
+  {
+   "check": "non-isomorphic tournaments counts {'3': 2, '4': 4}",
+   "ok": true,
+   "detail": "{'3': 2, '4': 4}"
+  },
+  {
+   "check": "non-isomorphic dags counts {'3': 6, '4': 31}",
+   "ok": true,
+   "detail": "{'3': 6, '4': 31}"
+  },
+  {
+   "check": "N5 isolated: unique non-modular lattice on 5 elements",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "check": "M3 isolated: unique modular non-distributive lattice on 5 elements",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "check": "magma n=2 found all 16",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "check": "python vs gpu axiom masks, all magmas n=2",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "gpu histogram equals compacted list n=2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "magma n=3 found all 19683",
+   "ok": true,
+   "detail": "19683"
+  },
+  {
+   "check": "python vs gpu axiom masks, all magmas n=3",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "gpu histogram equals compacted list n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "labeled semigroups n=2,3,4 == 8,113,3492",
+   "ok": true,
+   "detail": "[8, 113, 3492]"
+  },
+  {
+   "check": "labeled quasigroups n=2,3,4 == 2,12,576",
+   "ok": true,
+   "detail": "[2, 12, 576]"
+  },
+  {
+   "check": "labeled groups n=2,3,4 == 2,3,16",
+   "ok": true,
+   "detail": "[2, 3, 16]"
+  },
+  {
+   "check": "semigroups n=4 from assoc-only enum: group enum ASSOC subset",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "python vs gpu axiom masks, n=4 assoc survivors (3492)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu axiom masks, n=4 quasi survivors (576)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu axiom masks, n=4 quandle survivors (36)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu axiom masks, n=4 group survivors (16)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "semigroups up to iso n=2,3,4 == 5,24,188",
+   "ok": true,
+   "detail": "[5, 24, 188]"
+  },
+  {
+   "check": "semigroups up to iso/anti-iso n=2,3,4 == 4,18,126",
+   "ok": true,
+   "detail": "[4, 18, 126]"
+  },
+  {
+   "check": "quandles n=2,3,4 non-iso == 1,3,7",
+   "ok": true,
+   "detail": "[1, 3, 7]"
+  },
+  {
+   "check": "racks n=2,3 non-iso == 2,6",
+   "ok": true,
+   "detail": "[2, 6]"
+  },
+  {
+   "check": "reduced Latin squares n=2",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "check": "python vs gpu axiom masks, loops n=2 (1 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "reduced Latin squares n=3",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "check": "python vs gpu axiom masks, loops n=3 (1 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "reduced Latin squares n=4",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "check": "python vs gpu axiom masks, loops n=4 (4 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "reduced Latin squares n=5",
+   "ok": true,
+   "detail": "56"
+  },
+  {
+   "check": "python vs gpu axiom masks, loops n=5 (56 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "reduced Latin squares n=6",
+   "ok": true,
+   "detail": "9408"
+  },
+  {
+   "check": "python vs gpu axiom masks, loops n=6 (1242 rows)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "loops non-iso n=2..6 == 1,1,2,6,109",
+   "ok": true,
+   "detail": "[1, 1, 2, 6, 109]"
+  },
+  {
+   "check": "assoc loops are groups n=2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "assoc loops are groups n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "assoc loops are groups n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "assoc loops are groups n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "assoc loops are groups n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "groups n=2..6 == 1,1,2,1,2",
+   "ok": true,
+   "detail": "{2: 1, 3: 1, 4: 2, 5: 1, 6: 2}"
+  },
+  {
+   "check": "labeled groups n=2..6 with identity 0 fixed: 1,1,4,6,80",
+   "ok": true,
+   "detail": "[1, 1, 4, 6, 80]"
+  },
+  {
+   "check": "S3 isolated: non-abelian group of order 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "non-associative loops n=4,5,6 == 0,5,107",
+   "ok": true,
+   "detail": "{4: 0, 5: 5, 6: 107}"
+  },
+  {
+   "check": "no non-associative Moufang loop of order <= 6 (known: smallest is 12)",
+   "ok": true,
+   "detail": "{2: 0, 3: 0, 4: 0, 5: 0, 6: 0}"
+  },
+  {
+   "check": "python vs gpu two-operation masks, rings n=2 (2)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, rings n=3 (3)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, rings n=4 (32)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, bilinear rings n=5",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, bilinear rings n=6",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "rings non-iso n=2..6 == 2,2,11,2,4",
+   "ok": true,
+   "detail": "[2, 2, 11, 2, 4]"
+  },
+  {
+   "check": "python brute-force labeled ring count n=2 equals GPU",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "check": "python brute-force labeled ring count n=3 equals GPU",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "check": "python vs gpu two-operation masks, semirings n=2 (sampled)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, semirings n=3 (sampled)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python vs gpu two-operation masks, semirings n=4 (sampled)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "python brute-force labeled semiring count n=2 equals GPU",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "check": "python brute-force labeled semiring count n=3 equals GPU",
+   "ok": true,
+   "detail": "129"
+  },
+  {
+   "check": "lattice two-operation GPU flags vs relation GPU flags vs python n=2",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "lattice two-operation GPU flags vs relation GPU flags vs python n=3",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "lattice two-operation GPU flags vs relation GPU flags vs python n=4",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "lattice two-operation GPU flags vs relation GPU flags vs python n=5",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "lattice two-operation GPU flags vs relation GPU flags vs python n=6",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "check": "Heyting (implication exists) iff distributive, lattices n=2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Heyting (implication exists) iff distributive, lattices n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Heyting (implication exists) iff distributive, lattices n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Heyting (implication exists) iff distributive, lattices n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Heyting (implication exists) iff distributive, lattices n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "Heyting algebras non-iso n=2..6 == 1,1,2,3,5",
+   "ok": true,
+   "detail": "{2: 1, 3: 1, 4: 2, 5: 3, 6: 5}"
+  },
+  {
+   "check": "non-Boolean Heyting H3 isolated (3-chain)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical semiring n=2 GPU mask equals python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical semiring n=3 GPU mask equals python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical semiring n=4 GPU mask equals python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical semiring n=5 GPU mask equals python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical semiring n=6 GPU mask equals python",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "truncated tropical (min,+) is an idempotent unital semiring for n=2..6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "tropical n=3 is among enumerated semirings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "perturbation abelian_group: base class non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "perturbation quandle: base class non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "perturbation boolean_algebra: base class non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "perturbation commutative_ring: base class non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "abelian group: dropping COMM gives strictly larger class (S3, order 6)",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "check": "abelian group: dropping HAS_INV gives strictly larger class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "abelian group: dropping ASSOC gives strictly larger class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "boolean algebra: dropping DISTRIB_L gives strictly larger class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "boolean algebra: dropping COMPLEMENTED gives strictly larger class",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "boolean algebra: minimal non-distributive witness has order 5 (M3 or N5)",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "check": "boolean algebra: minimal non-complemented witness has order 3 (3-chain, H3)",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "check": "commutative ring: dropping MUL_COMM boundary recorded",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "check": "commutative ring: dropping HAS_ONE boundary recorded",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "check": "commutative ring: dropping ADD_HAS_INV boundary recorded",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "check": "commutative ring: dropping MUL_ASSOC boundary recorded",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "check": "cpu replay == gpu census n=2 mode=0",
+   "ok": true,
+   "detail": "cpu=7305329504038747281 gpu=7305329504038747281"
+  },
+  {
+   "check": "cpu replay == gpu census n=2 mode=1",
+   "ok": true,
+   "detail": "cpu=616049169749947929 gpu=616049169749947929"
+  },
+  {
+   "check": "cpu replay == gpu census n=3 mode=0",
+   "ok": true,
+   "detail": "cpu=16146436922183795787 gpu=16146436922183795787"
+  },
+  {
+   "check": "cpu replay == gpu census n=3 mode=1",
+   "ok": true,
+   "detail": "cpu=17383590837383954002 gpu=17383590837383954002"
+  },
+  {
+   "check": "cpu replay == gpu census n=4 mode=0",
+   "ok": true,
+   "detail": "cpu=16971195167170517007 gpu=16971195167170517007"
+  },
+  {
+   "check": "cpu replay == gpu census n=4 mode=1",
+   "ok": true,
+   "detail": "cpu=489752048938340947 gpu=489752048938340947"
+  },
+  {
+   "check": "cpu replay == gpu census n=5 mode=1",
+   "ok": true,
+   "detail": "cpu=2480518906717129553 gpu=2480518906717129553"
+  },
+  {
+   "check": "cpu replay == gpu census n=2 mode=3",
+   "ok": true,
+   "detail": "cpu=2625883566067840707 gpu=2625883566067840707"
+  },
+  {
+   "check": "cpu replay == gpu census n=3 mode=3",
+   "ok": true,
+   "detail": "cpu=10388953948410278947 gpu=10388953948410278947"
+  },
+  {
+   "check": "cpu replay == gpu census n=4 mode=3",
+   "ok": true,
+   "detail": "cpu=1749789372999668840 gpu=1749789372999668840"
+  },
+  {
+   "check": "cpu replay == gpu census n=5 mode=3",
+   "ok": true,
+   "detail": "cpu=4158951483924170222 gpu=4158951483924170222"
+  },
+  {
+   "check": "cpu replay == gpu census n=6 mode=3",
+   "ok": true,
+   "detail": "cpu=15052996412922892656 gpu=15052996412922892656"
+  },
+  {
+   "check": "cpu replay == gpu poset ternary n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu poset ternary n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu poset ternary n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu poset ternary n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu magma n=2 all",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 0, 'total': 16, 'found': 16, 'hash': 8588969451682380151, '_tag': 'MAGMA'} gpu_found=16"
+  },
+  {
+   "check": "cpu replay == gpu magma n=3 all",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 0, 'total': 19683, 'found': 19683, 'hash': 8559282585214715692, '_tag': 'MAGMA'} gpu_found=19683"
+  },
+  {
+   "check": "cpu replay == gpu magma n=2 assoc",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 1, 'total': 16, 'found': 8, 'hash': 12182823140019973158, '_tag': 'MAGMA'} gpu_found=8"
+  },
+  {
+   "check": "cpu replay == gpu magma n=3 assoc",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 1, 'total': 19683, 'found': 113, 'hash': 847610512444993361, '_tag': 'MAGMA'} gpu_found=113"
+  },
+  {
+   "check": "cpu replay == gpu magma n=4 assoc",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 1, 'total': 4294967296, 'found': 3492, 'hash': 9327645677683778516, '_tag': 'MAGMA'} gpu_found=3492"
+  },
+  {
+   "check": "cpu replay == gpu magma n=4 quasi",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 192, 'total': 4294967296, 'found': 576, 'hash': 2497116213278723867, '_tag': 'MAGMA'} gpu_found=576"
+  },
+  {
+   "check": "cpu replay == gpu magma n=4 quandle",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 580, 'total': 4294967296, 'found': 36, 'hash': 5649891394174232122, '_tag': 'MAGMA'} gpu_found=36"
+  },
+  {
+   "check": "cpu replay == gpu magma n=4 group",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 33, 'total': 4294967296, 'found': 16, 'hash': 154339005661908805, '_tag': 'MAGMA'} gpu_found=16"
+  },
+  {
+   "check": "cpu replay == gpu latin batch n=2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu latin batch n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu latin batch n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu latin batch n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu latin batch n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu ring enum n=2 ring",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 3298535931939, 'total': 16, 'found': 2, 'hash': 8038163692050584224, '_tag': 'DUAL'} gpu_found=2"
+  },
+  {
+   "check": "cpu replay == gpu ring enum n=3 ring",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 3298535931939, 'total': 19683, 'found': 3, 'hash': 2590371505444435043, '_tag': 'DUAL'} gpu_found=3"
+  },
+  {
+   "check": "cpu replay == gpu ring enum n=4 ring",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 3298535931939, 'total': 8589934592, 'found': 32, 'hash': 755913790589409123, '_tag': 'DUAL'} gpu_found=32"
+  },
+  {
+   "check": "cpu replay == gpu ring enum n=2 distrib",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 3298534883363, 'total': 16, 'found': 2, 'hash': 8038163692050584224, '_tag': 'DUAL'} gpu_found=2"
+  },
+  {
+   "check": "cpu replay == gpu ring enum n=3 distrib",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 3298534883363, 'total': 19683, 'found': 3, 'hash': 2590371505444435043, '_tag': 'DUAL'} gpu_found=3"
+  },
+  {
+   "check": "cpu replay == gpu bilinear ring batch n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu bilinear ring batch n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu pair product n=2 semiring",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 38482908020747, 'total': 64, 'found': 8, 'hash': 3296738942689386343, '_tag': 'DUAL'} gpu_found=8"
+  },
+  {
+   "check": "cpu replay == gpu pair product n=3 semiring",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 38482908020747, 'total': 12769, 'found': 129, 'hash': 10998822969803760272, '_tag': 'DUAL'} gpu_found=129"
+  },
+  {
+   "check": "cpu replay == gpu pair product n=4 semiring",
+   "ok": true,
+   "detail": "cpu={'n': 4, 'req': 38482908020747, 'total': 12194064, 'found': 6508, 'hash': 16622419065122113846, '_tag': 'DUAL'} gpu_found=6508"
+  },
+  {
+   "check": "cpu replay == gpu pair product n=2 semilat",
+   "ok": true,
+   "detail": "cpu={'n': 2, 'req': 7340039, 'total': 64, 'found': 4, 'hash': 9577486801932843215, '_tag': 'DUAL'} gpu_found=4"
+  },
+  {
+   "check": "cpu replay == gpu pair product n=3 semilat",
+   "ok": true,
+   "detail": "cpu={'n': 3, 'req': 7340039, 'total': 12769, 'found': 81, 'hash': 718518706614915467, '_tag': 'DUAL'} gpu_found=81"
+  },
+  {
+   "check": "cpu replay == gpu lattice two-operation screen n=2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu lattice two-operation screen n=3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu lattice two-operation screen n=4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu lattice two-operation screen n=5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cpu replay == gpu lattice two-operation screen n=6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "bank size < 900 KB",
+   "ok": true,
+   "detail": "36096"
+  }
+ ],
+ "mismatches": [],
+ "mismatch_count": 0,
+ "bank_bytes": 36096,
+ "fractional_values_in_receipt": 0
+}

@@ -1,0 +1,7 @@
+name = "Silicon2LTT"
+version = "0.1.0"
+defaultTargets = ["Silicon2LTT"]
+buildDir = ".lake/build"
+
+[[lean_lib]]
+name = "Silicon2LTT"

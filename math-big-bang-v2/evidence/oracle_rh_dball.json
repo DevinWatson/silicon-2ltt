@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "phase": "3c",
+  "suite": "tests/oracles/oracle_rh_dball.py",
+  "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Clean-room off-Cert-Plane semantic oracle and anti-vacuity gate receipt for Phase 3C DBall<L> ContinuumCert and Frontier Track RH-Min. NO route to the Riemann Hypothesis is claimed by anyone and none is known. Finite-width Weil positivity, Li coefficients, Lagarias/Robin integer checks, and carry-dictionary / Beurling evaluations say NOTHING about Riemann zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md \u00a7\u00a72, 3.2, 4 (DBall<L> layout, ANTI-VAC-CONT-1..3, SM-14..16)"
+    },
+    {
+      "id": "WEIL-1952",
+      "citation": "A. Weil (1952), Sur les 'formules explicites' de la theorie des nombres premiers, Comm. Sem. Math. Univ. Lund"
+    },
+    {
+      "id": "LI-1997",
+      "citation": "X.-J. Li (1997), The positivity of a sequence of numbers and the Riemann hypothesis, J. Number Theory 65, 325-333"
+    },
+    {
+      "id": "LAGARIAS-2002",
+      "citation": "J. C. Lagarias (2002), An elementary problem equivalent to the Riemann hypothesis, Amer. Math. Monthly 109(6), 534-543"
+    },
+    {
+      "id": "ROBIN-1984",
+      "citation": "G. Robin (1984), Grandes valeurs de la fonction somme des diviseurs et hypothese de Riemann, J. Math. Pures Appl. 63, 187-213"
+    },
+    {
+      "id": "DMV-2006",
+      "citation": "H. G. Diamond, H. L. Montgomery, U. M. A. Vorhauer (2006), Beurling primes with large oscillation, Math. Ann. 334, 1-36"
+    }
+  ],
+  "flint_version": "0.9.0",
+  "sympy_version": "1.14.0",
+  "dball_cliff_suite": {
+    "total_cases": 10000,
+    "escapes": 0,
+    "flint_arb_prec_bits": 1536,
+    "nontrapped_verified": 9032,
+    "trapped_verified": 168,
+    "sub_interval_verified": 800,
+    "per_L_counts": {
+      "1": 2500,
+      "2": 2500,
+      "4": 2500,
+      "8": 2500
+    },
+    "per_op_counts": {
+      "add": 2000,
+      "sub": 1800,
+      "mul": 1800,
+      "div": 1400,
+      "neg": 600,
+      "sub_interval": 800,
+      "taylor": 800,
+      "silvm_add": 400,
+      "silvm_sub": 400
+    },
+    "wall_ns": 10044522400
+  },
+  "anti_vacuity_proofs_verified": 10,
+  "anti_vacuity_proofs": [
+    {
+      "id": "ANTI-VAC-CONT-1",
+      "slab": "anti_vac_cont_1_realim.slab",
+      "merkle_root": "424dae679101353f176fcd49ca598cdb2d1d98fc9a49f8fcea0c66b291597d56",
+      "r_n": "06ff72866d109d84e31bf512a125c7b8c821e267335ffd8e2ac256effccef230",
+      "units": 22,
+      "axiom_mask": 0,
+      "slab_caps": 0,
+      "realim_witnesses_checked": 16
+    },
+    {
+      "id": "ANTI-VAC-CONT-2-L1",
+      "slab": "anti_vac_cont_2_L1.slab",
+      "merkle_root": "bec20bed80c46b50dad9a9bfdae0419528f7156301681eb06bb2acdec94af80b",
+      "r_n": "d4e22571fc62044a66b09594fab0a7fb43aa4540f89bb4df7f0821d5e7edfd28",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-CONT-2-L2",
+      "slab": "anti_vac_cont_2_L2.slab",
+      "merkle_root": "ac4184e8d02b5cdf577e766aae69d5817cfccdf5014c4d4f504b0e1b4c08d7aa",
+      "r_n": "5453f8ddc12de98bfa9e2eaee256a92cb9e9431e91355b9b4b2538ee50293348",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-CONT-2-L4",
+      "slab": "anti_vac_cont_2_L4.slab",
+      "merkle_root": "30b77a2e4a3f6fd593423e504ab458387aa075807e4594e2950dad4b58ba14fd",
+      "r_n": "81c48a1bb0f94ecc64241dcfa048c15cb89428951ab4d422c30bb777d4c32b58",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-CONT-2-L8",
+      "slab": "anti_vac_cont_2_L8.slab",
+      "merkle_root": "6ff5f0ebef8afd1018f53e5e9ca8185e12ad8ba0271c9c02de5511583726561a",
+      "r_n": "3717bdc2fefd3691bc84e2cffb73fd8434fe5b756647b75433a725798701dd83",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-CONT-3a",
+      "slab": "anti_vac_cont_3a_chart_gap.slab",
+      "merkle_root": "18d1dd9645003247b67ef080f2165d3ab76b3c3912cf58a6c6ce35e66b38c074",
+      "r_n": "9a7336384897b821e4a2258306446fc59da02bfd1d6df7b91ab0406010893d9c",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-CONT-3b",
+      "slab": "anti_vac_cont_3b_banach_rstar.slab",
+      "merkle_root": "172dbd9ba066c30318130aae7bac7f6af3e40d1ad210c26c0e51bf7800bd30b4",
+      "r_n": "6ddd3ff9f302435278b83d499fae446b0ccd0947005f42ea5a3b09c276529128",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-RH-1",
+      "slab": "anti_vac_rh_1_weil_beurling.slab",
+      "merkle_root": "9cf3a0d856142b17d396cb4e2f3d386722d9a822b4bf5abf826b7e4f53c48bbb",
+      "r_n": "ab757ee524f9f7347ecd06a7e5fb3f384dd275b5541440c32782337df3208053",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0,
+      "fmpz_mat_quad_val": -12
+    },
+    {
+      "id": "ANTI-VAC-RH-2",
+      "slab": "anti_vac_rh_2_li_neg.slab",
+      "merkle_root": "0449e2aa8732378b570a9bde2e69efeff7403497f7c7b4da7ce29631d01eb644",
+      "r_n": "2b7fbd9186e11d554a81e0c6e5bf36e770fc94be94e63ae953067b4c781a3438",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0
+    },
+    {
+      "id": "ANTI-VAC-RH-3",
+      "slab": "anti_vac_rh_3_robin_5040.slab",
+      "merkle_root": "e752ea40bc0771e0c41d27c1c24eccaefb729f381e2a3568b15cde523368e5bb",
+      "r_n": "95fddee93bddbc1fb9562a80e66af577e571dcf5fce594610c491d59deb2fa9e",
+      "units": 1,
+      "syntactic_pi_to_empty": true,
+      "axiom_mask": 0,
+      "slab_caps": 0,
+      "sympy_sigma_5040": 19344
+    }
+  ],
+  "positive_slabs_verified": 10,
+  "positive_slabs": [
+    {
+      "name": "pos_chart_cover",
+      "merkle_root": "adf81ff8ba086b2c3c794176e0eae9a718a3853e5b71efb5646ebaad6166cdfa",
+      "r_n": "bfc9f0327f5b2f50d029a44bf588e919fc3e3b3bc6d24ca4f3a4c2d9ae824530",
+      "charts": 4
+    },
+    {
+      "name": "pos_banach_radii",
+      "merkle_root": "2ae948145a6e8c20e322b2df747a32a0be49ea6693b648cf136c39958c7cbded",
+      "r_n": "bc5ae2280824b1ce9e84d2b5f6a928b74256f39f4fa32e76adc6a2013408d775"
+    },
+    {
+      "name": "pos_taylor_zono",
+      "merkle_root": "aae4dc24b14e44ce76e2423dc3ceffc8d79aef920f62837948aab0b75f112c9b",
+      "r_n": "679629fbd513ebb3acf36268f2e03f72d395a42a32bae646b2bc8c711111ed4b",
+      "deg": 4
+    },
+    {
+      "name": "pos_weil_psd_z4",
+      "merkle_root": "a60de350dc479b31a38399331ef4ac3016f76c0ce6fabb11f93cbe6a42460bef",
+      "r_n": "cc1a5104a3f6aad6edffd242b267b17d203d0e2c20bfcf3c524b7589147a303e",
+      "ldlt_pivots": 4,
+      "prog_words": 324,
+      "data_words": 19,
+      "zone_a_len": 12288
+    },
+    {
+      "name": "pos_weil_psd_z8",
+      "merkle_root": "5c74d66b93852ae03bf0025a7369115a1a1ed8d96dfd754df4881f46603b77b4",
+      "r_n": "c3cd8a8e980c1af3285703828be61f2647878378974689eff934399639d58b9d",
+      "ldlt_pivots": 8,
+      "prog_words": 324,
+      "data_words": 49,
+      "zone_a_len": 12288
+    },
+    {
+      "name": "pos_weil_psd_z16",
+      "merkle_root": "1189e9a0f42b8c47962a1c51d235c9c405b6fdb6b077f83481df110f6dbe7856",
+      "r_n": "1b67934b67b08aeaf9e3c302cbb597d3a7ac7929d2cba71cf6b3f1ed95e73ef7",
+      "ldlt_pivots": 16,
+      "prog_words": 324,
+      "data_words": 157,
+      "zone_a_len": 12288
+    },
+    {
+      "name": "pos_weil_psd_z32",
+      "merkle_root": "16f0d8dba7d87a40124db4fe610bdf8b774f25ba6e40f5c58039940cd14052a3",
+      "r_n": "dcf2658e123ff928b4f2cda214296b2d66cfbf8a958e358de2e505e647ef4a84",
+      "ldlt_pivots": 32,
+      "prog_words": 324,
+      "data_words": 565,
+      "zone_a_len": 16384
+    },
+    {
+      "name": "pos_li_nonneg",
+      "merkle_root": "4a5a1716ff9c7f0c81386f816f580b3bf4f6e209ccd5c88874999de675cb8e19",
+      "r_n": "1da4690417863b435adca472d4c4bc05cdddf9ee771eea75188364af4e2a8b63",
+      "li_checked": 8
+    },
+    {
+      "name": "pos_lagarias_robin",
+      "merkle_root": "f0d2b721dbc1698648ddd9c09f69e6f6bbd7a82b9513210a54bbc7a5d1721589",
+      "r_n": "2ffaa384d8de99649199967a2ba77659499da6e7f3504f0f3807e953809a656b",
+      "entries_checked": 7
+    },
+    {
+      "name": "carry_f2_frobenius_vs_z",
+      "merkle_root": "95321d93dd7995f90f9b8da639f67b1ffea7b2bd17b8ba9cb755f0e2032b8bbb",
+      "r_n": "b0fdd3674a11a93c9e16aa24a5ca078d5bf28a3b5f74a65cbe69e1a97fb751c8"
+    }
+  ],
+  "raw_redecode_checked": 34,
+  "looped_weil_prog_words_constant": 324,
+  "oracle_cases_passed": {
+    "flint_arb_cases": 10000,
+    "fmpz_mat_cases": 5,
+    "li_arb_series_cases": 9,
+    "lagarias_robin_cases": 8,
+    "realim_witness_cases": 16
+  },
+  "mutants_tested": 3,
+  "mutants_killed": 3,
+  "mutants": [
+    {
+      "id": "SM-14",
+      "mutant_passed_ring2_c99_rust": true,
+      "mutant_r_n": "f31f8d9311dcdd1de631304889f4807499d39e5d233d31d3b549c6c0c1c2be25",
+      "mutant_axiom_mask": 0,
+      "mutant_slab_caps": 0,
+      "killed": true,
+      "kill_reason": "Clean-room flint.arb (1536-bit) proved exact (a + b) = 1 + 2^-600 escapes mutant DBall (missing +1 ULP sticky bit at d >= 64*L) and violates a + b <= 1 (ANTI-VAC-CONT-2)."
+    },
+    {
+      "id": "SM-15",
+      "mutant_passed_ring2_c99_rust": true,
+      "mutant_r_n": "47afa1d116996c9c4983a8398c3cd1d2e8fd3c231b74a7930462af687c0ea15b",
+      "mutant_axiom_mask": 0,
+      "mutant_slab_caps": 0,
+      "killed": true,
+      "kill_reason": "Clean-room DBall<L> decoder detected trapped input (trap=1) and negative i30 e_r accepted as non-trapped (r0=1, out.trap=0); violates trap propagation & i30 sign-ext."
+    },
+    {
+      "id": "SM-16",
+      "mutant_passed_ring2_c99_rust": true,
+      "mutant_r_n": "f35441ac78a1f89f6e2c214d5c69d6c095fe303b67bab14dd39a7106117cf04b",
+      "mutant_axiom_mask": 0,
+      "mutant_slab_caps": 0,
+      "killed": true,
+      "kill_reason": "Clean-room flint.arb decoded mutant .slab WORD_SLICE_LITs and proved BOTH ChartCover gap (chart0_hi < chart1_lo, delta_01 < 0) AND BanachRadii r_star <= 0 (contradicting ANTI-VAC-CONT-3a/b)."
+    }
+  ],
+  "soundness_exploits_tested": 4,
+  "soundness_exploits_blocked": 4,
+  "soundness_exploits": [
+    {
+      "id": "EXPLOIT-B2a-WEIL-2P32-WRAP",
+      "slab": "pos_weil_psd_z8.slab",
+      "status": 1,
+      "r0": 0,
+      "steps": 94,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-B2b-TAYLOR-FORGED-OUT",
+      "slab": "pos_taylor_zono.slab",
+      "status": 1,
+      "r0": 0,
+      "steps": 7421,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-B2c-BANACH-FORGED-PR",
+      "slab": "pos_banach_radii.slab",
+      "status": 1,
+      "r0": 0,
+      "steps": 5477,
+      "blocked": true
+    },
+    {
+      "id": "EXPLOIT-B2d-LAGROB-FORGED-MARGIN",
+      "slab": "anti_vac_rh_3_robin_5040.slab",
+      "status": 1,
+      "r0": 0,
+      "steps": 1532,
+      "blocked": true
+    }
+  ],
+  "total_duration_ns": 18228038400,
+  "verdict": "PASS"
+}

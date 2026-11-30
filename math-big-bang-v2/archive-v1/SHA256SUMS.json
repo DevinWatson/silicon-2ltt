@@ -1,0 +1,63 @@
+{
+  "schema": "archive-v1-sha256sums-v1",
+  "root": "archive-v1",
+  "file_count": 11,
+  "total_bytes": 408194,
+  "files": [
+    {
+      "path": "check/bb2_unit_check.c",
+      "bytes": 24058,
+      "sha256": "8628f354fff959a7a4cb1d3ac717ed694f7f16e9eb6caca31aa653e89a16736f"
+    },
+    {
+      "path": "evidence/bb2_unit_core_receipt.json",
+      "bytes": 19094,
+      "sha256": "2319871740be09ced63dd497c1645a9523981decda41abff74f09690e6c4f508"
+    },
+    {
+      "path": "evidence/stage1_models_bank.json",
+      "bytes": 36096,
+      "sha256": "660fbaaaf49de7c7ba2e1d3d40d74e25e09b7bf89fad69dd0972fa7108eaaf00"
+    },
+    {
+      "path": "evidence/stage1_realms_receipt.json",
+      "bytes": 111015,
+      "sha256": "6c2c2a059210ba8502c1cea99f96b3b2ff0282555036394287ffcede5e83ddb4"
+    },
+    {
+      "path": "gpu_runtime.py",
+      "bytes": 12230,
+      "sha256": "0bb0956ad2efd6b8d23918284da84a7c8974ee2391e77ddc243807301883309d"
+    },
+    {
+      "path": "kernels/bb2_realms.hip",
+      "bytes": 32162,
+      "sha256": "1eed8d0c69b88eb530c43e7834eecd3fd1f69f70ba89dbdbee2e611b63ac1b71"
+    },
+    {
+      "path": "run_stage1_realms.py",
+      "bytes": 75317,
+      "sha256": "3840b0632778d17b6df5061c984bec13fc3640724e549978b5c1e54c5ca07d83"
+    },
+    {
+      "path": "spec/BB2_UNIT_CORE0_BRIDGE.md",
+      "bytes": 5864,
+      "sha256": "37dcaed1994716e513fa67c3567bab707ddbff562a9fcd6dff1d971e15b1619c"
+    },
+    {
+      "path": "spec/UNIFIED_MATH_UNITS_PLAN.md",
+      "bytes": 13827,
+      "sha256": "db82f76324c87a48cd04bf3b450f3776b7b3f095c0041ddeec880e51ec4676cd"
+    },
+    {
+      "path": "units/build_core_universe_units.py",
+      "bytes": 48055,
+      "sha256": "ad5868a8863b1099c4849209760f72fb589911aaa3e602b1b8e3424046267ab6"
+    },
+    {
+      "path": "units/unit_core0.py",
+      "bytes": 30476,
+      "sha256": "9ec15f548bd4e451f44714bb723b0533f969b8fb4f245fee7baa00c877719682"
+    }
+  ]
+}

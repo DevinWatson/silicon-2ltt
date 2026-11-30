@@ -1,0 +1,215 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 4,
+  "gpu_kernel_wall_us": 32547,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 559,
+  "unified_arena_nodes_total": 630,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4
+  },
+  "wave6a_fourier_poisson": {
+    "walsh_pairs_tested": 65536,
+    "cyclotomic_dft_pairs_tested": 4096,
+    "wall_walsh_us": 15056,
+    "wall_dft_us": 16617,
+    "min_nonzero_uncertainty_product": 32,
+    "poisson_node_id": 625
+  },
+  "wave6b_6c_padic_hensel_adele": {
+    "hensel_equations_tested": 1536,
+    "adelic_rationals_tested": 65536,
+    "wall_hensel_us": 361,
+    "wall_adele_us": 513,
+    "sqrt_neg1_primes_in_3_to_23": [
+      5,
+      13,
+      17
+    ],
+    "sqrt_pos2_primes_in_3_to_23": [
+      7,
+      17,
+      23
+    ],
+    "sample_lifted_roots_mod_p10": [
+      {
+        "prime_p": 5,
+        "equation": "x^2 == -1 in Z_5",
+        "root_mod_p_pow_10": 6139557
+      },
+      {
+        "prime_p": 5,
+        "equation": "x^3 == -1 in Z_5",
+        "root_mod_p_pow_10": 9765624
+      },
+      {
+        "prime_p": 5,
+        "equation": "x^3 == 2 in Z_5",
+        "root_mod_p_pow_10": 6708428
+      },
+      {
+        "prime_p": 7,
+        "equation": "x^3 == -1 in Z_7",
+        "root_mod_p_pow_10": 146507973
+      },
+      {
+        "prime_p": 7,
+        "equation": "x^2 == 2 in Z_7",
+        "root_mod_p_pow_10": 266983762
+      },
+      {
+        "prime_p": 11,
+        "equation": "x^3 == -1 in Z_11",
+        "root_mod_p_pow_10": 25937424600
+      },
+      {
+        "prime_p": 11,
+        "equation": "x^3 == 2 in Z_11",
+        "root_mod_p_pow_10": 20805630633
+      },
+      {
+        "prime_p": 13,
+        "equation": "x^2 == -1 in Z_13",
+        "root_mod_p_pow_10": 85658552023
+      },
+      {
+        "prime_p": 13,
+        "equation": "x^3 == -1 in Z_13",
+        "root_mod_p_pow_10": 91633105503
+      },
+      {
+        "prime_p": 17,
+        "equation": "x^2 == -1 in Z_17",
+        "root_mod_p_pow_10": 450044583893
+      },
+      {
+        "prime_p": 17,
+        "equation": "x^3 == -1 in Z_17",
+        "root_mod_p_pow_10": 2015993900448
+      },
+      {
+        "prime_p": 17,
+        "equation": "x^2 == 2 in Z_17",
+        "root_mod_p_pow_10": 292094863096
+      },
+      {
+        "prime_p": 17,
+        "equation": "x^3 == 2 in Z_17",
+        "root_mod_p_pow_10": 110181337473
+      },
+      {
+        "prime_p": 19,
+        "equation": "x^3 == -1 in Z_19",
+        "root_mod_p_pow_10": 1803877872225
+      },
+      {
+        "prime_p": 23,
+        "equation": "x^3 == -1 in Z_23",
+        "root_mod_p_pow_10": 41426511213648
+      },
+      {
+        "prime_p": 23,
+        "equation": "x^2 == 2 in Z_23",
+        "root_mod_p_pow_10": 15301138471799
+      },
+      {
+        "prime_p": 23,
+        "equation": "x^3 == 2 in Z_23",
+        "root_mod_p_pow_10": 12366346234862
+      }
+    ],
+    "hensel_node_id": 628
+  },
+  "discovered_laws": [
+    {
+      "kind": "WALSH_AND_CYCLOTOMIC_FOURIER_DIAGONALIZATION_PLANCHEREL",
+      "law": "Over both (F_2^5, ^) and (Z/pZ, +) in Z[zeta_p], Fourier transform satisfies F(f * g) == F(f).F(g), exact Inversion, Plancherel sum |F(f)|^2 == |G| sum |f|^2, and Donoho-Stark Uncertainty |supp(f)|*|supp(F(f))| >= |G|",
+      "walsh_pairs_verified": 65536,
+      "cyclotomic_dft_pairs_verified": 4096
+    },
+    {
+      "kind": "EXACT_ABELIAN_POISSON_SUMMATION_FORMULA",
+      "law": "forall H <= G (parity subspaces in F_2^5 and cyclic subgroups in Z/mZ): |G| * sum_{h in H} f(h) == |H| * sum_{chi in H^perp} Fhat(chi) in exact integer arithmetic",
+      "f2_signals_verified": 65536,
+      "cyclic_subgroups_verified": 33
+    },
+    {
+      "kind": "PADIC_PROJECTIVE_LIMIT_HENSEL_SPLITTING_LAWS",
+      "law": "Coherent towers x_{k+1} == x_k (mod p^k) in Z_p = lim_k Z/p^k Z satisfy Hensel lifting; for p in {3..23}, sqrt(-1) in Z_p <=> p == 1 (mod 4) [5,13,17] and sqrt(2) in Z_p <=> p == +-1 (mod 8) [7,17,23]",
+      "equations_tested": 1536,
+      "sample_lifted_roots": [
+        {
+          "prime_p": 5,
+          "equation": "x^2 == -1 in Z_5",
+          "root_mod_p_pow_10": 6139557
+        },
+        {
+          "prime_p": 5,
+          "equation": "x^3 == -1 in Z_5",
+          "root_mod_p_pow_10": 9765624
+        },
+        {
+          "prime_p": 5,
+          "equation": "x^3 == 2 in Z_5",
+          "root_mod_p_pow_10": 6708428
+        },
+        {
+          "prime_p": 7,
+          "equation": "x^3 == -1 in Z_7",
+          "root_mod_p_pow_10": 146507973
+        },
+        {
+          "prime_p": 7,
+          "equation": "x^2 == 2 in Z_7",
+          "root_mod_p_pow_10": 266983762
+        },
+        {
+          "prime_p": 11,
+          "equation": "x^3 == -1 in Z_11",
+          "root_mod_p_pow_10": 25937424600
+        }
+      ]
+    },
+    {
+      "kind": "ULTRAMETRIC_ISOSCELES_AND_OSTROWSKI_ADELIC_PRODUCT_FORMULA",
+      "law": "forall q1, q2 in Q^x: v_p(q1+q2) >= min(v_p(q1), v_p(q2)) (with equality whenever v_p(q1) != v_p(q2)), AND |q|_inf * prod_{p prime} |q|_p == 1 across all 65,536 non-zero rationals",
+      "rationals_verified": 65536
+    }
+  ]
+}

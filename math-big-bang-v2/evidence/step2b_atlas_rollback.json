@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "phase": "2b",
+  "suite": "tests/test_atlas_rollback.py",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+  "scope_disclaimer": "Engineering receipt for Phase 2B Atlas 4-Plane/5-Zoom rollback invariance, WL-hard separation, and >=2-element model witness gating; finite checks prove nothing about open mathematical conjectures or zeros of zeta/L-functions.",
+  "paper_inputs": [
+    {
+      "id": "ATLAS-v3.3",
+      "citation": "spec/ATLAS-v3.md (4-Plane Atlas, WL-Hard, Rollback Invariance)"
+    },
+    {
+      "id": "SLIR-v3.3",
+      "citation": "spec/SLIR-v3.md (Section 9 Windows WAL/CAS & Section 10 R_N Parity)"
+    }
+  ],
+  "wl_hard_suite": {
+    "shrikhande_hash": "7fc1c2cc427ef11e37b04cc05cf955dc47211822aa2ad2b8f2a78fc40412cd6f",
+    "rook_4x4_hash": "f05cb3e5068d4ea866879082eb2df74ab78e63ec6ee991a22b7591ceda9cbd60",
+    "shrikhande_nodes_visited": 49,
+    "rook_4x4_nodes_visited": 77,
+    "shrikhande_vs_rook_separated": true,
+    "c6_hash": "1bc2035782f65238d3f9d6b1d51d39229ecfead1f34253fe8a1f5f0f55f46c85",
+    "two_k3_hash": "f1d39b45daa303bf69084eae8c393d097c46e772e6e523960f2b0a2ef88145bb",
+    "c6_vs_2k3_separated": true,
+    "graph_perm_checks_passed": 256,
+    "graph_perm_checks_total": 256,
+    "z4_vs_v4_separated": true,
+    "alg_perm_checks_passed": 128,
+    "ac_multiset_preserved": true,
+    "ac_alpha_comm_invariant": true
+  },
+  "model_witness_gate_negatives": {
+    "reject_1_element_trivial": {
+      "rejected": true,
+      "reason": "UNRESOLVED_CANDIDATE (model witness rejected): carrier_size=1 violates 2 <= |M| <= 64 (1-element trivial/empty rejected)"
+    },
+    "reject_constant_model": {
+      "rejected": true,
+      "reason": "UNRESOLVED_CANDIDATE (model witness rejected): degenerate constant model witness (all operations constant; non-constant required)"
+    },
+    "reject_inconsistent_theory": {
+      "rejected": true,
+      "reason": "UNRESOLVED_CANDIDATE (model witness rejected): axiom[0] falsified at {'x': 1, 'y': 0}: lhs=1 != rhs=0"
+    },
+    "bar_quarantined_from_p1": {
+      "rejected": true,
+      "reason": "REJECT_UNRESOLVED: endpoint lacks verified >= 2-element model witness"
+    }
+  },
+  "anti_vacuity_atlas_slabs": [
+    {
+      "id": "ANTI-VAC-ATLAS-1",
+      "claim_cid": "f05bb28a3e40ef7e2c9ebc709af45b7c69d230638d1b04711987a8aa92ddc84a",
+      "slab_merkle_root": "6a57599d014d0597b813eecbf5ad3c73f71a56c897ace4bf79016ef7e44608fb",
+      "rn_c99": "e4cfbec4e39c9cfc47e471baaf7dde09a474e71890280ca99df24ae4f1cb4554",
+      "rn_rust": "e4cfbec4e39c9cfc47e471baaf7dde09a474e71890280ca99df24ae4f1cb4554",
+      "vm_steps": 0
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-2",
+      "claim_cid": "4d1f83fff854cf20a60db84163c2b7445aad7f1652226823b80341fbb76f0e6c",
+      "slab_merkle_root": "728d4d30a3bbac31f2aae5cb4764d9db83dd3ae73d89acc2215b32f1b686f50c",
+      "rn_c99": "1b53ad9a20e165d35d53f8421401a163da13cb3f3fdbdbe05d29edb86e5eefd8",
+      "rn_rust": "1b53ad9a20e165d35d53f8421401a163da13cb3f3fdbdbe05d29edb86e5eefd8",
+      "vm_steps": 0
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-3",
+      "claim_cid": "cac1029352f7257a4478c642ab010aa23662e4e88fc3dd8f5765097c51cfb38b",
+      "slab_merkle_root": "bac221f7bbf34abdf953adba539dce39cd344e1ccd1aafd74cb2070b18efd12a",
+      "rn_c99": "60a45bd79217477579998af184d4aeb3cc23edc60fe2a494b6d06864416e52c9",
+      "rn_rust": "60a45bd79217477579998af184d4aeb3cc23edc60fe2a494b6d06864416e52c9",
+      "vm_steps": 1495
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-4",
+      "claim_cid": "83f805921353c9a9d3458fffedf92e521ad066652d27f2db63d934e95eeb8b20",
+      "slab_merkle_root": "4e99746e15c151863da3029d1cf2c8dd08c6afe1a3f506a673b7d9ee8d9e3186",
+      "rn_c99": "9028e810fec50af2db818454f071e58b30da6313cd70d07ab8bd293c3fcc66ea",
+      "rn_rust": "9028e810fec50af2db818454f071e58b30da6313cd70d07ab8bd293c3fcc66ea",
+      "vm_steps": 945
+    }
+  ],
+  "rollback_invariance": {
+    "epoch_e": 1,
+    "epoch_e_plus_1": 2,
+    "epoch_e_state_digest": "cf90175812c15caeb0695775336cf36400c4e3409a3335ac58f24ebf57c24826",
+    "epoch_e_plus_1_state_digest": "8f45c76398d78930af6816629e29311e80d2c722aa60ffe9af90a433a59f07c9",
+    "epoch_e_plus_1_forward_deltas": 1,
+    "epoch_e_plus_1_fca_hubs": 1,
+    "epoch_e_plus_1_mih_count": 68,
+    "epoch_e_plus_1_alien_cards": 1,
+    "clean_rollback_bit_exact": true,
+    "clean_rollback_cas_clean": true,
+    "crash_fault_points_tested": 4,
+    "crash_fault_points_passed": 4,
+    "crash_results": [
+      {
+        "fault_point": "post-ROLLBACK_BEGIN",
+        "child_terminate_exit_code": 217,
+        "siv3_cas_check_clean": true,
+        "bit_exact_equal_epoch_e": true,
+        "stale_staging_dirs": 0,
+        "recovered_state_digest": "cf90175812c15caeb0695775336cf36400c4e3409a3335ac58f24ebf57c24826"
+      },
+      {
+        "fault_point": "mid-staging",
+        "child_terminate_exit_code": 217,
+        "siv3_cas_check_clean": true,
+        "bit_exact_equal_epoch_e": true,
+        "stale_staging_dirs": 0,
+        "recovered_state_digest": "cf90175812c15caeb0695775336cf36400c4e3409a3335ac58f24ebf57c24826"
+      },
+      {
+        "fault_point": "post-swap-pre-ROLLBACK_COMMIT",
+        "child_terminate_exit_code": 217,
+        "siv3_cas_check_clean": true,
+        "bit_exact_equal_epoch_e": true,
+        "stale_staging_dirs": 0,
+        "recovered_state_digest": "cf90175812c15caeb0695775336cf36400c4e3409a3335ac58f24ebf57c24826"
+      },
+      {
+        "fault_point": "post-ROLLBACK_COMMIT-pre-cleanup",
+        "child_terminate_exit_code": 217,
+        "siv3_cas_check_clean": true,
+        "bit_exact_equal_epoch_e": true,
+        "stale_staging_dirs": 0,
+        "recovered_state_digest": "cf90175812c15caeb0695775336cf36400c4e3409a3335ac58f24ebf57c24826"
+      }
+    ]
+  },
+  "posthoc_subprocess_check": {
+    "exit_code": 0,
+    "classical_corpus_sha256": "5eae56851dbc09e78bbf40e38e5223234d0f04ba12648fdd6819faa641e3d24c",
+    "entries_tagged": 68,
+    "state_counts": {
+      "CLASSICAL_EXACT": 68,
+      "CLASSICAL_VARIANT": 0,
+      "UNRESOLVED_CANDIDATE": 0,
+      "[VERIFIED_ALIEN_NOVEL]": 0
+    }
+  },
+  "proposer_v0_and_mtraj_check": {
+    "proposal_batch_cid": "7205325db453a2d38cf3db0f85b3ba5cbbb238e74c15e47a0cc1996fc4702abf",
+    "proposal_slot_count": 64,
+    "mtraj_records": 2,
+    "mtraj_total_bytes": 431,
+    "delta_mdl_positive_joined": 1,
+    "delta_mdl_negative_joined": 1
+  },
+  "ring2_ccx_parity": {
+    "epoch1_slab_merkle": "827eb7653ee14a4eb976021193c34bb7a65535a23dbc48421a384ea71dc13573",
+    "epoch1_rn_c99": "a1affd925f8c3da43ffc8d806916bc00f092eb9557d166b0ca7e336b8b28c236",
+    "epoch1_rn_rust": "a1affd925f8c3da43ffc8d806916bc00f092eb9557d166b0ca7e336b8b28c236",
+    "epoch1_items": 68,
+    "epoch2_slab_merkle": "59df6bfbcd1ee177d4b23e9b0c9c8a9a57099d2e2dacbd199fc238dc28c77e9e",
+    "epoch2_rn_c99": "b52db408abc178d5081b1a1003fcf5076bac4d79b1e0089968f2e739ccf89956",
+    "epoch2_rn_rust": "b52db408abc178d5081b1a1003fcf5076bac4d79b1e0089968f2e739ccf89956",
+    "epoch2_items": 70,
+    "ccx_mask_c99_hex": "0xff",
+    "ccx_mask_rust_hex": "0xff00"
+  },
+  "elapsed_ns": 25528307900,
+  "provenance": {
+    "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "pattern": "bytes(i % 251 for i in range(input_len))",
+  "key": "whats the Elvish word for friend",
+  "context_string": "BLAKE3 2019-12-27 16:29:52 test vectors context",
+  "cases": [
+    {"input_len": 0, "hash": "af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262", "keyed_hash": "92b2b75604ed3c761f9d6f62392c8a9227ad0ea3f09573e783f1498a4ed60d26", "derive_key": "2cc39783c223154fea8dfb7c1b1660f2ac2dcbd1c1de8277b0b0dd39b7e50d7d"},
+    {"input_len": 1, "hash": "2d3adedff11b61f14c886e35afa036736dcd87a74d27b5c1510225d0f592e213", "keyed_hash": "6d7878dfff2f485635d39013278ae14f1454b8c0a3a2d34bc1ab38228a80c95b", "derive_key": "b3e2e340a117a499c6cf2398a19ee0d29cca2bb7404c73063382693bf66cb06c"},
+    {"input_len": 64, "hash": "4eed7141ea4a5cd4b788606bd23f46e212af9cacebacdc7d1f4c6dc7f2511b98", "keyed_hash": "ba8ced36f327700d213f120b1a207a3b8c04330528586f414d09f2f7d9ccb7e6", "derive_key": "a5c4a7053fa86b64746d4bb688d06ad1f02a18fce9afd3e818fefaa7126bf73e"},
+    {"input_len": 65, "hash": "de1e5fa0be70df6d2be8fffd0e99ceaa8eb6e8c93a63f2d8d1c30ecb6b263dee", "keyed_hash": "c0a4edefa2d2accb9277c371ac12fcdbb52988a86edc54f0716e1591b4326e72", "derive_key": "51fd05c3c1cfbc8ed67d139ad76f5cf8236cd2acd26627a30c104dfd9d3ff8a8"},
+    {"input_len": 1024, "hash": "42214739f095a406f3fc83deb889744ac00df831c10daa55189b5d121c855af7", "keyed_hash": "75c46f6f3d9eb4f55ecaaee480db732e6c2105546f1e675003687c31719c7ba4", "derive_key": "7356cd7720d5b66b6d0697eb3177d9f8d73a4a5c5e968896eb6a689684302706"},
+    {"input_len": 1025, "hash": "d00278ae47eb27b34faecf67b4fe263f82d5412916c1ffd97c8cb7fb814b8444", "keyed_hash": "357dc55de0c7e382c900fd6e320acc04146be01db6a8ce7210b7189bd664ea69", "derive_key": "effaa245f065fbf82ac186839a249707c3bddf6d3fdda22d1b95a3c970379bcb"},
+    {"input_len": 2048, "hash": "e776b6028c7cd22a4d0ba182a8bf62205d2ef576467e838ed6f2529b85fba24a", "keyed_hash": "879cf1fa2ea0e79126cb1063617a05b6ad9d0b696d0d757cf053439f60a99dd1", "derive_key": "7b2945cb4fef70885cc5d78a87bf6f6207dd901ff239201351ffac04e1088a23"},
+    {"input_len": 2049, "hash": "5f4d72f40d7a5f82b15ca2b2e44b1de3c2ef86c426c95c1af0b6879522563030", "keyed_hash": "9f29700902f7c86e514ddc4df1e3049f258b2472b6dd5267f61bf13983b78dd5", "derive_key": "2ea477c5515cc3dd606512ee72bb3e0e758cfae7232826f35fb98ca1bcbdf273"},
+    {"input_len": 102400, "hash": "bc3e3d41a1146b069abffad3c0d44860cf664390afce4d9661f7902e7943e085", "keyed_hash": "1c35d1a5811083fd7119f5d5d1ba027b4d01c0c6c49fb6ff2cf75393ea5db4a7", "derive_key": "4652cff7a3f385a6103b5c260fc1593e13c778dbe608efb092fe7ee69df6e9c6"}
+  ],
+  "slir3_domain_vectors": [
+    {"context": "SLIR3:SLAB", "empty": "c4f0ac30336b104a169c459633ec32586ab1337c4577b449b6b3bbe5e9a7e082", "len_65": "265ca35a678f95655b547a7007f832f50a1b9fe8e874d59f9e563beba0c65be9", "len_2049": "a767371cebde8b3b29fd2b44616f3d68a67c4b55c47091b403b092925109ba79"},
+    {"context": "SLIR3:NODE", "empty": "9d1e6f25456089987804dcd44be26ad262240db29955f064be9672a031af88b7", "len_65": "98ff4272364fbe067796d2fb51027c20807b087317c9aff7af576db7a184b48c", "len_2049": "112760b4150e2c27926020a3b14294176c40c9fc6a33aeea31e88d579f892376"},
+    {"context": "SLIR3:THM", "empty": "2aa79a9832c96e142cb87d187a050bf7a92762556322f01a324eff16a42cf86b", "len_65": "52e505b17c919929aa7c895361b0ea344f2ed1a0bb715043e162164ee61d194a", "len_2049": "ba61f54f114f24e1de4d6611183721df5e95e008ebab088a6d9abf16f34fffab"},
+    {"context": "SLIR3:DEF", "empty": "601710ecf7862dbbb0143124d4e36c38f0c4e6bce0c5f2fdbde0240c0df83da6", "len_65": "7100186aacb9f2b75419a9db813586c80be7e3574f64725fef0e581c2a757c71", "len_2049": "178eea8de49eed83acfdbb64f52f68f9363c9d8dd4cf59e194f9fbf7ada38f89"},
+    {"context": "SLIR3:PROOF", "empty": "6da6d27195c26cbf84932a6b1adff87a0a6856daecf149798449006fd0290f67", "len_65": "f3d94e2cade0526fb2888317501666094123a434df7d77c9434e04fbe2d33480", "len_2049": "204a589adea040d845c2a24e86e186610edc3dda00d72ae17b2f0bdabf23fcff"},
+    {"context": "SLIR3:MAC", "empty": "a6765be59a5efeae09fdaed516b5b9042413b8a44899d554bc63b6c3145820bb", "len_65": "794bb676574926afadf9cd2a7ba8a0e30e0d3e0b91b2b8593f5ed52aff190b64", "len_2049": "3d39626e48587b617e0cb84ce5b07b89cd0342a05d2fcfa9cf51d6b16c55fe39"},
+    {"context": "SLIR3:STEP", "empty": "f0e949b8f9f7d6c4f05d9c867a8f27b5099ee8591c665e1b0da18ecb34e6e218", "len_65": "88c6f39701778980ec130e0c57521dc512ed066ab2c158f870cf0126dff44265", "len_2049": "91680f93ee0ee3d694bb4f937509d84f0f682b59103ae19d9331924fa7adf81f"}
+  ]
+}

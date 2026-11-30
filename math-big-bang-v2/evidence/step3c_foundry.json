@@ -1,0 +1,1258 @@
+{
+  "schema_version": 1,
+  "phase": "3c",
+  "track": "Infinite_Engines_and_Exact_Algebra_Foundry",
+  "suite": "tests/test_3c_foundry.py",
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Phase 3C Infinite Witness Foundry and Exact Algebra Engine certified engineering receipt (3-Tier Finite Models n<=64, BS(2,3) Britton k=106, Higman H_4 length-63 t_5=b^{2^65536}, Sigma_1^0 Horn-polarity and CRDT CertifiedRefuted locks, 128-bit overflow-safe SNF and Groebner/Nullstellensatz Ring-2 SilVM-0 certificates). Tier-3 finite-domain LRAT UNSAT(n) certificates are strictly tagged FiniteUnsat(n) and NEVER establish infinite refutation. No unproved conjecture or route to RH is claimed.",
+  "paper_inputs": [
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md \u00a7\u00a72, 3.3, 3.4, 3.5, 4 (SNF/Groebner, BS(2,3) k=106, H_4 t_5, SIGMA1-NEG-1..3, SM-19..20)"
+    },
+    {
+      "id": "BRITTON-1963",
+      "citation": "J. L. Britton (1963), The word problem, Ann. of Math. 77(1), 16-32 (HNN normal form for BS(2,3))"
+    },
+    {
+      "id": "HIGMAN-1951",
+      "citation": "G. Higman (1951), A finitely generated infinite simple group, J. London Math. Soc. 26, 61-64 (Group H_4)"
+    },
+    {
+      "id": "MUW-2012",
+      "citation": "A. Myasnikov, A. Ushakov, D. W. Won (2012), Power circuits, exponential algebra, and time complexity, IJAC 22(6)"
+    },
+    {
+      "id": "DLU-2013",
+      "citation": "V. Diekert, J. Laun, A. Ushakov (2013), Efficient algorithms for highly compressed data: The word problem in Higman's group is in P, IJAC 23(6)"
+    },
+    {
+      "id": "SMITH-1861",
+      "citation": "H. J. S. Smith (1861), On systems of linear indeterminate equations and congruences, Phil. Trans. R. Soc. 151, 293-326"
+    },
+    {
+      "id": "HILBERT-1893",
+      "citation": "D. Hilbert (1893), Ueber die vollen Invariantensysteme, Math. Ann. 42, 313-373 (Nullstellensatz)"
+    },
+    {
+      "id": "BUCHBERGER-1965",
+      "citation": "B. Buchberger (1965), Ein Algorithmus zum Auffinden der Basiselemente des Restklassenringes, PhD Thesis, Univ. Innsbruck"
+    },
+    {
+      "id": "CADICAL-LRAT-2017",
+      "citation": "M. J. H. Heule, W. A. Hunt Jr., N. Wetzler (2017), Efficient Verified UNSAT Proof Checking (LRAT format, CaDiCaL 2.1.2)"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "bb3_mace4_tier1_hsaco",
+      "src_path": "kernels/bb3_mace4_tier1.hip",
+      "src_blake3": "1e79ccc7a962f62e57b3420b60583c054c49621def9b70bafae107151e85f293",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_mace4_tier1.hsaco",
+      "bin_blake3": "4e5ea2c61e23feb5fb193cc19aabf70985f62f441ccaa12b0a979ef55ce30166"
+    },
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "hsaco_audit": {
+    "hip_source_violations": 0,
+    "hsaco_isa_violations": 0,
+    "hsaco_path": "E:\\math-big-bang-v2\\hsaco\\bb3_mace4_tier1.hsaco",
+    "hsaco_blake3": "4e5ea2c61e23feb5fb193cc19aabf70985f62f441ccaa12b0a979ef55ce30166"
+  },
+  "slab_export_dir": "E:\\math-big-bang-v2\\phase3c_foundry",
+  "total_slabs_exported": 35,
+  "finite_model_3tier": {
+    "tier1_gpu_mace4": {
+      "device_name": "AMD Radeon RX 7900 XTX",
+      "orders_verified": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "gpu_cpu_replay_exact": true,
+      "chunk_invariance_exact": true,
+      "chunk_checks": [
+        {
+          "n": 6,
+          "theory": "non_abelian_group",
+          "batch_B": 1024,
+          "chunk_B_div_4": 256,
+          "meta_blake3": "b73ba60b9d72bf49298c6b595011bcfcbbd5a2bd2e40f674de6478b0ce60d987",
+          "tables_blake3": "0649711e86fea7fad4be9b9d204d051777cbe1500870aa69d89aadeafe1f154a",
+          "bit_exact": true
+        },
+        {
+          "n": 12,
+          "theory": "non_abelian_group",
+          "batch_B": 1024,
+          "chunk_B_div_4": 256,
+          "meta_blake3": "25950af2e0d10cac36497cba76abd337421b236019d4a717e7d696d73cdb48c6",
+          "tables_blake3": "3196ea29c6765d5f046ada4427a0b30b3bf932bd378bfb61059d9a75f3182682",
+          "bit_exact": true
+        },
+        {
+          "n": 16,
+          "theory": "non_abelian_group",
+          "batch_B": 1024,
+          "chunk_B_div_4": 256,
+          "meta_blake3": "a2ca8c90be5e1f7f0cda7b1cc3a7ec3c2f61fc979b38f71a0445e46f8c6d2127",
+          "tables_blake3": "ee36ac3f1c62b3d18da13c6c47220c5d9a84310c6067530357bd5c4c81d75fe4",
+          "bit_exact": true
+        }
+      ],
+      "total_gpu_ns": 22571900,
+      "models_by_order": [
+        {
+          "n": 2,
+          "theory_id": 0,
+          "theory_name": "non_comm_semigroup",
+          "batch_count": 256,
+          "models_found_in_batch": 114,
+          "first_work_id": 0,
+          "table_hash": "2f7ac99507168801",
+          "wit_a": 0,
+          "wit_b": 1,
+          "wit_c": 0
+        },
+        {
+          "n": 3,
+          "theory_id": 1,
+          "theory_name": "non_comm_monoid",
+          "batch_count": 256,
+          "models_found_in_batch": 136,
+          "first_work_id": 0,
+          "table_hash": "f2e60ba344a0f7b4",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 4,
+          "theory_id": 2,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "batch_count": 256,
+          "models_found_in_batch": 188,
+          "first_work_id": 0,
+          "table_hash": "862d21c1449c96dd",
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1
+        },
+        {
+          "n": 5,
+          "theory_id": 1,
+          "theory_name": "non_comm_monoid",
+          "batch_count": 256,
+          "models_found_in_batch": 187,
+          "first_work_id": 1,
+          "table_hash": "0de21dca828cabba",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 6,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 1024,
+          "models_found_in_batch": 486,
+          "first_work_id": 3,
+          "table_hash": "f12c28b4b0447f94",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 7,
+          "theory_id": 2,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "batch_count": 256,
+          "models_found_in_batch": 196,
+          "first_work_id": 0,
+          "table_hash": "fe09d0f76a49923e",
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1
+        },
+        {
+          "n": 8,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 256,
+          "models_found_in_batch": 84,
+          "first_work_id": 7,
+          "table_hash": "7a94adcb3b059066",
+          "wit_a": 2,
+          "wit_b": 3,
+          "wit_c": 0
+        },
+        {
+          "n": 9,
+          "theory_id": 1,
+          "theory_name": "non_comm_monoid",
+          "batch_count": 256,
+          "models_found_in_batch": 194,
+          "first_work_id": 1,
+          "table_hash": "c05ad5c9b0f3819b",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 10,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 256,
+          "models_found_in_batch": 73,
+          "first_work_id": 0,
+          "table_hash": "74b4e8027beadbbf",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 11,
+          "theory_id": 2,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "batch_count": 256,
+          "models_found_in_batch": 197,
+          "first_work_id": 1,
+          "table_hash": "92c951fa2c8281c3",
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1
+        },
+        {
+          "n": 12,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 1024,
+          "models_found_in_batch": 213,
+          "first_work_id": 3,
+          "table_hash": "46eb4f8df4498752",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 13,
+          "theory_id": 1,
+          "theory_name": "non_comm_monoid",
+          "batch_count": 256,
+          "models_found_in_batch": 199,
+          "first_work_id": 0,
+          "table_hash": "04c4a7131779e644",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 14,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 256,
+          "models_found_in_batch": 47,
+          "first_work_id": 1,
+          "table_hash": "632b21e627c1c996",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        },
+        {
+          "n": 15,
+          "theory_id": 2,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "batch_count": 256,
+          "models_found_in_batch": 199,
+          "first_work_id": 0,
+          "table_hash": "1565612fb4372bc3",
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1
+        },
+        {
+          "n": 16,
+          "theory_id": 3,
+          "theory_name": "non_abelian_group",
+          "batch_count": 1024,
+          "models_found_in_batch": 415,
+          "first_work_id": 4,
+          "table_hash": "ed794da73e2191d5",
+          "wit_a": 1,
+          "wit_b": 2,
+          "wit_c": 0
+        }
+      ],
+      "s3_witness": {
+        "work_id": 3,
+        "table_hash": "f12c28b4b0447f94",
+        "n": 6,
+        "wit_a": 1,
+        "wit_b": 2,
+        "wit_c": 0
+      }
+    },
+    "tier2_walksat": {
+      "orders_verified": [
+        20,
+        32,
+        64
+      ],
+      "cnf_walksat_models": [
+        {
+          "n": 20,
+          "num_vars": 210,
+          "num_clauses": 103,
+          "walksat_flips": 80,
+          "all_clauses_verified": true
+        },
+        {
+          "n": 32,
+          "num_vars": 528,
+          "num_clauses": 163,
+          "walksat_flips": 50,
+          "all_clauses_verified": true
+        },
+        {
+          "n": 64,
+          "num_vars": 2080,
+          "num_clauses": 323,
+          "walksat_flips": 745,
+          "all_clauses_verified": true
+        }
+      ],
+      "algebraic_walksat_models": [
+        {
+          "n": 20,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "walksat_flips": 127,
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1,
+          "exhaustive_verified": true
+        },
+        {
+          "n": 32,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "walksat_flips": 157,
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1,
+          "exhaustive_verified": true
+        },
+        {
+          "n": 64,
+          "theory_name": "non_assoc_comm_quasigroup",
+          "walksat_flips": 1539,
+          "wit_a": 0,
+          "wit_b": 0,
+          "wit_c": 1,
+          "exhaustive_verified": true
+        }
+      ],
+      "n20_witness": {
+        "n": 20,
+        "theory_id": 2,
+        "theory_name": "non_assoc_comm_quasigroup",
+        "walksat_flips": 127,
+        "wit_a": 0,
+        "wit_b": 0,
+        "wit_c": 1
+      }
+    },
+    "tier3_bve_cadical_lrat": [
+      {
+        "theory_tag": "comm_idemp_quasigroup",
+        "domain_size": 4,
+        "status_tag": "FiniteUnsat(4)",
+        "admissible_as_certified_refuted": false,
+        "bve_orig_clauses": 388,
+        "bve_reduced_clauses": 388,
+        "bve_eliminated_vars": 0,
+        "cadical_rc": 20,
+        "lrat_add_steps": 48,
+        "lrat_del_steps": 0,
+        "lrat_verified": true,
+        "cnf_sha256": "9af814511b04cccc20856ea59ee356fc45942453b07f81a1ccb89767855ea526",
+        "lrat_sha256": "8b05789e41eb19ea1aa35b6a3bc1747843ab05c3d1b81c07cd1f2fccc66609f0",
+        "cnf_path": "E:\\math-big-bang-v2\\phase3c_foundry\\tier3_comm_idemp_quasigroup_n4.cnf",
+        "lrat_path": "E:\\math-big-bang-v2\\phase3c_foundry\\tier3_comm_idemp_quasigroup_n4.lrat"
+      },
+      {
+        "theory_tag": "non_abelian_group",
+        "domain_size": 4,
+        "status_tag": "FiniteUnsat(4)",
+        "admissible_as_certified_refuted": false,
+        "bve_orig_clauses": 1905,
+        "bve_reduced_clauses": 1905,
+        "bve_eliminated_vars": 0,
+        "cadical_rc": 20,
+        "lrat_add_steps": 410,
+        "lrat_del_steps": 973,
+        "lrat_verified": true,
+        "cnf_sha256": "b2da6ede6bd8dedffb11ae7f04d95e8e78fc960d75a9eb2ea5148b9211a840e5",
+        "lrat_sha256": "a339f4bcfd5e168a83d2943850186b120b599507b4cde737f5e45a3bb4feec5c",
+        "cnf_path": "E:\\math-big-bang-v2\\phase3c_foundry\\tier3_non_abelian_group_n4.cnf",
+        "lrat_path": "E:\\math-big-bang-v2\\phase3c_foundry\\tier3_non_abelian_group_n4.lrat"
+      }
+    ],
+    "ring2_slabs": [
+      {
+        "name": "pos_fmod_tier1_s3",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_fmod_tier1_s3.slab",
+        "slab_file": "pos_fmod_tier1_s3.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "9a773679b17212ae6e1e445356c97a2ba783bffe6f7572c88dde4702492311d0",
+        "r_n": "23ebb6a568fb09ee669e46eab36cbef4d7d73d4849b436f739a16990bda68f98",
+        "units": 1,
+        "vm_steps": 18795,
+        "vm_steps_ref": 6265,
+        "zone_a_len": 12288,
+        "prog_words": 301,
+        "inp_words": 42,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_fmod_tier2_n20",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_fmod_tier2_n20.slab",
+        "slab_file": "pos_fmod_tier2_n20.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "0e56ff2a2d4357e8ced6cc8fc38fdc3e80759d8ff3efab957d4e5b8410fb1faf",
+        "r_n": "a833b6b0483dd732a3c1d71cb457294a138a1ca6db07f2667eb04992764744cb",
+        "units": 1,
+        "vm_steps": 34731,
+        "vm_steps_ref": 11577,
+        "zone_a_len": 16384,
+        "prog_words": 301,
+        "inp_words": 406,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_fmod_bad_assoc",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_fmod_bad_assoc.slab",
+        "slab_file": "anti_vac_fmod_bad_assoc.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "5ea45e864d0613c8bfff7a4a7d70d89caccab3bab8ad605e524251d305890617",
+        "r_n": "b173910759eec2062e5365e7168eda58fa10d96c5ca7575a43de73e7ea7fe360",
+        "units": 1,
+        "vm_steps": 26658,
+        "vm_steps_ref": 1481,
+        "zone_a_len": 12288,
+        "prog_words": 301,
+        "inp_words": 42,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      }
+    ]
+  },
+  "bs23_britton": {
+    "ks_verified": [
+      1,
+      2,
+      10,
+      40,
+      64,
+      106
+    ],
+    "python_cases": [
+      {
+        "k": 1,
+        "two_pow_k_bits": 2,
+        "three_pow_k_bits": 2,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 2
+      },
+      {
+        "k": 2,
+        "two_pow_k_bits": 3,
+        "three_pow_k_bits": 4,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 4
+      },
+      {
+        "k": 10,
+        "two_pow_k_bits": 11,
+        "three_pow_k_bits": 16,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 20
+      },
+      {
+        "k": 40,
+        "two_pow_k_bits": 41,
+        "three_pow_k_bits": 64,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 80
+      },
+      {
+        "k": 64,
+        "two_pow_k_bits": 65,
+        "three_pow_k_bits": 102,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 128
+      },
+      {
+        "k": 106,
+        "two_pow_k_bits": 107,
+        "three_pow_k_bits": 169,
+        "identity_trivial": true,
+        "conjugate_tail_b_matches_3powk": true,
+        "stuck_last_pinch_stack_len": 2,
+        "off_by_one_stack_len": 212
+      }
+    ],
+    "slabs": [
+      {
+        "name": "pos_bs23_pinch_id_k10",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_pinch_id_k10.slab",
+        "slab_file": "pos_bs23_pinch_id_k10.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "466e5e443104bc67b65fed82b85053d632055e708ec5a3f7fc7d061d1a5c88ea",
+        "r_n": "df5bb97509eb22a2f5a85b6907ee1f30385e8a955db776e2a234e955b966eb25",
+        "units": 1,
+        "vm_steps": 15441,
+        "vm_steps_ref": 5147,
+        "zone_a_len": 24576,
+        "prog_words": 867,
+        "inp_words": 114,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_bs23_nontriv_k10",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_nontriv_k10.slab",
+        "slab_file": "pos_bs23_nontriv_k10.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "b96419e2a61dfbf30323abf5d5e26e0819cff09810b9e59a27df0d26658d3ab3",
+        "r_n": "a25ef6759b8c1cc180ae1a828d9c62acb7b67af80e6c6f23e1b13e3fed2dd561",
+        "units": 1,
+        "vm_steps": 15186,
+        "vm_steps_ref": 5062,
+        "zone_a_len": 24576,
+        "prog_words": 867,
+        "inp_words": 109,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_bs23_pinch_id_k64",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_pinch_id_k64.slab",
+        "slab_file": "pos_bs23_pinch_id_k64.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "9b805bf24ff4116b096afd1844c4ace14c8a65509d3083843d059253fd734d04",
+        "r_n": "19a1d7daa0fe01f5b87a1ea4aa82c3fd0d939c8caa328cfa69f345a0f3e6c67f",
+        "units": 1,
+        "vm_steps": 94821,
+        "vm_steps_ref": 31607,
+        "zone_a_len": 28672,
+        "prog_words": 867,
+        "inp_words": 654,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_bs23_nontriv_k64",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_nontriv_k64.slab",
+        "slab_file": "pos_bs23_nontriv_k64.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "0eec6a213a0eaf52f8deba9cb3b28389697839f8628469972990ca118eaf0043",
+        "r_n": "eb1b400c54859fa17f06e404914eb596c1aa2aa7ed8775bcb80609405cc94b25",
+        "units": 1,
+        "vm_steps": 94566,
+        "vm_steps_ref": 31522,
+        "zone_a_len": 28672,
+        "prog_words": 867,
+        "inp_words": 649,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_bs23_pinch_id_k106",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_pinch_id_k106.slab",
+        "slab_file": "pos_bs23_pinch_id_k106.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "f3ab57b045c8f44e67addf8bef452a58febd6abace46246e26911d5f621538d8",
+        "r_n": "513b64c51fbfe46084ded53d1a63ace2966b32d12678f3ef50c6045dccde729e",
+        "units": 1,
+        "vm_steps": 156561,
+        "vm_steps_ref": 52187,
+        "zone_a_len": 32768,
+        "prog_words": 867,
+        "inp_words": 1074,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_bs23_nontriv_k106",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_bs23_nontriv_k106.slab",
+        "slab_file": "pos_bs23_nontriv_k106.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "597fa18797aba1b023684fa0cb97771019a9b2ae3f44d40be24b20c4dff6d165",
+        "r_n": "d426cd87d3def8b45bad3d22d6851731b051c9b5a1e4af409b434d21035269a1",
+        "units": 1,
+        "vm_steps": 156306,
+        "vm_steps_ref": 52102,
+        "zone_a_len": 32768,
+        "prog_words": 867,
+        "inp_words": 1069,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_bs23_k106_false_triv",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_bs23_k106_false_triv.slab",
+        "slab_file": "anti_vac_bs23_k106_false_triv.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "465927e2f36a30db6bb25ddf9de6d270f8633fe616239a42aca3cf62d0f94fef",
+        "r_n": "167515586d21e97ae0755d292881f4e05f35b68c972d66e327477981b856ab8e",
+        "units": 1,
+        "vm_steps": 937836,
+        "vm_steps_ref": 52102,
+        "zone_a_len": 32768,
+        "prog_words": 867,
+        "inp_words": 1069,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      }
+    ]
+  },
+  "higman_h4": {
+    "t5_word_len": 63,
+    "t5_pc_verts": 6,
+    "t5_trace_steps": 34,
+    "t5_times_inv_len": 126,
+    "t5_times_inv_steps": 70,
+    "differential_fuzz": {
+      "towers_h0_to_h4_verified": 5,
+      "pc_arith_fuzz_cases": 200,
+      "h4_word_fuzz_cases": 32
+    },
+    "slabs": [
+      {
+        "name": "pos_h4_relator_0",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_relator_0.slab",
+        "slab_file": "pos_h4_relator_0.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "7240513620c5d441364db25e9a7e9bfd78a80f76d4580b6360c401a880066577",
+        "r_n": "34c6807c5fe0b4c2ac4c43067e69ca4a4fdc867b301d34cd6a404295454219ab",
+        "units": 1,
+        "vm_steps": 7110,
+        "vm_steps_ref": 2370,
+        "zone_a_len": 24576,
+        "prog_words": 1379,
+        "inp_words": 23,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_relator_1",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_relator_1.slab",
+        "slab_file": "pos_h4_relator_1.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "49293f8da3358cfa0bf3c00329b7c55b1b3a05940fd3a0d8482a1a19c8890545",
+        "r_n": "73e8693f821f9d07fcc324cd411adad0bd67f8e98f309b48f1e327952dbaf199",
+        "units": 1,
+        "vm_steps": 7110,
+        "vm_steps_ref": 2370,
+        "zone_a_len": 24576,
+        "prog_words": 1379,
+        "inp_words": 23,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_relator_2",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_relator_2.slab",
+        "slab_file": "pos_h4_relator_2.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "2cb576aa4829abe7a8d4b718f992ab91ddf67ee53b4f1257cad660e2120756f9",
+        "r_n": "dca6fbc28efb89d94dae475b7b2461c1f45cf70d68f8d475d923e88a0b441390",
+        "units": 1,
+        "vm_steps": 7110,
+        "vm_steps_ref": 2370,
+        "zone_a_len": 24576,
+        "prog_words": 1379,
+        "inp_words": 23,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_relator_3",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_relator_3.slab",
+        "slab_file": "pos_h4_relator_3.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "d7411c14ad76b90c8299532a5dbb644bd158b4fadb8ca019cd45e720e4ee6ed1",
+        "r_n": "0cc0e023c570c0ad0be355852556bb05eb3ec16e34185e4ba7bd949fbd9216fb",
+        "units": 1,
+        "vm_steps": 7110,
+        "vm_steps_ref": 2370,
+        "zone_a_len": 24576,
+        "prog_words": 1379,
+        "inp_words": 23,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_commutator_ab_nontriv",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_commutator_ab_nontriv.slab",
+        "slab_file": "pos_h4_commutator_ab_nontriv.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "ef56d2d5b1b8128952d7ec0ee1234125558940019607a0c137ebea9f2e57214e",
+        "r_n": "94086d4ef0b772a9ab73f9cb2f0cd84ea5868402fc374a33f09c283deebdff4f",
+        "units": 1,
+        "vm_steps": 6432,
+        "vm_steps_ref": 2144,
+        "zone_a_len": 24576,
+        "prog_words": 1379,
+        "inp_words": 21,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_tower_t5_nontriv",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_tower_t5_nontriv.slab",
+        "slab_file": "pos_h4_tower_t5_nontriv.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "f7346aa0837479da0a0ef498d5d645bb6401b86fb39dfcd86a734cce0a8e02a5",
+        "r_n": "bed7405059b23fc9ac55c3d16c67a2730bf230b911ab784882df345e9e56292c",
+        "units": 1,
+        "vm_steps": 290181,
+        "vm_steps_ref": 96727,
+        "zone_a_len": 28672,
+        "prog_words": 1379,
+        "inp_words": 180,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_h4_tower_t5_times_inv",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_h4_tower_t5_times_inv.slab",
+        "slab_file": "pos_h4_tower_t5_times_inv.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "8e138414a749c47548b53e70d4905d27b24aa135055dd7683fbb4a03c7e08912",
+        "r_n": "12730f823ddf723ba5854e85240dc18ee0dfd4903466f4ef5bf7a1a521c0db01",
+        "units": 1,
+        "vm_steps": 674478,
+        "vm_steps_ref": 224826,
+        "zone_a_len": 28672,
+        "prog_words": 1379,
+        "inp_words": 349,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_h4_forged_succ_guard",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_h4_forged_succ_guard.slab",
+        "slab_file": "anti_vac_h4_forged_succ_guard.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "fb439ab077ae124137ccd0eb26545b0844aca861eb26e8e32ec676cc2e858ffe",
+        "r_n": "119321e8d5fa9b9ba35cbdc801acfaea17ed100d78bd6dd33bea5aed5c5b7fa1",
+        "units": 1,
+        "vm_steps": 70200,
+        "vm_steps_ref": 3900,
+        "zone_a_len": 28672,
+        "prog_words": 1379,
+        "inp_words": 180,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      }
+    ]
+  },
+  "sigma1_refuters_and_crdt": {
+    "slabs": [
+      {
+        "name": "pos_sigma1_zp_refute",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_sigma1_zp_refute.slab",
+        "slab_file": "pos_sigma1_zp_refute.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "ca013bc37efd0b2b6f4306809ecaa74740185682b600eaa5b3541fe98bd02f22",
+        "r_n": "0be31ebe43fb6c1baaf5bb7e8ef22631cc70bcdd46ab7b4c29d68c9d0dc75c67",
+        "units": 1,
+        "vm_steps": 11061,
+        "vm_steps_ref": 3687,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 11,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_sigma1_zseries_refute",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_sigma1_zseries_refute.slab",
+        "slab_file": "pos_sigma1_zseries_refute.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "4bbca889948cb9db65050ce8fe0a33efd530e5c7451ae7096a35d8af5e56974f",
+        "r_n": "6a8e8507fbd921678ce61e2bd3bdafbd782f8960e0498ecd34f2573b266fa7cb",
+        "units": 1,
+        "vm_steps": 372,
+        "vm_steps_ref": 124,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 10,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_sigma1_signed_real_apart3",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_sigma1_signed_real_apart3.slab",
+        "slab_file": "pos_sigma1_signed_real_apart3.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "936e9ced153792835790088374c45716d4a59fcf8067748adc49f5d6ade225dd",
+        "r_n": "c46e7eaf11a4fac87e6190829aa74cea23dacd40d8ff1489c5d6fa39f0a6a862",
+        "units": 1,
+        "vm_steps": 420,
+        "vm_steps_ref": 140,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 11,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_sigma1_ca1d_r110_vs_r30",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_sigma1_ca1d_r110_vs_r30.slab",
+        "slab_file": "pos_sigma1_ca1d_r110_vs_r30.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "8109a97b6282d4b2bb2ac60eba1c4cf45ef26998fb5f5765f00c0255b9ef4da5",
+        "r_n": "8380b0dde2455698bc5e0b3f1f480a8428939e51a328e3499342b7d9aad7931e",
+        "units": 1,
+        "vm_steps": 318,
+        "vm_steps_ref": 106,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 12,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_sigma1_neg1_modpk_horn",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_sigma1_neg1_modpk_horn.slab",
+        "slab_file": "anti_vac_sigma1_neg1_modpk_horn.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "8eaf7a04fdfca030b1854b29f72da5190bac51e44bed985e3e97be9fc97553cc",
+        "r_n": "731b9c20e4279e4e0a2084b3fc35079987730c0e1bf2fd30800a843c5a217872",
+        "units": 1,
+        "vm_steps": 504,
+        "vm_steps_ref": 28,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 10,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_sigma1_imneg4_apart2",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_sigma1_imneg4_apart2.slab",
+        "slab_file": "anti_vac_sigma1_imneg4_apart2.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "ff0079f5eafdcd6ad04f4a27cf9085353f4944396fa1219af5a21bcdee1afadd",
+        "r_n": "30766dbc6a3e485a2c33a390eb116556c14b4aabea10deac3f0182f77645c0f9",
+        "units": 1,
+        "vm_steps": 2970,
+        "vm_steps_ref": 165,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 13,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_sigma1_neg2_lift_caps",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_sigma1_neg2_lift_caps.slab",
+        "slab_file": "anti_vac_sigma1_neg2_lift_caps.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "1e1291df0650137048feddc58f7fa3c7c56beca7306404d1c162037945469338",
+        "r_n": "1662d1c97dc937e17f15717cd3a9e03ff7013811ed0e1b6f37b8bb84bf62c6ed",
+        "units": 1,
+        "vm_steps": 1026,
+        "vm_steps_ref": 57,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 14,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_sigma1_neg3_finite_unsat",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_sigma1_neg3_finite_unsat.slab",
+        "slab_file": "anti_vac_sigma1_neg3_finite_unsat.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "a746658060ccd5acc97f998a554861f5f30c52d1cc7923cad0166294945453d8",
+        "r_n": "602f2eb6aba72bde61b18631671b322a94e84f635da56d8660219cdca4a3e97f",
+        "units": 1,
+        "vm_steps": 936,
+        "vm_steps_ref": 52,
+        "zone_a_len": 12288,
+        "prog_words": 443,
+        "inp_words": 14,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      }
+    ],
+    "crdt_probe_slab": {
+      "slab_file": "crdt_refute_lock_probe.slab",
+      "merkle_root": "1acf3022c74c3b963b3aa5a2c82b7d36006d310359d2f16196f306056ab62289",
+      "r_n": "fa0ff5a55f7c3b03c7d7272c3085032900b0f5f193d9fbae754a49efb0d5e0a0",
+      "units": 2,
+      "a_canon_hash": "e18550078f9032749011c58fcedf7b9325b9ad479bd5b02968ebbe811cc88b32",
+      "lift_a_canon_hash": "aeaa731e3d7b0d2a488864a4acbca8dd6363602b55d97f4b20ea39de3cf8b683"
+    },
+    "negative_tests": {
+      "SIGMA1-NEG-1": {
+        "accepted": false,
+        "reject_code": "ERR_HORN_UNPROVED_PREMISE",
+        "reason": "SIGMA1-NEG-1: Horn premise only checked mod 5^2 (rem=0); Ring-2 premise proof required!",
+        "domain": "Z_p",
+        "p": 5,
+        "k": 2,
+        "mod": 25,
+        "x_witness": 1
+      },
+      "SIGMA1-NEG-2a_lift": {
+        "admitted": false,
+        "reject_code": "ERR_CRDT_DOMAIN_HASH_MISMATCH",
+        "reason": "SIGMA1-NEG-2: canon_hash(A') != canon_hash(A) (detected OP_LIFT wrapper!)"
+      },
+      "SIGMA1-NEG-2b_caps": {
+        "admitted": false,
+        "reject_code": "ERR_CRDT_META_MISMATCH",
+        "reason": "SIGMA1-NEG-2: metadata mismatch (caps=0 vs 1, ax=0 vs 0, uar=0 vs 0)"
+      },
+      "SIGMA1-NEG-2b_axiom_mask": {
+        "admitted": false,
+        "reject_code": "ERR_CRDT_META_MISMATCH",
+        "reason": "SIGMA1-NEG-2: metadata mismatch (caps=0 vs 0, ax=0 vs 1, uar=0 vs 0)"
+      },
+      "SIGMA1-NEG-3_finite_unsat": {
+        "admitted": false,
+        "reject_code": "ERR_CRDT_FINITE_UNSAT_REJECTED",
+        "reason": "SIGMA1-NEG-3: FiniteUnsat(4) is finite-domain UNSAT and NEVER refutes infinite satisfiability!"
+      },
+      "IM-NEG-4_apart2_a": {
+        "accepted": false,
+        "reject_code": "ERR_APARTNESS_LT_3",
+        "reason": "IM-NEG-4: |P_k| = 2 < 3; redundant streams may still be equal!",
+        "domain": "SignedDigitR",
+        "final_p_k": 2,
+        "abs_p_k": 2,
+        "max_abs_p_k": 2
+      },
+      "IM-NEG-4_apart2_b": {
+        "accepted": false,
+        "reject_code": "ERR_APARTNESS_LT_3",
+        "reason": "IM-NEG-4: |P_k| = 2 < 3; redundant streams may still be equal!",
+        "domain": "SignedDigitR",
+        "final_p_k": 2,
+        "abs_p_k": 2,
+        "max_abs_p_k": 2
+      }
+    }
+  },
+  "snf_groebner": {
+    "slabs": [
+      {
+        "name": "pos_snf_3x3",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_snf_3x3.slab",
+        "slab_file": "pos_snf_3x3.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "fc3c393b3ba53b225175207ffbae2aeb455aaf6c74be1b333c9a150f038cdc75",
+        "r_n": "111d76b6ed27edb4b4ef6f35d1eb6fcc486c013de2728a62e80501141b20da8b",
+        "units": 1,
+        "vm_steps": 25650,
+        "vm_steps_ref": 8550,
+        "zone_a_len": 16384,
+        "prog_words": 561,
+        "inp_words": 59,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_snf_3x4_rankdef",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_snf_3x4_rankdef.slab",
+        "slab_file": "pos_snf_3x4_rankdef.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "9eecb01866da3251a573df7779ab066c6aed8185219df6d1fd92f5d45e86521c",
+        "r_n": "cc0279b24d799970eef940fe75aa4695cf68e64d406abc28e38583898e66794d",
+        "units": 1,
+        "vm_steps": 38631,
+        "vm_steps_ref": 12877,
+        "zone_a_len": 16384,
+        "prog_words": 561,
+        "inp_words": 79,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_snf_4x4",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_snf_4x4.slab",
+        "slab_file": "pos_snf_4x4.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "38193a378d0502a5b716d88967433cd1d51b04e5d58d483bff809353db034d63",
+        "r_n": "8feac955c704778e633581b66904bc3ae99d32184e71df7b42a5c399bd323f05",
+        "units": 1,
+        "vm_steps": 54555,
+        "vm_steps_ref": 18185,
+        "zone_a_len": 16384,
+        "prog_words": 561,
+        "inp_words": 102,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_snf_2p32_wrap",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_snf_2p32_wrap.slab",
+        "slab_file": "anti_vac_snf_2p32_wrap.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "d29b2dee77ad3c49caf09664c875353a8b5ce8cd172bbee7ccb597182b9297e0",
+        "r_n": "670a5e65c0d29c60e98adc615e269c709eb9927e51cd8dd1cba3e2f403ba5261",
+        "units": 1,
+        "vm_steps": 12456,
+        "vm_steps_ref": 692,
+        "zone_a_len": 16384,
+        "prog_words": 561,
+        "inp_words": 28,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_snf_nondiv",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_snf_nondiv.slab",
+        "slab_file": "anti_vac_snf_nondiv.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "cd790d17c87375c4daa702c05f99601cc686e0e05c0a59c4345ff935e4df0795",
+        "r_n": "29b27a72e1bd34915d830b6e60104c95f6d1991e12cddc7ecc65ae22989af6ca",
+        "units": 1,
+        "vm_steps": 56124,
+        "vm_steps_ref": 3118,
+        "zone_a_len": 16384,
+        "prog_words": 561,
+        "inp_words": 28,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_groeb_nullstellensatz_3var",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_groeb_nullstellensatz_3var.slab",
+        "slab_file": "pos_groeb_nullstellensatz_3var.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "f3fb525940bbc73b617d49eaa891a6d0e34c84a1516e9339ab5a04dcdc77c14f",
+        "r_n": "ca0f50769f85985de3f4a97b4eabd3371b20a79d6d0435b3b7881d9c55fee356",
+        "units": 1,
+        "vm_steps": 4938,
+        "vm_steps_ref": 1646,
+        "zone_a_len": 20480,
+        "prog_words": 409,
+        "inp_words": 34,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "pos_groeb_ideal_twisted_cubic",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\pos_groeb_ideal_twisted_cubic.slab",
+        "slab_file": "pos_groeb_ideal_twisted_cubic.slab",
+        "expect_accept": true,
+        "syntactic_pi_to_empty": false,
+        "merkle_root": "6f825f6f28f41d563323fe71e8c686433142fd23f497efb221ebf1addd62b05e",
+        "r_n": "3015d413a80ff81476fc7d2d0eb817a272f933b198812bbff39fcf0d78fbade0",
+        "units": 1,
+        "vm_steps": 6249,
+        "vm_steps_ref": 2083,
+        "zone_a_len": 20480,
+        "prog_words": 409,
+        "inp_words": 32,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      },
+      {
+        "name": "anti_vac_groeb_2p32_wrap",
+        "slab_path": "E:\\math-big-bang-v2\\phase3c_foundry\\anti_vac_groeb_2p32_wrap.slab",
+        "slab_file": "anti_vac_groeb_2p32_wrap.slab",
+        "expect_accept": false,
+        "syntactic_pi_to_empty": true,
+        "merkle_root": "60360728d6de754168318433c8dafd3d3ada452a84ed3b4cdc205447b4442163",
+        "r_n": "485df06966171aad7e6683ba8164c73d8e2f07142dd23de65abfd466a2bd64e9",
+        "units": 1,
+        "vm_steps": 11988,
+        "vm_steps_ref": 666,
+        "zone_a_len": 20480,
+        "prog_words": 409,
+        "inp_words": 20,
+        "axiom_mask": 0,
+        "slab_caps": 0
+      }
+    ],
+    "snf_diags": {
+      "3x3": [
+        2,
+        6,
+        12
+      ],
+      "3x4": [
+        2,
+        6,
+        0
+      ],
+      "4x4": [
+        1,
+        2,
+        6,
+        30
+      ]
+    },
+    "groebner_denoms": {
+      "nullstellensatz_c": 1,
+      "twisted_cubic_D": 6
+    },
+    "exploits": [
+      {
+        "id": "SNF-EXPLOIT-FORGED-DET",
+        "r0": 0,
+        "steps": 696,
+        "blocked": true
+      },
+      {
+        "id": "SNF-EXPLOIT-FORGED-UAV",
+        "r0": 0,
+        "steps": 3063,
+        "blocked": true
+      },
+      {
+        "id": "SNF-EXPLOIT-NONDIV",
+        "r0": 0,
+        "steps": 3118,
+        "blocked": true
+      },
+      {
+        "id": "SNF-EXPLOIT-2P32-WRAP",
+        "r0": 0,
+        "steps": 692,
+        "blocked": true
+      },
+      {
+        "id": "GROEB-EXPLOIT-ZERO-CONST",
+        "r0": 0,
+        "steps": 69,
+        "blocked": true
+      },
+      {
+        "id": "GROEB-EXPLOIT-2P32-WRAP",
+        "r0": 0,
+        "steps": 666,
+        "blocked": true
+      }
+    ]
+  },
+  "oracle_summary": {
+    "receipt_path": "evidence/oracle_3c_foundry.json",
+    "verdict": "PASS",
+    "flint_version": "0.9.0",
+    "sympy_version": "1.14.0",
+    "total_slabs_verified": 35,
+    "total_dead_slices": 0,
+    "total_uncovered_arena_words": 0,
+    "anti_vacuity_proofs_verified": 10,
+    "positive_slabs_verified": 25,
+    "zone_a_exploits_tested": 12,
+    "zone_a_exploits_blocked": 12,
+    "mutants_tested": 2,
+    "mutants_killed": 2,
+    "stdout": "[oracle_3c_foundry] PASS: slabs=35/35 (anti_vac=10, pos=25, dead_slices=0), exploits_blocked=12/12, mutants_killed=2/2 (SM-19, SM-20), ms=6865, wrote_receipt=True"
+  },
+  "total_duration_ns": 91219482900,
+  "verdict": "PASS"
+}

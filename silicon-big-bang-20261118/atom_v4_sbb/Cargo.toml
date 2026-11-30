@@ -1,0 +1,21 @@
+[package]
+name = "sbb-v4-gen"
+version = "0.3.0"
+edition = "2024"
+description = "Real Lean-kernel -> .ixe -> .sat4 producer and bundle driver for silicon-big-bang-20261118 (forbid(unsafe_code), zero floats)"
+publish = false
+
+[dependencies]
+ix-common = { path = "../../external/ix/crates/common" }
+ix-compile = { path = "../../external/ix/crates/compile" }
+ix-kernel = { path = "../../external/ix/crates/kernel" }
+ixon = { path = "../../external/ix/crates/ixon" }
+bignat = { git = "https://github.com/argumentcomputer/lean-ffi.git", rev = "93c7e52952ae94546be08313f4ff3922984c84d5" }
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+codegen-units = 16
+debug = 0
+
+[workspace]

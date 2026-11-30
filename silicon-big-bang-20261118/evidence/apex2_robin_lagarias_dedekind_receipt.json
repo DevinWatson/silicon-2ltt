@@ -1,0 +1,502 @@
+{
+  "note": "Finite-n evaluations up to n = 1,048,576 of Lagarias, Robin, and Mertens quantities and finite-order Dedekind / Franel-Farey evaluations up to Q = 256 say NOTHING about the zeros of zeta(s) over Q; literature equivalences remain on paper_inputs and no route to RH is claimed.",
+  "paper_inputs_unformalised": [
+    "Lagarias (2002, Amer. Math. Monthly 109, 534-543)",
+    "Robin (1984, J. Math. Pures Appl. 63, 187-213)",
+    "Franel (1924, Gott. Nachr., 198-201) & Landau (1924, Gott. Nachr., 202-206)",
+    "Dedekind (1892, Erlauterungen zu den Fragmenten XXVIII)"
+  ],
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 5,
+  "gpu_kernel_wall_us": 92791,
+  "cpu_differential_mismatches": 0,
+  "python_independent_audit_mismatches": 0,
+  "total_wall_ms": 4224,
+  "unified_arena_nodes_total": 790,
+  "self_certified_constants_s128": {
+    "ln2_s128_lo_num": 12786308645202655659,
+    "ln2_s128_hi_num": 12786308645202655660,
+    "ln2_ulp64_width": 1,
+    "gamma_s128_lo_num": 10647749645774669732,
+    "gamma_s128_hi_num": 10647749645774669733,
+    "gamma_ulp64_width": 1,
+    "egamma_s128_lo_num": 32854987071408226058,
+    "egamma_s128_hi_num": 32854987071408226090,
+    "egamma_ulp64_width": 32
+  },
+  "apex2a_robin_lagarias_1048576": {
+    "n_max": 1048576,
+    "lagarias_certified_passes": 1048576,
+    "lagarias_failures": 0,
+    "lagarias_undecided": 0,
+    "robin_exceptions_count_in_2_to_5040": 27,
+    "robin_last_exception_n": 5040,
+    "robin_certified_passes_in_5041_to_1048576": 1043536,
+    "robin_exceptions_in_5041_to_1048576": 0,
+    "robin_undecided_total": 0,
+    "primes_up_to_1048576": 82025,
+    "mertens_M_1048576": 257,
+    "all_27_robin_exceptions": [
+      {
+        "n": 2,
+        "sigma1": 3,
+        "robin_rhs_s128_lo_num": -24083554534429302848,
+        "robin_rhs_s128_hi_num": -24083554534429302745,
+        "robin_rhs_floor_int": -2
+      },
+      {
+        "n": 3,
+        "sigma1": 4,
+        "robin_rhs_s128_lo_num": 9269820481322026967,
+        "robin_rhs_s128_hi_num": 9269820481322027196,
+        "robin_rhs_floor_int": 0
+      },
+      {
+        "n": 4,
+        "sigma1": 7,
+        "robin_rhs_s128_lo_num": 42926257554661660037,
+        "robin_rhs_s128_hi_num": 42926257554661660243,
+        "robin_rhs_floor_int": 2
+      },
+      {
+        "n": 5,
+        "sigma1": 6,
+        "robin_rhs_s128_lo_num": 78175976844746917438,
+        "robin_rhs_s128_hi_num": 78175976844746917836,
+        "robin_rhs_floor_int": 4
+      },
+      {
+        "n": 6,
+        "sigma1": 12,
+        "robin_rhs_s128_lo_num": 114965792425106168389,
+        "robin_rhs_s128_hi_num": 114965792425106168887,
+        "robin_rhs_floor_int": 6
+      },
+      {
+        "n": 8,
+        "sigma1": 15,
+        "robin_rhs_s128_lo_num": 192424922187730355873,
+        "robin_rhs_s128_hi_num": 192424922187730356389,
+        "robin_rhs_floor_int": 10
+      },
+      {
+        "n": 9,
+        "sigma1": 13,
+        "robin_rhs_s128_lo_num": 232769536346886678915,
+        "robin_rhs_s128_hi_num": 232769536346886679624,
+        "robin_rhs_floor_int": 12
+      },
+      {
+        "n": 10,
+        "sigma1": 18,
+        "robin_rhs_s128_lo_num": 274021252057565769535,
+        "robin_rhs_s128_hi_num": 274021252057565770355,
+        "robin_rhs_floor_int": 14
+      },
+      {
+        "n": 12,
+        "sigma1": 28,
+        "robin_rhs_s128_lo_num": 358869146693518123804,
+        "robin_rhs_s128_hi_num": 358869146693518124882,
+        "robin_rhs_floor_int": 19
+      },
+      {
+        "n": 16,
+        "sigma1": 31,
+        "robin_rhs_s128_lo_num": 536078496712727702886,
+        "robin_rhs_s128_hi_num": 536078496712727704093,
+        "robin_rhs_floor_int": 29
+      },
+      {
+        "n": 18,
+        "sigma1": 39,
+        "robin_rhs_s128_lo_num": 627692304913542357615,
+        "robin_rhs_s128_hi_num": 627692304913542359253,
+        "robin_rhs_floor_int": 34
+      },
+      {
+        "n": 20,
+        "sigma1": 42,
+        "robin_rhs_s128_lo_num": 720962411307711672113,
+        "robin_rhs_s128_hi_num": 720962411307711673884,
+        "robin_rhs_floor_int": 39
+      },
+      {
+        "n": 24,
+        "sigma1": 60,
+        "robin_rhs_s128_lo_num": 911740878157371656789,
+        "robin_rhs_s128_hi_num": 911740878157371659004,
+        "robin_rhs_floor_int": 49
+      },
+      {
+        "n": 30,
+        "sigma1": 72,
+        "robin_rhs_s128_lo_num": 1206560835705117169226,
+        "robin_rhs_s128_hi_num": 1206560835705117172005,
+        "robin_rhs_floor_int": 65
+      },
+      {
+        "n": 36,
+        "sigma1": 91,
+        "robin_rhs_s128_lo_num": 1509635054162319402138,
+        "robin_rhs_s128_hi_num": 1509635054162319405341,
+        "robin_rhs_floor_int": 81
+      },
+      {
+        "n": 48,
+        "sigma1": 124,
+        "robin_rhs_s128_lo_num": 2134624988473355865184,
+        "robin_rhs_s128_hi_num": 2134624988473355869829,
+        "robin_rhs_floor_int": 115
+      },
+      {
+        "n": 60,
+        "sigma1": 168,
+        "robin_rhs_s128_lo_num": 2778756488651660511760,
+        "robin_rhs_s128_hi_num": 2778756488651660517674,
+        "robin_rhs_floor_int": 150
+      },
+      {
+        "n": 72,
+        "sigma1": 195,
+        "robin_rhs_s128_lo_num": 3437568371510191745658,
+        "robin_rhs_s128_hi_num": 3437568371510191752470,
+        "robin_rhs_floor_int": 186
+      },
+      {
+        "n": 84,
+        "sigma1": 224,
+        "robin_rhs_s128_lo_num": 4108222129335348929982,
+        "robin_rhs_s128_hi_num": 4108222129335348938323,
+        "robin_rhs_floor_int": 222
+      },
+      {
+        "n": 120,
+        "sigma1": 360,
+        "robin_rhs_s128_lo_num": 6174135308940573342047,
+        "robin_rhs_s128_hi_num": 6174135308940573354046,
+        "robin_rhs_floor_int": 334
+      },
+      {
+        "n": 180,
+        "sigma1": 546,
+        "robin_rhs_s128_lo_num": 9741982890584744771534,
+        "robin_rhs_s128_hi_num": 9741982890584744790000,
+        "robin_rhs_floor_int": 528
+      },
+      {
+        "n": 240,
+        "sigma1": 744,
+        "robin_rhs_s128_lo_num": 13414467959904193075898,
+        "robin_rhs_s128_hi_num": 13414467959904193102216,
+        "robin_rhs_floor_int": 727
+      },
+      {
+        "n": 360,
+        "sigma1": 1170,
+        "robin_rhs_s128_lo_num": 20965882895748245489751,
+        "robin_rhs_s128_hi_num": 20965882895748245528125,
+        "robin_rhs_floor_int": 1136
+      },
+      {
+        "n": 720,
+        "sigma1": 2418,
+        "robin_rhs_s128_lo_num": 44565262682256278895900,
+        "robin_rhs_s128_hi_num": 44565262682256278975213,
+        "robin_rhs_floor_int": 2415
+      },
+      {
+        "n": 840,
+        "sigma1": 2880,
+        "robin_rhs_s128_lo_num": 52631968279131340962178,
+        "robin_rhs_s128_hi_num": 52631968279131341056828,
+        "robin_rhs_floor_int": 2853
+      },
+      {
+        "n": 2520,
+        "sigma1": 9360,
+        "robin_rhs_s128_lo_num": 170409411025868390922763,
+        "robin_rhs_s128_hi_num": 170409411025868391214411,
+        "robin_rhs_floor_int": 9237
+      },
+      {
+        "n": 5040,
+        "sigma1": 19344,
+        "robin_rhs_s128_lo_num": 354861150804803308385563,
+        "robin_rhs_s128_hi_num": 354861150804803308973558,
+        "robin_rhs_floor_int": 19237
+      }
+    ],
+    "colossally_abundant_and_boundary_checkpoints": [
+      {
+        "n": 1,
+        "mu": 1,
+        "sigma1": 1,
+        "H_s128_lo_num": 18446744073709551616,
+        "H_s128_hi_num": 18446744073709551616,
+        "lagarias_rhs_floor_int": 1,
+        "robin_rhs_floor_int": 0,
+        "lagarias_status": 1,
+        "robin_status": 0
+      },
+      {
+        "n": 2,
+        "mu": -1,
+        "sigma1": 3,
+        "H_s128_lo_num": 27670116110564327424,
+        "H_s128_hi_num": 27670116110564327424,
+        "lagarias_rhs_floor_int": 3,
+        "robin_rhs_floor_int": -2,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 6,
+        "mu": 1,
+        "sigma1": 12,
+        "H_s128_lo_num": 45194522980588401458,
+        "H_s128_hi_num": 45194522980588401461,
+        "lagarias_rhs_floor_int": 12,
+        "robin_rhs_floor_int": 6,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 12,
+        "mu": 0,
+        "sigma1": 28,
+        "H_s128_lo_num": 57244133187755026676,
+        "H_s128_hi_num": 57244133187755026684,
+        "lagarias_rhs_floor_int": 28,
+        "robin_rhs_floor_int": 19,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 60,
+        "mu": 0,
+        "sigma1": 168,
+        "H_s128_lo_num": 86328371805846141603,
+        "H_s128_hi_num": 86328371805846141657,
+        "lagarias_rhs_floor_int": 170,
+        "robin_rhs_floor_int": 150,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 120,
+        "mu": 0,
+        "sigma1": 360,
+        "H_s128_lo_num": 99038139262263387586,
+        "H_s128_hi_num": 99038139262263387699,
+        "lagarias_rhs_floor_int": 366,
+        "robin_rhs_floor_int": 334,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 360,
+        "mu": 0,
+        "sigma1": 1170,
+        "H_s128_lo_num": 119252812921722681672,
+        "H_s128_hi_num": 119252812921722682023,
+        "lagarias_rhs_floor_int": 1204,
+        "robin_rhs_floor_int": 1136,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 2520,
+        "mu": 0,
+        "sigma1": 9360,
+        "H_s128_lo_num": 155126570641423688977,
+        "H_s128_hi_num": 155126570641423691485,
+        "lagarias_rhs_floor_int": 9567,
+        "robin_rhs_floor_int": 9237,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 5040,
+        "mu": 0,
+        "sigma1": 19344,
+        "H_s128_lo_num": 167911049434043048683,
+        "H_s128_hi_num": 167911049434043053710,
+        "lagarias_rhs_floor_int": 19836,
+        "robin_rhs_floor_int": 19237,
+        "lagarias_status": 1,
+        "robin_status": 2
+      },
+      {
+        "n": 5041,
+        "mu": 0,
+        "sigma1": 5113,
+        "H_s128_lo_num": 167914708776251679818,
+        "H_s128_hi_num": 167914708776251684846,
+        "lagarias_rhs_floor_int": 19840,
+        "robin_rhs_floor_int": 19241,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 10080,
+        "mu": 0,
+        "sigma1": 39312,
+        "H_s128_lo_num": 180696443107566304766,
+        "H_s128_hi_num": 180696443107566314832,
+        "lagarias_rhs_floor_int": 40979,
+        "robin_rhs_floor_int": 39877,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 55440,
+        "mu": 0,
+        "sigma1": 232128,
+        "H_s128_lo_num": 212142746239534560335,
+        "H_s128_hi_num": 212142746239534615759,
+        "lagarias_rhs_floor_int": 241179,
+        "robin_rhs_floor_int": 236081,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 277200,
+        "mu": 0,
+        "sigma1": 1199328,
+        "H_s128_lo_num": 241831502419820212879,
+        "H_s128_hi_num": 241831502419820490060,
+        "lagarias_rhs_floor_int": 1270514,
+        "robin_rhs_floor_int": 1248267,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 720720,
+        "mu": 0,
+        "sigma1": 3249792,
+        "H_s128_lo_num": 259457557029852151807,
+        "H_s128_hi_num": 259457557029852872507,
+        "lagarias_rhs_floor_int": 3393620,
+        "robin_rhs_floor_int": 3339813,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 1000000,
+        "mu": 0,
+        "sigma1": 2480437,
+        "H_s128_lo_num": 265498946379543885000,
+        "H_s128_hi_num": 265498946379544884980,
+        "lagarias_rhs_floor_int": 4749643,
+        "robin_rhs_floor_int": 4676725,
+        "lagarias_status": 1,
+        "robin_status": 1
+      },
+      {
+        "n": 1048576,
+        "mu": 0,
+        "sigma1": 2097151,
+        "H_s128_lo_num": 266373931345918884322,
+        "H_s128_hi_num": 266373931345919932877,
+        "lagarias_rhs_floor_int": 4986506,
+        "robin_rhs_floor_int": 4910303,
+        "lagarias_status": 1,
+        "robin_status": 1
+      }
+    ],
+    "node_ids": [
+      786,
+      787
+    ]
+  },
+  "apex2b_dedekind_reciprocity_and_franel_farey": {
+    "dedekind_grid_pairs_tested": 65536,
+    "dedekind_coprime_pairs": 39895,
+    "dedekind_reciprocity_passes": 39895,
+    "dedekind_exact_integer_division_passes": 39895,
+    "kubert_distribution_invariance_passes": 65536,
+    "max_abs_S12_in_grid": 64770,
+    "franel_farey_orders_certified": 256,
+    "haros_unimodular_passes": 256,
+    "farey_length_Phi_256": 19948,
+    "coprime_square_vs_farey_identity_verified": true,
+    "python_exact_rational_franel_orders_verified": 32,
+    "franel_samples": [
+      {
+        "Q": 1,
+        "farey_length_Phi_Q": 1,
+        "raw_sq_num_sum": 0,
+        "franel_J_s128_lo_num": 0,
+        "franel_J_s128_hi_num": 0
+      },
+      {
+        "Q": 2,
+        "farey_length_Phi_Q": 2,
+        "raw_sq_num_sum": 0,
+        "franel_J_s128_lo_num": 0,
+        "franel_J_s128_hi_num": 0
+      },
+      {
+        "Q": 3,
+        "farey_length_Phi_Q": 4,
+        "raw_sq_num_sum": 2,
+        "franel_J_s128_lo_num": 256204778801521550,
+        "franel_J_s128_hi_num": 256204778801521552
+      },
+      {
+        "Q": 4,
+        "farey_length_Phi_Q": 6,
+        "raw_sq_num_sum": 8,
+        "franel_J_s128_lo_num": 256204778801521550,
+        "franel_J_s128_hi_num": 256204778801521552
+      },
+      {
+        "Q": 8,
+        "farey_length_Phi_Q": 22,
+        "raw_sq_num_sum": 620,
+        "franel_J_s128_lo_num": 445530128331477074,
+        "franel_J_s128_hi_num": 445530128331477094
+      },
+      {
+        "Q": 16,
+        "farey_length_Phi_Q": 80,
+        "raw_sq_num_sum": 22324,
+        "franel_J_s128_lo_num": 313253640095263582,
+        "franel_J_s128_hi_num": 313253640095263646
+      },
+      {
+        "Q": 32,
+        "farey_length_Phi_Q": 324,
+        "raw_sq_num_sum": 1125354,
+        "franel_J_s128_lo_num": 272751840758324318,
+        "franel_J_s128_hi_num": 272751840758324630
+      },
+      {
+        "Q": 64,
+        "farey_length_Phi_Q": 1260,
+        "raw_sq_num_sum": 36148466,
+        "franel_J_s128_lo_num": 144850886169820586,
+        "franel_J_s128_hi_num": 144850886169821786
+      },
+      {
+        "Q": 128,
+        "farey_length_Phi_Q": 5022,
+        "raw_sq_num_sum": 1245471438,
+        "franel_J_s128_lo_num": 79956549381834614,
+        "franel_J_s128_hi_num": 79956549381839568
+      },
+      {
+        "Q": 256,
+        "farey_length_Phi_Q": 19948,
+        "raw_sq_num_sum": 40926033628,
+        "franel_J_s128_lo_num": 41962597666243214,
+        "franel_J_s128_hi_num": 41962597666263160
+      }
+    ],
+    "node_ids": [
+      788,
+      789
+    ]
+  }
+}

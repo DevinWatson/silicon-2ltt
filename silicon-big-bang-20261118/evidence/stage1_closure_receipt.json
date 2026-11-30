@@ -1,0 +1,297 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 44,
+  "gpu_kernel_wall_us": 1504819,
+  "refuter_gpu_wall_us": 15751,
+  "cpu_differential_mismatches": 0,
+  "adversarial_soundness_mismatches": 0,
+  "total_wall_ms": 138768,
+  "epoch6_total_candidates": 1985,
+  "universal_theorems_proved": 1799,
+  "false_probe_collisions_refuted": 186,
+  "unresolved_remaining": 0,
+  "decision_completeness_pct": 100,
+  "proof_engine_histogram": {
+    "EGRAPH+UNFOLD": 1225,
+    "BIN_IND": 291,
+    "P_SYNC_PROPHECY": 42,
+    "BINREC_IND": 165,
+    "MULTI_GUARD_SPLIT": 74,
+    "BOOL_RANGE_SPLIT": 2
+  },
+  "positive_guard_lemmas": [
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 57, ('var', 0), ('var', 1))",
+      "rhs": "('const', 0)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 58, ('var', 0), ('var', 1))",
+      "rhs": "('const', 0)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 59, ('var', 0), ('var', 1))",
+      "rhs": "('const', 0)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 60, ('var', 0), ('var', 1))",
+      "rhs": "('op', 60, ('const', 0), ('var', 1))",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 61, ('var', 0), ('var', 1))",
+      "rhs": "('const', 0)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 62, ('var', 0), ('var', 1))",
+      "rhs": "('var', 1)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 63, ('var', 0), ('var', 1))",
+      "rhs": "('op', 63, ('const', 0), ('var', 1))",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 64, ('var', 0), ('var', 1))",
+      "rhs": "('var', 0)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 72, ('var', 0), ('var', 1))",
+      "rhs": "('op', 72, ('const', 0), ('var', 1))",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    },
+    {
+      "guard": "x_1 >= 1",
+      "lhs": "('op', 73, ('var', 0), ('var', 1))",
+      "rhs": "('const', 1)",
+      "proof": {
+        "method": "POS_BINREC_IND",
+        "pos_var": "x_1",
+        "base_1": "EGRAPH+UNFOLD",
+        "step_2q_pos": "EGRAPH+UNFOLD",
+        "step_2q1_pos": "EGRAPH+UNFOLD"
+      }
+    }
+  ],
+  "sample_refutations": [
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_1) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "counterexample_xyz": [
+        1,
+        0,
+        0
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_0, x_2) == #331[Synthesized Composite/Recursive Map](x_0, #331[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "counterexample_xyz": [
+        1,
+        0,
+        0
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_0) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "counterexample_xyz": [
+        0,
+        1,
+        0
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_1, x_2) == #331[Synthesized Composite/Recursive Map](x_1, #331[Synthesized Composite/Recursive Map](x_0, x_2))",
+      "counterexample_xyz": [
+        0,
+        1,
+        0
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_0) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_1, x_0))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#344[Synthesized Composite/Recursive Map](x_2, x_1) == #331[Synthesized Composite/Recursive Map](x_2, #331[Synthesized Composite/Recursive Map](x_0, x_1))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 0,
+      "rhs_val": 1
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_0, x_1)) == #331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_0, x_2)) == #331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "counterexample_xyz": [
+        0,
+        1,
+        0
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_1, x_0)) == #331[Synthesized Composite/Recursive Map](1, #331[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_0, x_1)) == #331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_0, x_2)) == #331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "counterexample_xyz": [
+        0,
+        1,
+        0
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_1, x_0)) == #331[Synthesized Composite/Recursive Map](1, #343[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_0, x_1)) == #331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_2, x_1))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_0, x_2)) == #331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_1, x_2))",
+      "counterexample_xyz": [
+        0,
+        1,
+        0
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    },
+    {
+      "equation": "#331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_1, x_0)) == #331[Synthesized Composite/Recursive Map](1, #357[Synthesized Composite/Recursive Map](x_2, x_0))",
+      "counterexample_xyz": [
+        0,
+        0,
+        1
+      ],
+      "lhs_val": 1,
+      "rhs_val": 0
+    }
+  ]
+}

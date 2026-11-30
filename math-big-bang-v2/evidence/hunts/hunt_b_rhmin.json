@@ -1,0 +1,2661 @@
+{
+  "hunt_id": "hunt_b_rhmin",
+  "verdict": "PASS",
+  "scope_disclaimer": "Live RX 7900 XTX Frontier Hunt B (RH-Min) research receipt. NO route to proving or disproving the Riemann Hypothesis is claimed by anyone and none is known. Finite-width Weil positivity (N in {32, 64, 128, 256}), Schur/LDLT pivot structure mining, finite Li positivity (k = 1..32), finite-n Lagarias and Robin checks on colossally abundant integers (55440..6983776800), 10^8-evaluation F_2[x] vs. Z carry-dictionary scans, and 6-system Beurling off-line-zero falsification experiments are certified finite laboratory artifacts and prove NOTHING about the location of Riemann zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "WEIL-1952",
+      "citation": "A. Weil (1952), Sur les 'formules explicites' de la theorie des nombres premiers"
+    },
+    {
+      "id": "BOMBIERI-2000",
+      "citation": "E. Bombieri (2000), Problems of the Millennium: The Riemann Hypothesis (CMI)"
+    },
+    {
+      "id": "LI-1997",
+      "citation": "X.-J. Li (1997), The positivity of a sequence of numbers and the Riemann hypothesis, J. Number Theory 65"
+    },
+    {
+      "id": "BOMBIERI-LAGARIAS-1999",
+      "citation": "E. Bombieri & J. C. Lagarias (1999), Complements to Li's criterion for the Riemann hypothesis"
+    },
+    {
+      "id": "ROBIN-1984",
+      "citation": "G. Robin (1984), Grandes valeurs de la fonction somme des diviseurs et hypothese de Riemann"
+    },
+    {
+      "id": "LAGARIAS-2002",
+      "citation": "J. C. Lagarias (2002), An elementary problem equivalent to the Riemann hypothesis, Amer. Math. Monthly 109"
+    },
+    {
+      "id": "DMV-2006",
+      "citation": "H. G. Diamond, H. L. Montgomery, U. M. A. Vorhauer (2006), Beurling primes with large oscillation, Math. Ann. 334"
+    },
+    {
+      "id": "WEIL-1948",
+      "citation": "A. Weil (1948), Sur les courbes algebriques et les varietes qui s'en deduisent (RH for function fields over F_q)"
+    },
+    {
+      "id": "ALAOGLU-ERDOS-1944",
+      "citation": "L. Alaoglu & P. Erdos (1944), On highly composite and similar numbers (Colossally abundant numbers)"
+    }
+  ],
+  "mechanism_card": {
+    "path": "hunts/hunt_b_rhmin/MECHANISM_CARD.md",
+    "blake3": "d44e08e204f972264ffc239269d39872dac7ed400f03376760a07ca8f4f21bd7"
+  },
+  "artifacts": [
+    {
+      "name": "bb3_hunt_b_carry.hsaco",
+      "src_path": "hunts/hunt_b_rhmin/bb3_hunt_b_carry.hip",
+      "src_blake3": "b8360c9fa9cfe9cbebf7c43c877ddcd8a0259a93817d3a6dc8bf39e7470460f6",
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hsaco\\bb3_hunt_b_carry.hsaco",
+      "bin_blake3": "005a91d3d96cfcc65bad03a8e4aa8a580b5f780955d5e783deb342389909018f",
+      "flags": "--genco --offload-arch=gfx1100 -nogpuinc -nogpulib -O3 -std=c++17 -Wall -Wextra -Werror"
+    },
+    {
+      "name": "siv3_check_gcc_o2.exe",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "flags": "-std=c99 -O2 -Wall -Wextra -Werror -fno-strict-aliasing"
+    },
+    {
+      "name": "siv3.exe",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "flags": "cargo build --release -p siv3-cli"
+    }
+  ],
+  "objective_b1_weil_highwidth": {
+    "objective": "B1_HighWidth_Weil_N32_to_N256_and_Schur_Mining",
+    "looped_prog_words_constant": 319,
+    "exploit_2p32_wrap_blocked": true,
+    "exploit_2p32_wrap_steps": 98,
+    "exploit_zero_pivot_blocked": true,
+    "widths": [
+      {
+        "n": 32,
+        "T": 2,
+        "quad_steps": 16,
+        "scale_pow2": 24,
+        "gershgorin_shift": 91,
+        "gershgorin_max_err": 14,
+        "q_scale": 16384,
+        "diag_shift": 1205,
+        "min_sdd_margin": 133167008189,
+        "min_r_diag": 309448449666,
+        "max_r_off": 181418017294,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z32.slab",
+        "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z32_raw.json",
+        "slab_bytes": 16384,
+        "zone_a_bytes": 16384,
+        "looped_prog_words": 319,
+        "looped_data_words": 565,
+        "looped_slice_bits": 56576,
+        "naive_prog_words": 447912,
+        "naive_data_words": 2085,
+        "naive_slice_bits": 28799808,
+        "naive_exceeds_slir_max_slice_words": false,
+        "naive_zone_a_bytes_measured_or_exact_lb": 3608576,
+        "naive_zone_a_live_verified": true,
+        "delta_mdl_slice_bits": 28743232,
+        "slice_compression_ratio_x100": 50904,
+        "delta_mdl_zone_a_bits": 28737536,
+        "zone_a_compression_ratio_x100": 22025,
+        "merkle_root": "b6a2841588c4363a57f0626a05e858a1be625c907fea8578d4d1b087cd328177",
+        "r_n": "607bab7bbb407dd66d56a0297280cad3ea0117516d10c6d566e42f919c573d25",
+        "vm_steps": 544437,
+        "ccx_wall_ns": 116594900,
+        "dball_eval_ns": 9157433600,
+        "schur_mining": {
+          "n": 32,
+          "strictly_positive": true,
+          "szego_monotone_nonincreasing": true,
+          "d0_micro": 91676,
+          "d_mid_micro": 35641,
+          "d_last_micro": 27723,
+          "d0_int_scaled": 1538075,
+          "d_last_int_scaled": 465119,
+          "d_last_over_d0_ppm": 302403,
+          "d_last_over_dmid_ppm": 777848,
+          "first_16_pivots_micro": [
+            91676,
+            77164,
+            69699,
+            63947,
+            58825,
+            53976,
+            49362,
+            45285,
+            42539,
+            41976,
+            40658,
+            40656,
+            40462,
+            39431,
+            37324,
+            35656
+          ],
+          "last_8_pivots_micro": [
+            31723,
+            30580,
+            30349,
+            29987,
+            29619,
+            28891,
+            27731,
+            27723
+          ],
+          "top_verblunsky_spikes": [
+            {
+              "k": 1,
+              "u_num": 2,
+              "u_den": 32,
+              "u_micro": 62500,
+              "kappa2_ppm": 158304,
+              "d_k_micro": 77164
+            },
+            {
+              "k": 2,
+              "u_num": 4,
+              "u_den": 32,
+              "u_micro": 125000,
+              "kappa2_ppm": 96740,
+              "d_k_micro": 69699
+            },
+            {
+              "k": 6,
+              "u_num": 12,
+              "u_den": 32,
+              "u_micro": 375000,
+              "kappa2_ppm": 85482,
+              "d_k_micro": 49362
+            },
+            {
+              "k": 7,
+              "u_num": 14,
+              "u_den": 32,
+              "u_micro": 437500,
+              "kappa2_ppm": 82598,
+              "d_k_micro": 45285
+            },
+            {
+              "k": 3,
+              "u_num": 6,
+              "u_den": 32,
+              "u_micro": 187500,
+              "kappa2_ppm": 82521,
+              "d_k_micro": 63947
+            },
+            {
+              "k": 5,
+              "u_num": 10,
+              "u_den": 32,
+              "u_micro": 312500,
+              "kappa2_ppm": 82429,
+              "d_k_micro": 53976
+            },
+            {
+              "k": 4,
+              "u_num": 8,
+              "u_den": 32,
+              "u_micro": 250000,
+              "kappa2_ppm": 80105,
+              "d_k_micro": 58825
+            },
+            {
+              "k": 8,
+              "u_num": 16,
+              "u_den": 32,
+              "u_micro": 500000,
+              "kappa2_ppm": 60642,
+              "d_k_micro": 42539
+            }
+          ],
+          "subdiag_profiles": [
+            {
+              "lag_d": 1,
+              "first_l_ppm": -397874,
+              "mid_l_ppm": -1113383,
+              "last_l_ppm": -1122964,
+              "tail_quarter_spread_ppm": 38972
+            },
+            {
+              "lag_d": 2,
+              "first_l_ppm": -103489,
+              "mid_l_ppm": 1577,
+              "last_l_ppm": 85699,
+              "tail_quarter_spread_ppm": 66916
+            },
+            {
+              "lag_d": 3,
+              "first_l_ppm": -40666,
+              "mid_l_ppm": 168527,
+              "last_l_ppm": 55868,
+              "tail_quarter_spread_ppm": 52843
+            },
+            {
+              "lag_d": 4,
+              "first_l_ppm": -10584,
+              "mid_l_ppm": 68103,
+              "last_l_ppm": -15860,
+              "tail_quarter_spread_ppm": 39741
+            },
+            {
+              "lag_d": 5,
+              "first_l_ppm": 7385,
+              "mid_l_ppm": -8206,
+              "last_l_ppm": -11597,
+              "tail_quarter_spread_ppm": 91654
+            },
+            {
+              "lag_d": 6,
+              "first_l_ppm": 19514,
+              "mid_l_ppm": -73418,
+              "last_l_ppm": 65985,
+              "tail_quarter_spread_ppm": 65651
+            },
+            {
+              "lag_d": 7,
+              "first_l_ppm": 28394,
+              "mid_l_ppm": -13204,
+              "last_l_ppm": 8474,
+              "tail_quarter_spread_ppm": 56792
+            },
+            {
+              "lag_d": 8,
+              "first_l_ppm": 35295,
+              "mid_l_ppm": 68255,
+              "last_l_ppm": -26502,
+              "tail_quarter_spread_ppm": 39484
+            }
+          ]
+        }
+      },
+      {
+        "n": 64,
+        "T": 2,
+        "quad_steps": 16,
+        "scale_pow2": 28,
+        "gershgorin_shift": 483,
+        "gershgorin_max_err": 91,
+        "q_scale": 262144,
+        "diag_shift": 2903,
+        "min_sdd_margin": 127920794763264,
+        "min_r_diag": 197311938982612,
+        "max_r_off": 71571846201344,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z64.slab",
+        "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z64_raw.json",
+        "slab_bytes": 28672,
+        "zone_a_bytes": 28672,
+        "looped_prog_words": 319,
+        "looped_data_words": 2149,
+        "looped_slice_bits": 157952,
+        "naive_prog_words": 3275560,
+        "naive_data_words": 8261,
+        "naive_slice_bits": 210164544,
+        "naive_exceeds_slir_max_slice_words": true,
+        "naive_zone_a_bytes_measured_or_exact_lb": 26278760,
+        "naive_zone_a_live_verified": false,
+        "delta_mdl_slice_bits": 210006592,
+        "slice_compression_ratio_x100": 133055,
+        "delta_mdl_zone_a_bits": 210000704,
+        "zone_a_compression_ratio_x100": 91653,
+        "merkle_root": "a191ee64344de3c8c2b26a1c8e7713b22a5e6c3469e0127ecae5b978f964be2d",
+        "r_n": "67a2f042d33a49b66661929ead96f0b8eb8ae6e4e40da07216ac9c52fa286b19",
+        "vm_steps": 3595317,
+        "ccx_wall_ns": 468804800,
+        "dball_eval_ns": 17392341300,
+        "schur_mining": {
+          "n": 64,
+          "strictly_positive": true,
+          "szego_monotone_nonincreasing": true,
+          "d0_micro": 65790,
+          "d_mid_micro": 30282,
+          "d_last_micro": 22129,
+          "d0_int_scaled": 17660380,
+          "d_last_int_scaled": 5940202,
+          "d_last_over_d0_ppm": 336358,
+          "d_last_over_dmid_ppm": 730761,
+          "first_16_pivots_micro": [
+            65790,
+            59740,
+            57118,
+            55316,
+            53850,
+            52551,
+            51339,
+            50164,
+            48998,
+            47815,
+            46596,
+            45326,
+            43991,
+            42582,
+            41100,
+            39563
+          ],
+          "last_8_pivots_micro": [
+            23932,
+            23924,
+            23704,
+            23210,
+            22996,
+            22293,
+            22153,
+            22129
+          ],
+          "top_verblunsky_spikes": [
+            {
+              "k": 1,
+              "u_num": 2,
+              "u_den": 64,
+              "u_micro": 31250,
+              "kappa2_ppm": 91961,
+              "d_k_micro": 59740
+            },
+            {
+              "k": 34,
+              "u_num": 68,
+              "u_den": 64,
+              "u_micro": 1062500,
+              "kappa2_ppm": 46708,
+              "d_k_micro": 28838
+            },
+            {
+              "k": 2,
+              "u_num": 4,
+              "u_den": 64,
+              "u_micro": 62500,
+              "kappa2_ppm": 43883,
+              "d_k_micro": 57118
+            },
+            {
+              "k": 16,
+              "u_num": 32,
+              "u_den": 64,
+              "u_micro": 500000,
+              "kappa2_ppm": 38988,
+              "d_k_micro": 38020
+            },
+            {
+              "k": 17,
+              "u_num": 34,
+              "u_den": 64,
+              "u_micro": 531250,
+              "kappa2_ppm": 37786,
+              "d_k_micro": 36584
+            },
+            {
+              "k": 15,
+              "u_num": 30,
+              "u_den": 64,
+              "u_micro": 468750,
+              "kappa2_ppm": 37415,
+              "d_k_micro": 39563
+            },
+            {
+              "k": 14,
+              "u_num": 28,
+              "u_den": 64,
+              "u_micro": 437500,
+              "kappa2_ppm": 34802,
+              "d_k_micro": 41100
+            },
+            {
+              "k": 31,
+              "u_num": 62,
+              "u_den": 64,
+              "u_micro": 968750,
+              "kappa2_ppm": 34510,
+              "d_k_micro": 30991
+            }
+          ],
+          "subdiag_profiles": [
+            {
+              "lag_d": 1,
+              "first_l_ppm": -303251,
+              "mid_l_ppm": -971155,
+              "last_l_ppm": -1118649,
+              "tail_quarter_spread_ppm": 65394
+            },
+            {
+              "lag_d": 2,
+              "first_l_ppm": -98258,
+              "mid_l_ppm": -232422,
+              "last_l_ppm": -10506,
+              "tail_quarter_spread_ppm": 141334
+            },
+            {
+              "lag_d": 3,
+              "first_l_ppm": -54659,
+              "mid_l_ppm": -19131,
+              "last_l_ppm": 96115,
+              "tail_quarter_spread_ppm": 61567
+            },
+            {
+              "lag_d": 4,
+              "first_l_ppm": -33928,
+              "mid_l_ppm": 110314,
+              "last_l_ppm": 38603,
+              "tail_quarter_spread_ppm": 78704
+            },
+            {
+              "lag_d": 5,
+              "first_l_ppm": -21694,
+              "mid_l_ppm": 121864,
+              "last_l_ppm": -15683,
+              "tail_quarter_spread_ppm": 79977
+            },
+            {
+              "lag_d": 6,
+              "first_l_ppm": -13587,
+              "mid_l_ppm": 80334,
+              "last_l_ppm": -498,
+              "tail_quarter_spread_ppm": 44059
+            },
+            {
+              "lag_d": 7,
+              "first_l_ppm": -7800,
+              "mid_l_ppm": 53787,
+              "last_l_ppm": 14167,
+              "tail_quarter_spread_ppm": 71126
+            },
+            {
+              "lag_d": 8,
+              "first_l_ppm": -3450,
+              "mid_l_ppm": 15165,
+              "last_l_ppm": 11845,
+              "tail_quarter_spread_ppm": 57313
+            }
+          ]
+        }
+      },
+      {
+        "n": 128,
+        "T": 2,
+        "quad_steps": 16,
+        "scale_pow2": 30,
+        "gershgorin_shift": 905,
+        "gershgorin_max_err": 169,
+        "q_scale": 1048576,
+        "diag_shift": 1660,
+        "min_sdd_margin": 214949178193044,
+        "min_r_diag": 1786693611974808,
+        "max_r_off": 1615992585578900,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z128.slab",
+        "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z128_raw.json",
+        "slab_bytes": 77824,
+        "zone_a_bytes": 77824,
+        "looped_prog_words": 319,
+        "looped_data_words": 8389,
+        "looped_slice_bits": 557312,
+        "naive_prog_words": 24983080,
+        "naive_data_words": 32901,
+        "naive_slice_bits": 1601022784,
+        "naive_exceeds_slir_max_slice_words": true,
+        "naive_zone_a_bytes_measured_or_exact_lb": 200136040,
+        "naive_zone_a_live_verified": false,
+        "delta_mdl_slice_bits": 1600465472,
+        "slice_compression_ratio_x100": 287275,
+        "delta_mdl_zone_a_bits": 1600465728,
+        "zone_a_compression_ratio_x100": 257164,
+        "merkle_root": "74ed41abe1475105905fd2f8e4abf1c5137a909dbac52bef272752e4954c4061",
+        "r_n": "b58863141623d1ebec5f906381028eda5a9eed46b36eff4314f76aa3ddeb6e8b",
+        "vm_steps": 25868085,
+        "ccx_wall_ns": 3367117500,
+        "dball_eval_ns": 34930299700,
+        "schur_mining": {
+          "n": 128,
+          "strictly_positive": true,
+          "szego_monotone_nonincreasing": true,
+          "d0_micro": 43298,
+          "d_mid_micro": 25208,
+          "d_last_micro": 17108,
+          "d0_int_scaled": 46491042,
+          "d_last_int_scaled": 18369310,
+          "d_last_over_d0_ppm": 395115,
+          "d_last_over_dmid_ppm": 678659,
+          "first_16_pivots_micro": [
+            43298,
+            40799,
+            39869,
+            39288,
+            38854,
+            38497,
+            38187,
+            37909,
+            37651,
+            37409,
+            37176,
+            36951,
+            36730,
+            36511,
+            36294,
+            36075
+          ],
+          "last_8_pivots_micro": [
+            18101,
+            17831,
+            17760,
+            17536,
+            17154,
+            17130,
+            17109,
+            17108
+          ],
+          "top_verblunsky_spikes": [
+            {
+              "k": 102,
+              "u_num": 204,
+              "u_den": 128,
+              "u_micro": 1593750,
+              "kappa2_ppm": 61970,
+              "d_k_micro": 19419
+            },
+            {
+              "k": 1,
+              "u_num": 2,
+              "u_den": 128,
+              "u_micro": 15625,
+              "kappa2_ppm": 57728,
+              "d_k_micro": 40799
+            },
+            {
+              "k": 2,
+              "u_num": 4,
+              "u_den": 128,
+              "u_micro": 31250,
+              "kappa2_ppm": 22796,
+              "d_k_micro": 39869
+            },
+            {
+              "k": 124,
+              "u_num": 248,
+              "u_den": 128,
+              "u_micro": 1937500,
+              "kappa2_ppm": 21771,
+              "d_k_micro": 17154
+            },
+            {
+              "k": 65,
+              "u_num": 130,
+              "u_den": 128,
+              "u_micro": 1015625,
+              "kappa2_ppm": 18976,
+              "d_k_micro": 24730
+            },
+            {
+              "k": 64,
+              "u_num": 128,
+              "u_den": 128,
+              "u_micro": 1000000,
+              "kappa2_ppm": 18916,
+              "d_k_micro": 25208
+            },
+            {
+              "k": 98,
+              "u_num": 196,
+              "u_den": 128,
+              "u_micro": 1531250,
+              "kappa2_ppm": 17376,
+              "d_k_micro": 21214
+            },
+            {
+              "k": 36,
+              "u_num": 72,
+              "u_den": 128,
+              "u_micro": 562500,
+              "kappa2_ppm": 17261,
+              "d_k_micro": 29014
+            }
+          ],
+          "subdiag_profiles": [
+            {
+              "lag_d": 1,
+              "first_l_ppm": -240266,
+              "mid_l_ppm": -722832,
+              "last_l_ppm": -1000423,
+              "tail_quarter_spread_ppm": 158510
+            },
+            {
+              "lag_d": 2,
+              "first_l_ppm": -84539,
+              "mid_l_ppm": -302905,
+              "last_l_ppm": -192900,
+              "tail_quarter_spread_ppm": 89382
+            },
+            {
+              "lag_d": 3,
+              "first_l_ppm": -51435,
+              "mid_l_ppm": -154336,
+              "last_l_ppm": 22266,
+              "tail_quarter_spread_ppm": 111127
+            },
+            {
+              "lag_d": 4,
+              "first_l_ppm": -35710,
+              "mid_l_ppm": -66519,
+              "last_l_ppm": 81604,
+              "tail_quarter_spread_ppm": 89258
+            },
+            {
+              "lag_d": 5,
+              "first_l_ppm": -26445,
+              "mid_l_ppm": -15618,
+              "last_l_ppm": 74790,
+              "tail_quarter_spread_ppm": 44640
+            },
+            {
+              "lag_d": 6,
+              "first_l_ppm": -20321,
+              "mid_l_ppm": 23062,
+              "last_l_ppm": 43311,
+              "tail_quarter_spread_ppm": 46451
+            },
+            {
+              "lag_d": 7,
+              "first_l_ppm": -15965,
+              "mid_l_ppm": 39505,
+              "last_l_ppm": 9760,
+              "tail_quarter_spread_ppm": 61543
+            },
+            {
+              "lag_d": 8,
+              "first_l_ppm": -12706,
+              "mid_l_ppm": 54651,
+              "last_l_ppm": -13666,
+              "tail_quarter_spread_ppm": 65452
+            }
+          ]
+        }
+      },
+      {
+        "n": 256,
+        "T": 2,
+        "quad_steps": 20,
+        "scale_pow2": 34,
+        "gershgorin_shift": 3279,
+        "gershgorin_max_err": 659,
+        "q_scale": 16777216,
+        "diag_shift": 3134,
+        "min_sdd_margin": 369262705128767488,
+        "min_r_diag": 876449949368715068,
+        "max_r_off": 512879871882428416,
+        "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z256.slab",
+        "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_weil_psd_z256_raw.json",
+        "slab_bytes": 278528,
+        "zone_a_bytes": 278528,
+        "looped_prog_words": 319,
+        "looped_data_words": 33157,
+        "looped_slice_bits": 2142464,
+        "naive_prog_words": 194997288,
+        "naive_data_words": 131333,
+        "naive_slice_bits": 12488231744,
+        "naive_exceeds_slir_max_slice_words": true,
+        "naive_zone_a_bytes_measured_or_exact_lb": 1561037160,
+        "naive_zone_a_live_verified": false,
+        "delta_mdl_slice_bits": 12486089280,
+        "slice_compression_ratio_x100": 582891,
+        "delta_mdl_zone_a_bits": 12486069056,
+        "zone_a_compression_ratio_x100": 560459,
+        "merkle_root": "fad6762fd38669af2367533c62e712a037d380d7c8fa5a7f310b46dc47d13a7b",
+        "r_n": "2fb5bf0b440a9a7ffcf7426e8383556627b376f565f91d0240a773cf0ec9bd15",
+        "vm_steps": 195652917,
+        "ccx_wall_ns": 24608657700,
+        "dball_eval_ns": 89982650700,
+        "schur_mining": {
+          "n": 256,
+          "strictly_positive": true,
+          "szego_monotone_nonincreasing": true,
+          "d0_micro": 26958,
+          "d_mid_micro": 19091,
+          "d_last_micro": 13192,
+          "d0_int_scaled": 463129736,
+          "d_last_int_scaled": 226641153,
+          "d_last_over_d0_ppm": 489369,
+          "d_last_over_dmid_ppm": 691024,
+          "first_16_pivots_micro": [
+            26958,
+            25912,
+            25569,
+            25370,
+            25229,
+            25120,
+            25029,
+            24951,
+            24882,
+            24820,
+            24763,
+            24710,
+            24660,
+            24613,
+            24567,
+            24524
+          ],
+          "last_8_pivots_micro": [
+            13400,
+            13399,
+            13391,
+            13365,
+            13326,
+            13280,
+            13234,
+            13192
+          ],
+          "top_verblunsky_spikes": [
+            {
+              "k": 1,
+              "u_num": 2,
+              "u_den": 256,
+              "u_micro": 7812,
+              "kappa2_ppm": 38776,
+              "d_k_micro": 25912
+            },
+            {
+              "k": 248,
+              "u_num": 496,
+              "u_den": 256,
+              "u_micro": 1937500,
+              "kappa2_ppm": 29343,
+              "d_k_micro": 13400
+            },
+            {
+              "k": 205,
+              "u_num": 410,
+              "u_den": 256,
+              "u_micro": 1601562,
+              "kappa2_ppm": 23181,
+              "d_k_micro": 15336
+            },
+            {
+              "k": 2,
+              "u_num": 4,
+              "u_den": 256,
+              "u_micro": 15625,
+              "kappa2_ppm": 13247,
+              "d_k_micro": 25569
+            },
+            {
+              "k": 244,
+              "u_num": 488,
+              "u_den": 256,
+              "u_micro": 1906250,
+              "kappa2_ppm": 11999,
+              "d_k_micro": 13984
+            },
+            {
+              "k": 243,
+              "u_num": 486,
+              "u_den": 256,
+              "u_micro": 1898437,
+              "kappa2_ppm": 10778,
+              "d_k_micro": 14154
+            },
+            {
+              "k": 200,
+              "u_num": 400,
+              "u_den": 256,
+              "u_micro": 1562500,
+              "kappa2_ppm": 10675,
+              "d_k_micro": 15974
+            },
+            {
+              "k": 199,
+              "u_num": 398,
+              "u_den": 256,
+              "u_micro": 1554687,
+              "kappa2_ppm": 10095,
+              "d_k_micro": 16146
+            }
+          ],
+          "subdiag_profiles": [
+            {
+              "lag_d": 1,
+              "first_l_ppm": -196916,
+              "mid_l_ppm": -507809,
+              "last_l_ppm": -793483,
+              "tail_quarter_spread_ppm": 160217
+            },
+            {
+              "lag_d": 2,
+              "first_l_ppm": -71857,
+              "mid_l_ppm": -256278,
+              "last_l_ppm": -290879,
+              "tail_quarter_spread_ppm": 21646
+            },
+            {
+              "lag_d": 3,
+              "first_l_ppm": -45274,
+              "mid_l_ppm": -169623,
+              "last_l_ppm": -117679,
+              "tail_quarter_spread_ppm": 60532
+            },
+            {
+              "lag_d": 4,
+              "first_l_ppm": -32649,
+              "mid_l_ppm": -117171,
+              "last_l_ppm": -26211,
+              "tail_quarter_spread_ppm": 80621
+            },
+            {
+              "lag_d": 5,
+              "first_l_ppm": -25212,
+              "mid_l_ppm": -79436,
+              "last_l_ppm": 23285,
+              "tail_quarter_spread_ppm": 81713
+            },
+            {
+              "lag_d": 6,
+              "first_l_ppm": -20298,
+              "mid_l_ppm": -51477,
+              "last_l_ppm": 48066,
+              "tail_quarter_spread_ppm": 71111
+            },
+            {
+              "lag_d": 7,
+              "first_l_ppm": -16805,
+              "mid_l_ppm": -29938,
+              "last_l_ppm": 57904,
+              "tail_quarter_spread_ppm": 55088
+            },
+            {
+              "lag_d": 8,
+              "first_l_ppm": -14193,
+              "mid_l_ppm": -13090,
+              "last_l_ppm": 53211,
+              "tail_quarter_spread_ppm": 35658
+            }
+          ]
+        }
+      }
+    ],
+    "monotone_delta_mdl_ok": true,
+    "max_width_certified": 256,
+    "max_slice_compression_ratio_x100": 582891,
+    "max_zone_a_compression_ratio_x100": 560459
+  },
+  "objective_b2_carry_beurling_gpu": {
+    "objective": "B2_10e8_Carry_Dictionary_and_6_Beurling_Hunt",
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "runtime_ver": 60551382,
+    "hsaco_path": "E:\\math-big-bang-v2\\hunts\\hsaco\\bb3_hunt_b_carry.hsaco",
+    "hsaco_blake3": "005a91d3d96cfcc65bad03a8e4aa8a580b5f780955d5e783deb342389909018f",
+    "peak_vram_bytes": 2097152,
+    "carry_scan_gpu": {
+      "seed": "0x48554e5442524831",
+      "total_evals": 100663296,
+      "chunks": 24,
+      "chunk_size": 4194304,
+      "gpu_kernel_ns": 178716800,
+      "evals_per_sec": 563255922,
+      "prefix_replay_blake3": "e72d7e84ec03ff18e7bad59ef6ca0987abbcdbb9016ca297d4c17e458c5daf4c",
+      "chunk_invariance_b_div_4_blake3": "e72d7e84ec03ff18e7bad59ef6ca0987abbcdbb9016ca297d4c17e458c5daf4c",
+      "tail_replay_blake3": "05c2dfc08962534f0aa8e54c53078f7c9f5ad754e40b308cfb21e11471605b68",
+      "gpu_cpu_replay_exact": true,
+      "chunk_invariance_exact": true,
+      "mean_mul_carry_pop_x100": 6089,
+      "mean_add_carry_pop_x100": 3099,
+      "mean_qn_carry_pop_x100": 1194,
+      "frob_f2_err_count": 0,
+      "frob_z_nonzero_count": 100663296,
+      "dist_f2_err_count": 0,
+      "dist_z_nonzero_count": 100663296,
+      "quadric_env_viol_count": 0,
+      "quadric_k2_exact_zero_count": 421,
+      "quadric_k3_exact_zero_count": 6,
+      "quadric_k4_exact_zero_count": 1,
+      "quadric_small_r_count": 50342635,
+      "quadric_f2_exact_zero_count": 0,
+      "aggregate_xor_digest_hex": "0x1d173d26f887b2b6"
+    },
+    "beurling6_gpu": {
+      "seed": "0x48554e5442424555",
+      "num_vectors": 4194304,
+      "matrices_evaluated_per_vec": 8,
+      "total_quadratic_evals": 33554432,
+      "gpu_kernel_ns": 41976500,
+      "quad_evals_per_sec": 799362309,
+      "prefix_replay_blake3": "909876c2af3c28cc15ccc5035a78d31658d039eed23cb873a66eaaccc67bf13b",
+      "chunk_invariance_b_div_4_blake3": "909876c2af3c28cc15ccc5035a78d31658d039eed23cb873a66eaaccc67bf13b",
+      "tail_replay_blake3": "dd40a1edb0a276f0f2a0e6e72c25e1174bab7506183561e996986e8f65ee6e62",
+      "gpu_cpu_replay_exact": true,
+      "chunk_invariance_exact": true,
+      "neg_count_f2": 0,
+      "neg_count_z": 0,
+      "per_beurling": [
+        {
+          "id": "Beurling-1",
+          "sigma_str": "5/8",
+          "gamma_num": 1,
+          "gamma_den": 1,
+          "mu_x100": 20000,
+          "gpu_neg_vectors": 1270,
+          "gpu_discriminating_vectors": 1270,
+          "first_neg_li_k": 20,
+          "neg_li_count_in_32": 4,
+          "chebyshev_pnt_ok": true,
+          "note": "Subtle sigma_0=5/8 off-line quadruple {5/8+-i, 3/8+-i}; PNT-preserving; fools 4x4 minors & Li(1..16), breaks Li at k=20!"
+        },
+        {
+          "id": "Beurling-2",
+          "sigma_str": "5/8",
+          "gamma_num": 3,
+          "gamma_den": 4,
+          "mu_x100": 20000,
+          "gpu_neg_vectors": 6423,
+          "gpu_discriminating_vectors": 6423,
+          "first_neg_li_k": 5,
+          "neg_li_count_in_32": 10,
+          "chebyshev_pnt_ok": true,
+          "note": "Low-frequency sigma_0=5/8 off-line quadruple {5/8+-3i/4, 3/8+-3i/4}; fools 4x4 minors & Li(1..4), breaks Li at k=5!"
+        },
+        {
+          "id": "Beurling-3",
+          "sigma_str": "3/4",
+          "gamma_num": 1,
+          "gamma_den": 1,
+          "mu_x100": 10000,
+          "gpu_neg_vectors": 15367,
+          "gpu_discriminating_vectors": 15367,
+          "first_neg_li_k": 7,
+          "neg_li_count_in_32": 12,
+          "chebyshev_pnt_ok": true,
+          "note": "DMV-style PNT-preserving sigma_0=3/4 off-line quadruple {3/4+-i, 1/4+-i}; fools 4x4 minors & Li(1..6), breaks Li at k=7!"
+        },
+        {
+          "id": "Beurling-4",
+          "sigma_str": "3/4",
+          "gamma_num": 3,
+          "gamma_den": 2,
+          "mu_x100": 5000,
+          "gpu_neg_vectors": 28914,
+          "gpu_discriminating_vectors": 28914,
+          "first_neg_li_k": 20,
+          "neg_li_count_in_32": 4,
+          "chebyshev_pnt_ok": true,
+          "note": "Oscillatory sigma_0=3/4 off-line quadruple {3/4+-3i/2, 1/4+-3i/2} + mild prime-mass cluster; fools 4x4 minors & Li(1..16), breaks at k=20!"
+        },
+        {
+          "id": "Beurling-5",
+          "sigma_str": "7/8",
+          "gamma_num": 1,
+          "gamma_den": 1,
+          "mu_x100": 5000,
+          "gpu_neg_vectors": 22369,
+          "gpu_discriminating_vectors": 22369,
+          "first_neg_li_k": 7,
+          "neg_li_count_in_32": 14,
+          "chebyshev_pnt_ok": true,
+          "note": "Deep off-line sigma_0=7/8 quadruple {7/8+-i, 1/8+-i}; strong (cosh(3u/8)-1) Weil mode & rapid Li failure at k=7!"
+        },
+        {
+          "id": "Beurling-6",
+          "sigma_str": "7/8",
+          "gamma_num": 3,
+          "gamma_den": 2,
+          "mu_x100": 2500,
+          "gpu_neg_vectors": 514067,
+          "gpu_discriminating_vectors": 514067,
+          "first_neg_li_k": 10,
+          "neg_li_count_in_32": 10,
+          "chebyshev_pnt_ok": true,
+          "note": "Severe sigma_0=7/8 clustered prime-mass Beurling system; fools Li(1..8), breaks Li at k=10 & full Weil PSD!"
+        }
+      ],
+      "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\beurling6_matrices_and_li_raw.json"
+    },
+    "invariant_pruning": {
+      "total_tested": 36,
+      "pruned_count": 26,
+      "retained_discriminating_count": 5,
+      "promoted_ring2_count": 5,
+      "invariants": [
+        {
+          "id": "I01_weil_diag_pos",
+          "family": "weil_weak",
+          "description": "Weil diagonal W_{0,0} > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I02_weil_trace_pos",
+          "family": "weil_weak",
+          "description": "Weil matrix trace tr(W) > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I03_weil_det2_lag1",
+          "family": "weil_minor",
+          "description": "2x2 adjacent minor W_00*W_11 - W_01^2 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I04_weil_det2_lag2",
+          "family": "weil_minor",
+          "description": "2x2 lag-2 minor W_00*W_22 - W_02^2 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I05_weil_det2_lag3",
+          "family": "weil_minor",
+          "description": "2x2 lag-3 minor W_00*W_33 - W_03^2 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I06_weil_det2_lag4",
+          "family": "weil_minor",
+          "description": "2x2 lag-4 minor W_00*W_44 - W_04^2 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I07_weil_leading_3x3",
+          "family": "weil_minor",
+          "description": "Leading 3x3 principal minor det(W_{[0:3]}) > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I08_weil_leading_4x4",
+          "family": "weil_minor",
+          "description": "Leading 4x4 principal minors det(W_{[0:k]}) > 0 (k<=4)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I09_weil_leading_6x6",
+          "family": "weil_minor",
+          "description": "Leading 6x6 principal minors det(W_{[0:k]}) > 0 (k<=6)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": false,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 2,
+          "killed_by": [
+            "Beurling-4",
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I10_weil_probe_alt",
+          "family": "weil_probe",
+          "description": "Fixed alternating probe c=(1,-1,1,-1,...) c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I11_weil_probe_ones",
+          "family": "weil_probe",
+          "description": "Fixed constant probe c=(1,...,1) c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": false,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 2,
+          "killed_by": [
+            "Beurling-4",
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I12_weil_probe_even",
+          "family": "weil_probe",
+          "description": "Fixed even-index probe c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I13_weil_probe_odd",
+          "family": "weil_probe",
+          "description": "Fixed odd-index probe c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I14_weil_probe_linear_grad",
+          "family": "weil_probe",
+          "description": "Fixed linear gradient probe c=(i-7) c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": true,
+            "Beurling-5": false,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 3,
+          "killed_by": [
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-4",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I15_weil_probe_sparse3",
+          "family": "weil_probe",
+          "description": "Fixed 3-tap sparse probe (1,0,0,1,0,0,1,...) c^T W c > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I16_weil_frob_norm_pos",
+          "family": "weil_weak",
+          "description": "Frobenius norm ||W||_F^2 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I17_chebyshev_pnt_band",
+          "family": "density_weak",
+          "description": "Chebyshev PNT band 1/2 <= psi(e^2)/e^2 <= 3/2",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I18_mertens_log_weight_pos",
+          "family": "density_weak",
+          "description": "Mertens prime-power weight positivity",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I19_li_k1_pos",
+          "family": "li_truncated",
+          "description": "Li positivity lambda_1 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I20_li_1_to_4_pos",
+          "family": "li_truncated",
+          "description": "Truncated Li positivity lambda_1..4 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I21_li_1_to_6_pos",
+          "family": "li_truncated",
+          "description": "Truncated Li positivity lambda_1..6 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": false,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 1,
+          "killed_by": [
+            "Beurling-2"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I22_li_1_to_8_pos",
+          "family": "li_truncated",
+          "description": "Phase-3 Li positivity lambda_1..8 > 0 (fooled by sigma_0=5/8!)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": true,
+            "Beurling-5": false,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 3,
+          "killed_by": [
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-4",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I23_li_1_to_12_pos",
+          "family": "li_truncated",
+          "description": "Truncated Li positivity lambda_1..12 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": true,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 4,
+          "killed_by": [
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-4"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I24_li_1_to_16_pos",
+          "family": "li_truncated",
+          "description": "Truncated Li positivity lambda_1..16 > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": true,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 4,
+          "killed_by": [
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-4"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I25_li_l2_gt_l1",
+          "family": "li_weak",
+          "description": "Li initial growth lambda_2 > lambda_1",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I26_weil_diag_gt_lag1",
+          "family": "weil_weak",
+          "description": "Diagonal dominance against lag-1 |W_{0,1}| < W_{0,0}",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PRUNED",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I27_weil16_gpu_2p22_psd",
+          "family": "discriminating_positivity",
+          "description": "Full 16x16 Weil quadratic positivity across 4,194,304 live GPU vectors",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "RETAINED_DISCRIMINATING",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I28_weil16_schur_ldlt_all_pos",
+          "family": "discriminating_positivity",
+          "description": "Exact 16x16 Schur/LDLT all-pivot positivity D_k > 0",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "RETAINED_DISCRIMINATING",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I29_weil16_verblunsky_lt_1",
+          "family": "discriminating_positivity",
+          "description": "Szego-Verblunsky reflection stability 0 < D_k <= D_{k-1} (|kappa_k| < 1)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "RETAINED_DISCRIMINATING",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I30_li_1_to_32_all_pos",
+          "family": "discriminating_positivity",
+          "description": "Full certified DBall<4> Li positivity lambda_1..32 > 0 (kills ALL 6 Beurling incl. sigma_0=5/8!)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "RETAINED_DISCRIMINATING",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I31_joint_weil16_and_li32",
+          "family": "discriminating_positivity",
+          "description": "Joint Weil-16 Schur/LDLT + Li 1..32 positivity gate",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "RETAINED_DISCRIMINATING",
+          "promoted_theorem": ""
+        },
+        {
+          "id": "I32_f2_clmul_xor_right_dist",
+          "family": "algebraic_carry_identity",
+          "description": "Carry-free F_2[x] right-distributivity clmul_lo(a, b^c) = clmul_lo(a,b)^clmul_lo(a,c) (0/10^8 GPU errs)",
+          "pass_f2": true,
+          "pass_z": false,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "PROMOTED_RING2_UNIVERSAL",
+          "promoted_theorem": "univ_w64_f2_carry_free.slab::w64_clmul_lo_xor_right"
+        },
+        {
+          "id": "I33_f2_char2_xor_annihilation",
+          "family": "algebraic_carry_identity",
+          "description": "Characteristic-2 XOR annihilation x ^ x = 0 & vector-space laws (0/10^8 GPU errs)",
+          "pass_f2": true,
+          "pass_z": false,
+          "pass_beurling": {
+            "Beurling-1": false,
+            "Beurling-2": false,
+            "Beurling-3": false,
+            "Beurling-4": false,
+            "Beurling-5": false,
+            "Beurling-6": false
+          },
+          "beurling_killed_count": 6,
+          "killed_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "fooled_by": [],
+          "decision": "PROMOTED_RING2_UNIVERSAL",
+          "promoted_theorem": "univ_w64_f2_carry_free.slab::w64_xor_self_zero"
+        },
+        {
+          "id": "I34_z_frobenius_cross_term_2ab",
+          "family": "algebraic_carry_identity",
+          "description": "Carried-Z exact Frobenius defect (a+b)^2 = (a^2+b^2) + 2ab separating Z from F_2[x]",
+          "pass_f2": false,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PROMOTED_RING2_UNIVERSAL",
+          "promoted_theorem": "univ_nat_z_quadric_frob.slab::nat_z_frobenius_defect"
+        },
+        {
+          "id": "I35_qn_mk_r_tight_envelope_k234",
+          "family": "algebraic_carry_identity",
+          "description": "qN = M^k + R universal gap identity (M+1)^k - M^k for k in {2,3,4} (0/10^8 GPU env viols)",
+          "pass_f2": true,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PROMOTED_RING2_UNIVERSAL",
+          "promoted_theorem": "univ_nat_z_quadric_frob.slab::nat_quadric_step_k2..k4"
+        },
+        {
+          "id": "I36_2adic_carry_save_bisim",
+          "family": "algebraic_carry_identity",
+          "description": "Coinductive 2-adic LSB carry-save transducer bisimulation (IMBISIM1, c_0=0, r=2, B=1)",
+          "pass_f2": false,
+          "pass_z": true,
+          "pass_beurling": {
+            "Beurling-1": true,
+            "Beurling-2": true,
+            "Beurling-3": true,
+            "Beurling-4": true,
+            "Beurling-5": true,
+            "Beurling-6": true
+          },
+          "beurling_killed_count": 0,
+          "killed_by": [],
+          "fooled_by": [
+            "Beurling-1",
+            "Beurling-2",
+            "Beurling-3",
+            "Beurling-4",
+            "Beurling-5",
+            "Beurling-6"
+          ],
+          "decision": "PROMOTED_RING2_UNIVERSAL",
+          "promoted_theorem": "im_cocegis_2adic_carry_save.slab::im_cocegis_2adic_carry_save_bisim"
+        }
+      ]
+    },
+    "promoted_ring2_theorems": {
+      "total_theorems": 12,
+      "slabs": [
+        {
+          "name": "univ_w64_f2_carry_free",
+          "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\univ_w64_f2_carry_free.slab",
+          "merkle_root": "3e78814a3b9f40320033e08d7253749fa97e87072e64afdcea36c6ae09b5c41e",
+          "r_n": "1a6bcf9297a51e4bb1d1bbb1402a2d516fb20a8d80d12fe8cc9377601fcc10be",
+          "units": 7,
+          "vm_steps": 0,
+          "zone_a_bytes": 16384,
+          "theorems": [
+            "w64_xor_self_zero",
+            "w64_xor_zero_r",
+            "w64_xor_comm",
+            "w64_xor_assoc",
+            "w64_shl_xor",
+            "w64_clmul_lo_zero_r",
+            "w64_clmul_lo_xor_right"
+          ]
+        },
+        {
+          "name": "univ_nat_z_quadric_frob",
+          "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\univ_nat_z_quadric_frob.slab",
+          "merkle_root": "2ec902882da8bc123e425683ecfa7a7a983b87aecb72304117ec84e9b7a7614c",
+          "r_n": "f193f3a9965d4d2a4878fec136e8726ee448611c13ec9b1e62ea24ee1a4580a5",
+          "units": 4,
+          "vm_steps": 0,
+          "zone_a_bytes": 20480,
+          "theorems": [
+            "nat_z_frobenius_defect",
+            "nat_quadric_step_k2",
+            "nat_quadric_step_k3",
+            "nat_quadric_step_k4"
+          ]
+        },
+        {
+          "name": "im_cocegis_2adic_carry_save",
+          "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\im_cocegis_2adic_carry_save.slab",
+          "merkle_root": "d0a7301f2a5712967f81d4ed7a37f39d9658644b69fe6ff26a7dec1152b24d7a",
+          "r_n": "7937b5aa0304f9c026b07bc41a1c062011154df48638b9ff70cf14c62fb0308b",
+          "units": 1,
+          "vm_steps": 1284,
+          "zone_a_bytes": 12288,
+          "states": 2,
+          "transitions": 6,
+          "theorems": [
+            "im_cocegis_2adic_carry_save_bisim"
+          ]
+        }
+      ]
+    }
+  },
+  "objective_b3_li32_high_ca_robin": {
+    "objective": "B3_Li_1_to_32_and_High_CA_Lagarias_Robin",
+    "pos_li_1_to_32": {
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_li_nonneg_1_to_32.slab",
+      "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_li_nonneg_1_to_32_raw.json",
+      "merkle_root": "29547315a13e74f18939e91deac63bbed4d588060e2b8e833adf570d466e0d20",
+      "r_n": "8977b5b15990f951b882a6a6ade63f2452f8a4b725f8d33327ac2e9fffcf8240",
+      "vm_steps": 7797,
+      "prog_words": 119,
+      "count": 32,
+      "n_hasse": 180,
+      "eval_ns": 512456000
+    },
+    "anti_vac_li_beurling5": {
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\anti_vac_huntb_li_beurling5.slab",
+      "merkle_root": "7c766722ebead78bc3f36f010551a6c6811ff1a62132b6ceb77471634f47874d",
+      "r_n": "7fc4d716d37e98a8687504252b1d897006ae28ebb74af5a14fee0a90d46a8e46",
+      "vm_steps": 9576,
+      "neg_indices_1based": [
+        7,
+        8,
+        9,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "pos_high_ca_lagarias_robin": {
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_high_ca_lagarias_robin.slab",
+      "raw_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\pos_high_ca_lagarias_robin_raw.json",
+      "merkle_root": "66649528167d5452fba5d886cebc156f17d774e67a58bf2666fbd760fd441c49",
+      "r_n": "4c61210426714953255d1711ba3e645ad6263463977e65f0b71786ed9ad043dc",
+      "vm_steps": 213579,
+      "prog_words": 2559,
+      "ca_integers": [
+        55440,
+        720720,
+        1441440,
+        4324320,
+        21621600,
+        367567200,
+        6983776800
+      ],
+      "entries_count": 14,
+      "entries_summary": [
+        {
+          "kind": "lagarias",
+          "n": 55440,
+          "sigma": 232128,
+          "num_factors": 5
+        },
+        {
+          "kind": "robin",
+          "n": 55440,
+          "sigma": 232128,
+          "num_factors": 5
+        },
+        {
+          "kind": "lagarias",
+          "n": 720720,
+          "sigma": 3249792,
+          "num_factors": 6
+        },
+        {
+          "kind": "robin",
+          "n": 720720,
+          "sigma": 3249792,
+          "num_factors": 6
+        },
+        {
+          "kind": "lagarias",
+          "n": 1441440,
+          "sigma": 6604416,
+          "num_factors": 6
+        },
+        {
+          "kind": "robin",
+          "n": 1441440,
+          "sigma": 6604416,
+          "num_factors": 6
+        },
+        {
+          "kind": "lagarias",
+          "n": 4324320,
+          "sigma": 20321280,
+          "num_factors": 6
+        },
+        {
+          "kind": "robin",
+          "n": 4324320,
+          "sigma": 20321280,
+          "num_factors": 6
+        },
+        {
+          "kind": "lagarias",
+          "n": 21621600,
+          "sigma": 104993280,
+          "num_factors": 6
+        },
+        {
+          "kind": "robin",
+          "n": 21621600,
+          "sigma": 104993280,
+          "num_factors": 6
+        },
+        {
+          "kind": "lagarias",
+          "n": 367567200,
+          "sigma": 1889879040,
+          "num_factors": 7
+        },
+        {
+          "kind": "robin",
+          "n": 367567200,
+          "sigma": 1889879040,
+          "num_factors": 7
+        },
+        {
+          "kind": "lagarias",
+          "n": 6983776800,
+          "sigma": 37797580800,
+          "num_factors": 8
+        },
+        {
+          "kind": "robin",
+          "n": 6983776800,
+          "sigma": 37797580800,
+          "num_factors": 8
+        }
+      ]
+    },
+    "anti_vac_robin_5040_factored": {
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_b\\anti_vac_huntb_robin_5040_factored.slab",
+      "merkle_root": "59fd5cfd643724a3744e35d7a5db7f3480a945e0d9934ecac1f5f90900d0711d",
+      "r_n": "0f8a27f3d60357c2162d64c3d42eb4386e052cbec89767f97a4be803250aa04e",
+      "vm_steps": 34452,
+      "n": 5040,
+      "sigma": 19344
+    },
+    "exploits_blocked": [
+      {
+        "id": "EX-LAGF-COMPOSITE-FACTOR",
+        "blocked": true,
+        "r0": 0
+      },
+      {
+        "id": "EX-LAGF-DUPLICATE-PRIME",
+        "blocked": true,
+        "r0": 0
+      },
+      {
+        "id": "EX-LAGF-FORGED-SIGMA",
+        "blocked": true,
+        "r0": 0
+      },
+      {
+        "id": "EX-LAGF-FORGED-MARGIN-5040",
+        "blocked": true,
+        "r0": 0
+      }
+    ]
+  },
+  "objective_b4_cleanroom_verification": {
+    "verdict": "PASS",
+    "tier1_files_checked": 9,
+    "tier1_violations": [],
+    "hsaco_violations": [],
+    "receipt_checked": false,
+    "receipt_violations": [],
+    "pycache_hits": [],
+    "oracle_summary": {
+      "verdict": "PASS",
+      "flint_version": "0.9.0",
+      "sympy_version": "1.14.0",
+      "slabs_verified_count": 11,
+      "total_dead_slices": 0,
+      "total_uncovered_arena_words": 0,
+      "b1_weil_prog_words_constant": 319,
+      "b1_weil_widths_checked": [
+        {
+          "n": 32,
+          "scale_pow2": 24,
+          "q_scale": 16384,
+          "prog_words": 319,
+          "zone_a_len": 16384,
+          "fmpz_mat_sdd_ok": true,
+          "fmpz_mat_min_margin": 133167008189,
+          "flint_arb_ldlt_spd_ok": true,
+          "flint_arb_szego_monotone": true,
+          "schur_pivots_match_flint": true,
+          "merkle_root": "b6a2841588c4363a57f0626a05e858a1be625c907fea8578d4d1b087cd328177",
+          "r_n": "9ee1c2907f9fa10d48a9a9a498c506316782192b6b289cbf01d62965625b3e97"
+        },
+        {
+          "n": 64,
+          "scale_pow2": 28,
+          "q_scale": 262144,
+          "prog_words": 319,
+          "zone_a_len": 28672,
+          "fmpz_mat_sdd_ok": true,
+          "fmpz_mat_min_margin": 127920794763264,
+          "flint_arb_ldlt_spd_ok": true,
+          "flint_arb_szego_monotone": true,
+          "schur_pivots_match_flint": true,
+          "merkle_root": "a191ee64344de3c8c2b26a1c8e7713b22a5e6c3469e0127ecae5b978f964be2d",
+          "r_n": "eeb6a0a977e1bf60c0d11800b230960a22ba4b2d6d217108be3785a467640ddd"
+        },
+        {
+          "n": 128,
+          "scale_pow2": 30,
+          "q_scale": 1048576,
+          "prog_words": 319,
+          "zone_a_len": 77824,
+          "fmpz_mat_sdd_ok": true,
+          "fmpz_mat_min_margin": 214949178193044,
+          "flint_arb_ldlt_spd_ok": true,
+          "flint_arb_szego_monotone": true,
+          "schur_pivots_match_flint": true,
+          "merkle_root": "74ed41abe1475105905fd2f8e4abf1c5137a909dbac52bef272752e4954c4061",
+          "r_n": "9b823ad47cc91c0db84ee248d0720622f452dfac48cf39f4a93e2d596dddfd5f"
+        },
+        {
+          "n": 256,
+          "scale_pow2": 34,
+          "q_scale": 16777216,
+          "prog_words": 319,
+          "zone_a_len": 278528,
+          "fmpz_mat_sdd_ok": true,
+          "fmpz_mat_min_margin": 369262705128767488,
+          "flint_arb_ldlt_spd_ok": true,
+          "flint_arb_szego_monotone": true,
+          "schur_pivots_match_flint": true,
+          "merkle_root": "fad6762fd38669af2367533c62e712a037d380d7c8fa5a7f310b46dc47d13a7b",
+          "r_n": "ed329ebd1ee169b9ec0ca4f2d750e7ed0de80a54cd6d8ac22f8077f4e7c322ca"
+        }
+      ],
+      "b2_universal_theorems_closed": {
+        "w64_items": 7,
+        "w64_binders_per_item": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          1,
+          3
+        ],
+        "nat_items": 4,
+        "nat_binders_per_item": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "im_bisim_states": 2,
+        "im_bisim_transitions": 6,
+        "zero_undischarged_premises": true
+      },
+      "b2_beurling6_flint_oracle": {
+        "f2_spd_16x16": true,
+        "z_spd_16x16": true,
+        "beurling_systems": [
+          {
+            "id": "Beurling-1",
+            "sigma_str": "5/8",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 7,
+            "flint_arb_first_neg_li_k": 20,
+            "flint_arb_neg_li_count": 4
+          },
+          {
+            "id": "Beurling-2",
+            "sigma_str": "5/8",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 7,
+            "flint_arb_first_neg_li_k": 5,
+            "flint_arb_neg_li_count": 10
+          },
+          {
+            "id": "Beurling-3",
+            "sigma_str": "3/4",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 6,
+            "flint_arb_first_neg_li_k": 7,
+            "flint_arb_neg_li_count": 12
+          },
+          {
+            "id": "Beurling-4",
+            "sigma_str": "3/4",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 5,
+            "flint_arb_first_neg_li_k": 20,
+            "flint_arb_neg_li_count": 4
+          },
+          {
+            "id": "Beurling-5",
+            "sigma_str": "7/8",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 6,
+            "flint_arb_first_neg_li_k": 7,
+            "flint_arb_neg_li_count": 14
+          },
+          {
+            "id": "Beurling-6",
+            "sigma_str": "7/8",
+            "fmpz_mat_indefinite": true,
+            "first_nonpos_ldlt_pivot": 4,
+            "flint_arb_first_neg_li_k": 10,
+            "flint_arb_neg_li_count": 10
+          }
+        ]
+      },
+      "b3_li_1_to_32_flint_arb_series_ok": true,
+      "b3_li_beurling5_neg_indices_count": 14,
+      "b3_high_ca_factored_entries_checked": 14,
+      "b3_high_ca_entries": [
+        {
+          "n": 55440,
+          "sigma_n": 232128,
+          "kind": "lagarias",
+          "factors": 5
+        },
+        {
+          "n": 55440,
+          "sigma_n": 232128,
+          "kind": "robin",
+          "factors": 5
+        },
+        {
+          "n": 720720,
+          "sigma_n": 3249792,
+          "kind": "lagarias",
+          "factors": 6
+        },
+        {
+          "n": 720720,
+          "sigma_n": 3249792,
+          "kind": "robin",
+          "factors": 6
+        },
+        {
+          "n": 1441440,
+          "sigma_n": 6604416,
+          "kind": "lagarias",
+          "factors": 6
+        },
+        {
+          "n": 1441440,
+          "sigma_n": 6604416,
+          "kind": "robin",
+          "factors": 6
+        },
+        {
+          "n": 4324320,
+          "sigma_n": 20321280,
+          "kind": "lagarias",
+          "factors": 6
+        },
+        {
+          "n": 4324320,
+          "sigma_n": 20321280,
+          "kind": "robin",
+          "factors": 6
+        },
+        {
+          "n": 21621600,
+          "sigma_n": 104993280,
+          "kind": "lagarias",
+          "factors": 6
+        },
+        {
+          "n": 21621600,
+          "sigma_n": 104993280,
+          "kind": "robin",
+          "factors": 6
+        },
+        {
+          "n": 367567200,
+          "sigma_n": 1889879040,
+          "kind": "lagarias",
+          "factors": 7
+        },
+        {
+          "n": 367567200,
+          "sigma_n": 1889879040,
+          "kind": "robin",
+          "factors": 7
+        },
+        {
+          "n": 6983776800,
+          "sigma_n": 37797580800,
+          "kind": "lagarias",
+          "factors": 8
+        },
+        {
+          "n": 6983776800,
+          "sigma_n": 37797580800,
+          "kind": "robin",
+          "factors": 8
+        }
+      ],
+      "b3_robin_5040_anti_vac_ok": true,
+      "exploits_blocked_count": 6,
+      "exploits_blocked": [
+        {
+          "id": "EX-WEIL-2P32-WRAP",
+          "blocked": true
+        },
+        {
+          "id": "EX-WEIL-ZERO-PIVOT",
+          "blocked": true
+        },
+        {
+          "id": "EX-LAGF-COMPOSITE-FACTOR",
+          "blocked": true
+        },
+        {
+          "id": "EX-LAGF-DUPLICATE-PRIME",
+          "blocked": true
+        },
+        {
+          "id": "EX-LAGF-FORGED-SIGMA",
+          "blocked": true
+        },
+        {
+          "id": "EX-LAGF-FORGED-MARGIN-5040",
+          "blocked": true
+        }
+      ],
+      "tamper_probes_rejected_count": 2,
+      "tamper_probes": [
+        {
+          "slab": "pos_weil_psd_z256.slab",
+          "flip_byte_offset": 512,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "both_rejected": true
+        },
+        {
+          "slab": "pos_high_ca_lagarias_robin.slab",
+          "flip_byte_offset": 512,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "both_rejected": true
+        }
+      ],
+      "slab_audit": [
+        {
+          "slab": "pos_weil_psd_z32.slab",
+          "zone_a_len": 16384,
+          "units": 1,
+          "vm_steps": 544437,
+          "merkle_root": "b6a2841588c4363a57f0626a05e858a1be625c907fea8578d4d1b087cd328177",
+          "r_n": "9ee1c2907f9fa10d48a9a9a498c506316782192b6b289cbf01d62965625b3e97",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "pos_weil_psd_z64.slab",
+          "zone_a_len": 28672,
+          "units": 1,
+          "vm_steps": 3595317,
+          "merkle_root": "a191ee64344de3c8c2b26a1c8e7713b22a5e6c3469e0127ecae5b978f964be2d",
+          "r_n": "eeb6a0a977e1bf60c0d11800b230960a22ba4b2d6d217108be3785a467640ddd",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "pos_weil_psd_z128.slab",
+          "zone_a_len": 77824,
+          "units": 1,
+          "vm_steps": 25868085,
+          "merkle_root": "74ed41abe1475105905fd2f8e4abf1c5137a909dbac52bef272752e4954c4061",
+          "r_n": "9b823ad47cc91c0db84ee248d0720622f452dfac48cf39f4a93e2d596dddfd5f",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "pos_weil_psd_z256.slab",
+          "zone_a_len": 278528,
+          "units": 1,
+          "vm_steps": 195652917,
+          "merkle_root": "fad6762fd38669af2367533c62e712a037d380d7c8fa5a7f310b46dc47d13a7b",
+          "r_n": "ed329ebd1ee169b9ec0ca4f2d750e7ed0de80a54cd6d8ac22f8077f4e7c322ca",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "univ_w64_f2_carry_free.slab",
+          "zone_a_len": 16384,
+          "units": 7,
+          "vm_steps": 0,
+          "merkle_root": "3e78814a3b9f40320033e08d7253749fa97e87072e64afdcea36c6ae09b5c41e",
+          "r_n": "f249a92d8953ccd50109e5bcb2d38da41824c070fa067e5a9fa5f57de0180ce4",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "univ_nat_z_quadric_frob.slab",
+          "zone_a_len": 20480,
+          "units": 4,
+          "vm_steps": 0,
+          "merkle_root": "2ec902882da8bc123e425683ecfa7a7a983b87aecb72304117ec84e9b7a7614c",
+          "r_n": "1d63251799b71f68fde0ebb0b1f8512b2e8186fba7d734ead99374df01d52d8d",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "im_cocegis_2adic_carry_save.slab",
+          "zone_a_len": 12288,
+          "units": 1,
+          "vm_steps": 1284,
+          "merkle_root": "d0a7301f2a5712967f81d4ed7a37f39d9658644b69fe6ff26a7dec1152b24d7a",
+          "r_n": "2185c0b7ab4cd03d4b71c649b2c2c659819a242a0eff8d6ebff33be6643451ce",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "pos_li_nonneg_1_to_32.slab",
+          "zone_a_len": 12288,
+          "units": 1,
+          "vm_steps": 7797,
+          "merkle_root": "29547315a13e74f18939e91deac63bbed4d588060e2b8e833adf570d466e0d20",
+          "r_n": "a16192206805a1947ff9c1fa8c16e3ef9ab517f3c74458803bbd021b9d699e06",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "anti_vac_huntb_li_beurling5.slab",
+          "zone_a_len": 12288,
+          "units": 1,
+          "vm_steps": 9576,
+          "merkle_root": "7c766722ebead78bc3f36f010551a6c6811ff1a62132b6ceb77471634f47874d",
+          "r_n": "56a3d4f17ea1aafdf4e3f320da5ea760750853bdb700ce1b374fd0b3521ba5a4",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "pos_high_ca_lagarias_robin.slab",
+          "zone_a_len": 32768,
+          "units": 1,
+          "vm_steps": 213579,
+          "merkle_root": "66649528167d5452fba5d886cebc156f17d774e67a58bf2666fbd760fd441c49",
+          "r_n": "06267214951b5e37a8619ae102e4c8f241902ef8b9389840abf9724caa016ff5",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        },
+        {
+          "slab": "anti_vac_huntb_robin_5040_factored.slab",
+          "zone_a_len": 28672,
+          "units": 1,
+          "vm_steps": 34452,
+          "merkle_root": "59fd5cfd643724a3744e35d7a5db7f3480a945e0d9934ecac1f5f90900d0711d",
+          "r_n": "da1c69a6b0e5c4bf5380e7c5d716883311a90a6c3d4cdd0e59c1b986c758d90b",
+          "dead_slices": 0,
+          "uncovered_arena_words": 0,
+          "axiom_mask": 0,
+          "slab_caps": 0,
+          "parity_ok": true
+        }
+      ],
+      "wall_ns": 32681200100
+    },
+    "wall_ns": 33986210500
+  },
+  "total_wall_ns": 343230874300
+}

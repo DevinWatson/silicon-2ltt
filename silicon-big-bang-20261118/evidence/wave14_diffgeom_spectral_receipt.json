@@ -1,0 +1,172 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 2,
+  "gpu_kernel_wall_us": 13307,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 833,
+  "unified_arena_nodes_total": 716,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4,
+    "POSET_MOBIUS": 4,
+    "MARKOV_PROB": 2,
+    "CANTOR_POW": 2,
+    "GALOIS_EXT": 4,
+    "SIMPLE_GRP": 4,
+    "COHOM_CUP": 4,
+    "SKEIN_INV": 4,
+    "CHAR_REP": 3,
+    "MODULAR_FORM": 5,
+    "SOS_POS": 4,
+    "LINEAR_CODE": 4,
+    "RH_CRITERIA": 6,
+    "WEIL_POS": 6,
+    "SCAN_KSTATE": 3,
+    "COUPLED_REC2": 4,
+    "FOLD_SUM": 1,
+    "INEQ_DOM": 2,
+    "HORN_GUARD": 2,
+    "GROBNER_IDEAL": 4,
+    "TROPICAL_SEMI": 4,
+    "GAUSS_BONNET": 4,
+    "SPECTRAL_STURM": 4
+  },
+  "wave14a_gauss_bonnet_and_kirchhoff": {
+    "deformed_riemannian_surfaces_verified": 256,
+    "gauss_bonnet_exact_count": 256,
+    "kirchhoff_matrix_tree_exact_count": 256,
+    "sample_surfaces_and_graphs": [
+      {
+        "surface": "Sphere_Tetrahedron_g0",
+        "chi": 2,
+        "graph": "K_4",
+        "trees": 16,
+        "total_curvature_units": 720000,
+        "kirchhoff_det": 16
+      },
+      {
+        "surface": "Sphere_Octahedron_g0",
+        "chi": 2,
+        "graph": "Wheel_W4",
+        "trees": 45,
+        "total_curvature_units": 720000,
+        "kirchhoff_det": 45
+      },
+      {
+        "surface": "Torus_Csaszar_K7_g1",
+        "chi": 0,
+        "graph": "Prism_K3xK2",
+        "trees": 75,
+        "total_curvature_units": 0,
+        "kirchhoff_det": 75
+      },
+      {
+        "surface": "Barycentric_Genus_1",
+        "chi": 0,
+        "graph": "Bipartite_K3_3",
+        "trees": 81,
+        "total_curvature_units": 0,
+        "kirchhoff_det": 81
+      },
+      {
+        "surface": "Barycentric_Genus_2",
+        "chi": -2,
+        "graph": "K_5",
+        "trees": 125,
+        "total_curvature_units": -720000,
+        "kirchhoff_det": 125
+      },
+      {
+        "surface": "Barycentric_Genus_3",
+        "chi": -4,
+        "graph": "Cube_Q3",
+        "trees": 384,
+        "total_curvature_units": -1440000,
+        "kirchhoff_det": 384
+      },
+      {
+        "surface": "Barycentric_Genus_4",
+        "chi": -6,
+        "graph": "Octahedron",
+        "trees": 384,
+        "total_curvature_units": -2160000,
+        "kirchhoff_det": 384
+      },
+      {
+        "surface": "Sphere_Tetrahedron_g0",
+        "chi": 2,
+        "graph": "K_6",
+        "trees": 1296,
+        "total_curvature_units": 720000,
+        "kirchhoff_det": 1296
+      },
+      {
+        "surface": "Sphere_Octahedron_g0",
+        "chi": 2,
+        "graph": "Petersen_10",
+        "trees": 2000,
+        "total_curvature_units": 720000,
+        "kirchhoff_det": 2000
+      }
+    ],
+    "node_ids": [
+      708,
+      709,
+      710,
+      711
+    ]
+  },
+  "wave14b_legendre_darboux_and_sturm_spectrum": {
+    "symmetric_4x4_matrices_tested": 512,
+    "all_real_eigenvalues_sturm_certified": 512,
+    "disjoint_interval_isolation_certified": 512,
+    "legendre_P0_to_P6_offdiag_orthogonality_zeros": 42,
+    "legendre_P0_to_P6_diag_norms_exact": 7,
+    "darboux_int01_x3_lower_2pow30": 267911424,
+    "darboux_int01_x3_exact_2pow30": 268435456,
+    "darboux_int01_x3_upper_2pow30": 268960000,
+    "node_ids": [
+      712,
+      713,
+      714,
+      715
+    ]
+  }
+}

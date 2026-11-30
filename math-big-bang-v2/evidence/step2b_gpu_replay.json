@@ -1,0 +1,388 @@
+{
+  "schema": "STEP2B_GPU_REPLAY_V3",
+  "phase": "2b",
+  "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "device_name": "AMD Radeon RX 7900 XTX",
+  "hip_runtime_version": 60551382,
+  "peak_vram_bytes": 1056784,
+  "slot_vram_limit_bytes": 6442450944,
+  "elapsed_ns": 81037847300,
+  "anchor_probe_cid": "60d7817ba5fe96368d22b64ef8e5539a95fa453922f3e492b9f2e718dee7ff78",
+  "dynamic_probe_cid": "4089275f61701ec7aff7729bccd9ed33cc5f4ac9784b6d352199060ece7c3fe8",
+  "proposal_batch_cid": "6858771a77a079c4bde7e46f73fd282149226e62cd2a6b24f6db14dd9cda6fcb",
+  "spec_eproof_def_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+  "silvm_eproof_prog_cid": "3423a21750276993e26a8b31e8623b579acfd76d87236021f146927580e31952",
+  "all_9_eproof_slabs_share_identical_spec_cid": true,
+  "artifacts": [
+    {
+      "name": "bb3_genesis",
+      "src_path": "kernels/bb3_genesis.hip",
+      "src_blake3": "2cb1f44fcf6d1c075af904165d49fda44d0c3d5756818c33640349ae98e27890",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_genesis.hsaco",
+      "bin_blake3": "258f2a05a55aa96b798f138b9333b9a9182c785793a7cee2102340a5f44b3b8a",
+      "bin_bytes": 107672,
+      "kernels": [
+        {
+          "name": "bb3_genesis_generate",
+          "vgpr_count": 76,
+          "sgpr_count": 50,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        },
+        {
+          "name": "bb3_genesis_init_sentinels",
+          "vgpr_count": 8,
+          "sgpr_count": 18,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        },
+        {
+          "name": "bb3_genesis_sort_step",
+          "vgpr_count": 12,
+          "sgpr_count": 18,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        }
+      ],
+      "amdgcn_violations": 0
+    },
+    {
+      "name": "bb3_egraph",
+      "src_path": "kernels/bb3_egraph.hip",
+      "src_blake3": "7680635df56e3dac6e21845b4a4d00f89a17d7c1cef85e1c5525e756f14b1829",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_egraph.hsaco",
+      "bin_blake3": "8f70c004be680799fd8f18ccbe90aa1e27295a48138be755baa586f3f72465d2",
+      "bin_bytes": 21584,
+      "kernels": [
+        {
+          "name": "bb3_egraph_saturate",
+          "vgpr_count": 21,
+          "sgpr_count": 54,
+          "group_segment_fixed_size": 9896,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        }
+      ],
+      "amdgcn_violations": 0
+    },
+    {
+      "name": "bb3_lattice_bridge",
+      "src_path": "kernels/bb3_lattice_bridge.hip",
+      "src_blake3": "f1809f3bd42079c18ad564fdb7649327c5c4e474ceafe99642a6e2d884e14fb3",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_lattice_bridge.hsaco",
+      "bin_blake3": "b237d2fc0a268a8db9554c30b376fe10d45a76b0c067f07face2098256a571c4",
+      "bin_bytes": 14336,
+      "kernels": [
+        {
+          "name": "bb3_pcbo_bfs_step",
+          "vgpr_count": 11,
+          "sgpr_count": 18,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        },
+        {
+          "name": "bb3_archive_score",
+          "vgpr_count": 25,
+          "sgpr_count": 22,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        },
+        {
+          "name": "bb3_pareto_d2_filter",
+          "vgpr_count": 25,
+          "sgpr_count": 20,
+          "group_segment_fixed_size": 0,
+          "private_segment_fixed_size": 0,
+          "uses_dynamic_stack": false,
+          "wavefront_size": 32
+        }
+      ],
+      "amdgcn_violations": 0
+    }
+  ],
+  "gpu_cpu_replay": {
+    "bb3_genesis_blind": {
+      "seed_u64_hex": "0xacff8462b46a4094",
+      "work_count": 128,
+      "emitted_count": 105,
+      "gpsync_t2_passed": 1,
+      "gpu_blake3": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+      "cpu_blake3": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+      "bit_exact_match": true
+    },
+    "bb3_genesis_unbiased_fm0_eq_fm1": {
+      "work_count": 128,
+      "fm0_blake3": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+      "fm1_blake3": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+      "bit_exact_match": true
+    },
+    "bb3_genesis_guided_proposal_aislot": {
+      "work_count": 64,
+      "op_modes_exercised": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "emitted_count": 53,
+      "gpu_blake3": "a59bf4a98b42797cb5678cb57f4904c3265dc4870f055ec76f594670872ebbb3",
+      "cpu_blake3": "a59bf4a98b42797cb5678cb57f4904c3265dc4870f055ec76f594670872ebbb3",
+      "bit_exact_match": true
+    },
+    "bb3_genesis_null_control_fm2": {
+      "work_count": 4096,
+      "gpsync_t2_passed": 12,
+      "false_positive_bps": 29,
+      "below_1_percent_integer_gate": true,
+      "gpu_blake3": "c4293f7ab0b09ca43e478abd9815bd76a864b0cdf2ad582be39e1e5447f0e1b9",
+      "cpu_blake3": "c4293f7ab0b09ca43e478abd9815bd76a864b0cdf2ad582be39e1e5447f0e1b9",
+      "bit_exact_match": true
+    },
+    "bb3_egraph": {
+      "problem_count": 10,
+      "proved_count": 5,
+      "gpu_blake3": "749dfb3494c7242ab87dba11164e8707b8eec15d862d860031f6b01127c1f8d0",
+      "cpu_blake3": "749dfb3494c7242ab87dba11164e8707b8eec15d862d860031f6b01127c1f8d0",
+      "chunked_blake3": "749dfb3494c7242ab87dba11164e8707b8eec15d862d860031f6b01127c1f8d0",
+      "bit_exact_match": true
+    },
+    "bb3_pcbo": {
+      "total_concepts": 119,
+      "levels_completed": 4,
+      "overflow_retries": 17,
+      "gpu_blake3": "42b4d8cf1deeb9e9b9ab2088d3651b0dc44378e69c9eb60e835b7a4f02355fd7",
+      "cpu_blake3": "42b4d8cf1deeb9e9b9ab2088d3651b0dc44378e69c9eb60e835b7a4f02355fd7",
+      "bit_exact_match": true
+    },
+    "bb3_lattice_score": {
+      "count": 105,
+      "archive_s_count": 105,
+      "archive_t_count": 1,
+      "archive_p_count": 0,
+      "gpu_blake3": "8b330abe7556f10b1ad242ed2f4c12e1d4f34aa49b989cbee265bcbe1d54d724",
+      "cpu_blake3": "8b330abe7556f10b1ad242ed2f4c12e1d4f34aa49b989cbee265bcbe1d54d724",
+      "bit_exact_match": true
+    }
+  },
+  "overflow_retry_test": {
+    "init_cap": 1,
+    "work_count": 64,
+    "emitted_count": 54,
+    "doublings_executed": 6,
+    "overflow_blake3": "e7f105601228e4a81b10dad87e75c6facbac1766332c167587604bec863a9c13",
+    "single_pass_blake3": "e7f105601228e4a81b10dad87e75c6facbac1766332c167587604bec863a9c13",
+    "cpu_blake3": "e7f105601228e4a81b10dad87e75c6facbac1766332c167587604bec863a9c13",
+    "bit_exact_match": true
+  },
+  "chunk_invariance_and_sync_thresholds": {
+    "chunk_B": 128,
+    "chunk_B_div_4": 32,
+    "sublaunch_count_B": 1,
+    "sublaunch_count_B_div_4": 4,
+    "digest_B": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+    "digest_B_div_4": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+    "synthetic_450ms_sublaunches": 4,
+    "synthetic_450ms_digest": "11cb49dc76000978d7652d3e55b33a6545158321d268e19edfccac6fe56c99c6",
+    "synthetic_1600ms_tdr_hard_stop_triggered": true,
+    "chunk_invariance_bit_exact": true
+  },
+  "eproof_ring2_positive": [
+    {
+      "id": "POS-ASSOC-REASSOC",
+      "tape_steps": 1,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn": "8dc976a2d5939beff0987243ab669265d25bd13e45862bc60b2f9c57d1244dd6",
+      "nonce": "2c3ad2307bcd804f3eafa6750044a218",
+      "units": 2,
+      "vm_steps": 649,
+      "slab_merkle_root": "9d9dfd3071d75ab19b454ce68ca37bb956342a34305c267bea0d318f5db7740d"
+    },
+    {
+      "id": "POS-AC-MULTISET",
+      "tape_steps": 2,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn": "9314bd53e00aaeb9abfca698c3b0e360353593ce83967729d410b662c6c573ce",
+      "nonce": "7de17800de81eae08748e259c096065c",
+      "units": 2,
+      "vm_steps": 3412,
+      "slab_merkle_root": "cd0904b2b435da1be814ddee04941f0b66baa6fc00aed40dacc72a67cd978e74"
+    },
+    {
+      "id": "POS-PARTIAL-GUARDED",
+      "tape_steps": 1,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn": "e145615f2645b3cc679691c41ad6dc332d577f46146b147d34c0f572bcc51195",
+      "nonce": "387bcdd835e5ba7e19518c21cce46e34",
+      "units": 2,
+      "vm_steps": 391,
+      "slab_merkle_root": "c37a518941d8315850e8c5a0eed0c1f6f2e001313ae39e291ca808355c23160e"
+    },
+    {
+      "id": "POS-FREDKIN-ORDERED",
+      "tape_steps": 2,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn": "b601b79b0931c9d0894baa4a97725cb526360f70589b0c77458bcbe60e76d753",
+      "nonce": "ea3c058f9a09ff1d732c264b32bab25b",
+      "units": 2,
+      "vm_steps": 797,
+      "slab_merkle_root": "17c3d87c240f50bad799c374d6fb8ca05a545cdd93d534a525029c3586645140"
+    },
+    {
+      "id": "POS-BORUVKA-CHAIN",
+      "tape_steps": 3,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn": "35adfb3368e25101447395ddbdcfddd05629851ba77aced0e09d1df6bd9c1d32",
+      "nonce": "a2771ec54fd50bbb313dd3239d48cfe2",
+      "units": 2,
+      "vm_steps": 908,
+      "slab_merkle_root": "db1dacb8b86e81c2a35abbced8c93ba349364230b78ebf3090c7e6e0c4ef4d3c"
+    }
+  ],
+  "eproof_negative_rejections": [
+    {
+      "id": "NEG-ASSOC-COMM",
+      "rejected": true,
+      "tape_status": 0,
+      "tape_steps": 0
+    },
+    {
+      "id": "NEG-AC-IDEM-SETDEDUP",
+      "rejected": true,
+      "tape_status": 0,
+      "tape_steps": 0
+    },
+    {
+      "id": "NEG-PARTIAL-1DIV0",
+      "rejected": true,
+      "tape_status": 2,
+      "tape_steps": 0
+    },
+    {
+      "id": "NEG-CROSS-SORT-INST",
+      "rejected": true,
+      "tape_status": 3,
+      "tape_steps": 0
+    },
+    {
+      "id": "NEG-FREDKIN-SWAPPED-WIRES",
+      "rejected": true,
+      "tape_status": 5,
+      "tape_steps": 0
+    }
+  ],
+  "eproof_antivac_ring2_proofs": [
+    {
+      "id": "ANTI-VAC-EPROOF-1",
+      "axiom_mask": 0,
+      "caps": 0,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn_c99_eq_rust": "53afa3c61299fa3ff1d1cbaa03284558879db01d2852ef58cec271514a907261",
+      "nonce": "2e4fc5b6cb7f88b2682a216aaf15a01c",
+      "units": 3,
+      "vm_steps": 453,
+      "slab_merkle_root": "40039d333fd9fc72964808a3c2059cc2ed46d8f6e187a8fe133140a74e766045"
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-2",
+      "axiom_mask": 0,
+      "caps": 0,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn_c99_eq_rust": "a6a1db32d4542e7f731184b05ba1462aff6ac82c68065c17ca3541d59436a64f",
+      "nonce": "ea344a286dcdc2bca437d75e3085fdb5",
+      "units": 3,
+      "vm_steps": 414,
+      "slab_merkle_root": "fc37c80fa2bfb9076dc4ae4ec4ff1ab34776c22183968bac9cde4773a7ee8e2a"
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-3",
+      "axiom_mask": 0,
+      "caps": 0,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn_c99_eq_rust": "5d8218e558ad9e400e3110242c90bceed2c3a58f511ba5a3c072b9d670f45376",
+      "nonce": "73e5992851b3b66feedf62f600d318e2",
+      "units": 4,
+      "vm_steps": 403,
+      "slab_merkle_root": "d38467e58e5765c8f30f7c10cd71c4f8b217f48eb22be17a0475eff844aba8e1"
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-4",
+      "axiom_mask": 0,
+      "caps": 0,
+      "spec_eproof_cid": "cab60b500a28b9daec55516ce90e7360486422b32ac5186ae1ab6ca89a079b16",
+      "ring2_rn_c99_eq_rust": "3a68c1454ea34d04f66df7aeba3e267444c645f033800037e96afdcfded27a61",
+      "nonce": "ad50669738d1ae0e119f3e4eae83a1df",
+      "units": 3,
+      "vm_steps": 419,
+      "slab_merkle_root": "8b7e9706c5baf377b3e05ec8473c9d74f345885699868add3733aa22f19e3161"
+    }
+  ],
+  "slot_lease_stress": {
+    "workers_completed": 6,
+    "peak_concurrent_slots": 3,
+    "board_lines_verified": 12,
+    "garbled_board_lines": 0,
+    "terminate_process_victim_pid": 5560,
+    "terminate_process_victim_slot": 0,
+    "stale_pid_recoveries": 1,
+    "all_3_slots_reclaimed_post_crash": true
+  },
+  "scope_disclaimer": "This receipt certifies finite GPU-vs-CPU bit-exact replay, AMDGCN zero-FP/zero-spill ISA compliance, EProof anti-vacuity gates, and Windows shared-slot concurrency on RX 7900 XTX. Finite replay and fixed-width verification metrics say nothing about open conjectures or zeros.",
+  "paper_inputs": [
+    {
+      "id": "PCBO-GANTER-KRAJCA",
+      "citation": "Krajca, Outrata, Vychodil (2010), Parallel Recursive Algorithm for FCA (PCbO) / Ganter Close-by-One lectic order.",
+      "status": "algorithmic_reference_verified_by_cpu_replay"
+    },
+    {
+      "id": "EGG-CONGRUENCE-EPROOF",
+      "citation": "Willsey et al. (2021), egg: Fast and Extensible Equality Saturation; Flatt et al. (2022), Small Proofs from Congruence Closure.",
+      "status": "checked_by_Ring2_Spec_EProof_SilVM0_and_ANTI_VAC_EPROOF_1_to_4"
+    }
+  ]
+}

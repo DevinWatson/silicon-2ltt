@@ -1,0 +1,867 @@
+{
+  "schema_version": 1,
+  "phase": "1c",
+  "suite": "step1c_diff_fuzz",
+  "status": "PASS",
+  "seed_hex": "0xd1ff0f0220261121",
+  "nonce_hex": "0123456789abcdefcafebabedeadbeef",
+  "elapsed_ms": 717343,
+  "total_2way_cases": 6117,
+  "total_3way_cases": 2079,
+  "f2_total_cases": 2840,
+  "f2_reached_infer_cases": 2840,
+  "f2_infer_reach_bps": 10000,
+  "phase_hits": {
+    "HDR": 425,
+    "TLV": 594,
+    "IMPORT": 320,
+    "DAG": 604,
+    "INFER": 281,
+    "CONV": 265,
+    "OK": 3463,
+    "BUDGET": 164
+  },
+  "min_phase_hits": 164,
+  "code_hits": {
+    "INFER_601": 20,
+    "DAG_510": 50,
+    "OK_0": 3463,
+    "DAG_512": 46,
+    "TLV_311": 30,
+    "IO_103": 1,
+    "HDR_205": 55,
+    "BUDGET_804": 70,
+    "BUDGET_803": 48,
+    "BUDGET_802": 45,
+    "BUDGET_805": 1,
+    "DAG_501": 47,
+    "DAG_504": 46,
+    "DAG_511": 46,
+    "DAG_505": 47,
+    "DAG_509": 47,
+    "DAG_513": 20,
+    "DAG_514": 16,
+    "TLV_306": 75,
+    "TLV_308": 95,
+    "TLV_310": 70,
+    "IMPORT_404": 47,
+    "IMPORT_406": 46,
+    "CONV_701": 265,
+    "INFER_602": 8,
+    "HDR_201": 92,
+    "TLV_305": 46,
+    "DAG_508": 45,
+    "TLV_309": 46,
+    "TLV_302": 94,
+    "INFER_607": 76,
+    "INFER_609": 90,
+    "HDR_202": 46,
+    "HDR_206": 47,
+    "IMPORT_401": 45,
+    "INFER_608": 13,
+    "HDR_203": 46,
+    "TLV_307": 46,
+    "IMPORT_407": 47,
+    "HDR_207": 46,
+    "DAG_502": 45,
+    "TLV_303": 46,
+    "IMPORT_402": 45,
+    "DAG_506": 47,
+    "HDR_204": 46,
+    "IMPORT_408": 45,
+    "HDR_208": 47,
+    "DAG_503": 45,
+    "TLV_304": 46,
+    "IMPORT_403": 45,
+    "DAG_507": 46,
+    "INFER_606": 24,
+    "INFER_604": 28,
+    "DAG_515": 11,
+    "INFER_603": 12,
+    "INFER_605": 10
+  },
+  "f4_boundary_count": 77,
+  "f4_3way_count": 70,
+  "f4_boundaries": [
+    {
+      "name": "f4_u_65533_ok",
+      "bytes": 4096,
+      "c99": "ERR INFER 601 0 0",
+      "rust": "ERR INFER 601 0 0",
+      "oracle": "ERR INFER 601 0 0"
+    },
+    {
+      "name": "f4_u_65534_infer_601",
+      "bytes": 4096,
+      "c99": "ERR INFER 601 0 1",
+      "rust": "ERR INFER 601 0 1",
+      "oracle": "ERR INFER 601 0 1"
+    },
+    {
+      "name": "f4_u_65535_dag_510",
+      "bytes": 4096,
+      "c99": "ERR DAG 510 0 0",
+      "rust": "ERR DAG 510 0 0",
+      "oracle": "ERR DAG 510 0 0"
+    },
+    {
+      "name": "f4_u_0xFFFFFFFF_dag_510",
+      "bytes": 4096,
+      "c99": "ERR DAG 510 0 0",
+      "rust": "ERR DAG 510 0 0",
+      "oracle": "ERR DAG 510 0 0"
+    },
+    {
+      "name": "f4_lvl_subst_exact_65534_ok",
+      "bytes": 4096,
+      "c99": "ERR INFER 601 0 0",
+      "rust": "ERR INFER 601 0 0",
+      "oracle": "ERR INFER 601 0 0"
+    },
+    {
+      "name": "f4_lvl_subst_ovf_65535_601",
+      "bytes": 4096,
+      "c99": "ERR INFER 601 0 0",
+      "rust": "ERR INFER 601 0 0",
+      "oracle": "ERR INFER 601 0 0"
+    },
+    {
+      "name": "f4_slice_zero_0_ok",
+      "bytes": 4096,
+      "c99": "OK 836243aacd5e4a26658dc3c27441cd846ab63090afa070c19f6f4fc29de00aa7 1 0",
+      "rust": "OK 836243aacd5e4a26658dc3c27441cd846ab63090afa070c19f6f4fc29de00aa7 1 0",
+      "oracle": "OK 836243aacd5e4a26658dc3c27441cd846ab63090afa070c19f6f4fc29de00aa7 1 0"
+    },
+    {
+      "name": "f4_slice_zero_2p21_m1_ok",
+      "bytes": 4096,
+      "c99": "OK c1f774f426a4d21de7dc2a3df4ad905c401771c69b415d5ed444d2d428997c49 1 0",
+      "rust": "OK c1f774f426a4d21de7dc2a3df4ad905c401771c69b415d5ed444d2d428997c49 1 0",
+      "oracle": "OK c1f774f426a4d21de7dc2a3df4ad905c401771c69b415d5ed444d2d428997c49 1 0"
+    },
+    {
+      "name": "f4_slice_zero_2p21_ok",
+      "bytes": 4096,
+      "c99": "OK ed8d99246785d2e00f1924c7e831758215455c01b62261bbfac3180542c9da19 1 0",
+      "rust": "OK ed8d99246785d2e00f1924c7e831758215455c01b62261bbfac3180542c9da19 1 0",
+      "oracle": "OK ed8d99246785d2e00f1924c7e831758215455c01b62261bbfac3180542c9da19 1 0"
+    },
+    {
+      "name": "f4_slice_zero_2p21_p1_ok",
+      "bytes": 4096,
+      "c99": "OK 075ea3226c0a58b2938f76f529982c8660a4e99601f8741f3c1b1c2b3b353262 1 0",
+      "rust": "OK 075ea3226c0a58b2938f76f529982c8660a4e99601f8741f3c1b1c2b3b353262 1 0",
+      "oracle": "OK 075ea3226c0a58b2938f76f529982c8660a4e99601f8741f3c1b1c2b3b353262 1 0"
+    },
+    {
+      "name": "f4_wordslice_lit_0_ok",
+      "bytes": 4096,
+      "c99": "OK abf39f634eaee272ea95ced03512cad06802db9afc390dc98740592df5e39a98 1 0",
+      "rust": "OK abf39f634eaee272ea95ced03512cad06802db9afc390dc98740592df5e39a98 1 0",
+      "oracle": "OK abf39f634eaee272ea95ced03512cad06802db9afc390dc98740592df5e39a98 1 0"
+    },
+    {
+      "name": "f4_wordslice_lit_2p21_m1_ok",
+      "bytes": 16781312,
+      "c99": "OK 1350d7923ee30fff8452f8887924b24c652db2ea6fe91c111d716b5253c08477 1 0",
+      "rust": "OK 1350d7923ee30fff8452f8887924b24c652db2ea6fe91c111d716b5253c08477 1 0",
+      "oracle": "OK 1350d7923ee30fff8452f8887924b24c652db2ea6fe91c111d716b5253c08477 1 0"
+    },
+    {
+      "name": "f4_wordslice_lit_2p21_ok",
+      "bytes": 16781312,
+      "c99": "OK 9d085fd319a6a2f94b89446f40b6a0793db181ae2e2bead8917ee0193b55fbc3 1 0",
+      "rust": "OK 9d085fd319a6a2f94b89446f40b6a0793db181ae2e2bead8917ee0193b55fbc3 1 0",
+      "oracle": "OK 9d085fd319a6a2f94b89446f40b6a0793db181ae2e2bead8917ee0193b55fbc3 1 0"
+    },
+    {
+      "name": "f4_wordslice_lit_2p21_p1_dag512",
+      "bytes": 16781312,
+      "c99": "ERR DAG 512 0 1",
+      "rust": "ERR DAG 512 0 1",
+      "oracle": "ERR DAG 512 0 1"
+    },
+    {
+      "name": "f4_imp_count_0_ok",
+      "bytes": 4096,
+      "c99": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "rust": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "oracle": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0"
+    },
+    {
+      "name": "f4_imp_count_1_ok",
+      "bytes": 4096,
+      "c99": "OK 6cdc93c94ce66eac842ace0ee62fa092712d0122369237d9bbfb2954084eb0c0 1 0",
+      "rust": "OK 6cdc93c94ce66eac842ace0ee62fa092712d0122369237d9bbfb2954084eb0c0 1 0",
+      "oracle": "OK 6cdc93c94ce66eac842ace0ee62fa092712d0122369237d9bbfb2954084eb0c0 1 0"
+    },
+    {
+      "name": "f4_imp_count_65535_ok",
+      "bytes": 4788224,
+      "c99": "OK 4fe6a6a987a34cd50d308c5605e52fc29ed60f3cf3e80fef4b9b791ca869c395 1 0",
+      "rust": "OK 4fe6a6a987a34cd50d308c5605e52fc29ed60f3cf3e80fef4b9b791ca869c395 1 0",
+      "oracle": "OK 4fe6a6a987a34cd50d308c5605e52fc29ed60f3cf3e80fef4b9b791ca869c395 1 0"
+    },
+    {
+      "name": "f4_imp_count_65536_ok",
+      "bytes": 4788224,
+      "c99": "OK 31c1ae2fa7fc922826c5f3ad48e8d4e3583aa7590154910da5bd5decebeb413c 1 0",
+      "rust": "OK 31c1ae2fa7fc922826c5f3ad48e8d4e3583aa7590154910da5bd5decebeb413c 1 0",
+      "oracle": "OK 31c1ae2fa7fc922826c5f3ad48e8d4e3583aa7590154910da5bd5decebeb413c 1 0"
+    },
+    {
+      "name": "f4_imp_count_65537_tlv311",
+      "bytes": 4788224,
+      "c99": "ERR TLV 311 0 0",
+      "rust": "ERR TLV 311 0 0",
+      "oracle": "ERR TLV 311 0 0"
+    },
+    {
+      "name": "f4_za0_fl63_io103",
+      "bytes": 63,
+      "c99": "ERR IO 103 0 0",
+      "rust": "ERR IO 103 0 0",
+      "oracle": "ERR IO 103 0 0"
+    },
+    {
+      "name": "f4_za0_fl64_hdr205",
+      "bytes": 64,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za0_fl4096_hdr205",
+      "bytes": 4096,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4095_fl_m1_hdr205",
+      "bytes": 4094,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4095_fl_exact_hdr205",
+      "bytes": 4095,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4095_fl_p1_hdr205",
+      "bytes": 4096,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4095_fl_p4096_hdr205",
+      "bytes": 8191,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4096_fl_m1_hdr205",
+      "bytes": 4095,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za4096_fl_exact_ok",
+      "bytes": 4096,
+      "c99": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "rust": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "oracle": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0"
+    },
+    {
+      "name": "f4_za4096_fl_p1_ok",
+      "bytes": 4097,
+      "c99": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "rust": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "oracle": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0"
+    },
+    {
+      "name": "f4_za4096_fl_p4096_ok",
+      "bytes": 8192,
+      "c99": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "rust": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0",
+      "oracle": "OK 8b7650dd9ea6b948399878f3ab71e31b74e13f0019b8416c14859e018b57ebd1 1 0"
+    },
+    {
+      "name": "f4_za32m_fl_m1_hdr205",
+      "bytes": 33554431,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_za32m_fl_exact_ok",
+      "bytes": 33554432,
+      "c99": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "rust": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "oracle": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0"
+    },
+    {
+      "name": "f4_za32m_fl_p1_ok",
+      "bytes": 33554433,
+      "c99": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "rust": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "oracle": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0"
+    },
+    {
+      "name": "f4_za32m_fl_p4096_ok",
+      "bytes": 33558528,
+      "c99": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "rust": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0",
+      "oracle": "OK d3b7bc8321c269d1896001434663c31baf3e43929f7f2ff7cae3ccfb9ab5e704 1 0"
+    },
+    {
+      "name": "f4_za32m_p4096_hdr205",
+      "bytes": 4096,
+      "c99": "ERR HDR 205 0 0",
+      "rust": "ERR HDR 205 0 0",
+      "oracle": "ERR HDR 205 0 0"
+    },
+    {
+      "name": "f4_budget_slice_8388607_ok",
+      "bytes": 4096,
+      "c99": "OK 56d0e98ea078b28344e4919194d537f0256ed17759442dec1bf402b262c67806 1 0",
+      "rust": "OK 56d0e98ea078b28344e4919194d537f0256ed17759442dec1bf402b262c67806 1 0",
+      "oracle": "OK 56d0e98ea078b28344e4919194d537f0256ed17759442dec1bf402b262c67806 1 0"
+    },
+    {
+      "name": "f4_budget_slice_8388608_ok",
+      "bytes": 4096,
+      "c99": "OK 78f4bd250c564412e957791b8060eaf8cdda8e737f66d62ed8451786b3f4bfac 1 0",
+      "rust": "OK 78f4bd250c564412e957791b8060eaf8cdda8e737f66d62ed8451786b3f4bfac 1 0",
+      "oracle": "OK 78f4bd250c564412e957791b8060eaf8cdda8e737f66d62ed8451786b3f4bfac 1 0"
+    },
+    {
+      "name": "f4_budget_slice_8388609_b804",
+      "bytes": 4096,
+      "c99": "ERR BUDGET 804 0 0",
+      "rust": "ERR BUDGET 804 0 0",
+      "oracle": "ERR BUDGET 804 0 23"
+    },
+    {
+      "name": "f4_budget_stack_1500_ok",
+      "bytes": 8192,
+      "c99": "OK 8114cc77e6d07005ca3232751867c2c7a4ed537738735b4944df75bf5f5beed8 1 0",
+      "rust": "OK 8114cc77e6d07005ca3232751867c2c7a4ed537738735b4944df75bf5f5beed8 1 0",
+      "oracle": "OK 8114cc77e6d07005ca3232751867c2c7a4ed537738735b4944df75bf5f5beed8 1 0"
+    },
+    {
+      "name": "f4_budget_stack_4090_ok_or_803",
+      "bytes": 16384,
+      "c99": "OK adc76a87d8d886b1e5fff4523e213679babe16bd20941ebfd91791e4e11473ad 1 0",
+      "rust": "OK adc76a87d8d886b1e5fff4523e213679babe16bd20941ebfd91791e4e11473ad 1 0",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_stack_4120_b803",
+      "bytes": 16384,
+      "c99": "ERR BUDGET 803 0 26",
+      "rust": "ERR BUDGET 803 0 26",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_nbe_under_2p12_ok",
+      "bytes": 4096,
+      "c99": "OK 8fc03ee9d9dee2f566a87fbb39e240909cf19282956ef7fa12737e3e61be24cc 1 0",
+      "rust": "OK 8fc03ee9d9dee2f566a87fbb39e240909cf19282956ef7fa12737e3e61be24cc 1 0",
+      "oracle": "OK 8fc03ee9d9dee2f566a87fbb39e240909cf19282956ef7fa12737e3e61be24cc 1 0"
+    },
+    {
+      "name": "f4_budget_nbe_over_2p23_b801",
+      "bytes": 4096,
+      "c99": "ERR BUDGET 802 0 0",
+      "rust": "ERR BUDGET 802 0 0",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_arena_over_b801_802",
+      "bytes": 4096,
+      "c99": "ERR BUDGET 802 0 0",
+      "rust": "ERR BUDGET 802 0 0",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_vm_100_ok",
+      "bytes": 4096,
+      "c99": "OK 1db176fea4084c45dbd301cd1c8ec3e8ff2e359ce0a73339a8ecadad0cc13f1c 1 100",
+      "rust": "OK 1db176fea4084c45dbd301cd1c8ec3e8ff2e359ce0a73339a8ecadad0cc13f1c 1 100",
+      "oracle": "OK 1db176fea4084c45dbd301cd1c8ec3e8ff2e359ce0a73339a8ecadad0cc13f1c 1 100"
+    },
+    {
+      "name": "f4_budget_vm_2p30_m1_ok",
+      "bytes": 4096,
+      "c99": "OK 8da9902381d548f70c26f7b101e2a980cd64fb0e8197d5634a71e51572499c06 1 1073741823",
+      "rust": "OK 8da9902381d548f70c26f7b101e2a980cd64fb0e8197d5634a71e51572499c06 1 1073741823",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_vm_2p30_exact_ok",
+      "bytes": 4096,
+      "c99": "OK 3f485c65229ceb4b08643490835f299b7e0123636bc95db1426305f19cfd9fc7 1 1073741824",
+      "rust": "OK 3f485c65229ceb4b08643490835f299b7e0123636bc95db1426305f19cfd9fc7 1 1073741824",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_budget_vm_2p30_p1_b805",
+      "bytes": 4096,
+      "c99": "ERR BUDGET 805 0 0",
+      "rust": "ERR BUDGET 805 0 0",
+      "oracle": "SKIP_EXTREME_TIME"
+    },
+    {
+      "name": "f4_anc_const_bad_lvl",
+      "bytes": 4096,
+      "c99": "ERR DAG 510 0 0",
+      "rust": "ERR DAG 510 0 0",
+      "oracle": "ERR DAG 510 0 0"
+    },
+    {
+      "name": "f4_anc_lift_bad_lvl",
+      "bytes": 4096,
+      "c99": "ERR DAG 510 0 0",
+      "rust": "ERR DAG 510 0 0",
+      "oracle": "ERR DAG 510 0 0"
+    },
+    {
+      "name": "f4_anc_trunc_sort_stage",
+      "bytes": 4096,
+      "c99": "ERR DAG 501 0 0",
+      "rust": "ERR DAG 501 0 0",
+      "oracle": "ERR DAG 501 0 0"
+    },
+    {
+      "name": "f4_anc_trunc_lvl_param",
+      "bytes": 4096,
+      "c99": "ERR DAG 501 0 0",
+      "rust": "ERR DAG 501 0 0",
+      "oracle": "ERR DAG 501 0 0"
+    },
+    {
+      "name": "f4_anc_uleb_5b_cont",
+      "bytes": 4096,
+      "c99": "ERR DAG 504 0 0",
+      "rust": "ERR DAG 504 0 0",
+      "oracle": "ERR DAG 504 0 0"
+    },
+    {
+      "name": "f4_anc_lvl_param_oob",
+      "bytes": 4096,
+      "c99": "ERR DAG 510 0 0",
+      "rust": "ERR DAG 510 0 0",
+      "oracle": "ERR DAG 510 0 0"
+    },
+    {
+      "name": "f4_anc_lvl_nonasc",
+      "bytes": 4096,
+      "c99": "ERR DAG 511 0 0",
+      "rust": "ERR DAG 511 0 0",
+      "oracle": "ERR DAG 511 0 0"
+    },
+    {
+      "name": "f4_anc_bad_op_ff",
+      "bytes": 4096,
+      "c99": "ERR DAG 505 0 0",
+      "rust": "ERR DAG 505 0 0",
+      "oracle": "ERR DAG 505 0 0"
+    },
+    {
+      "name": "f4_anc_bad_var_65536",
+      "bytes": 4096,
+      "c99": "ERR DAG 509 0 0",
+      "rust": "ERR DAG 509 0 0",
+      "oracle": "ERR DAG 509 0 0"
+    },
+    {
+      "name": "f4_anc_bad_inline_0",
+      "bytes": 4096,
+      "c99": "ERR DAG 509 0 0",
+      "rust": "ERR DAG 509 0 0",
+      "oracle": "ERR DAG 509 0 0"
+    },
+    {
+      "name": "f4_anc_unbound_broot",
+      "bytes": 4096,
+      "c99": "ERR DAG 513 0 1",
+      "rust": "ERR DAG 513 0 1",
+      "oracle": "ERR DAG 513 0 1"
+    },
+    {
+      "name": "f4_anc_dead_node",
+      "bytes": 4096,
+      "c99": "ERR DAG 514 0 2",
+      "rust": "ERR DAG 514 0 2",
+      "oracle": "ERR DAG 514 0 2"
+    },
+    {
+      "name": "f4_anc_tlv306_tail",
+      "bytes": 4096,
+      "c99": "ERR TLV 306 0 0",
+      "rust": "ERR TLV 306 0 0",
+      "oracle": "ERR TLV 306 0 0"
+    },
+    {
+      "name": "f4_anc_tlv308_imp_short",
+      "bytes": 4096,
+      "c99": "ERR TLV 308 0 0",
+      "rust": "ERR TLV 308 0 0",
+      "oracle": "ERR TLV 308 0 0"
+    },
+    {
+      "name": "f4_anc_tlv308_extra_ia",
+      "bytes": 4096,
+      "c99": "ERR TLV 308 0 0",
+      "rust": "ERR TLV 308 0 0",
+      "oracle": "ERR TLV 308 0 0"
+    },
+    {
+      "name": "f4_anc_tlv308_ws_odd",
+      "bytes": 4096,
+      "c99": "ERR TLV 308 0 0",
+      "rust": "ERR TLV 308 0 0",
+      "oracle": "ERR TLV 308 0 0"
+    },
+    {
+      "name": "f4_anc_tlv310_dag_trail",
+      "bytes": 4096,
+      "c99": "ERR TLV 310 0 0",
+      "rust": "ERR TLV 310 0 0",
+      "oracle": "ERR TLV 310 0 0"
+    },
+    {
+      "name": "f4_anc_tlv311_2item_sum",
+      "bytes": 4096,
+      "c99": "ERR TLV 311 0 0",
+      "rust": "ERR TLV 311 0 0",
+      "oracle": "ERR TLV 311 0 0"
+    },
+    {
+      "name": "f4_anc_imp404_def_trunc",
+      "bytes": 4096,
+      "c99": "ERR IMPORT 404 0 0",
+      "rust": "ERR IMPORT 404 0 0",
+      "oracle": "ERR IMPORT 404 0 0"
+    },
+    {
+      "name": "f4_anc_imp404_ncnt0",
+      "bytes": 4096,
+      "c99": "ERR IMPORT 404 0 0",
+      "rust": "ERR IMPORT 404 0 0",
+      "oracle": "ERR IMPORT 404 0 0"
+    },
+    {
+      "name": "f4_anc_imp406_rank",
+      "bytes": 4096,
+      "c99": "ERR IMPORT 406 1 0",
+      "rust": "ERR IMPORT 406 1 0",
+      "oracle": "ERR IMPORT 406 1 0"
+    },
+    {
+      "name": "f4_anc_lvl_subst_ceff_ovf",
+      "bytes": 4096,
+      "c99": "ERR INFER 601 0 0",
+      "rust": "ERR INFER 601 0 0",
+      "oracle": "ERR INFER 601 0 0"
+    },
+    {
+      "name": "f4_anc_alu_clz_shl_ok",
+      "bytes": 4096,
+      "c99": "OK 77e7b5a07f179d8886518ea35775d5c1977b5532fa21706083e91b1269190caf 3 0",
+      "rust": "OK 77e7b5a07f179d8886518ea35775d5c1977b5532fa21706083e91b1269190caf 3 0",
+      "oracle": "OK 77e7b5a07f179d8886518ea35775d5c1977b5532fa21706083e91b1269190caf 3 0"
+    },
+    {
+      "name": "f4_anc_iw_poly_k1_inf_ok",
+      "bytes": 4096,
+      "c99": "OK d24605de244bfb28fdde42d356fc3177f86b012ac7aea3f0e9f46d1c9c658c7b 2 0",
+      "rust": "OK d24605de244bfb28fdde42d356fc3177f86b012ac7aea3f0e9f46d1c9c658c7b 2 0",
+      "oracle": "OK d24605de244bfb28fdde42d356fc3177f86b012ac7aea3f0e9f46d1c9c658c7b 2 0"
+    },
+    {
+      "name": "f4_anc_poly_def_lazy_ok",
+      "bytes": 4096,
+      "c99": "OK 33f323bcd0d335f86b8dbcca8bf23f046df54ee87d4b2c6e459b95e058cbe9c2 1 0",
+      "rust": "OK 33f323bcd0d335f86b8dbcca8bf23f046df54ee87d4b2c6e459b95e058cbe9c2 1 0",
+      "oracle": "OK 33f323bcd0d335f86b8dbcca8bf23f046df54ee87d4b2c6e459b95e058cbe9c2 1 0"
+    },
+    {
+      "name": "f4_anc_motive_dom1_701",
+      "bytes": 4096,
+      "c99": "ERR CONV 701 0 2",
+      "rust": "ERR CONV 701 0 2",
+      "oracle": "ERR CONV 701 0 2"
+    },
+    {
+      "name": "f4_anc_motive_dom2_701",
+      "bytes": 4096,
+      "c99": "ERR CONV 701 0 4",
+      "rust": "ERR CONV 701 0 4",
+      "oracle": "ERR CONV 701 0 4"
+    },
+    {
+      "name": "f4_anc_item_nonsort_602",
+      "bytes": 4096,
+      "c99": "ERR INFER 602 0 0",
+      "rust": "ERR INFER 602 0 0",
+      "oracle": "ERR INFER 602 0 0"
+    },
+    {
+      "name": "f4_anc_vm_summary_postpass_ok",
+      "bytes": 4096,
+      "c99": "OK 4ddc7337270ae5a674e61f3517f3d3c5f32b79d7cec5941b33b69173569197ae 1 1",
+      "rust": "OK 4ddc7337270ae5a674e61f3517f3d3c5f32b79d7cec5941b33b69173569197ae 1 1",
+      "oracle": "OK 4ddc7337270ae5a674e61f3517f3d3c5f32b79d7cec5941b33b69173569197ae 1 1"
+    }
+  ],
+  "sanitizer_cases": 520,
+  "asan_fault_count": 0,
+  "ubsan_fault_count": 0,
+  "asan_fault_samples": [],
+  "ubsan_fault_samples": [],
+  "divergence_count": 0,
+  "divergences": [],
+  "lazy_budget_slack_count": 8,
+  "lazy_budget_slack_cases": [
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0070",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK edbff9aa0b498758c537a633dc7962a82a642167cbfe0078388bc32896fc7e62 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0190",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0490",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0610",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK edbff9aa0b498758c537a633dc7962a82a642167cbfe0078388bc32896fc7e62 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0730",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0790",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0850",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    },
+    {
+      "layer": "F2",
+      "case_id": "f2_ax_slice_0910",
+      "c99": "ERR BUDGET 804 1 0",
+      "rust": "ERR BUDGET 804 1 0",
+      "oracle": "OK 4ef1112a43c302bc33fcd786d5bc54897dd915f5f5cca572bc10b440f9cbf2df 2 0"
+    }
+  ],
+  "known_rust_vm_steps_delta_count": 0,
+  "known_rust_vm_steps_delta_samples": [],
+  "c99_coverage": {
+    "ok": true,
+    "corpus_runs": 390,
+    "total_exec_lines": 2259,
+    "total_hit_lines": 2169,
+    "total_line_cov_bps": 9601,
+    "math_wire_exec_lines": 2043,
+    "math_wire_hit_lines": 1969,
+    "math_wire_line_cov_bps": 9637,
+    "core_exec_lines": 1360,
+    "core_hit_lines": 1306,
+    "core_line_cov_bps": 9602,
+    "branch_total": 2716,
+    "branch_taken": 2256,
+    "branch_cov_bps": 8306,
+    "uncovered_math_wire_count": 74,
+    "uncovered_math_wire_sample_lines": [
+      225,
+      298,
+      314,
+      336,
+      342,
+      360,
+      397,
+      411,
+      420,
+      438,
+      463,
+      514,
+      689,
+      709,
+      773,
+      778,
+      816,
+      829,
+      838,
+      841,
+      867,
+      886,
+      898,
+      951,
+      958,
+      1011,
+      1027,
+      1036,
+      1049,
+      1057,
+      1062,
+      1063,
+      1064,
+      1075,
+      1081,
+      1086,
+      1096,
+      1101,
+      1103,
+      1112,
+      1124,
+      1134,
+      1209,
+      1257,
+      1286,
+      1336,
+      1355,
+      1374,
+      1400,
+      1453,
+      1491,
+      1543,
+      1563,
+      1754,
+      1774,
+      1789,
+      1907,
+      1913,
+      2002,
+      2024
+    ],
+    "uncovered_io_count": 16,
+    "unreachable_guard_notes": [
+      "vec_grow/malloc/VirtualAlloc OOM paths and Win32 OS ReadFile/GetFileSizeEx/GetLogicalProcessorInformationEx failure guards are defensive.",
+      "TLV 301 (64 + 16*tlv_count > zone_a_len) is arithmetically unreachable when HDR 205 (zone_a_len >= 4096) and HDR 207 (tlv_count <= 64) pass (max dir_end = 1088).",
+      "IMPORT 405 (caps/axiom_mask monotonicity) is unreachable in Module A because IMPORT 402 already enforces caps == 0 and axiom_mask == 0.",
+      "INFER 610 (De Bruijn OOB) is unreachable on verified slabs because Stage 5 DAG 513 already enforces closedness (max_free_var == 0)."
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "diff_fuzz_harness",
+      "src_path": "tools/diff_fuzz_v3.py",
+      "src_blake3": "0ef806f732c0f63ce1b63af6eea4c7f30efe714c2000e286b842a6de11c97923",
+      "flags": [
+        "PYTHONDONTWRITEBYTECODE=1"
+      ]
+    },
+    {
+      "name": "checker_a_c99_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "flags": [
+        "-std=c99",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ]
+    },
+    {
+      "name": "checker_a_c99_asan",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_asan.exe",
+      "bin_blake3": "fd3286f063111c592bd3307a9b7759df76a0f9674e623201dc9029600ea219f5",
+      "flags": [
+        "cl",
+        "/std:c11",
+        "/Zi",
+        "/O1",
+        "/W4",
+        "/WX",
+        "/fsanitize=address"
+      ]
+    },
+    {
+      "name": "checker_a_c99_ubsan",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_ubsan.exe",
+      "bin_blake3": "b0f6271e96058afcf7fc0a41075e8b17cc5b2ecc82210c2f2903a0de46b2625c",
+      "flags": [
+        "clang-cl",
+        "/std:c11",
+        "/O1",
+        "/W4",
+        "/WX",
+        "-fsanitize=undefined",
+        "-fsanitize-trap=undefined"
+      ]
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-kernel/src/lib.rs",
+      "src_blake3": "0a761fdde90dbd603dfa16098708eebad9781f2977c3e87297953a5dc318c6b6",
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ]
+    },
+    {
+      "name": "ref_oracle",
+      "src_path": "units/ref_oracle.py",
+      "src_blake3": "415cf270ffb7bb6a5beade56b28e8207f958dc55a6e3b4880b8d6827871d0900",
+      "flags": [
+        "PYTHONDONTWRITEBYTECODE=1"
+      ]
+    }
+  ],
+  "scope_disclaimer": "Structure-aware differential fuzzing, boundary checks, sanitizer runs, and coverage measurements verify finite engineering parity and memory safety across independent checker implementations; they prove nothing about open mathematical conjectures or zeros of L-functions.",
+  "paper_inputs": [
+    "Annenkov, Capriotti, Kraus, Sattler (2017/2023), Two-Level Type Theory and Applications (2LTT)",
+    "BLAKE3 cryptographic hash specification (2020-01-09)"
+  ],
+  "provenance": {
+    "tree_blake3": "898011557c79be222aa6a1e66828a64b633ecb19ab7c5d6d433fced2219eb55b"
+  }
+}

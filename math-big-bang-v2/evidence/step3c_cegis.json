@@ -1,0 +1,769 @@
+{
+  "artifacts": [
+    {
+      "bin_blake3": "295e3c5505771b8192efbcc47007642441eb8fdf0c62ebd62693e54f9975d846",
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_iw_semsig.hsaco",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "name": "bb3_iw_semsig_hsaco",
+      "src_blake3": "2e787af8f1ae943440e03813f6e9b602f5b0de75735c029c5180e9db7fb267fb",
+      "src_path": "kernels/bb3_iw_semsig.hip"
+    },
+    {
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "name": "checker_a_c99_o2",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "src_path": "check/siv3_check.c"
+    },
+    {
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "name": "checker_b_rust_release",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "src_path": "crates/siv3-cli/src/main.rs"
+    }
+  ],
+  "gpu_iw_semsig": {
+    "batch_size": 2048,
+    "chunk_invariance_exact": true,
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "eval_chunk_b4_blake3": "de45c7cfdd162964d262c04b7aef88d8493e0aab9208bd7c55cabc62c5b38d34",
+    "eval_cpu_blake3": "de45c7cfdd162964d262c04b7aef88d8493e0aab9208bd7c55cabc62c5b38d34",
+    "eval_duration_ns": 689300,
+    "eval_gpu_blake3": "de45c7cfdd162964d262c04b7aef88d8493e0aab9208bd7c55cabc62c5b38d34",
+    "false_collision_count": 0,
+    "full_valid_terms": 1792,
+    "gpu_cpu_replay_exact": true,
+    "hip_runtime_version": 60551382,
+    "overflow_terms_masked": 256,
+    "pair_cpu_blake3": "767450e21c9cd1552f4e531e4036a6eb9cc639d4f7f69f8fd1a0588f43296804",
+    "pair_gpu_blake3": "767450e21c9cd1552f4e531e4036a6eb9cc639d4f7f69f8fd1a0588f43296804",
+    "pair_records": [
+      {
+        "admitted": 1,
+        "agree_count": 64,
+        "common_valid_count": 64,
+        "disagree_count": 0,
+        "expected_admit": 1,
+        "fuel_limit": 128,
+        "id": 0,
+        "label": "true_rev_invol",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 1,
+        "agree_count": 64,
+        "common_valid_count": 64,
+        "disagree_count": 0,
+        "expected_admit": 1,
+        "fuel_limit": 128,
+        "id": 1,
+        "label": "true_rev_app",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 1,
+        "agree_count": 64,
+        "common_valid_count": 64,
+        "disagree_count": 0,
+        "expected_admit": 1,
+        "fuel_limit": 128,
+        "id": 2,
+        "label": "true_app_assoc",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 1,
+        "agree_count": 64,
+        "common_valid_count": 64,
+        "disagree_count": 0,
+        "expected_admit": 1,
+        "fuel_limit": 128,
+        "id": 3,
+        "label": "true_app_nil_r",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 1,
+        "agree_count": 64,
+        "common_valid_count": 64,
+        "disagree_count": 0,
+        "expected_admit": 1,
+        "fuel_limit": 128,
+        "id": 4,
+        "label": "true_len_rev",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 0,
+        "agree_count": 31,
+        "common_valid_count": 64,
+        "disagree_count": 33,
+        "expected_admit": 0,
+        "fuel_limit": 128,
+        "id": 5,
+        "label": "false_app_comm",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 0,
+        "agree_count": 42,
+        "common_valid_count": 64,
+        "disagree_count": 22,
+        "expected_admit": 0,
+        "fuel_limit": 128,
+        "id": 6,
+        "label": "false_rev_id",
+        "overflow_lhs": 0,
+        "overflow_rhs": 0,
+        "truncated_collision_blocked": false,
+        "valid_mask_lhs_hex": "ffffffffffffffff",
+        "valid_mask_rhs_hex": "ffffffffffffffff"
+      },
+      {
+        "admitted": 0,
+        "agree_count": 28,
+        "common_valid_count": 28,
+        "disagree_count": 0,
+        "expected_admit": 0,
+        "fuel_limit": 6,
+        "id": 7,
+        "label": "fuel_overflow_rev_vs_id_blocked",
+        "overflow_lhs": 36,
+        "overflow_rhs": 27,
+        "truncated_collision_blocked": true,
+        "valid_mask_lhs_hex": "84d3645d98892933",
+        "valid_mask_rhs_hex": "c6db665db88da977"
+      },
+      {
+        "admitted": 0,
+        "agree_count": 2,
+        "common_valid_count": 2,
+        "disagree_count": 0,
+        "expected_admit": 0,
+        "fuel_limit": 5,
+        "id": 8,
+        "label": "fuel_overflow_rev_app_unswapped_blocked",
+        "overflow_lhs": 59,
+        "overflow_rhs": 62,
+        "truncated_collision_blocked": true,
+        "valid_mask_lhs_hex": "0040040000080101",
+        "valid_mask_rhs_hex": "0000000000080001"
+      },
+      {
+        "admitted": 0,
+        "agree_count": 0,
+        "common_valid_count": 0,
+        "disagree_count": 0,
+        "expected_admit": 0,
+        "fuel_limit": 0,
+        "id": 9,
+        "label": "fuel_zero_total_overflow_blocked",
+        "overflow_lhs": 64,
+        "overflow_rhs": 64,
+        "truncated_collision_blocked": true,
+        "valid_mask_lhs_hex": "0000000000000000",
+        "valid_mask_rhs_hex": "0000000000000000"
+      }
+    ],
+    "raw_pair_bytes_len": 640,
+    "truncated_pairs_blocked": 3,
+    "vram_peak_bytes": 362496
+  },
+  "hsaco_audit": {
+    "hip_source_violations": 0,
+    "hsaco_blake3": "295e3c5505771b8192efbcc47007642441eb8fdf0c62ebd62693e54f9975d846",
+    "hsaco_isa_violations": 0,
+    "hsaco_path": "E:\\math-big-bang-v2\\hsaco\\bb3_iw_semsig.hsaco"
+  },
+  "im_co_cegis_slabs": {
+    "anti_vacuity": {
+      "IM-NEG-1": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_im_neg_1_bad_c0.slab",
+        "merkle_root": "2d6355bb8baeeb43a5a0a50cde655db9addb94a837db25dfde9326045c6ec49a",
+        "units": 1,
+        "nonce": "5ad59d642a833cf2b8164b7402f7dcaa",
+        "parity_ok": true,
+        "r_n": "9d89869fa901521b460eece12b3019d308e22af78c63f79897d0687c8c9fe3eb",
+        "sim_steps": 87,
+        "theorems": [
+          "anti_vac_im_neg_1_bad_c0"
+        ],
+        "vm_steps": 87,
+        "wall_ns": 84608600
+      },
+      "IM-NEG-2a": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_im_neg_2a_msb_on_lsb.slab",
+        "merkle_root": "634f170d7e7c78753845752b4d29e4d6b59847f8c1dde8e737fe7bd0ad53f017",
+        "units": 1,
+        "nonce": "e0fa5d6f7b005762d6a9f24a1075aa94",
+        "parity_ok": true,
+        "r_n": "08b08d95ade1f85665dced6e9da91986df9407866c65e9ccf5aac469a07e27b1",
+        "sim_steps": 164,
+        "theorems": [
+          "anti_vac_im_neg_2a_msb_on_lsb"
+        ],
+        "vm_steps": 164,
+        "wall_ns": 68912600
+      },
+      "IM-NEG-2b": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_im_neg_2b_lsb_on_msb.slab",
+        "merkle_root": "898791deace0f7b34ededfb9770148c57cabdd29bae5ac951c3e7ff4dbde290d",
+        "units": 1,
+        "nonce": "bbe95f281745340c0c389393c996c76e",
+        "parity_ok": true,
+        "r_n": "5a180d7f02e3750378394097276fa7bde40272db9670d78bdd6ea613b7f834c9",
+        "sim_steps": 164,
+        "theorems": [
+          "anti_vac_im_neg_2b_lsb_on_msb"
+        ],
+        "vm_steps": 164,
+        "wall_ns": 43302800
+      },
+      "IM-NEG-3": {
+        "byte_len": 16384,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_im_neg_3_wrapped_tail.slab",
+        "merkle_root": "ed62d2feb4c3bc682f40f9322b02b267abb295ce00ff0ebafa4213d1cea6f23b",
+        "units": 1,
+        "nonce": "9813a0b773cb4a6b93e4ea58be2b4b68",
+        "parity_ok": true,
+        "r_n": "39d98a3a3bc049fb286b6a844249a598f56655651507f9cdd3368f9c4bccb48e",
+        "sim_steps": 634,
+        "theorems": [
+          "anti_vac_im_neg_3_wrapped_tail"
+        ],
+        "vm_steps": 634,
+        "wall_ns": 44512400
+      },
+      "IM-NEG-4": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_im_neg_4_apartness_p2.slab",
+        "merkle_root": "32b6aff3accf68d9532bfa2c46ab63c8142fb3a7e84eb2275c1258b01a85c0db",
+        "units": 1,
+        "nonce": "7a396f5ab3a5d856fd3428dd57d40145",
+        "parity_ok": true,
+        "r_n": "907e6a23ee615264b09342fb61afef890f45187a4cfceb465ace0d2b56419cbf",
+        "sim_steps": 138,
+        "theorems": [
+          "anti_vac_im_neg_4_apartness_p2"
+        ],
+        "vm_steps": 138,
+        "wall_ns": 43619700
+      }
+    },
+    "positives": {
+      "pos_im_apartness_p3": {
+        "byte_len": 4096,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "pos_im_apartness_p3.slab",
+        "merkle_root": "fd1f58dd6f1f30d8e2fd983ff8bed704b3e3db04e862ac332ef746f2c0145b89",
+        "units": 2,
+        "nonce": "e04efb1d0ce39cae438d61076a7e85e1",
+        "parity_ok": true,
+        "r_n": "30b274628063803a57505a66f0518e455ac749289aa928105f986c14836a0e4f",
+        "sim_steps": 234,
+        "theorems": [
+          "im_apartness_p3_tight_ok",
+          "im_apartness_p6_prefix4_ok"
+        ],
+        "vm_steps": 234,
+        "wall_ns": 21443000
+      },
+      "pos_im_causal_combinator_bisim": {
+        "byte_len": 16384,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "pos_im_causal_combinator_bisim.slab",
+        "merkle_root": "51e1cd95afdb397f579b3f12cfd8b19fe20007d88a6fe961b74eadec60a7b30d",
+        "units": 4,
+        "nonce": "b6d733b40e6872f40555875f6a381bb9",
+        "parity_ok": true,
+        "r_n": "8efb6083623258dff894fd45ee68a1cd901abe57e58268f545142be57fe77359",
+        "theorems": [
+          "im_causal_alt_not_bisim",
+          "im_causal_map_not_invol_alt",
+          "im_causal_zip_xor_self_const",
+          "im_causal_zip_xor_alt_bisim"
+        ],
+        "vm_steps": 0,
+        "wall_ns": 212112800
+      },
+      "pos_im_coih_guarded": {
+        "byte_len": 8192,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "pos_im_coih_guarded.slab",
+        "merkle_root": "52fdfc49f1b4ec8e41573f14e0ba88e383f47368975daeffc1136255ac526e40",
+        "units": 1,
+        "nonce": "822f0a9cd026c71aa7ad345b2af72575",
+        "parity_ok": true,
+        "r_n": "d7e89c8ca68449ada8170a14e629f8ccb39f733ef107caeee8006175b3890772",
+        "sim_steps": 710,
+        "theorems": [
+          "im_coih_def_unfolded_guarded_ok"
+        ],
+        "vm_steps": 710,
+        "wall_ns": 20759300
+      },
+      "pos_im_lsb_2adic_carry_save": {
+        "byte_len": 20480,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "pos_im_lsb_2adic_carry_save.slab",
+        "merkle_root": "d4ef49d5a04d359eb029df8044d2474e7c2ed633db0ed7d4e6b69e8badaef70a",
+        "units": 4,
+        "nonce": "cee273e83b9728fa4d49d977181b0461",
+        "parity_ok": true,
+        "r_n": "1c962b7965c0711b74758067c5e99c510311d25b7e391a1bb413876c9321e617",
+        "sim_steps": 574,
+        "theorems": [
+          "im_lsb_2adic_neg1_all_k",
+          "im_lsb_carry_save_2x_shl1_all_k",
+          "im_lsb_2adic_neg1_frontier_ok",
+          "im_lsb_carry_save_2x_frontier_ok"
+        ],
+        "vm_steps": 574,
+        "wall_ns": 111308800
+      },
+      "pos_im_msb_signed_digit": {
+        "byte_len": 20480,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "pos_im_msb_signed_digit.slab",
+        "merkle_root": "96077d134fca0308a61599658cdb77fb924e0d1e15e83da76d66e8787fb935ef",
+        "units": 5,
+        "nonce": "3c872a9f3848764d1b295287d0a878ed",
+        "parity_ok": true,
+        "r_n": "6fc6ca929caeafd58a8adf23d39a6d11fc8fdca9e4fba82a2f1aa8222be75399",
+        "sim_steps": 726,
+        "theorems": [
+          "im_msb_01neg1_eq_0000_bounded",
+          "im_msb_0100_eq_0011_bounded",
+          "im_msb_zero_red_frontier_ok",
+          "im_msb_half_red_frontier_ok",
+          "im_msb_third_osc_frontier_ok"
+        ],
+        "vm_steps": 726,
+        "wall_ns": 115243100
+      }
+    }
+  },
+  "im_neg_regressions": [
+    {
+      "id": "IM-NEG-1",
+      "ref_reason": "c0_nonzero(1)",
+      "rejected": true,
+      "vm_r0": 0,
+      "vm_steps": 87
+    },
+    {
+      "id": "IM-NEG-2a",
+      "ref_reason": "msb_recurrence_fail(q=0,qn=1)",
+      "rejected": true,
+      "vm_r0": 0,
+      "vm_steps": 164
+    },
+    {
+      "id": "IM-NEG-2b",
+      "ref_reason": "lsb_recurrence_fail(q=0,qn=1)",
+      "rejected": true,
+      "vm_r0": 0,
+      "vm_steps": 164
+    },
+    {
+      "id": "IM-NEG-3",
+      "min_depth": 0,
+      "ref_reason": "unguarded_coih(depth=0)",
+      "rejected": true,
+      "vm_r0": 0,
+      "vm_steps": 634
+    },
+    {
+      "id": "IM-NEG-4",
+      "p2_P_k": -2,
+      "p2_vm_r0": 0,
+      "p2_vm_steps": 117,
+      "p3_P_k": 3,
+      "p3_vm_r0": 1,
+      "p3_vm_steps": 96,
+      "rejected": true
+    }
+  ],
+  "iw_cegis_slabs": {
+    "binnat": {
+      "anti_vac": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_iw_binnat_carry.slab",
+        "merkle_root": "8e3914f7b5bfc03105e546cd5bfd21e6a471014534f03f629a987aacc483d9da",
+        "units": 1,
+        "nonce": "1e3073455f7a334a00cacef5858963df",
+        "parity_ok": true,
+        "r_n": "39aeb354917cfeb94408ca6bcf6f099e7275fa89494e3b256b2717e2bb435d3f",
+        "theorems": [
+          "anti_vac_iw_binnat_carry"
+        ],
+        "vm_steps": 0,
+        "wall_ns": 72467700
+      },
+      "positive": {
+        "byte_len": 20480,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "iw_binnat_carry_laws.slab",
+        "merkle_root": "827576f86170a780a8bd2c97a9f986f3fd18f145c4a2e9ef60173bf560cf6fa9",
+        "units": 5,
+        "nonce": "4cc21d86aa7576500852ddf0f51369c5",
+        "parity_ok": true,
+        "r_n": "ff84e33daad1fe0ce118f4abc594ee1fd16deced78d24a22cb28e172a952854f",
+        "theorems": [
+          "iw_bn_to_nat_succ",
+          "iw_bn_to_nat_double",
+          "iw_bn_to_nat_add_carry",
+          "iw_bn_to_nat_add",
+          "iw_bn_add_assoc_nat"
+        ],
+        "vm_steps": 0,
+        "wall_ns": 315813400
+      }
+    },
+    "listb": {
+      "anti_vac": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "anti_vac_iw_listb_noncomm.slab",
+        "merkle_root": "d87c0537d62e33b5d44391c97840c01b05b67d75bf354c014f5ea1fbb337f111",
+        "units": 1,
+        "nonce": "fad788aac8c9714b3d2d70e77d065ede",
+        "parity_ok": true,
+        "r_n": "b76392d53202f137f24210e8f8c9ee63e839f7d372666e7d9a9e5383e6bd8cb9",
+        "theorems": [
+          "anti_vac_iw_listb_noncomm"
+        ],
+        "vm_steps": 0,
+        "wall_ns": 74720600
+      },
+      "positive": {
+        "byte_len": 12288,
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "file": "iw_listb_inductive_laws.slab",
+        "merkle_root": "1146a58d17c4392843f9208f2417784aeca453d916f447cd8551d939440538c8",
+        "units": 6,
+        "nonce": "152aecaa1337876d3a62fb2aa5af0130",
+        "parity_ok": true,
+        "r_n": "91cc7a185fa6a3b6d075ad6c5622a239a08bbf18c7e10b75bf8021a3977c682b",
+        "theorems": [
+          "iw_list_app_nil_r",
+          "iw_list_app_assoc",
+          "iw_list_rev_app",
+          "iw_list_rev_invol",
+          "iw_list_len_app",
+          "iw_list_len_rev"
+        ],
+        "vm_steps": 0,
+        "wall_ns": 159649500
+      }
+    },
+    "semsig_witness": {
+      "byte_len": 4096,
+      "ccx_a": "0xff",
+      "ccx_b": "0xff00",
+      "data_words": 74,
+      "file": "iw_cegis_semsig_witness.slab",
+      "merkle_root": "f7235adad4f0a8a2b97a6a281a518ccef8a6c7102562fac1809ba831156aec72",
+      "units": 1,
+      "nonce": "19e6935dfd15b0fea6299568986c2d38",
+      "parity_ok": true,
+      "prog_words": 86,
+      "r_n": "e4788d479c1d267d3e5169df226624044540d4418e409e3eeec539937166f1cc",
+      "sim_steps": 3329,
+      "vm_steps": 3329,
+      "wall_ns": 20455600
+    },
+    "vec_fording_hedberg": {
+      "byte_len": 16384,
+      "ccx_a": "0xff",
+      "ccx_b": "0xff00",
+      "file": "iw_vec_fording_hedberg.slab",
+      "merkle_root": "c48a9a8d692b9d4de202301da8c8a6b80a3fd20d79c3fd6ca35dceb54a098c11",
+      "units": 5,
+      "nonce": "c3a4ba17a87f1f6ac2d245cde1707611",
+      "parity_ok": true,
+      "r_n": "ca4e0d3b3b43b854b898fcc5cf3dc2ec66dbced1b7f31c7c7d54fedc73c71fd7",
+      "theorems": [
+        "hedberg_nat_uip",
+        "iw_vec_fording_len_eq",
+        "iw_vec_fording_head_vcons",
+        "hedberg_vec_uip_transport",
+        "iw_vec_fording_tail_vcons"
+      ],
+      "vm_steps": 0,
+      "wall_ns": 221176800
+    }
+  },
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "oracle_summary": {
+    "anti_vacuity_proofs_total": 7,
+    "anti_vacuity_proofs_verified": 7,
+    "im_neg_cases": 5,
+    "live_silvm_exploit_probes_passed": 13,
+    "live_silvm_exploit_probes_total": 13,
+    "mutants_killed": 2,
+    "mutants_tested": 2,
+    "positive_slabs_passed": 9,
+    "positive_slabs_total": 9,
+    "raw_redecode_checked": 14,
+    "receipt_path": "evidence/oracle_3c_cegis.json",
+    "stdout": "[oracle_3c_cegis] verdict=PASS pos=9/9 anti_vac=7/7 dead_slices=0 redecoded=14 probes=13/13 tamper=2/2 mutants=2/2",
+    "tamper_cases_rejected": 2,
+    "tamper_cases_total": 2,
+    "total_dead_word_slices": 0,
+    "total_unreferenced_arena_words": 0,
+    "verdict": "PASS"
+  },
+  "paper_inputs": [
+    {
+      "citation": "M. Hedberg (1998), A coherence theorem for Martin-Loef's type theory, J. Funct. Program. 8(4), 413-436",
+      "id": "HEDBERG-1998"
+    },
+    {
+      "citation": "C. McBride (1999), Dependently Typed Functional Programs and their Proofs (Fording for indexed inductive families), PhD Thesis, Univ. of Edinburgh",
+      "id": "MCBRIDE-1999"
+    },
+    {
+      "citation": "A. Bundy, A. Stevens, F. van Harmelen, A. Ireland, A. Smaill (1993), Rippling: A heuristic for guiding inductive proofs, Artif. Intell. 62(2), 185-253",
+      "id": "BUNDY-1993"
+    },
+    {
+      "citation": "D. Pous (2016), Coinduction All the Way Up, LICS 2016, 307-316 (replaced by strictly predicative Nat-iterated Module-A causal combinators; no impredicative join used)",
+      "id": "POUS-2016"
+    },
+    {
+      "citation": "A. Avizienis (1961), Signed-digit number representations for fast parallel arithmetic, IRE Trans. Electron. Comput. EC-10(3), 389-400",
+      "id": "AVIZIENIS-1961"
+    },
+    {
+      "citation": "J. R. B. Cockett (2001), Deforestation, program transformation, and cut-elimination (MSB/LSB stream transducers and signed-digit apartness threshold |P_k| >= 3)",
+      "id": "COCKETT-2001"
+    }
+  ],
+  "phase": "3c",
+  "rippling_speculation": {
+    "anti_unifier": "rev(app(?u0, ?u1))",
+    "anti_unifier_bindings": 2,
+    "candidates_screened": 13,
+    "discovered": [
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 1,
+        "lhs": "rev(app(?x, ?y))",
+        "name": "list_rev_app",
+        "rhs": "app(rev(?y), rev(?x))",
+        "speculation_depth": 1
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 1,
+        "lhs": "app(?x, nil)",
+        "name": "list_app_nil_r",
+        "rhs": "?x",
+        "speculation_depth": 2
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 1,
+        "lhs": "app(app(?x, ?y), ?z)",
+        "name": "list_app_assoc",
+        "rhs": "app(?x, app(?y, ?z))",
+        "speculation_depth": 2
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 1,
+        "lhs": "rev(rev(?x))",
+        "name": "list_rev_invol",
+        "rhs": "?x",
+        "speculation_depth": 3
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 1,
+        "lhs": "len(rev(?x))",
+        "name": "list_len_rev",
+        "rhs": "len(?x)",
+        "speculation_depth": 2
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 2,
+        "lhs": "bn_add(?x, bz)",
+        "name": "bn_add_zero_r",
+        "rhs": "?x",
+        "speculation_depth": 1
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 2,
+        "lhs": "bn_double(?x)",
+        "name": "bn_double_eq_add_self",
+        "rhs": "bn_add(?x, ?x)",
+        "speculation_depth": 1
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 2,
+        "lhs": "bn_add(?x, bn_succ(?y))",
+        "name": "bn_add_succ_r",
+        "rhs": "bn_succ(bn_add(?x, ?y))",
+        "speculation_depth": 2
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 2,
+        "lhs": "bn_add(bn_add(?x, ?y), ?z)",
+        "name": "bn_add_assoc",
+        "rhs": "bn_add(?x, bn_add(?y, ?z))",
+        "speculation_depth": 2
+      },
+      {
+        "admitted": true,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 0,
+        "family_id": 2,
+        "lhs": "toNat(bn_add(bn_add(?x, ?y), ?z))",
+        "name": "bn_add_assoc_nat",
+        "rhs": "toNat(bn_add(?x, bn_add(?y, ?z)))",
+        "speculation_depth": 3
+      }
+    ],
+    "false_generalizations_rejected_count": 3,
+    "initially_blocked": true,
+    "lemmas_discovered_count": 10,
+    "max_speculation_depth": 3,
+    "rejected": [
+      {
+        "admitted": false,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 33,
+        "family_id": 1,
+        "lhs": "rev(app(?x, ?y))",
+        "name": "bad_rev_app_unswapped",
+        "rhs": "app(rev(?x), rev(?y))",
+        "speculation_depth": 1
+      },
+      {
+        "admitted": false,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 33,
+        "family_id": 1,
+        "lhs": "app(?x, ?y)",
+        "name": "bad_app_comm",
+        "rhs": "app(?y, ?x)",
+        "speculation_depth": 1
+      },
+      {
+        "admitted": false,
+        "common_valid_witnesses": 64,
+        "disagree_witnesses": 57,
+        "family_id": 2,
+        "lhs": "bn_add(?x, ?x)",
+        "name": "bad_bn_add_idemp",
+        "rhs": "?x",
+        "speculation_depth": 1
+      }
+    ],
+    "rippling_unblocked_and_closed": true
+  },
+  "schema_version": "step3c_cegis.v1",
+  "scope_disclaimer": "Phase 3C Wave 2 certified engineering receipt for IW-CEGIS-EG inductive dominoes and predicative IM-CO-CEGIS coinductive bisimulation. GPU 64-witness IW-SemSig evaluation screens candidate equations only and never certifies universal claims. Every universal inductive law, Forded/Hedberg UIP theorem, predicative causal combinator bisimulation, MSB/LSB lag-invariant bisimulation, unfolded-DEF COIH guard, signed-digit apartness witness, and IM-NEG-1..4 anti-vacuity refutation is certified strictly by Ring-2 opposite-CCX siv3_check_gcc_o2.exe == siv3.exe parity at axiom_mask = 0x0000, caps = 0. This artifact does NOT claim a proof of RH or any open millennium problem.",
+  "slab_export_dir": "E:\\math-big-bang-v2\\phase3c_cegis",
+  "suite": "tests/test_3c_cegis.py",
+  "total_duration_ns": 46208567700,
+  "track": "IW_CEGIS_EG_and_IM_CO_CEGIS",
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "verdict": "PASS"
+}

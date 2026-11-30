@@ -1,0 +1,1585 @@
+{
+  "anti_vacuity_proofs": [
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_iw_listb_noncomm.slab",
+      "merkle_root": "d87c0537d62e33b5d44391c97840c01b05b67d75bf354c014f5ea1fbb337f111",
+      "passed": true,
+      "r_n": "92e9d25de9907ff97761ffd606fedd2f0fcd556377f033fc37f4c7f6329c69f5",
+      "tag": "pure_mod_a_pi_empty"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_iw_binnat_carry.slab",
+      "merkle_root": "8e3914f7b5bfc03105e546cd5bfd21e6a471014534f03f629a987aacc483d9da",
+      "passed": true,
+      "r_n": "2f9ab64ff72bf2087df962db044a7bdb0e22176d7136de1ff48aa9dee3a03da5",
+      "tag": "pure_mod_a_pi_empty"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_im_neg_1_bad_c0.slab",
+      "merkle_root": "2d6355bb8baeeb43a5a0a50cde655db9addb94a837db25dfde9326045c6ec49a",
+      "passed": true,
+      "r_n": "5eae8ee2082fdca82eacdff2da0b12ee739ecf6ef52a78d9550f98e9d64f68e8",
+      "tag": "IM-NEG-1"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_im_neg_2a_msb_on_lsb.slab",
+      "merkle_root": "634f170d7e7c78753845752b4d29e4d6b59847f8c1dde8e737fe7bd0ad53f017",
+      "passed": true,
+      "r_n": "b0beae08b04296fca080a519fea8d3436f6701ab0ad48fcea45b8c791bafda40",
+      "tag": "IM-NEG-2a"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_im_neg_2b_lsb_on_msb.slab",
+      "merkle_root": "898791deace0f7b34ededfb9770148c57cabdd29bae5ac951c3e7ff4dbde290d",
+      "passed": true,
+      "r_n": "1b6744ebcd373f7b0ec8c85d915384ac405b209dd4a5e743c3804d94c81243f3",
+      "tag": "IM-NEG-2b"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_im_neg_3_wrapped_tail.slab",
+      "merkle_root": "ed62d2feb4c3bc682f40f9322b02b267abb295ce00ff0ebafa4213d1cea6f23b",
+      "passed": true,
+      "r_n": "a08354c092cc95b9e6a9589033cb3eb3e22563052be8d1ec5be539ea32b73ceb",
+      "tag": "IM-NEG-3"
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "file": "anti_vac_im_neg_4_apartness_p2.slab",
+      "merkle_root": "32b6aff3accf68d9532bfa2c46ab63c8142fb3a7e84eb2275c1258b01a85c0db",
+      "passed": true,
+      "r_n": "257a9393d85cd6ba0595a15245315198e6d87bddf896b0399ecda622cc1e7568",
+      "tag": "IM-NEG-4"
+    }
+  ],
+  "anti_vacuity_slabs": [
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [],
+      "file": "anti_vac_iw_listb_noncomm.slab",
+      "is_anti_vac": true,
+      "merkle_root": "d87c0537d62e33b5d44391c97840c01b05b67d75bf354c014f5ea1fbb337f111",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "e272477e3b4ace10329325bab48fc90f",
+        "ok": true,
+        "r_n": "92e9d25de9907ff97761ffd606fedd2f0fcd556377f033fc37f4c7f6329c69f5",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 92e9d25de9907ff97761ffd606fedd2f0fcd556377f033fc37f4c7f6329c69f5 1 0",
+        "stdout_b": "OK 92e9d25de9907ff97761ffd606fedd2f0fcd556377f033fc37f4c7f6329c69f5 1 0",
+        "vm_steps": 0,
+        "wall_ns": 64771400
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 9,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "pure_mod_a_pi_empty",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [],
+      "file": "anti_vac_iw_binnat_carry.slab",
+      "is_anti_vac": true,
+      "merkle_root": "8e3914f7b5bfc03105e546cd5bfd21e6a471014534f03f629a987aacc483d9da",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "4709e4275b42e793e4ee6a3021dc2589",
+        "ok": true,
+        "r_n": "2f9ab64ff72bf2087df962db044a7bdb0e22176d7136de1ff48aa9dee3a03da5",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 2f9ab64ff72bf2087df962db044a7bdb0e22176d7136de1ff48aa9dee3a03da5 1 0",
+        "stdout_b": "OK 2f9ab64ff72bf2087df962db044a7bdb0e22176d7136de1ff48aa9dee3a03da5 1 0",
+        "vm_steps": 0,
+        "wall_ns": 69687100
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 20,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "pure_mod_a_pi_empty",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "c_0": 1,
+            "mode": 0,
+            "reason": "bad_c0_nonzero(c_0=1)",
+            "valid": false
+          },
+          "expected_r0": 0,
+          "magic": "IMBISIM1",
+          "item_idx": 0,
+          "vm_r0": 0,
+          "vm_status": 1,
+          "vm_steps": 87
+        }
+      ],
+      "file": "anti_vac_im_neg_1_bad_c0.slab",
+      "is_anti_vac": true,
+      "merkle_root": "2d6355bb8baeeb43a5a0a50cde655db9addb94a837db25dfde9326045c6ec49a",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "3957203eb0b2a8b0fb6c772f31dc689f",
+        "ok": true,
+        "r_n": "5eae8ee2082fdca82eacdff2da0b12ee739ecf6ef52a78d9550f98e9d64f68e8",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 5eae8ee2082fdca82eacdff2da0b12ee739ecf6ef52a78d9550f98e9d64f68e8 1 87",
+        "stdout_b": "OK 5eae8ee2082fdca82eacdff2da0b12ee739ecf6ef52a78d9550f98e9d64f68e8 1 87",
+        "vm_steps": 87,
+        "wall_ns": 46069100
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 3,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "IM-NEG-1",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "mode": 0,
+            "reason": "msb_recurrence_mismatch(t=0,c_next=1,expected=2)",
+            "valid": false
+          },
+          "expected_r0": 0,
+          "magic": "IMBISIM1",
+          "item_idx": 0,
+          "vm_r0": 0,
+          "vm_status": 1,
+          "vm_steps": 164
+        }
+      ],
+      "file": "anti_vac_im_neg_2a_msb_on_lsb.slab",
+      "is_anti_vac": true,
+      "merkle_root": "634f170d7e7c78753845752b4d29e4d6b59847f8c1dde8e737fe7bd0ad53f017",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "7107d37c4b527db5d8abd89b5fa17f2e",
+        "ok": true,
+        "r_n": "b0beae08b04296fca080a519fea8d3436f6701ab0ad48fcea45b8c791bafda40",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK b0beae08b04296fca080a519fea8d3436f6701ab0ad48fcea45b8c791bafda40 1 164",
+        "stdout_b": "OK b0beae08b04296fca080a519fea8d3436f6701ab0ad48fcea45b8c791bafda40 1 164",
+        "vm_steps": 164,
+        "wall_ns": 42210000
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 3,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "IM-NEG-2a",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "mode": 1,
+            "reason": "lsb_recurrence_mismatch(t=0,lhs=1,rhs=2)",
+            "valid": false
+          },
+          "expected_r0": 0,
+          "magic": "IMBISIM1",
+          "item_idx": 0,
+          "vm_r0": 0,
+          "vm_status": 1,
+          "vm_steps": 164
+        }
+      ],
+      "file": "anti_vac_im_neg_2b_lsb_on_msb.slab",
+      "is_anti_vac": true,
+      "merkle_root": "898791deace0f7b34ededfb9770148c57cabdd29bae5ac951c3e7ff4dbde290d",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "39486059f6f5f01940eb112220e4bc8d",
+        "ok": true,
+        "r_n": "1b6744ebcd373f7b0ec8c85d915384ac405b209dd4a5e743c3804d94c81243f3",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 1b6744ebcd373f7b0ec8c85d915384ac405b209dd4a5e743c3804d94c81243f3 1 164",
+        "stdout_b": "OK 1b6744ebcd373f7b0ec8c85d915384ac405b209dd4a5e743c3804d94c81243f3 1 164",
+        "vm_steps": 164,
+        "wall_ns": 41535500
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 3,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "IM-NEG-2b",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 16384,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "min_coih_depth": 0,
+            "reason": "coih_unguarded_depth_lt_1(min_depth=0)",
+            "valid": false
+          },
+          "expected_r0": 0,
+          "magic": "IMCOIH31",
+          "item_idx": 0,
+          "vm_r0": 0,
+          "vm_status": 1,
+          "vm_steps": 634
+        }
+      ],
+      "file": "anti_vac_im_neg_3_wrapped_tail.slab",
+      "is_anti_vac": true,
+      "merkle_root": "ed62d2feb4c3bc682f40f9322b02b267abb295ce00ff0ebafa4213d1cea6f23b",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "634778bdafee021c1984f3182f4e9a50",
+        "ok": true,
+        "r_n": "a08354c092cc95b9e6a9589033cb3eb3e22563052be8d1ec5be539ea32b73ceb",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK a08354c092cc95b9e6a9589033cb3eb3e22563052be8d1ec5be539ea32b73ceb 1 634",
+        "stdout_b": "OK a08354c092cc95b9e6a9589033cb3eb3e22563052be8d1ec5be539ea32b73ceb 1 634",
+        "vm_steps": 634,
+        "wall_ns": 41384000
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 3,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "IM-NEG-3",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "P_k": 2,
+            "abs_P_k": 2,
+            "k": 4,
+            "reason": "apartness_threshold_not_met(P_k=2,abs_P_k=2,required>=3)",
+            "valid": false
+          },
+          "expected_r0": 0,
+          "magic": "IMAPR31",
+          "item_idx": 0,
+          "vm_r0": 0,
+          "vm_status": 1,
+          "vm_steps": 138
+        }
+      ],
+      "file": "anti_vac_im_neg_4_apartness_p2.slab",
+      "is_anti_vac": true,
+      "merkle_root": "32b6aff3accf68d9532bfa2c46ab63c8142fb3a7e84eb2275c1258b01a85c0db",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": true,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "4690f25402694562992715fbeb08abef",
+        "ok": true,
+        "r_n": "257a9393d85cd6ba0595a15245315198e6d87bddf896b0399ecda622cc1e7568",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 257a9393d85cd6ba0595a15245315198e6d87bddf896b0399ecda622cc1e7568 1 138",
+        "stdout_b": "OK 257a9393d85cd6ba0595a15245315198e6d87bddf896b0399ecda622cc1e7568 1 138",
+        "vm_steps": 138,
+        "wall_ns": 42031400
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 3,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "IM-NEG-4",
+      "vm_replay_ok": true
+    }
+  ],
+  "live_silvm_exploit_probes": {
+    "all_passed": true,
+    "probes_passed": 13,
+    "probes_total": 13,
+    "results": [
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-01-IM-NEG-1-bad-c0",
+        "r0": 0,
+        "status": 1,
+        "steps": 87
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-02-IM-NEG-2a-msb-on-lsb",
+        "r0": 0,
+        "status": 1,
+        "steps": 164
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-03-IM-NEG-2b-lsb-on-msb",
+        "r0": 0,
+        "status": 1,
+        "steps": 164
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-04-IMBISIM-carry-overflow",
+        "r0": 0,
+        "status": 1,
+        "steps": 110
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-05-IMBISIM-dead-end-state",
+        "r0": 0,
+        "status": 1,
+        "steps": 189
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-06-IMBISIM-frontier-gt-64",
+        "r0": 0,
+        "status": 1,
+        "steps": 60
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-07-IM-NEG-3-def-wrapped-tail-2hop",
+        "r0": 0,
+        "status": 1,
+        "steps": 589
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-08-IMCOIH-cyclic-def",
+        "r0": 0,
+        "status": 1,
+        "steps": 167
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-09-IM-NEG-4-apartness-p2-a",
+        "r0": 0,
+        "status": 1,
+        "steps": 117
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-10-IM-NEG-4-apartness-p2-b",
+        "r0": 0,
+        "status": 1,
+        "steps": 138
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-11-IMAPR-invalid-digit-2",
+        "r0": 0,
+        "status": 1,
+        "steps": 58
+      },
+      {
+        "expected_r0": 1,
+        "passed": true,
+        "probe_id": "PROBE-12-IMAPR-tight-p3-accept",
+        "r0": 1,
+        "status": 1,
+        "steps": 96
+      },
+      {
+        "expected_r0": 0,
+        "passed": true,
+        "probe_id": "PROBE-13-IWSEMSIG-forged-fuel-overflow-admit",
+        "r0": 0,
+        "status": 1,
+        "steps": 270
+      }
+    ]
+  },
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "paper_inputs": [
+    {
+      "citation": "M. Hedberg (1998), A coherence theorem for Martin-Loef's type theory, J. Funct. Program. 8(4), 413-436",
+      "id": "HEDBERG-1998"
+    },
+    {
+      "citation": "C. McBride (1999), Dependently Typed Functional Programs and their Proofs (Fording for indexed inductive families), PhD Thesis, Univ. of Edinburgh",
+      "id": "MCBRIDE-1999"
+    },
+    {
+      "citation": "A. Bundy, A. Stevens, F. van Harmelen, A. Ireland, A. Smaill (1993), Rippling: A heuristic for guiding inductive proofs, Artif. Intell. 62(2), 185-253",
+      "id": "BUNDY-1993"
+    },
+    {
+      "citation": "D. Pous (2016), Coinduction All the Way Up, LICS 2016, 307-316 (replaced here by strictly predicative Nat-iterated Module-A causal combinators; no impredicative join used)",
+      "id": "POUS-2016"
+    },
+    {
+      "citation": "A. Avizienis (1961), Signed-digit number representations for fast parallel arithmetic, IRE Trans. Electron. Comput. EC-10(3), 389-400",
+      "id": "AVIZIENIS-1961"
+    },
+    {
+      "citation": "J. R. B. Cockett (2001), Deforestation, program transformation, and cut-elimination (MSB/LSB stream transducers and signed-digit apartness threshold |P_k| >= 3)",
+      "id": "COCKETT-2001"
+    }
+  ],
+  "phase": "3c",
+  "positive_slabs": [
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 12288,
+      "decoded_slices": [],
+      "file": "iw_listb_inductive_laws.slab",
+      "is_anti_vac": false,
+      "merkle_root": "1146a58d17c4392843f9208f2417784aeca453d916f447cd8551d939440538c8",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 4
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 5
+        }
+      ],
+      "item_count": 6,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 6,
+        "nonce": "6cb527f4cd675920d4751042d6bb94a6",
+        "ok": true,
+        "r_n": "1c589f2eb29f9cc4837c9d50959f5f30568094d79eeb41dc1115ec9cf56c9463",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 1c589f2eb29f9cc4837c9d50959f5f30568094d79eeb41dc1115ec9cf56c9463 6 0",
+        "stdout_b": "OK 1c589f2eb29f9cc4837c9d50959f5f30568094d79eeb41dc1115ec9cf56c9463 6 0",
+        "vm_steps": 0,
+        "wall_ns": 132092900
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 17,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 20480,
+      "decoded_slices": [],
+      "file": "iw_binnat_carry_laws.slab",
+      "is_anti_vac": false,
+      "merkle_root": "827576f86170a780a8bd2c97a9f986f3fd18f145c4a2e9ef60173bf560cf6fa9",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 4
+        }
+      ],
+      "item_count": 5,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 5,
+        "nonce": "9615744acbe57a0db3a0ac667d06bbed",
+        "ok": true,
+        "r_n": "4c7c1c4d934fbb14560ff59ffbe3f8defa831dafc0b11c50a0dfa47ce81961d4",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 4c7c1c4d934fbb14560ff59ffbe3f8defa831dafc0b11c50a0dfa47ce81961d4 5 0",
+        "stdout_b": "OK 4c7c1c4d934fbb14560ff59ffbe3f8defa831dafc0b11c50a0dfa47ce81961d4 5 0",
+        "vm_steps": 0,
+        "wall_ns": 268862500
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 27,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 16384,
+      "decoded_slices": [],
+      "file": "iw_vec_fording_hedberg.slab",
+      "is_anti_vac": false,
+      "merkle_root": "c48a9a8d692b9d4de202301da8c8a6b80a3fd20d79c3fd6ca35dceb54a098c11",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 4
+        }
+      ],
+      "item_count": 5,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 5,
+        "nonce": "212ae747925f6cc47fe3e46109801a5e",
+        "ok": true,
+        "r_n": "ea42738f9d8511ea9aaf2c45a62d7fd8b70964db8786190eccab59f9b13637ea",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK ea42738f9d8511ea9aaf2c45a62d7fd8b70964db8786190eccab59f9b13637ea 5 0",
+        "stdout_b": "OK ea42738f9d8511ea9aaf2c45a62d7fd8b70964db8786190eccab59f9b13637ea 5 0",
+        "vm_steps": 0,
+        "wall_ns": 202077700
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 24,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 4096,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "admitted": 5,
+            "disagreed_blocked": 2,
+            "family_id": 1,
+            "num_pairs": 10,
+            "reason": "ok",
+            "truncated_blocked": 3,
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IWSEMSIG",
+          "item_idx": 0,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 3329
+        }
+      ],
+      "file": "iw_cegis_semsig_witness.slab",
+      "is_anti_vac": false,
+      "merkle_root": "f7235adad4f0a8a2b97a6a281a518ccef8a6c7102562fac1809ba831156aec72",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "8d2ee9b91a84a36550c5728d5ba22bd3",
+        "ok": true,
+        "r_n": "b5b8adbe95499b3aebe9d2a54a54af64db6caead3b3f6c7b2129ff0f64669f15",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK b5b8adbe95499b3aebe9d2a54a54af64db6caead3b3f6c7b2129ff0f64669f15 1 3329",
+        "stdout_b": "OK b5b8adbe95499b3aebe9d2a54a54af64db6caead3b3f6c7b2129ff0f64669f15 1 3329",
+        "vm_steps": 3329,
+        "wall_ns": 20077500
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 0,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 20480,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "B": 1,
+            "c_0": 0,
+            "carries": [
+              0,
+              1
+            ],
+            "mode": 0,
+            "mode_name": "MSB",
+            "n_states": 2,
+            "n_trans": 2,
+            "r": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMBISIM1",
+          "item_idx": 2,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 242
+        },
+        {
+          "decoded": {
+            "B": 1,
+            "c_0": 0,
+            "carries": [
+              0,
+              1
+            ],
+            "mode": 0,
+            "mode_name": "MSB",
+            "n_states": 2,
+            "n_trans": 2,
+            "r": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMBISIM1",
+          "item_idx": 3,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 242
+        },
+        {
+          "decoded": {
+            "B": 1,
+            "c_0": 0,
+            "carries": [
+              0,
+              1
+            ],
+            "mode": 0,
+            "mode_name": "MSB",
+            "n_states": 2,
+            "n_trans": 2,
+            "r": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMBISIM1",
+          "item_idx": 4,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 242
+        }
+      ],
+      "file": "pos_im_msb_signed_digit.slab",
+      "is_anti_vac": false,
+      "merkle_root": "96077d134fca0308a61599658cdb77fb924e0d1e15e83da76d66e8787fb935ef",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 4
+        }
+      ],
+      "item_count": 5,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 5,
+        "nonce": "c807099ba513939fcf9a725f58fcd558",
+        "ok": true,
+        "r_n": "65210e2f5679e582c1bf5382c606a1456a629a813781a8eeeecb9b5e619bacad",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 65210e2f5679e582c1bf5382c606a1456a629a813781a8eeeecb9b5e619bacad 5 726",
+        "stdout_b": "OK 65210e2f5679e582c1bf5382c606a1456a629a813781a8eeeecb9b5e619bacad 5 726",
+        "vm_steps": 726,
+        "wall_ns": 108044000
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 29,
+        "reachable_word_slices": 5,
+        "total_word_slices": 5,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 20480,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "B": 1,
+            "c_0": 0,
+            "carries": [
+              0,
+              1
+            ],
+            "mode": 1,
+            "mode_name": "LSB",
+            "n_states": 2,
+            "n_trans": 2,
+            "r": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMBISIM1",
+          "item_idx": 2,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 240
+        },
+        {
+          "decoded": {
+            "B": 1,
+            "c_0": 0,
+            "carries": [
+              0,
+              1
+            ],
+            "mode": 1,
+            "mode_name": "LSB",
+            "n_states": 2,
+            "n_trans": 4,
+            "r": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMBISIM1",
+          "item_idx": 3,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 334
+        }
+      ],
+      "file": "pos_im_lsb_2adic_carry_save.slab",
+      "is_anti_vac": false,
+      "merkle_root": "d4ef49d5a04d359eb029df8044d2474e7c2ed633db0ed7d4e6b69e8badaef70a",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        }
+      ],
+      "item_count": 4,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 4,
+        "nonce": "8d028086792abcc7f77e7ef7b15e9456",
+        "ok": true,
+        "r_n": "6ecce4324f8b07a148bfe1679a6833faeaabdb55d3a121b7c97fff2e071c65ed",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 6ecce4324f8b07a148bfe1679a6833faeaabdb55d3a121b7c97fff2e071c65ed 4 574",
+        "stdout_b": "OK 6ecce4324f8b07a148bfe1679a6833faeaabdb55d3a121b7c97fff2e071c65ed 4 574",
+        "vm_steps": 574,
+        "wall_ns": 92974800
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 22,
+        "reachable_word_slices": 4,
+        "total_word_slices": 4,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 16384,
+      "decoded_slices": [],
+      "file": "pos_im_causal_combinator_bisim.slab",
+      "is_anti_vac": false,
+      "merkle_root": "51e1cd95afdb397f579b3f12cfd8b19fe20007d88a6fe961b74eadec60a7b30d",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 2
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 3
+        }
+      ],
+      "item_count": 4,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 4,
+        "nonce": "2dd1e1fed1cfaca476dda25d0ff0b54f",
+        "ok": true,
+        "r_n": "840886883d6a40d4faedd75a21ef243ae643ff93857a03d1cf7996d08eed9d66",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 840886883d6a40d4faedd75a21ef243ae643ff93857a03d1cf7996d08eed9d66 4 0",
+        "stdout_b": "OK 840886883d6a40d4faedd75a21ef243ae643ff93857a03d1cf7996d08eed9d66 4 0",
+        "vm_steps": 0,
+        "wall_ns": 214191200
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 26,
+        "reachable_word_slices": 0,
+        "total_word_slices": 0,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 8192,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "min_coih_depth": 1,
+            "num_defs": 2,
+            "num_nodes": 9,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMCOIH31",
+          "item_idx": 0,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 710
+        }
+      ],
+      "file": "pos_im_coih_guarded.slab",
+      "is_anti_vac": false,
+      "merkle_root": "52fdfc49f1b4ec8e41573f14e0ba88e383f47368975daeffc1136255ac526e40",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        }
+      ],
+      "item_count": 1,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 1,
+        "nonce": "0422c049495be1cee6398f5be84fe25e",
+        "ok": true,
+        "r_n": "86f45919d7fb6a5dd556547ea2f4c0df52cd3e65e88ffe8d0d14cd55d5d57859",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 86f45919d7fb6a5dd556547ea2f4c0df52cd3e65e88ffe8d0d14cd55d5d57859 1 710",
+        "stdout_b": "OK 86f45919d7fb6a5dd556547ea2f4c0df52cd3e65e88ffe8d0d14cd55d5d57859 1 710",
+        "vm_steps": 710,
+        "wall_ns": 21114200
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 0,
+        "reachable_word_slices": 3,
+        "total_word_slices": 3,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    },
+    {
+      "all_syntactic_pi_to_empty": true,
+      "all_zero_axioms": true,
+      "all_zero_caps": true,
+      "any_dummy_reflexive_idf": false,
+      "any_outer_pi_domain": false,
+      "byte_len": 4096,
+      "decoded_slices": [
+        {
+          "decoded": {
+            "P_k": 3,
+            "abs_P_k": 3,
+            "k": 2,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMAPR31",
+          "item_idx": 0,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 96
+        },
+        {
+          "decoded": {
+            "P_k": -6,
+            "abs_P_k": 6,
+            "k": 4,
+            "reason": "ok",
+            "valid": true
+          },
+          "expected_r0": 1,
+          "magic": "IMAPR31",
+          "item_idx": 1,
+          "vm_r0": 1,
+          "vm_status": 1,
+          "vm_steps": 138
+        }
+      ],
+      "file": "pos_im_apartness_p3.slab",
+      "is_anti_vac": false,
+      "merkle_root": "fd1f58dd6f1f30d8e2fd983ff8bed704b3e3db04e862ac332ef746f2c0145b89",
+      "item_checks": [
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 0
+        },
+        {
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_outer_pi_domain": false,
+          "is_dummy_reflexive_idf": false,
+          "is_syntactic_pi_to_empty": false,
+          "kind": 0,
+          "item_idx": 1
+        }
+      ],
+      "item_count": 2,
+      "parity": {
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "units": 2,
+        "nonce": "559e4d07bab80d7ff84e40abaed82e45",
+        "ok": true,
+        "r_n": "6623c082dba08b8da7ca57393571845b911af50423d6ba9dd015d5fd582b9406",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stderr_a": "",
+        "stderr_b": "",
+        "stdout_a": "OK 6623c082dba08b8da7ca57393571845b911af50423d6ba9dd015d5fd582b9406 2 234",
+        "stdout_b": "OK 6623c082dba08b8da7ca57393571845b911af50423d6ba9dd015d5fd582b9406 2 234",
+        "vm_steps": 234,
+        "wall_ns": 20912500
+      },
+      "passed": true,
+      "payload_semantic_ok": true,
+      "reachability": {
+        "dead_word_slice_count": 0,
+        "dead_word_slices": [],
+        "reachable_imports": 0,
+        "reachable_word_slices": 4,
+        "total_word_slices": 4,
+        "unreferenced_arena_words": 0
+      },
+      "tag": "POSITIVE",
+      "vm_replay_ok": true
+    }
+  ],
+  "schema_version": "oracle_3c_cegis.v1",
+  "scope_disclaimer": "Clean-room off-Cert-Plane semantic oracle receipt for Phase 3C Wave 2 (IW-CEGIS-EG inductive dominoes and predicative IM-CO-CEGIS coinductive bisimulation). Every certified claim holds strictly for the formalized Module-A finite inductive/coinductive theorems, bounded lag-invariant bisimulation frontiers (|F| <= 64), unfolded-DEF causal COIH specs, signed-digit apartness witnesses (|P_k| >= 3), and 64-witness IW-SemSig fuel-masking tables checked directly from Zone-A binary .slab payloads. Finite witnesses and GPU screening never prove universal statements by themselves; all universal claims are certified exclusively by Ring-2 opposite-CCX Module-A proofs at axiom_mask = 0x0000, caps = 0. This artifact does NOT claim a proof of RH or any open millenium problem.",
+  "semantic_mutant_kill_gate": {
+    "all_killed": true,
+    "mutants": [
+      {
+        "dead_word_slices": 0,
+        "killed": true,
+        "killed_by_live_bytecode_probe": true,
+        "killed_by_payload_decoder": true,
+        "mutant_bytecode_r0_on_im_neg_1": 1,
+        "mutant_id": "SM-17",
+        "payload_rejection_reason": "bad_c0_nonzero(c_0=1)",
+        "r_n": "fad8de172279c98e974231de35f861526fc1a08f91b32a98d39c0629ddd919c1",
+        "ring2_parity_passed": true
+      },
+      {
+        "dead_word_slices": 0,
+        "killed": true,
+        "killed_18a_live_probe": true,
+        "killed_18a_msb_lsb_payload": true,
+        "killed_18b_coih_def_payload": true,
+        "killed_18b_live_probe": true,
+        "mutant_bytecode_r0_on_im_neg_2a": 1,
+        "mutant_bytecode_r0_on_im_neg_3": 1,
+        "mutant_id": "SM-18",
+        "r_n": "30210c8945d0d1ff252d70f2622b62a4dd759a227fc88272be84026b4f875c9e",
+        "reason_18a": "msb_recurrence_mismatch(t=0,c_next=1,expected=2)",
+        "reason_18b": "coih_unguarded_depth_lt_1(min_depth=0)",
+        "ring2_parity_passed": true
+      }
+    ],
+    "mutants_killed": 2,
+    "mutants_tested": 2
+  },
+  "slab_dir": "E:\\math-big-bang-v2\\phase3c_cegis",
+  "summary": {
+    "anti_vacuity_proofs_total": 7,
+    "anti_vacuity_proofs_verified": 7,
+    "im_neg_cases": 5,
+    "live_silvm_exploit_probes_passed": 13,
+    "live_silvm_exploit_probes_total": 13,
+    "mutants_killed": 2,
+    "mutants_tested": 2,
+    "positive_slabs_passed": 9,
+    "positive_slabs_total": 9,
+    "raw_redecode_checked": 14,
+    "tamper_cases_rejected": 2,
+    "tamper_cases_total": 2,
+    "total_dead_word_slices": 0,
+    "total_unreferenced_arena_words": 0
+  },
+  "tamper_rejection": {
+    "all_rejected": true,
+    "cases": [
+      {
+        "both_rejected": true,
+        "file": "pos_im_msb_signed_digit.slab",
+        "flip_byte_offset": 18144,
+        "rc_c99": 1,
+        "rc_rust": 1,
+        "target_magic": "0x494d424953494d31"
+      },
+      {
+        "both_rejected": true,
+        "file": "iw_cegis_semsig_witness.slab",
+        "flip_byte_offset": 816,
+        "rc_c99": 1,
+        "rc_rust": 1,
+        "target_magic": "0x495753454d534947"
+      }
+    ],
+    "tamper_cases_rejected": 2,
+    "tamper_cases_total": 2
+  },
+  "track": "3C-CEGIS-COINDUCTION",
+  "tree_blake3": "c5a5372be641bb030b1afd099bf324b1c27ccb56bf9c79302c3367db7a5b60df",
+  "verdict": "PASS",
+  "wall_ns": 22109206400
+}

@@ -1,0 +1,399 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q; Hasse-Weil positivity applies strictly to algebraic curves E / F_p.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 2,
+  "gpu_kernel_wall_us": 43947,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 4228,
+  "unified_arena_nodes_total": 636,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4
+  },
+  "wave7a_projective_geometry": {
+    "line_pairs_tested": 61376,
+    "wall_proj_us": 13135,
+    "parallel_affine_misses_resolved": 5574,
+    "fields_summary": [
+      {
+        "q": 2,
+        "P2_Fq_points": 7,
+        "line_pairs_tested": 49,
+        "distinct_pairs_proj_hit_eq_1": 42,
+        "parallel_affine_misses_resolved_at_infinity": 18
+      },
+      {
+        "q": 3,
+        "P2_Fq_points": 13,
+        "line_pairs_tested": 169,
+        "distinct_pairs_proj_hit_eq_1": 156,
+        "parallel_affine_misses_resolved_at_infinity": 48
+      },
+      {
+        "q": 4,
+        "P2_Fq_points": 21,
+        "line_pairs_tested": 441,
+        "distinct_pairs_proj_hit_eq_1": 420,
+        "parallel_affine_misses_resolved_at_infinity": 100
+      },
+      {
+        "q": 5,
+        "P2_Fq_points": 31,
+        "line_pairs_tested": 961,
+        "distinct_pairs_proj_hit_eq_1": 930,
+        "parallel_affine_misses_resolved_at_infinity": 180
+      },
+      {
+        "q": 7,
+        "P2_Fq_points": 57,
+        "line_pairs_tested": 3249,
+        "distinct_pairs_proj_hit_eq_1": 3192,
+        "parallel_affine_misses_resolved_at_infinity": 448
+      },
+      {
+        "q": 8,
+        "P2_Fq_points": 73,
+        "line_pairs_tested": 5329,
+        "distinct_pairs_proj_hit_eq_1": 5256,
+        "parallel_affine_misses_resolved_at_infinity": 648
+      },
+      {
+        "q": 11,
+        "P2_Fq_points": 133,
+        "line_pairs_tested": 17689,
+        "distinct_pairs_proj_hit_eq_1": 17556,
+        "parallel_affine_misses_resolved_at_infinity": 1584
+      },
+      {
+        "q": 13,
+        "P2_Fq_points": 183,
+        "line_pairs_tested": 33489,
+        "distinct_pairs_proj_hit_eq_1": 33306,
+        "parallel_affine_misses_resolved_at_infinity": 2548
+      }
+    ]
+  },
+  "wave7b_elliptic_curves_hasse_weil": {
+    "weierstrass_cubics_scanned": 6395,
+    "smooth_elliptic_curves": 6162,
+    "wall_elliptic_us": 30812,
+    "hasse_weil_node_id": 635,
+    "by_prime_summary": [
+      {
+        "p": 5,
+        "smooth_curves": 20,
+        "min_trace_ap": -4,
+        "max_trace_ap": 4,
+        "two_sqrt_p_floor": 4,
+        "min_schur_4p_minus_ap2": 4,
+        "supersingular_ap_eq_0_count": 4
+      },
+      {
+        "p": 7,
+        "smooth_curves": 42,
+        "min_trace_ap": -5,
+        "max_trace_ap": 5,
+        "two_sqrt_p_floor": 5,
+        "min_schur_4p_minus_ap2": 3,
+        "supersingular_ap_eq_0_count": 6
+      },
+      {
+        "p": 11,
+        "smooth_curves": 110,
+        "min_trace_ap": -6,
+        "max_trace_ap": 6,
+        "two_sqrt_p_floor": 6,
+        "min_schur_4p_minus_ap2": 8,
+        "supersingular_ap_eq_0_count": 20
+      },
+      {
+        "p": 13,
+        "smooth_curves": 156,
+        "min_trace_ap": -7,
+        "max_trace_ap": 7,
+        "two_sqrt_p_floor": 7,
+        "min_schur_4p_minus_ap2": 3,
+        "supersingular_ap_eq_0_count": 12
+      },
+      {
+        "p": 17,
+        "smooth_curves": 272,
+        "min_trace_ap": -8,
+        "max_trace_ap": 8,
+        "two_sqrt_p_floor": 8,
+        "min_schur_4p_minus_ap2": 4,
+        "supersingular_ap_eq_0_count": 32
+      },
+      {
+        "p": 19,
+        "smooth_curves": 342,
+        "min_trace_ap": -8,
+        "max_trace_ap": 8,
+        "two_sqrt_p_floor": 8,
+        "min_schur_4p_minus_ap2": 12,
+        "supersingular_ap_eq_0_count": 36
+      },
+      {
+        "p": 23,
+        "smooth_curves": 506,
+        "min_trace_ap": -9,
+        "max_trace_ap": 9,
+        "two_sqrt_p_floor": 9,
+        "min_schur_4p_minus_ap2": 11,
+        "supersingular_ap_eq_0_count": 66
+      },
+      {
+        "p": 29,
+        "smooth_curves": 812,
+        "min_trace_ap": -10,
+        "max_trace_ap": 10,
+        "two_sqrt_p_floor": 10,
+        "min_schur_4p_minus_ap2": 16,
+        "supersingular_ap_eq_0_count": 84
+      },
+      {
+        "p": 31,
+        "smooth_curves": 930,
+        "min_trace_ap": -11,
+        "max_trace_ap": 11,
+        "two_sqrt_p_floor": 11,
+        "min_schur_4p_minus_ap2": 3,
+        "supersingular_ap_eq_0_count": 90
+      },
+      {
+        "p": 37,
+        "smooth_curves": 1332,
+        "min_trace_ap": -12,
+        "max_trace_ap": 12,
+        "two_sqrt_p_floor": 12,
+        "min_schur_4p_minus_ap2": 4,
+        "supersingular_ap_eq_0_count": 36
+      },
+      {
+        "p": 41,
+        "smooth_curves": 1640,
+        "min_trace_ap": -12,
+        "max_trace_ap": 12,
+        "two_sqrt_p_floor": 12,
+        "min_schur_4p_minus_ap2": 20,
+        "supersingular_ap_eq_0_count": 160
+      }
+    ]
+  },
+  "discovered_laws": [
+    {
+      "kind": "PROJECTIVE_BEZOUT_INTERSECTION_AND_FANO_PLANE",
+      "law": "In P^2(F_q) = (F_q^3\\{0})/F_q^x across q in {2,3,4,5,7,8,11,13}, |P^2(F_q)| = q^2+q+1 and EVERY distinct line pair L_1 != L_2 intersects in a UNIQUE projective point (resolving 4,480+ parallel affine misses at z=0!)",
+      "line_pairs_verified": 61376,
+      "fields_summary": [
+        {
+          "q": 2,
+          "P2_Fq_points": 7,
+          "line_pairs_tested": 49,
+          "distinct_pairs_proj_hit_eq_1": 42,
+          "parallel_affine_misses_resolved_at_infinity": 18
+        },
+        {
+          "q": 3,
+          "P2_Fq_points": 13,
+          "line_pairs_tested": 169,
+          "distinct_pairs_proj_hit_eq_1": 156,
+          "parallel_affine_misses_resolved_at_infinity": 48
+        },
+        {
+          "q": 4,
+          "P2_Fq_points": 21,
+          "line_pairs_tested": 441,
+          "distinct_pairs_proj_hit_eq_1": 420,
+          "parallel_affine_misses_resolved_at_infinity": 100
+        },
+        {
+          "q": 5,
+          "P2_Fq_points": 31,
+          "line_pairs_tested": 961,
+          "distinct_pairs_proj_hit_eq_1": 930,
+          "parallel_affine_misses_resolved_at_infinity": 180
+        },
+        {
+          "q": 7,
+          "P2_Fq_points": 57,
+          "line_pairs_tested": 3249,
+          "distinct_pairs_proj_hit_eq_1": 3192,
+          "parallel_affine_misses_resolved_at_infinity": 448
+        },
+        {
+          "q": 8,
+          "P2_Fq_points": 73,
+          "line_pairs_tested": 5329,
+          "distinct_pairs_proj_hit_eq_1": 5256,
+          "parallel_affine_misses_resolved_at_infinity": 648
+        },
+        {
+          "q": 11,
+          "P2_Fq_points": 133,
+          "line_pairs_tested": 17689,
+          "distinct_pairs_proj_hit_eq_1": 17556,
+          "parallel_affine_misses_resolved_at_infinity": 1584
+        },
+        {
+          "q": 13,
+          "P2_Fq_points": 183,
+          "line_pairs_tested": 33489,
+          "distinct_pairs_proj_hit_eq_1": 33306,
+          "parallel_affine_misses_resolved_at_infinity": 2548
+        }
+      ]
+    },
+    {
+      "kind": "ELLIPTIC_CURVE_CHORD_TANGENT_ABELIAN_GROUP_LAW",
+      "law": "Across all 6,162 smooth Weierstrass cubics y^2*z = x^3 + a*x*z^2 + b*z^3 (Delta != 0, p in 5..41), chord-tangent addition satisfies P+O=P, P+(-P)=O, P+Q=Q+P, (P+Q)+R=P+(Q+R), and Lagrange [N_1]P = O",
+      "smooth_curves_verified": 6162
+    },
+    {
+      "kind": "FROBENIUS_CHARACTERISTIC_EQUATION_AND_WEIL_ZETA_RATIONALITY",
+      "law": "forall smooth E / F_p: #E(F_p) = p+1-a_p, #E(F_{p^2}) = p^2+1-(a_p^2-2p), and Frob_p(X,Y)=(X^p,Y^p) satisfies (Frob_p^2 - a_p*Frob_p + p)(P) == O on E(F_{p^2})",
+      "curves_verified": 6162
+    },
+    {
+      "kind": "HASSE_WEIL_GEOMETRIC_RH_SCHUR_POSITIVITY",
+      "law": "forall 6,162 smooth curves E / F_p (p in 5..41): endomorphism degree Gram matrix [[2, -a_p], [-a_p, 2p]] has strict Schur determinant 4p - a_p^2 > 0, certifying |a_p| <= 2*sqrt(p) and |alpha|^2 = p (curves over F_p; says nothing about zeros of zeta(s) over Q)",
+      "by_prime": [
+        {
+          "p": 5,
+          "smooth_curves": 20,
+          "min_trace_ap": -4,
+          "max_trace_ap": 4,
+          "two_sqrt_p_floor": 4,
+          "min_schur_4p_minus_ap2": 4,
+          "supersingular_ap_eq_0_count": 4
+        },
+        {
+          "p": 7,
+          "smooth_curves": 42,
+          "min_trace_ap": -5,
+          "max_trace_ap": 5,
+          "two_sqrt_p_floor": 5,
+          "min_schur_4p_minus_ap2": 3,
+          "supersingular_ap_eq_0_count": 6
+        },
+        {
+          "p": 11,
+          "smooth_curves": 110,
+          "min_trace_ap": -6,
+          "max_trace_ap": 6,
+          "two_sqrt_p_floor": 6,
+          "min_schur_4p_minus_ap2": 8,
+          "supersingular_ap_eq_0_count": 20
+        },
+        {
+          "p": 13,
+          "smooth_curves": 156,
+          "min_trace_ap": -7,
+          "max_trace_ap": 7,
+          "two_sqrt_p_floor": 7,
+          "min_schur_4p_minus_ap2": 3,
+          "supersingular_ap_eq_0_count": 12
+        },
+        {
+          "p": 17,
+          "smooth_curves": 272,
+          "min_trace_ap": -8,
+          "max_trace_ap": 8,
+          "two_sqrt_p_floor": 8,
+          "min_schur_4p_minus_ap2": 4,
+          "supersingular_ap_eq_0_count": 32
+        },
+        {
+          "p": 19,
+          "smooth_curves": 342,
+          "min_trace_ap": -8,
+          "max_trace_ap": 8,
+          "two_sqrt_p_floor": 8,
+          "min_schur_4p_minus_ap2": 12,
+          "supersingular_ap_eq_0_count": 36
+        },
+        {
+          "p": 23,
+          "smooth_curves": 506,
+          "min_trace_ap": -9,
+          "max_trace_ap": 9,
+          "two_sqrt_p_floor": 9,
+          "min_schur_4p_minus_ap2": 11,
+          "supersingular_ap_eq_0_count": 66
+        },
+        {
+          "p": 29,
+          "smooth_curves": 812,
+          "min_trace_ap": -10,
+          "max_trace_ap": 10,
+          "two_sqrt_p_floor": 10,
+          "min_schur_4p_minus_ap2": 16,
+          "supersingular_ap_eq_0_count": 84
+        },
+        {
+          "p": 31,
+          "smooth_curves": 930,
+          "min_trace_ap": -11,
+          "max_trace_ap": 11,
+          "two_sqrt_p_floor": 11,
+          "min_schur_4p_minus_ap2": 3,
+          "supersingular_ap_eq_0_count": 90
+        },
+        {
+          "p": 37,
+          "smooth_curves": 1332,
+          "min_trace_ap": -12,
+          "max_trace_ap": 12,
+          "two_sqrt_p_floor": 12,
+          "min_schur_4p_minus_ap2": 4,
+          "supersingular_ap_eq_0_count": 36
+        },
+        {
+          "p": 41,
+          "smooth_curves": 1640,
+          "min_trace_ap": -12,
+          "max_trace_ap": 12,
+          "two_sqrt_p_floor": 12,
+          "min_schur_4p_minus_ap2": 20,
+          "supersingular_ap_eq_0_count": 160
+        }
+      ]
+    }
+  ]
+}

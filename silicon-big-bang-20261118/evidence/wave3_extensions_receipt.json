@@ -1,0 +1,476 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 9,
+  "gpu_kernel_wall_us": 17977,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 795,
+  "unified_arena_nodes_total": 586,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4
+  },
+  "wave3a_quadratic_and_dual_extensions": {
+    "norm_forms_tested": 61875,
+    "lattice_elements_scanned": 2368521,
+    "dual_cubics_tested": 65536,
+    "wall_norm_us": 11568,
+    "wall_lattice_us": 2137,
+    "wall_dual_us": 319,
+    "extensions_summary": [
+      {
+        "c": -5,
+        "ring": "Z[t]/(t^2 - (-5))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 2,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": -3,
+        "ring": "Z[t]/(t^2 - (-3))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 2,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": -2,
+        "ring": "Z[t]/(t^2 - (-2))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 2,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": -1,
+        "ring": "Z[t]/(t^2 - (-1))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 4,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": 0,
+        "ring": "Z[t]/(t^2 - (0))",
+        "nilpotents_in_box": 512,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 1026,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": 1,
+        "ring": "Z[t]/(t^2 - (1))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 1024,
+        "norm_plus1_units_in_box": 2,
+        "norm_minus1_units_in_box": 2
+      },
+      {
+        "c": 2,
+        "ring": "Z[t]/(t^2 - (2))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 14,
+        "norm_minus1_units_in_box": 16
+      },
+      {
+        "c": 3,
+        "ring": "Z[t]/(t^2 - (3))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 18,
+        "norm_minus1_units_in_box": 0
+      },
+      {
+        "c": 5,
+        "ring": "Z[t]/(t^2 - (5))",
+        "nilpotents_in_box": 0,
+        "split_zerodiv_in_box": 0,
+        "norm_plus1_units_in_box": 10,
+        "norm_minus1_units_in_box": 8
+      }
+    ],
+    "pell_positive_units": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        7,
+        5,
+        -1
+      ],
+      [
+        17,
+        12,
+        1
+      ],
+      [
+        41,
+        29,
+        -1
+      ],
+      [
+        99,
+        70,
+        1
+      ],
+      [
+        239,
+        169,
+        -1
+      ]
+    ],
+    "dual_derivative_node_id": 577,
+    "gaussian_norm_node_id": 578
+  },
+  "wave3b_cyclotomic_gauss_sums": {
+    "twisted_gauss_sums_tested": 98,
+    "wall_cyclo_us": 3619,
+    "gauss_sum_node_id": 581,
+    "primes_verified": [
+      {
+        "prime_p": 3,
+        "cyclotomic_degree": 2,
+        "tau_1_canonical_coords": [
+          1,
+          2
+        ],
+        "tau_1_squared_scalar": -3,
+        "tau_1_times_conj_scalar": 3
+      },
+      {
+        "prime_p": 5,
+        "cyclotomic_degree": 4,
+        "tau_1_canonical_coords": [
+          -1,
+          0,
+          -2,
+          -2
+        ],
+        "tau_1_squared_scalar": 5,
+        "tau_1_times_conj_scalar": 5
+      },
+      {
+        "prime_p": 7,
+        "cyclotomic_degree": 6,
+        "tau_1_canonical_coords": [
+          1,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "tau_1_squared_scalar": -7,
+        "tau_1_times_conj_scalar": 7
+      },
+      {
+        "prime_p": 11,
+        "cyclotomic_degree": 10,
+        "tau_1_canonical_coords": [
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "tau_1_squared_scalar": -11,
+        "tau_1_times_conj_scalar": 11
+      },
+      {
+        "prime_p": 13,
+        "cyclotomic_degree": 12,
+        "tau_1_canonical_coords": [
+          -1,
+          0,
+          -2,
+          0,
+          0,
+          -2,
+          -2,
+          -2,
+          -2,
+          0,
+          0,
+          -2
+        ],
+        "tau_1_squared_scalar": 13,
+        "tau_1_times_conj_scalar": 13
+      },
+      {
+        "prime_p": 17,
+        "cyclotomic_degree": 16,
+        "tau_1_canonical_coords": [
+          -1,
+          0,
+          0,
+          -2,
+          0,
+          -2,
+          -2,
+          -2,
+          0,
+          0,
+          -2,
+          -2,
+          -2,
+          0,
+          -2,
+          0
+        ],
+        "tau_1_squared_scalar": 17,
+        "tau_1_times_conj_scalar": 17
+      },
+      {
+        "prime_p": 19,
+        "cyclotomic_degree": 18,
+        "tau_1_canonical_coords": [
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "tau_1_squared_scalar": -19,
+        "tau_1_times_conj_scalar": 19
+      },
+      {
+        "prime_p": 23,
+        "cyclotomic_degree": 22,
+        "tau_1_canonical_coords": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "tau_1_squared_scalar": -23,
+        "tau_1_times_conj_scalar": 23
+      }
+    ]
+  },
+  "wave3c_certified_dyadic_reals": {
+    "algebraic_balls_certified": 464,
+    "wall_dyadic_us": 334,
+    "sqrt2_node_id": 583,
+    "ln2_node_id": 584,
+    "euler_e_node_id": 585,
+    "transcendental_streams": {
+      "ln2": {
+        "k28_lo_mantissa": 186065279,
+        "k28_hi_mantissa": 186065280,
+        "k28_scale_pow2": 28,
+        "nested_all_0_to_28": true,
+        "sample_balls_k0_k8_k16_k28": [
+          {
+            "k": 0,
+            "lo": 0,
+            "hi": 1,
+            "width_ulps": 1
+          },
+          {
+            "k": 8,
+            "lo": 177,
+            "hi": 178,
+            "width_ulps": 1
+          },
+          {
+            "k": 16,
+            "lo": 45426,
+            "hi": 45427,
+            "width_ulps": 1
+          },
+          {
+            "k": 28,
+            "lo": 186065279,
+            "hi": 186065280,
+            "width_ulps": 1
+          }
+        ]
+      },
+      "euler_e": {
+        "k28_lo_mantissa": 729683222,
+        "k28_hi_mantissa": 729683223,
+        "k28_scale_pow2": 28,
+        "nested_all_0_to_28": true,
+        "sample_balls_k0_k8_k16_k28": [
+          {
+            "k": 0,
+            "lo": 2,
+            "hi": 3,
+            "width_ulps": 1
+          },
+          {
+            "k": 8,
+            "lo": 695,
+            "hi": 696,
+            "width_ulps": 1
+          },
+          {
+            "k": 16,
+            "lo": 178145,
+            "hi": 178146,
+            "width_ulps": 1
+          },
+          {
+            "k": 28,
+            "lo": 729683222,
+            "hi": 729683223,
+            "width_ulps": 1
+          }
+        ]
+      }
+    }
+  },
+  "discovered_laws": [
+    {
+      "kind": "QUADRATIC_NORM_PELL_UNITS_AND_FERMAT_TWO_SQUARE_SPLITTING",
+      "law": "In Z[t]/(t^2-c), N_c(a+bt) = a^2 - c*b^2 is multiplicative; |Z[i]^x| = 4 and odd prime p <= 251 splits in Z[i] iff p == 1 (mod 4); Z[sqrt(2)]^x generates infinite Pell powers (1+sqrt(2))^k",
+      "odd_primes_tested": 53,
+      "pell_positive_units_le_256": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          7,
+          5,
+          -1
+        ],
+        [
+          17,
+          12,
+          1
+        ],
+        [
+          41,
+          29,
+          -1
+        ],
+        [
+          99,
+          70,
+          1
+        ],
+        [
+          239,
+          169,
+          -1
+        ]
+      ]
+    },
+    {
+      "kind": "ZERO_LIMIT_ALGEBRAIC_CALCULUS_VIA_DUAL_NUMBERS",
+      "law": "Evaluating P(x + eps) in Z[eps]/(eps^2) extracts exact derivative D(P)(x) with zero limits, satisfying Linearity, Power Rule D(x^k)=k*x^(k-1), Leibniz Product Rule, and Chain Rule across all 65,536 cubics",
+      "polynomials_verified": 65536
+    },
+    {
+      "kind": "EXACT_INTEGER_CYCLOTOMIC_QUADRATIC_GAUSS_SUM_LAW",
+      "law": "forall odd primes p in {3,5,7,11,13,17,19,23} in Z[zeta_p] = Z[t]/(Phi_p(t)): tau_b(chi_p) = chi_p(b)*tau_1(chi_p), tau_1(chi_p)^2 == (-1)^((p-1)/2)*p, and tau_1(chi_p)*conj(tau_1(chi_p)) == p (0 non-constant coords!)",
+      "primes_verified": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23
+      ]
+    },
+    {
+      "kind": "CERTIFIED_NESTED_DYADIC_INTERVAL_STREAMS_ALGEBRAIC_AND_TRANSCENDENTAL",
+      "law": "Nested dyadic balls I_k = [lo_k/2^k, hi_k/2^k] satisfy I_{k+1} subseteq I_k at depths k = 0..28 for 16 algebraic roots (sqrt(D), cbrt(D)) and transcendentals ln(2), e in pure integer arithmetic",
+      "sqrt2_lo_at_2pow28": 379625062,
+      "ln2_lo_at_2pow28": 186065279,
+      "e_lo_at_2pow28": 729683222
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q.",
+  "compiler": "compile_epoch6_complete_1799_to_lean.py",
+  "target_lean_files": [
+    "lean/AutoEpoch6Complete1799Verify.lean"
+  ],
+  "cpu_differential_mismatches": 0,
+  "lean_kernel_exit_code": 0,
+  "lean_kernel_check_ms": 3845,
+  "total_wall_ms": 4325,
+  "lean_source_lines": 1208,
+  "lean_source_bytes": 718355,
+  "epoch6_stage1b_rfl_theorems": 519,
+  "epoch6_frontier2_inductive_theorems": 518,
+  "epoch6_horizon1_newly_closed_theorems": 762,
+  "epoch6_total_universal_theorems_in_lean4": 1799,
+  "epoch6_total_refuted_theorems_in_lean4": 186,
+  "epoch6_total_candidates_lean4_verified": 1985,
+  "epoch6_lean4_coverage_pct": 100,
+  "newly_closed_by_engine": {
+    "EGRAPH+UNFOLD": 469,
+    "P_SYNC_PROPHECY": 41,
+    "BIN_IND": 165,
+    "MULTI_GUARD_SPLIT": 11,
+    "BINREC_IND": 74,
+    "BOOL_RANGE_SPLIT": 2
+  },
+  "unified_arena_nodes_total": 768,
+  "node_ids": [
+    764,
+    765,
+    766,
+    767
+  ]
+}

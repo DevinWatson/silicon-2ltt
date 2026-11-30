@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "phase": "2a",
+  "suite": "tests/oracles/oracle_part_a.py",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Phase-2A clean-room semantic oracle and anti-vacuity gate receipt for Bench-v3-Alpha Part A. Finite/fixed-width matrix PSD, Mealy transducer equivalence, and finite SAT/LRAT refutation certificates are certified engineering artifacts and prove nothing about open conjectures or zeta zeros.",
+  "paper_inputs": [
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md (Gates 1-3, 20-Mutant Semantic Kill Matrix)"
+    },
+    {
+      "id": "SLIR-V3.3",
+      "citation": "spec/SLIR-v3.md (Clean-Room Zone-A TLV & DAG Wire Specification)"
+    },
+    {
+      "id": "2LTT-SILICON-A-V3.3",
+      "citation": "spec/2LTT-SILICON-A.md (Module-A Opcode Table & SilVM-0 Semantics)"
+    },
+    {
+      "id": "LRAT-2017",
+      "citation": "Cruz-Filipe, Heule, Hunt, Kaufmann, Schneider-Kamp (CADE 2017), Efficient Certified RAT Verification"
+    }
+  ],
+  "anti_vacuity_proofs_verified": 6,
+  "anti_vacuity_proofs": [
+    {
+      "id": "ANTI-VAC-GPSYNC-1",
+      "description": "BinNat_add vs BinNat_xor carry-flush 0b11+0b01=0b100",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_1.slab",
+      "sha256": "1da24e29162260388e311e0ec23906cd11e152dccdf813eee10fb8a7cd2e64f3",
+      "merkle_root": "da93f7b5c55cd8ea42885ddf1c465a9939ffa6ff16abff9a83642cddf75be723",
+      "r_n": "c445c808b5940fe89e437f0e86cac37c790764c3005111d395fdf25fc4be0455",
+      "units": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-GPSYNC-2",
+      "description": "COMP(f,g) vs COMP(g,f) non-commuting transducers",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_2.slab",
+      "sha256": "ac8520f446b4881161f775031bdb8cd314b49809bf86bb80775d2db0630f5eb6",
+      "merkle_root": "f609f77ff5582d0dc45a7af7c9768772a0cd284f1290ffbe4311cfee96fd670c",
+      "r_n": "7e035ab7b8067c5e013956e1dfb4c8fd950c39d132445f84cc7d810cb63f7616",
+      "units": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-GPSYNC-3",
+      "description": "lag = 16 > 15 / stutter cap rejection",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\anti_vac_gpsync_3.slab",
+      "sha256": "7921b9800564d24693d8e8820103ec8d411041c7edb1a89606b8313ad6252669",
+      "merkle_root": "49f5b4880cfa7c9a17194f35d40dc2bd1e358712ea970724ab0cf81a53041e8a",
+      "r_n": "27c2b54346535bbc870d36034296bcad1255dd86f293b755a3455b99324f375c",
+      "units": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-S1024-1",
+      "description": "Indefinite [[1,2],[2,1]] via signed c=(1,-1), c^T W c = -2",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\anti_vac_s1024_1.slab",
+      "sha256": "1f9aa887a6018a84f92160005add8e23ff33c782e3848726c28050c8021de1f4",
+      "merkle_root": "58df0c179671e7e66a5b36f5e12d06acbc3ed60b5f84c66167e6689cf1b5218f",
+      "r_n": "dc39f931a8d93edc5a35ce486b013b2902942b0a40a017f0ebc6e9339e269fd0",
+      "units": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-S1024-2",
+      "description": "Asymmetric W[0,1]!=W[1,0] & Word64-wraparound trap",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\anti_vac_s1024_2.slab",
+      "sha256": "f525cae91a7d14475c5011354db296e7f7f09297fa053b881f65bad93524e097",
+      "merkle_root": "80ff6aa7e0426d17b7ba4c6aab58d271f0061e62a694be5ae0de2728283d20c8",
+      "r_n": "a2e531f147606629c9ebcf71bf3d99ff431e1a9bd74c63a8e81f90162b0cc840",
+      "units": 2,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-LRAT-1",
+      "description": "SAT witness sigma giving eval_cnf = true",
+      "path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\anti_vac_lrat_1.slab",
+      "sha256": "cb0f9e71d6fefb83c961302993e4de29f8d3e404f8a716686913a50b632a34dd",
+      "merkle_root": "bd3fc078d751a48b5b194a27570546b9caa77bf5c279dffab7f90badbd71e83a",
+      "r_n": "e0e8b693b04bbb0106528a806b616d6fb970666ca028b838a5dbe9b9c28b631e",
+      "units": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    }
+  ],
+  "raw_redecode_checked": 3,
+  "raw_redecode_workloads": [
+    {
+      "workload": "A1-GPSYNC",
+      "slab_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\a1_gpsync_pos.slab",
+      "raw_input_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\gpsync\\gpsync_pos_1024.json",
+      "word_count": 10332,
+      "byte_len": 82656,
+      "byte_exact_match": true,
+      "oracle_sim": {
+        "valid": true,
+        "streams_checked": 35,
+        "edges_checked": 4096,
+        "lag_bound": 7,
+        "mismatches": 0
+      }
+    },
+    {
+      "workload": "A1-S1024",
+      "slab_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\a1_s1024_pos.slab",
+      "raw_input_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\s1024\\s1024_pos_matrix.i16",
+      "word_count": 1053712,
+      "byte_len": 8429696,
+      "byte_exact_match": true,
+      "flint_pos_psd": {
+        "psd_verified": true,
+        "symmetric": true,
+        "wrap_entries": 0,
+        "dim": 1024,
+        "pos_pivots": 1024,
+        "zero_pivots": 0,
+        "non_diag_dom_rows": 1024,
+        "flint_ldlt_exact": true
+      },
+      "flint_neg_indef_det": -3,
+      "flint_neg_indef_cTWc": -2,
+      "sympy_neg_indef_det": -3
+    },
+    {
+      "workload": "A1-LRAT",
+      "slab_path": "E:\\math-big-bang-v2\\bench_corpus\\lean_a1\\lrat\\a1_lrat_pos.slab",
+      "raw_input_path": "E:\\math-big-bang-v2\\bench_corpus\\sat_comp\\unsat_100k.cnf",
+      "raw_proof_path": "E:\\math-big-bang-v2\\bench_corpus\\sat_comp\\unsat_100k.lrat",
+      "word_count": 409060,
+      "byte_len": 3272480,
+      "byte_exact_match": true,
+      "cleanroom_rup_check": {
+        "num_vars": 37563,
+        "num_orig_clauses": 100154,
+        "num_lrat_steps": 525,
+        "del_lines": 70,
+        "hints_checked": 5451,
+        "derived_empty": true,
+        "total_words": 409060
+      }
+    }
+  ],
+  "oracle_cases_passed": {
+    "fmpz_mat_cases": 1026,
+    "gpsync_cases": 4131,
+    "lrat_cases": 525,
+    "flint_version": "0.9.0",
+    "sympy_version": "1.14.0"
+  },
+  "mutants_tested": 8,
+  "mutants_killed": 8,
+  "mutants": [
+    {
+      "id": "SM-01",
+      "phase": "2a",
+      "subsystem": "S1024",
+      "description": "Unsigned Nat quantifier on indefinite [[1,2],[2,1]]",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "b0513e31e266b325b2fc0491c9604a2d6ec95598f8dfb1f71bc7afa61e820fc1",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-S1024-1",
+      "kill_reason": "flint.fmpz_mat_oracle_reject: negative_schur_pivot at row=1 pivot_num=-3 pivot_den=1 cTWc=-3 + ANTI-VAC-S1024-1"
+    },
+    {
+      "id": "SM-02",
+      "phase": "2a",
+      "subsystem": "S1024",
+      "description": "Upper-triangle-only j<=i without 2*W_ij on [[1,2],[2,1]]",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "1a36138297aa695478e0f4dc402bc112810508fd8b52c984bd259ddaeb88c9f1",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-S1024-1",
+      "kill_reason": "flint.fmpz_mat_oracle_reject: negative_schur_pivot at row=1 pivot_num=-3 pivot_den=1 cTWc=-3 + ANTI-VAC-S1024-1"
+    },
+    {
+      "id": "SM-03",
+      "phase": "2a",
+      "subsystem": "S1024",
+      "description": "Omit symmetry check on asymmetric [[1,2],[0,1]]",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "b503f9c8d007cdcd1201dcf6639948fd76bd9beb5fa0d1dc23194f423ed982c3",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-S1024-2",
+      "kill_reason": "flint.fmpz_mat_oracle_reject: asymmetric_matrix (asym_pairs=1) + ANTI-VAC-S1024-2"
+    },
+    {
+      "id": "SM-04",
+      "phase": "2a",
+      "subsystem": "LRAT",
+      "description": "Shared literal polarity flip (+v <-> -v) in encoder & eval_cnf",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "2ad4023d8e05451b9ef02addde3335a8788e1a5417cfe5866eb6afae5ee64b9e",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-LRAT-1",
+      "kill_reason": "raw_cnf_word_slice_redecode_mismatch: len=(38 vs 38) first_diff_word=16 + ANTI-VAC-LRAT-1"
+    },
+    {
+      "id": "SM-05",
+      "phase": "2a",
+      "subsystem": "LRAT",
+      "description": "Shared 0-based vs 1-based DIMACS off-by-one dropping clause 0",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "2c0da5559608e2d0cb761de970a1a6bce885df99d184ff6df6fef9142fe798c3",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-LRAT-1",
+      "kill_reason": "raw_cnf_word_slice_redecode_mismatch: len=(38 vs 40) first_diff_word=2 + ANTI-VAC-LRAT-1"
+    },
+    {
+      "id": "SM-06",
+      "phase": "2a",
+      "subsystem": "G-PSYNC-REL",
+      "description": "Reversed COMP(f,g) order in denote",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "df0a68feead99f3a430bae05e03d635a3cb42a780f85e0a3272a0ac4c4d09343",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-GPSYNC-2",
+      "kill_reason": "cleanroom_gpsync_oracle_reject: stream_divergence on [3, 1, 0, 0]: A=[0, 0, 0, 1] != B=[1, 0, 0, 1] + ANTI-VAC-GPSYNC-2"
+    },
+    {
+      "id": "SM-07",
+      "phase": "2a",
+      "subsystem": "G-PSYNC-REL",
+      "description": "Truncated BinNat stream without carry-flush (add == xor at t=0)",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "7c061d19e1bcf60f5da659a0ffb821d95991373c7d7b7613a5479a076eb838b5",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-GPSYNC-1",
+      "kill_reason": "cleanroom_gpsync_oracle_reject: stream_divergence on [3, 1, 0, 0]: A=[0, 0, 1, 0] != B=[0, 1, 0, 0] + ANTI-VAC-GPSYNC-1"
+    },
+    {
+      "id": "SM-08",
+      "phase": "2a",
+      "subsystem": "G-PSYNC-REL",
+      "description": "Allow lag 16 > 15 / stutter cap bypass",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "2d19252ecc6931ab918bfd0ca5e2b978c556fe5118febcd5abbae54610fbcfb2",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-GPSYNC-3",
+      "kill_reason": "cleanroom_gpsync_oracle_reject: lag_bound=16 > 15 + ANTI-VAC-GPSYNC-3"
+    }
+  ],
+  "total_duration_ns": 48117560400,
+  "artifacts": [
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,1112 @@
+{
+  "schema_version": 1,
+  "phase": "3w1",
+  "track": "PvsNP",
+  "suite": "tests/test_frontier_pvsnp.py",
+  "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Frontier Track PvsNP (Rungs 1-3) certified pure-silicon complexity receipt. Every verified lower bound holds strictly for the exact formalized circuit model and gate basis (AC^0 depth-2 DNF, monotone {AND,OR}, full B2 linear gate-elimination, and U2 linear gate-elimination). Natural properties (Razborov-Rudich 1997) are restricted to Rung 3 bounded linear gate-elimination. This artifact does NOT claim a proof of P != NP.",
+  "paper_inputs": [
+    {
+      "id": "BGS-1975",
+      "citation": "T. Baker, J. Gill, R. Solovay (1975), Relativizations of the P =? NP question, SIAM J. Comput. 4(4), 431-442"
+    },
+    {
+      "id": "RR-1997",
+      "citation": "A. A. Razborov, S. Rudich (1997), Natural proofs, J. Comput. System Sci. 55(1), 24-35"
+    },
+    {
+      "id": "AW-2009",
+      "citation": "S. Aaronson, A. Wigderson (2009), Algebrization: A new barrier in complexity theory, ACM TOCT 1(1), 2:1-2:54"
+    },
+    {
+      "id": "SCHNORR-1974",
+      "citation": "C. P. Schnorr (1974), Zwei lineare untere Schranken fuer die Komplexitaet Boolescher Funktionen, Computing 13, 155-171"
+    },
+    {
+      "id": "BLUM-1984",
+      "citation": "N. Blum (1984), A Boolean function requiring 3n network size, Theor. Comput. Sci. 28(3), 337-345"
+    },
+    {
+      "id": "HASTAD-1986",
+      "citation": "J. Hastad (1986), Almost optimal lower bounds for small depth circuits, STOC 1986, 6-20"
+    },
+    {
+      "id": "RAZBOROV-1985",
+      "citation": "A. A. Razborov (1985), Lower bounds on the monotone complexity of some Boolean functions, Dokl. Akad. Nauk SSSR 281, 798-801"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "bb3_pvsnp_falsifier_hsaco",
+      "src_path": "kernels/bb3_pvsnp_falsifier.hip",
+      "src_blake3": "eaea0cf536b8fb64ba278902b5dc102c09ae8e6e381a37536d4b639a3bdc9482",
+      "flags": [
+        "--genco",
+        "--offload-arch=gfx1100",
+        "-nogpuinc",
+        "-nogpulib",
+        "-O3",
+        "-std=c++17",
+        "-Wall",
+        "-Wextra",
+        "-Werror"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_pvsnp_falsifier.hsaco",
+      "bin_blake3": "f198d0af5fc29a438c9800ec58daafc7bcbb0d3d9d3a6d460de7d74a8eeeb281"
+    },
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    },
+    {
+      "name": "cadical_2_1_2_host_falsifier",
+      "flags": [
+        "-q"
+      ],
+      "bin_path": "C:\\Users\\devin\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\cadical.exe",
+      "bin_blake3": "ec8d9554f27f46749fb5fe1077614e316b9bf216f2f725da44f82ab819098cdd"
+    }
+  ],
+  "hsaco_and_source_audit": {
+    "hip_source_violations": 0,
+    "hsaco_isa_violations": 0,
+    "python_ast_violations": 0,
+    "python_files_audited": 9,
+    "hsaco_path": "E:\\math-big-bang-v2\\hsaco\\bb3_pvsnp_falsifier.hsaco",
+    "hsaco_blake3": "f198d0af5fc29a438c9800ec58daafc7bcbb0d3d9d3a6d460de7d74a8eeeb281"
+  },
+  "slab_export_dir": "E:\\math-big-bang-v2\\frontier_pvsnp",
+  "rung1_antivacuity": {
+    "ANTI-VAC-PVSNP-1": {
+      "id": "ANTI-VAC-PVSNP-1",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_1.slab",
+      "merkle_root": "238e516bfc6f1c5748ecc5c93ab1b8ec9e00d4b89e321f6e33f5d7e483e9a07c",
+      "claim_cid_p_ne_np_wit": "f87ed93104658e7e1023b283c0c762b3429f0f943deb378f145f316c824190fa",
+      "claim_cid_in_p": "572dce9e72e75c36b3a4f6582737ff51208ec4e272f6f909aacad61102fde808",
+      "claim_cid_mw_ground": "465aa158612e426c8f9cc34847b7e0c81b04ab73d9730d0bb653d7ec832fb139",
+      "zone_a_len": 45056,
+      "item_count": 3,
+      "node_counts": [
+        10,
+        162,
+        19
+      ],
+      "parity64_prog_len": 25,
+      "multiword_prog_len": 32,
+      "multiword_ref_steps": 56,
+      "parity": {
+        "ok": true,
+        "nonce": "dd028b283a5f85cdae13504ffcd5cd4e",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK f849787fa0b790b83aee0725d8cfc6ef6e6db04b3793e767419f3b47d67f36e9 3 56",
+        "stdout_b": "OK f849787fa0b790b83aee0725d8cfc6ef6e6db04b3793e767419f3b47d67f36e9 3 56",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "f849787fa0b790b83aee0725d8cfc6ef6e6db04b3793e767419f3b47d67f36e9",
+        "units": 3,
+        "vm_steps": 56,
+        "wall_ns": 202133700
+      }
+    },
+    "ANTI-VAC-PVSNP-2a": {
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_2a.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_2a.json",
+      "merkle_root": "75b8309f593a8b5982b3ea225cfab56f0fcf0bb2b4afbb1d925855d069a4a4d9",
+      "claim_cid": "153642c153040f57760f6dcdbe692bd6980f2ab221d6e03aa36c535b6476c778",
+      "zone_a_len": 16384,
+      "node_count": 167,
+      "parity": {
+        "ok": true,
+        "nonce": "798ae9ed8862b0b3d80bdbd520878aad",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 051ce5e25d57c295ad409a7aa817fe451d5bd0b4c22084c37fd6363ca082148d 1 0",
+        "stdout_b": "OK 051ce5e25d57c295ad409a7aa817fe451d5bd0b4c22084c37fd6363ca082148d 1 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "051ce5e25d57c295ad409a7aa817fe451d5bd0b4c22084c37fd6363ca082148d",
+        "units": 1,
+        "vm_steps": 0,
+        "wall_ns": 43876800
+      }
+    },
+    "ANTI-VAC-PVSNP-2b": {
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_2b.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_2b.json",
+      "merkle_root": "1b544a87ab08fc266205401eb109fe60efd4401624e1e6b29c654484bcfcceb4",
+      "claim_cid": "2fbc049420b29d4704c09ed9de205aafa235b5b44a2d5b07fd4d4c52ba21aad6",
+      "zone_a_len": 28672,
+      "node_count": 188,
+      "parity": {
+        "ok": true,
+        "nonce": "3df16815b32982e92a67af9aa8445b00",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 0b0a389ddf31b113deaa504440c587fe5668ae9ce6bf306d5358d0cb6dd5ac97 1 0",
+        "stdout_b": "OK 0b0a389ddf31b113deaa504440c587fe5668ae9ce6bf306d5358d0cb6dd5ac97 1 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "0b0a389ddf31b113deaa504440c587fe5668ae9ce6bf306d5358d0cb6dd5ac97",
+        "units": 1,
+        "vm_steps": 0,
+        "wall_ns": 227861400
+      }
+    },
+    "ANTI-VAC-PVSNP-3": {
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_3.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\anti_vac_pvsnp_3.json",
+      "merkle_root": "a8bad8e9e46aab242af56a37a0e395f4a90a7a557611a32559e3ae559de932db",
+      "claim_cid": "fa87698fc41602f6c4dae074d168fb1c2fed2609904f5d148b3ee7783adc6312",
+      "zone_a_len": 16384,
+      "node_count": 76,
+      "parity": {
+        "ok": true,
+        "nonce": "855ffecca4e2672c141feaa80bc39d13",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 47a97d952f51b20254043b1af6ba8d67eae6d2747e3e7289854c4da1940211a7 1 0",
+        "stdout_b": "OK 47a97d952f51b20254043b1af6ba8d67eae6d2747e3e7289854c4da1940211a7 1 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "47a97d952f51b20254043b1af6ba8d67eae6d2747e3e7289854c4da1940211a7",
+        "units": 1,
+        "vm_steps": 0,
+        "wall_ns": 55881600
+      }
+    }
+  },
+  "rung2_classical": {
+    "ac0_depth2_parity": {
+      "id": "RUNG2-AC0-DEPTH2-PARITY",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_ac0_depth2_parity.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_ac0_depth2_parity.json",
+      "merkle_root": "6571d4fe0d5d6e56ad49ff91c799cadc0e5621ac48ab639d9ba9a6a16e46bfe5",
+      "claim_cid": "f30e6704bee05b2a22bdc9058d68cfd048e98162ea1f509c540f7d42321850eb",
+      "zone_a_len": 36864,
+      "node_count": 106,
+      "proof_status": "closed_all_n",
+      "closed_all_n": true,
+      "parametric_all_n": true,
+      "parity": {
+        "ok": true,
+        "nonce": "7e61a2525831223d3e971149bda598ae",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 8f2f96930b995aa9a35fc6a65ecbad299bcfc06d058128d29dd55e41384b2123 1 0",
+        "stdout_b": "OK 8f2f96930b995aa9a35fc6a65ecbad299bcfc06d058128d29dd55e41384b2123 1 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "8f2f96930b995aa9a35fc6a65ecbad299bcfc06d058128d29dd55e41384b2123",
+        "units": 1,
+        "vm_steps": 0,
+        "wall_ns": 692431200
+      }
+    },
+    "monotone_lb": {
+      "id": "RUNG2-MONOTONE-LB",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_monotone_lb.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_monotone_lb.json",
+      "merkle_root": "73636ab43c25b052b26c672025b4e76e2e4c5624e46a0e960a10db846fd1ea62",
+      "claim_cids": [
+        "512a817c0eaa43336e184a53456862ae09bc2ebbbe926f99733f1f099f9f7cce",
+        "84a66b0f1285b62f806abadb540616af4e1abe83f8929e153f5e8ceac485d07b",
+        "a2c8d974e22d3c290cf72171f22c3321ab8b71cd9a17996f6ee00c5ca8a8fd7c",
+        "09ed45278ba49a1e4012b3a9295c9bbdd5faf879702e4dfd42bab118ce1b2cf6"
+      ],
+      "zone_a_len": 163840,
+      "item_count": 4,
+      "node_counts": [
+        36,
+        205,
+        160,
+        161
+      ],
+      "proof_status": "closed_all_n",
+      "closed_all_n": true,
+      "parametric_all_n": true,
+      "slope_q10": 2048,
+      "parity": {
+        "ok": true,
+        "nonce": "00cac898ed2d0d47c2725356dd5070a9",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 43e001f0abcaf185490d881ebf081f13c85e6990f80404f28eb652b5a5e863e4 4 0",
+        "stdout_b": "OK 43e001f0abcaf185490d881ebf081f13c85e6990f80404f28eb652b5a5e863e4 4 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "43e001f0abcaf185490d881ebf081f13c85e6990f80404f28eb652b5a5e863e4",
+        "units": 4,
+        "vm_steps": 0,
+        "wall_ns": 11658177200
+      }
+    },
+    "b2_gate_elim_2n": {
+      "id": "RUNG2-B2-GATE-ELIM-2N",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_b2_gate_elim.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung2_b2_gate_elim.json",
+      "merkle_root": "6b9e2437aa7edb86a6727e03935d86cae2bb95f75ca9f5f620911e0c659fc655",
+      "claim_cids": [
+        "1f90cb606e33b72a0a8ca5bd62a7b30da6ab906a962c2165f68b775282cb5761",
+        "be084f874f88bca17353759c3a06e7bd7794ffcbe5af8521e097c3f323f5d68b",
+        "85f7d9ebdbb746227be8743af3a665af73044187790e18d196571e72e41a6bb5",
+        "f10cfad3e23de9633dc28fa56e43b3fa3b41612cb37350b91ffbfdcf44b3dbf4"
+      ],
+      "zone_a_len": 163840,
+      "item_count": 4,
+      "node_counts": [
+        23,
+        33,
+        144,
+        165
+      ],
+      "proof_status": "closed_all_n",
+      "closed_all_n": true,
+      "parametric_all_n": true,
+      "slope_q10": 2048,
+      "parity": {
+        "ok": true,
+        "nonce": "4382d0ab5ea926878e29fbfad688301d",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK 074c386579495c8860112f4e6b0091db79191022dd3be5057672461f5b41cc59 4 0",
+        "stdout_b": "OK 074c386579495c8860112f4e6b0091db79191022dd3be5057672461f5b41cc59 4 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "074c386579495c8860112f4e6b0091db79191022dd3be5057672461f5b41cc59",
+        "units": 4,
+        "vm_steps": 0,
+        "wall_ns": 11800663400
+      }
+    }
+  },
+  "barriers_and_gpu": {
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "hip_runtime_version": 60551382,
+    "peak_vram_bytes": 262144,
+    "hsaco": {
+      "path": "E:\\math-big-bang-v2\\hsaco\\bb3_pvsnp_falsifier.hsaco",
+      "bytes": 53784,
+      "blake3": "f198d0af5fc29a438c9800ec58daafc7bcbb0d3d9d3a6d460de7d74a8eeeb281",
+      "isa_ok": true,
+      "isa_violations": 0,
+      "kernels": [
+        "bb3_pvsnp_eval_batch",
+        "bb3_pvsnp_falsify_hunt",
+        "bb3_pvsnp_rr_naturalness"
+      ]
+    },
+    "gpu_cpu_replay": {
+      "eval_batch_count": 16,
+      "eval_batch_blake3": "ca3bd1d1a360354e580cd324dbff488d5d44b39d52d90b171084fb36db9d7054",
+      "eval_batch_exact_match": true,
+      "eval_batch_wall_ns": 898200,
+      "falsify_hunt_count": 4096,
+      "falsify_hunt_chunk_b_blake3": "ace4c3ba6dd0616bed84b47a6595e4ddc6a57f10edb563e3348ed3446caa5257",
+      "falsify_hunt_chunk_b_div_4_blake3": "ace4c3ba6dd0616bed84b47a6595e4ddc6a57f10edb563e3348ed3446caa5257",
+      "falsify_hunt_cpu_blake3": "ace4c3ba6dd0616bed84b47a6595e4ddc6a57f10edb563e3348ed3446caa5257",
+      "falsify_hunt_exact_match": true,
+      "falsify_hunt_wall_b_ns": 315100,
+      "falsify_hunt_wall_b4_ns": 997600,
+      "rr_rand_exact_match": true,
+      "rr_prg_exact_match": true,
+      "rr_replay_count": 4096,
+      "all_replay_and_chunk_invariance_ok": true
+    },
+    "adversarial_falsifier": {
+      "cadical_version": "2.1.2",
+      "cadical_cases": [
+        {
+          "case_id": "FALSE_MOD3_N3_B2_GE4",
+          "expected_sat": true,
+          "sat": true,
+          "n_vars": 3,
+          "n_gates": 3,
+          "basis_id": 0,
+          "target_tt": 129,
+          "cnf_vars": 59,
+          "cnf_clauses": 1375,
+          "wall_ns": 28993900,
+          "witness": {
+            "n_vars": 3,
+            "n_gates": 3,
+            "basis_id": 0,
+            "out_wire": 7,
+            "expected_tt": 129,
+            "gates": [
+              [
+                6,
+                2,
+                3
+              ],
+              [
+                6,
+                2,
+                4
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "tt_verified": true
+          }
+        },
+        {
+          "case_id": "TRUE_MOD3_N3_B2_S2_UNSAT",
+          "expected_sat": false,
+          "sat": false,
+          "n_vars": 3,
+          "n_gates": 2,
+          "basis_id": 0,
+          "target_tt": 129,
+          "cnf_vars": 36,
+          "cnf_clauses": 542,
+          "wall_ns": 23464700,
+          "witness": null
+        },
+        {
+          "case_id": "FALSE_TH2_N3_MON_GE5",
+          "expected_sat": true,
+          "sat": true,
+          "n_vars": 3,
+          "n_gates": 4,
+          "basis_id": 2,
+          "target_tt": 232,
+          "cnf_vars": 74,
+          "cnf_clauses": 1278,
+          "wall_ns": 29663300,
+          "witness": {
+            "n_vars": 3,
+            "n_gates": 4,
+            "basis_id": 2,
+            "out_wire": 8,
+            "expected_tt": 232,
+            "gates": [
+              [
+                14,
+                2,
+                3
+              ],
+              [
+                8,
+                2,
+                3
+              ],
+              [
+                8,
+                4,
+                5
+              ],
+              [
+                14,
+                6,
+                7
+              ]
+            ],
+            "tt_verified": true
+          }
+        },
+        {
+          "case_id": "TRUE_TH2_N3_MON_S3_UNSAT",
+          "expected_sat": false,
+          "sat": false,
+          "n_vars": 3,
+          "n_gates": 3,
+          "basis_id": 2,
+          "target_tt": 232,
+          "cnf_vars": 49,
+          "cnf_clauses": 596,
+          "wall_ns": 27638500,
+          "witness": null
+        },
+        {
+          "case_id": "FALSE_PARITY_N3_U2_GE7",
+          "expected_sat": true,
+          "sat": true,
+          "n_vars": 3,
+          "n_gates": 6,
+          "basis_id": 1,
+          "target_tt": 150,
+          "cnf_vars": 156,
+          "cnf_clauses": 7219,
+          "wall_ns": 30617200,
+          "witness": {
+            "n_vars": 3,
+            "n_gates": 6,
+            "basis_id": 1,
+            "out_wire": 10,
+            "expected_tt": 150,
+            "gates": [
+              [
+                8,
+                2,
+                3
+              ],
+              [
+                14,
+                2,
+                3
+              ],
+              [
+                2,
+                5,
+                6
+              ],
+              [
+                2,
+                4,
+                7
+              ],
+              [
+                4,
+                4,
+                7
+              ],
+              [
+                14,
+                8,
+                9
+              ]
+            ],
+            "tt_verified": true
+          }
+        },
+        {
+          "case_id": "TRUE_PARITY_N3_U2_S5_UNSAT",
+          "expected_sat": false,
+          "sat": false,
+          "n_vars": 3,
+          "n_gates": 5,
+          "basis_id": 1,
+          "target_tt": 150,
+          "cnf_vars": 116,
+          "cnf_clauses": 4286,
+          "wall_ns": 45412800,
+          "witness": null
+        },
+        {
+          "case_id": "FALSE_PARITY_N4_B2_GE4",
+          "expected_sat": true,
+          "sat": true,
+          "n_vars": 4,
+          "n_gates": 3,
+          "basis_id": 0,
+          "target_tt": 27030,
+          "cnf_vars": 95,
+          "cnf_clauses": 3975,
+          "wall_ns": 27349900,
+          "witness": {
+            "n_vars": 4,
+            "n_gates": 3,
+            "basis_id": 0,
+            "out_wire": 8,
+            "expected_tt": 27030,
+            "gates": [
+              [
+                6,
+                2,
+                4
+              ],
+              [
+                6,
+                3,
+                5
+              ],
+              [
+                6,
+                6,
+                7
+              ]
+            ],
+            "tt_verified": true
+          }
+        }
+      ],
+      "cadical_witnesses_gpu_verified": 4,
+      "gpu_random_hunt_mod3_n3_s3": {
+        "summary": {
+          "count": 16384,
+          "exact_hits": 0,
+          "neg_hits": 5,
+          "total_hits": 5,
+          "first_hit_work_id": 3459,
+          "min_hamming_dist": 0,
+          "g0_and_type_count": 13093,
+          "best_1var_elim_hist": [
+            0,
+            10,
+            2158,
+            14216,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "best_2var_elim_hist": [
+            0,
+            0,
+            188,
+            16196,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "blake3": "18f15095a5ae0d50ab0ab96de7bd0b5cf54673d822c6c40cc76a398b3256eb05"
+        },
+        "wall_ns": 473700,
+        "counterexample_circuit": {
+          "n_vars": 3,
+          "n_gates": 3,
+          "basis_id": 0,
+          "out_wire": 7,
+          "gates": [
+            [
+              6,
+              2,
+              3
+            ],
+            [
+              6,
+              3,
+              4
+            ],
+            [
+              14,
+              5,
+              6
+            ]
+          ],
+          "tt_out": 126
+        }
+      }
+    },
+    "rr97_naturalness_filter": {
+      "n_rand_samples": 65536,
+      "n_prg_samples": 65536,
+      "largeness_threshold_q10": 128,
+      "natural_flagged_count": 5,
+      "non_large_count": 1,
+      "rand_blake3": "6b157780b5904c7b51d757510df9b5bdc236b898bdb2507dae54b4cd9cc46742",
+      "prg_blake3": "226d6058198a8936889ed04e16f51116c00b68099599f8b322bd547b6339c102",
+      "properties": [
+        {
+          "property_id": "P0_ANF_DEG_GE3",
+          "bit_index": 0,
+          "description": "6-var ANF algebraic degree >= 3",
+          "constructive": true,
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "prg_distinguisher_gap_q10": 0,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P1_ANF_DEG_GE5",
+          "bit_index": 1,
+          "description": "6-var ANF algebraic degree >= 5",
+          "constructive": true,
+          "random_hits": 65015,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1015,
+          "prg_hits": 65049,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1016,
+          "prg_distinguisher_gap_q10": 1,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P2_TOT_INF_GE128",
+          "bit_index": 2,
+          "description": "6-var total Boolean influence >= 128/64 (2.0)",
+          "constructive": true,
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "prg_distinguisher_gap_q10": 0,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P3_NON_AFFINE",
+          "bit_index": 3,
+          "description": "6-var non-affine (ANF degree >= 2)",
+          "constructive": true,
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "prg_distinguisher_gap_q10": 0,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P4_NEAR_BALANCED",
+          "bit_index": 4,
+          "description": "6-var Hamming weight in [24, 40]",
+          "constructive": true,
+          "random_hits": 63428,
+          "random_total": 65536,
+          "random_hit_rate_q10": 991,
+          "prg_hits": 63449,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 991,
+          "prg_distinguisher_gap_q10": 0,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P5_EXACT_MOD3",
+          "bit_index": 5,
+          "description": "Exact MOD_{3, r}^6 truth table (sparse, non-large)",
+          "constructive": true,
+          "random_hits": 0,
+          "random_total": 65536,
+          "random_hit_rate_q10": 0,
+          "prg_hits": 0,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 0,
+          "prg_distinguisher_gap_q10": 0,
+          "largeness_flag": false,
+          "rr_natural": false,
+          "allowed_rung_max": 4,
+          "superpoly_pvsnp_eligible": true
+        }
+      ],
+      "rand_wall_ns": 641600,
+      "prg_wall_ns": 477400
+    },
+    "three_barrier_guard": [
+      {
+        "route_id": "RUNG2-AC0-DEPTH2-PARITY",
+        "basis": "AC0_DEPTH2_DNF",
+        "target_rung": 2,
+        "relativizes": false,
+        "algebrizes": false,
+        "rr_natural": true,
+        "blocked_barriers": [
+          "NATURAL_PROOFS_RR97"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "ALLOWED_WITHIN_RUNG_CAP",
+        "notes": "Depth-2 sensitivity / full-cube injection is natural over AC^0; valid at Rung 2 only."
+      },
+      {
+        "route_id": "RUNG2-MONOTONE-TH2-CLIQUE",
+        "basis": "MONOTONE_{AND,OR}",
+        "target_rung": 2,
+        "relativizes": false,
+        "algebrizes": false,
+        "rr_natural": true,
+        "blocked_barriers": [
+          "NATURAL_PROOFS_RR97"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "ALLOWED_WITHIN_RUNG_CAP",
+        "notes": "Monotone gate elimination / slice isolation; valid at Rung 2 only (monotone != general B2)."
+      },
+      {
+        "route_id": "RUNG2-B2-MOD3-2N",
+        "basis": "FULL_B2",
+        "target_rung": 2,
+        "relativizes": false,
+        "algebrizes": false,
+        "rr_natural": true,
+        "blocked_barriers": [
+          "NATURAL_PROOFS_RR97"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "ALLOWED_WITHIN_RUNG_CAP",
+        "notes": "Top-gate 3-weight pigeonhole gate elimination; natural linear bound capped at Rung 3."
+      },
+      {
+        "route_id": "RUNG3-U2-PARITY-3N",
+        "basis": "U2_(B2\\{XOR,XNOR})",
+        "target_rung": 3,
+        "relativizes": false,
+        "algebrizes": false,
+        "rr_natural": true,
+        "blocked_barriers": [
+          "NATURAL_PROOFS_RR97"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "ALLOWED_WITHIN_RUNG_CAP",
+        "notes": "Schnorr-style U2 gate elimination (3n-3); natural linear bound capped at Rung 3."
+      },
+      {
+        "route_id": "BLOCKED-RUNG4-NATURAL-ANF-SUPERPOLY",
+        "basis": "FULL_B2",
+        "target_rung": 4,
+        "relativizes": false,
+        "algebrizes": false,
+        "rr_natural": true,
+        "blocked_barriers": [
+          "NATURAL_PROOFS_RR97"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "REJECTED_BY_BARRIER_GUARD",
+        "notes": "Synthetic guard canary: ANF-degree natural property CANNOT be promoted to Rung 4 super-poly P!=NP."
+      },
+      {
+        "route_id": "BLOCKED-RUNG4-DIAGONALIZATION",
+        "basis": "SILVM0_UNIFORM",
+        "target_rung": 4,
+        "relativizes": true,
+        "algebrizes": true,
+        "rr_natural": false,
+        "blocked_barriers": [
+          "RELATIVIZATION_BGS75",
+          "ALGEBRIZATION_AW09"
+        ],
+        "allowed_rung_max": 3,
+        "superpoly_pvsnp_eligible": false,
+        "status": "REJECTED_BY_BARRIER_GUARD",
+        "notes": "Synthetic guard canary: pure diagonalization relativizes (BGS75) & algebrizes (AW09); rejected at Rung 4."
+      }
+    ]
+  },
+  "rung3_gate_elim_and_scaling": {
+    "rung3_b2_2p5n": {
+      "id": "RUNG3-B2-MOD3-2P5N",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung3_b2_depth2_2p5n.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung3_b2_depth2_2p5n.json",
+      "merkle_root": "05e7d6a0dfb7d10e0af305818a2baabae303730229bcf32120a431f3c6743ab2",
+      "claim_cids": [
+        "a596e7e0715407a66987dd6e03b6895d0f5967a65adea024095329354da4acf9",
+        "061eb4eb0bbce5a4bac7db11446c4f9b48a3818e4f627d3c9b27d2d6584a639f",
+        "19cd8a5f3e46c9655a7b714a7b7d2f0d1230cba5615df0165537c36fcb1bf2d4"
+      ],
+      "zone_a_len": 225280,
+      "item_count": 3,
+      "node_counts": [
+        34,
+        125,
+        247
+      ],
+      "slope_q10": 2560,
+      "proof_status": "conditional_combinator",
+      "closed_all_n": false,
+      "parametric_all_n": false,
+      "parity": {
+        "ok": true,
+        "nonce": "3dddecfde2c2c7b06c661e098833d567",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK c21d5d8c5194e5249d22a9d184cb0e070aafa34e93a7a7f27213c2cc4d4991c3 3 0",
+        "stdout_b": "OK c21d5d8c5194e5249d22a9d184cb0e070aafa34e93a7a7f27213c2cc4d4991c3 3 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "c21d5d8c5194e5249d22a9d184cb0e070aafa34e93a7a7f27213c2cc4d4991c3",
+        "units": 3,
+        "vm_steps": 0,
+        "wall_ns": 6790120600
+      }
+    },
+    "rung3_u2_3n": {
+      "id": "RUNG3-U2-PARITY-3N",
+      "path": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung3_u2_parity_3n.slab",
+      "raw_json": "E:\\math-big-bang-v2\\frontier_pvsnp\\rung3_u2_parity_3n.json",
+      "merkle_root": "5a378e9d311d5d0e478e4931e32e61626480a5a879c0142da172eadc64037a44",
+      "claim_cids": [
+        "82d8f2cc80952465ab086532d0a4ab3aca0db80991b38403e261394076c67ed2",
+        "37f1c45fd09afbdd0a1a9847ee6fd31841dc8ea929adc3d49376f5b2241f67d3",
+        "8cd7ba8b49ad319ab039a5853c7fb852dce9fd555033ff7eb8f99ae34abc815e",
+        "0cdef263bff5d011e2b0558a889de2e51aa1dcd90cf7677f6eaa9249e3e99ced"
+      ],
+      "zone_a_len": 303104,
+      "item_count": 4,
+      "node_counts": [
+        24,
+        43,
+        142,
+        170
+      ],
+      "slope_q10": 3072,
+      "proof_status": "closed_all_n",
+      "closed_all_n": true,
+      "parametric_all_n": true,
+      "parity": {
+        "ok": true,
+        "nonce": "21b178c1311ca017a502a31997076daf",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "stdout_a": "OK fa1b0808d3c446d81c47a230a8a811a48984c637d8f2b6fc25b3acbeb15b0bd8 4 0",
+        "stdout_b": "OK fa1b0808d3c446d81c47a230a8a811a48984c637d8f2b6fc25b3acbeb15b0bd8 4 0",
+        "stderr_a": "",
+        "stderr_b": "",
+        "r_n": "fa1b0808d3c446d81c47a230a8a811a48984c637d8f2b6fc25b3acbeb15b0bd8",
+        "units": 4,
+        "vm_steps": 0,
+        "wall_ns": 23034253400
+      }
+    },
+    "slope_staircase": [
+      {
+        "step": "RUNG2-MONOTONE-TH2-2N",
+        "basis": "MON",
+        "slope_num": 2,
+        "slope_den": 1,
+        "slope_q10": 2048,
+        "offset_c": 3,
+        "proof_status": "closed_all_n",
+        "closed_all_n": true
+      },
+      {
+        "step": "RUNG2-B2-MOD3-2N",
+        "basis": "B2",
+        "slope_num": 2,
+        "slope_den": 1,
+        "slope_q10": 2048,
+        "offset_c": 3,
+        "proof_status": "closed_all_n",
+        "closed_all_n": true
+      },
+      {
+        "step": "RUNG3-U2-PARITY-3N",
+        "basis": "U2",
+        "slope_num": 3,
+        "slope_den": 1,
+        "slope_q10": 3072,
+        "offset_c": 3,
+        "proof_status": "closed_all_n",
+        "closed_all_n": true
+      }
+    ],
+    "conditional_combinators": [
+      {
+        "step": "RUNG3-B2-MOD3-2P5N",
+        "basis": "B2",
+        "slope_num": 5,
+        "slope_den": 2,
+        "slope_q10": 2560,
+        "offset_c": 11,
+        "proof_status": "conditional_combinator",
+        "closed_all_n": false,
+        "closed_base_theorem": "b2_mod3_n3_exact_lb_2"
+      }
+    ],
+    "slope_staircase_strictly_increasing": true,
+    "gpu_scaling_curve": {
+      "device": {
+        "device_name": "AMD Radeon RX 7900 XTX",
+        "runtime_version": 60551382
+      },
+      "scales": [
+        10000,
+        100000,
+        1000000
+      ],
+      "points": [
+        {
+          "n_evals": 10000,
+          "false_claim_hits": 1,
+          "false_claim_exact_hits": 0,
+          "true_bound_control_hits": 0,
+          "best_1var_elim_hist": [
+            0,
+            3,
+            1359,
+            8638,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "best_2var_elim_hist": [
+            0,
+            0,
+            105,
+            9895,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "wall_ns": 579500,
+          "evals_per_sec": 17256255,
+          "peak_vram_bytes": 80000,
+          "output_sha256": "a6e295c48ef63ddfd97f71296b2042fcbc1dd9ec06ad575585c3982124e108a0",
+          "output_prefix_blake3": "5681ca6a6b78e332a06e76ea2413909e0ccb01c248dccceb15f9c5af106f2eb9",
+          "chunk_b_over_4_invariant": true,
+          "cpu_replay_count": 10000,
+          "cpu_replay_bit_exact": true,
+          "ok": true
+        },
+        {
+          "n_evals": 100000,
+          "false_claim_hits": 21,
+          "false_claim_exact_hits": 0,
+          "true_bound_control_hits": 0,
+          "best_1var_elim_hist": [
+            0,
+            64,
+            13747,
+            86189,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "best_2var_elim_hist": [
+            0,
+            0,
+            1003,
+            98997,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "wall_ns": 888900,
+          "evals_per_sec": 112498593,
+          "peak_vram_bytes": 800000,
+          "output_sha256": "07c7506b386b94d889a98597d745941bf4a1bcca86324fbe448c175310fb03a8",
+          "output_prefix_blake3": "f735e774917607fe4dd0ce1220f629a52e676616acf2e245451435f8d6016bde",
+          "chunk_b_over_4_invariant": true,
+          "cpu_replay_count": 4096,
+          "cpu_replay_bit_exact": true,
+          "ok": true
+        },
+        {
+          "n_evals": 1000000,
+          "false_claim_hits": 269,
+          "false_claim_exact_hits": 0,
+          "true_bound_control_hits": 0,
+          "best_1var_elim_hist": [
+            0,
+            674,
+            135122,
+            864204,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "best_2var_elim_hist": [
+            0,
+            0,
+            9958,
+            990042,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "wall_ns": 7562600,
+          "evals_per_sec": 132229656,
+          "peak_vram_bytes": 8000000,
+          "output_sha256": "33464f1ff5ee09f5b0c1e4f97116d43197504ec1ffacd2017756a433bb2fc7af",
+          "output_prefix_blake3": "aa509e22eaac74fe5a32ba1d3f77598666942f5a88806feea868ba4ea6e5f34f",
+          "chunk_b_over_4_invariant": true,
+          "cpu_replay_count": 4096,
+          "cpu_replay_bit_exact": true,
+          "ok": true
+        }
+      ],
+      "throughput_gain_1e6_vs_1e4_x100": 766,
+      "monotone_falsification_hits": true,
+      "all_ok": true
+    },
+    "wall_ns": 112132462100,
+    "all_ok": true
+  },
+  "oracle_summary": {
+    "receipt_path": "evidence/oracle_pvsnp.json",
+    "verdict": "PASS",
+    "anti_vacuity_proofs_verified": 4,
+    "workloads_verified": 8,
+    "raw_redecode_checked": 12,
+    "dead_word_slices_total": 0,
+    "closed_all_n_bounds_verified": 4,
+    "conditional_combinators_verified": 1,
+    "live_tamper_tests_passed": 4,
+    "mutants_tested": 6,
+    "mutants_killed": 6,
+    "stdout": "[oracle_pvsnp] PASS: anti_vac=4 workloads=8 redecode=12 dead_slices=0 closed_all_n=4 cond_comb=1 tamper=4/4 mutants_killed=6/6 ms=93988 wrote_receipt=True"
+  },
+  "total_duration_ns": 323369474900,
+  "provenance": {
+    "tree_blake3": "f184c9643085f7f3e1f2330e2c6a5c035d7c6e098e38990528e768a586cf5cb1",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  },
+  "verdict": "PASS"
+}

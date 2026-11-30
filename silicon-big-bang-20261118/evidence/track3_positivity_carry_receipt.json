@@ -1,0 +1,268 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q; function-field positivity applies strictly to curves over F_p, and no route to RH is claimed.",
+  "paper_inputs_on_record": [
+    "Kummer, E. E. (1852), J. Reine Angew. Math. 44, 93-146 (p-adic valuation of binomial coefficients equals base-p carry count).",
+    "Weil, A. (1948, Courbes algebriques; 1952, Sur les 'formules explicites' de la theorie des nombres).",
+    "Li, X.-J. (1997), 'The positivity of a sequence of numbers and the Riemann hypothesis', J. Number Theory 65, 325-333 (unformalised equivalence input)."
+  ],
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 2,
+  "gpu_kernel_wall_us": 3863,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 1021,
+  "unified_arena_nodes_total": 742,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4,
+    "POSET_MOBIUS": 4,
+    "MARKOV_PROB": 2,
+    "CANTOR_POW": 2,
+    "GALOIS_EXT": 4,
+    "SIMPLE_GRP": 4,
+    "COHOM_CUP": 4,
+    "SKEIN_INV": 4,
+    "CHAR_REP": 3,
+    "MODULAR_FORM": 5,
+    "SOS_POS": 4,
+    "LINEAR_CODE": 4,
+    "RH_CRITERIA": 6,
+    "WEIL_POS": 6,
+    "SCAN_KSTATE": 3,
+    "COUPLED_REC2": 4,
+    "FOLD_SUM": 1,
+    "INEQ_DOM": 2,
+    "HORN_GUARD": 2,
+    "GROBNER_IDEAL": 4,
+    "TROPICAL_SEMI": 4,
+    "GAUSS_BONNET": 4,
+    "SPECTRAL_STURM": 4,
+    "FARKAS_MATROID": 4,
+    "CONWAY_NIMBER": 4,
+    "HEYTING_LOGIC": 3,
+    "COMPUTABILITY": 3,
+    "CAT_ADJUNCTION": 4,
+    "WEIL_MINER": 4,
+    "CARRY_INV": 4
+  },
+  "track3a_open_6width_weil_positivity_miner": {
+    "test_vectors_swept_in_Z6": 262144,
+    "widths_tested": 6,
+    "widths_certified_pd_by_interval_ldlt": 6,
+    "vectors_certified_strictly_positive_all_6_widths": 262144,
+    "width_details_and_mined_extremizers": [
+      {
+        "width_index": 0,
+        "step_h_rational": "1/8",
+        "max_support_rational": "7/8",
+        "active_prime_powers": [
+          "2"
+        ],
+        "ldlt_min_pivot_2pow20": 10226040,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          2,
+          3,
+          4,
+          4,
+          3,
+          2
+        ],
+        "extremal_q_lower_2pow20": 112959850,
+        "extremal_norm_sq": 58,
+        "extremal_is_palindromic_or_skew": true
+      },
+      {
+        "width_index": 1,
+        "step_h_rational": "3/16",
+        "max_support_rational": "21/16",
+        "active_prime_powers": [
+          "2",
+          "3"
+        ],
+        "ldlt_min_pivot_2pow20": 7286050,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          2,
+          3,
+          4,
+          4,
+          3,
+          2
+        ],
+        "extremal_q_lower_2pow20": 90886314,
+        "extremal_norm_sq": 58,
+        "extremal_is_palindromic_or_skew": true
+      },
+      {
+        "width_index": 2,
+        "step_h_rational": "1/4",
+        "max_support_rational": "7/4",
+        "active_prime_powers": [
+          "2",
+          "3",
+          "2^2",
+          "5"
+        ],
+        "ldlt_min_pivot_2pow20": 5929457,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          2,
+          3,
+          4,
+          4,
+          3,
+          2
+        ],
+        "extremal_q_lower_2pow20": 87337338,
+        "extremal_norm_sq": 58,
+        "extremal_is_palindromic_or_skew": true
+      },
+      {
+        "width_index": 3,
+        "step_h_rational": "5/16",
+        "max_support_rational": "35/16",
+        "active_prime_powers": [
+          "2",
+          "3",
+          "2^2",
+          "5",
+          "7",
+          "2^3"
+        ],
+        "ldlt_min_pivot_2pow20": 5164908,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          -1,
+          -2,
+          -3,
+          -3,
+          -2,
+          -1
+        ],
+        "extremal_q_lower_2pow20": 44084156,
+        "extremal_norm_sq": 28,
+        "extremal_is_palindromic_or_skew": true
+      },
+      {
+        "width_index": 4,
+        "step_h_rational": "3/8",
+        "max_support_rational": "21/8",
+        "active_prime_powers": [
+          "2",
+          "3",
+          "2^2",
+          "5",
+          "7",
+          "2^3",
+          "3^2",
+          "11",
+          "13"
+        ],
+        "ldlt_min_pivot_2pow20": 4680795,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          -1,
+          -2,
+          -3,
+          -3,
+          -2,
+          -1
+        ],
+        "extremal_q_lower_2pow20": 48130436,
+        "extremal_norm_sq": 28,
+        "extremal_is_palindromic_or_skew": true
+      },
+      {
+        "width_index": 5,
+        "step_h_rational": "7/16",
+        "max_support_rational": "49/16",
+        "active_prime_powers": [
+          "2",
+          "3",
+          "2^2",
+          "5",
+          "7",
+          "2^3",
+          "3^2",
+          "11",
+          "13",
+          "2^4",
+          "17",
+          "19"
+        ],
+        "ldlt_min_pivot_2pow20": 4355615,
+        "positive_vectors_certified": 262144,
+        "extremal_rayleigh_vector_c": [
+          -1,
+          -2,
+          -3,
+          -3,
+          -2,
+          -1
+        ],
+        "extremal_q_lower_2pow20": 53583242,
+        "extremal_norm_sq": 28,
+        "extremal_is_palindromic_or_skew": true
+      }
+    ],
+    "node_ids": [
+      734,
+      735,
+      736,
+      737
+    ]
+  },
+  "track3b_kummer_carry_and_genus2_newton_li": {
+    "byte_pairs_tested": 65536,
+    "kummer_carry_eq_nu2_binom_eq_popcnt_deficit_exact": 65536,
+    "xor_and_popcnt_conservation_exact": 65536,
+    "or_and_inclusion_exclusion_exact": 65536,
+    "csa_witt_exact_convergence_pairs": 65536,
+    "max_csa_carry_convergence_depth_on_bytes": 9,
+    "smooth_genus2_curves_tested": 2612,
+    "cauchy_moment_16pn_minus_Nn2_nonneg_n1_to_8": 2612,
+    "fejer_li_even_4pm_minus_N2m_nonneg_m1_to_4": 2612,
+    "node_ids": [
+      738,
+      739,
+      740,
+      741
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+[package]
+name = "siv3-wire"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+siv3-kernel = { path = "../siv3-kernel" }

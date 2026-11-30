@@ -1,0 +1,177 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q.",
+  "compiler": "compile_inductive_arena_to_lean.py",
+  "target_lean_file": "lean/AutoInductiveArenaVerify.lean",
+  "cpu_differential_mismatches": 0,
+  "lean_kernel_exit_code": 0,
+  "lean_kernel_check_ms": 4562,
+  "total_wall_ms": 4761,
+  "lean_source_lines": 1637,
+  "lean_source_bytes": 290284,
+  "parametric_induction_engines_proved": 14,
+  "semantic_circuit_algebra_bridges_proved": 7,
+  "stage_b1_nontrivial_mealy_bisimulations_proved": 155,
+  "complemented_state_dual_bisimulations_proved": 110,
+  "single_operator_inductive_laws_proved": 118,
+  "recursive_epoch6_composite_theorems_proved": 518,
+  "total_unbounded_lean_theorems_emitted": 812,
+  "unified_arena_nodes_total": 756,
+  "node_ids": [
+    752,
+    753,
+    754,
+    755
+  ],
+  "sample_recursive_epoch6_theorems": [
+    {
+      "theorem": "auto_ind_e6_univ_0000",
+      "lhs": "x0",
+      "rhs": "(op_2 x0 BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0001",
+      "lhs": "x1",
+      "rhs": "(op_2 x1 BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0002",
+      "lhs": "x2",
+      "rhs": "(op_2 x2 BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0003",
+      "lhs": "x0",
+      "rhs": "(op_19 x0 x0)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0004",
+      "lhs": "x0",
+      "rhs": "(op_22 x0 x0)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0005",
+      "lhs": "x1",
+      "rhs": "(op_19 x1 x1)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0006",
+      "lhs": "x1",
+      "rhs": "(op_22 x1 x1)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0007",
+      "lhs": "x2",
+      "rhs": "(op_19 x2 x2)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0008",
+      "lhs": "x2",
+      "rhs": "(op_22 x2 x2)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0009",
+      "lhs": "(op_57 (BBin.pos BPos.one) x0)",
+      "rhs": "(op_57 (BBin.pos BPos.one) (op_2 x0 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0010",
+      "lhs": "(op_57 (BBin.pos BPos.one) x1)",
+      "rhs": "(op_57 (BBin.pos BPos.one) (op_2 x1 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0011",
+      "lhs": "(op_57 (BBin.pos BPos.one) x2)",
+      "rhs": "(op_57 (BBin.pos BPos.one) (op_2 x2 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0012",
+      "lhs": "(op_57 x0 x1)",
+      "rhs": "(op_2 (op_57 x0 x1) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0013",
+      "lhs": "(op_57 x0 x1)",
+      "rhs": "(op_57 x0 (op_2 x1 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0014",
+      "lhs": "(op_57 x0 x2)",
+      "rhs": "(op_2 (op_57 x0 x2) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0015",
+      "lhs": "(op_57 x0 x2)",
+      "rhs": "(op_57 x0 (op_2 x2 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0016",
+      "lhs": "(op_57 x1 x0)",
+      "rhs": "(op_2 (op_57 x1 x0) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0017",
+      "lhs": "(op_57 x1 x0)",
+      "rhs": "(op_57 x1 (op_2 x0 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0018",
+      "lhs": "(op_57 x2 x0)",
+      "rhs": "(op_2 (op_57 x2 x0) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0019",
+      "lhs": "(op_57 x2 x0)",
+      "rhs": "(op_57 x2 (op_2 x0 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0020",
+      "lhs": "(op_57 x2 x1)",
+      "rhs": "(op_2 (op_57 x2 x1) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0021",
+      "lhs": "(op_57 x2 x1)",
+      "rhs": "(op_57 x2 (op_2 x1 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0022",
+      "lhs": "(op_63 BBin.zero x0)",
+      "rhs": "(op_2 (op_63 BBin.zero x0) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0023",
+      "lhs": "(op_63 BBin.zero x1)",
+      "rhs": "(op_2 (op_63 BBin.zero x1) BBin.zero)",
+      "engine": "EGRAPH+UNFOLD"
+    },
+    {
+      "theorem": "auto_ind_e6_univ_0024",
+      "lhs": "(op_63 BBin.zero x2)",
+      "rhs": "(op_63 BBin.zero (op_2 x2 BBin.zero))",
+      "engine": "EGRAPH+UNFOLD"
+    }
+  ]
+}

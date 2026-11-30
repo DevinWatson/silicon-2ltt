@@ -1,0 +1,411 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 3,
+  "gpu_kernel_wall_us": 124684,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 729,
+  "unified_arena_nodes_total": 644,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4,
+    "POSET_MOBIUS": 4,
+    "MARKOV_PROB": 2,
+    "CANTOR_POW": 2
+  },
+  "wave8a_poset_mobius_and_combinatorics": {
+    "posets_inverted": 8,
+    "wall_poset_us": 123142,
+    "posets_summary": [
+      {
+        "poset": "Chain_64",
+        "size": 64,
+        "mu_hat0_hat1": -1,
+        "mu_row0_sample": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "poset": "Boolean_B6",
+        "size": 64,
+        "mu_hat0_hat1": 1,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "poset": "Divisibility_N_64",
+        "size": 64,
+        "mu_hat0_hat1": -1,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          0,
+          -1,
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "poset": "Divisibility_F2x_63",
+        "size": 63,
+        "mu_hat0_hat1": 1,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      },
+      {
+        "poset": "Subspaces_F2_pow_3",
+        "size": 16,
+        "mu_hat0_hat1": -8,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "poset": "Subspaces_F2_pow_4",
+        "size": 67,
+        "mu_hat0_hat1": 64,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "poset": "Partitions_Pi4",
+        "size": 15,
+        "mu_hat0_hat1": -6,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2
+        ]
+      },
+      {
+        "poset": "Partitions_Pi5",
+        "size": 52,
+        "mu_hat0_hat1": 24,
+        "mu_row0_sample": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "combinatorics": {
+      "catalan_C0_to_C10": [
+        1,
+        1,
+        2,
+        5,
+        14,
+        42,
+        132,
+        429,
+        1430,
+        4862,
+        16796
+      ],
+      "partitions_p0_to_p15": [
+        1,
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15,
+        22,
+        30,
+        42,
+        56,
+        77,
+        101,
+        135,
+        176
+      ],
+      "p30_pentagonal_verified": 5604
+    },
+    "inclusion_exclusion_node_id": 637,
+    "q_mobius_node_id": 638,
+    "partition_mobius_node_id": 639
+  },
+  "wave8b_rational_markov_chains": {
+    "chains_tested": 4096,
+    "wall_markov_us": 1125,
+    "ergodic_count": 4036,
+    "stationary_law_node_id": 641
+  },
+  "wave8c_cantor_powerset": {
+    "maps_exhaustively_tested": 66066,
+    "wall_cantor_us": 417,
+    "surjections_found": 0,
+    "cantor_witness_node_id": 643
+  },
+  "discovered_laws": [
+    {
+      "kind": "UNIVERSAL_INCIDENCE_ALGEBRA_MOBIUS_UNIFICATION",
+      "law": "One incidence matrix inversion zeta_P^(-1) = mu_P over Theory_Poset simultaneously condenses Telescoping Differences (<=), Inclusion-Exclusion (-1)^|B\\A| (Boolean B_6), Classical & F_2[x] Mobius (divides), Rota-Gauss q-Mobius (-1)^d*2^C(d,2) (Subspaces L(F_2^n): -8, +64), and Cumulant Mobius (-1)^(n-1)*(n-1)! (Partitions Pi_n: -6, +24)",
+      "posets_verified": [
+        {
+          "poset": "Chain_64",
+          "size": 64,
+          "mu_hat0_hat1": -1,
+          "mu_row0_sample": [
+            1,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "poset": "Boolean_B6",
+          "size": 64,
+          "mu_hat0_hat1": 1,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "poset": "Divisibility_N_64",
+          "size": 64,
+          "mu_hat0_hat1": -1,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            0,
+            -1,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "poset": "Divisibility_F2x_63",
+          "size": 63,
+          "mu_hat0_hat1": 1,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            -1,
+            0
+          ]
+        },
+        {
+          "poset": "Subspaces_F2_pow_3",
+          "size": 16,
+          "mu_hat0_hat1": -8,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "poset": "Subspaces_F2_pow_4",
+          "size": 67,
+          "mu_hat0_hat1": 64,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "poset": "Partitions_Pi4",
+          "size": 15,
+          "mu_hat0_hat1": -6,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            2
+          ]
+        },
+        {
+          "poset": "Partitions_Pi5",
+          "size": 52,
+          "mu_hat0_hat1": 24,
+          "mu_row0_sample": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "COMBINATORIAL_VANDERMONDE_CATALAN_AND_PENTAGONAL_PARTITIONS",
+      "law": "Verified Vandermonde binomial convolution, Catalan C_{n+1} = sum C_k*C_{n-k}, and Euler's Pentagonal Partition recurrence up to p(30) = 5604",
+      "combinatorics": {
+        "catalan_C0_to_C10": [
+          1,
+          1,
+          2,
+          5,
+          14,
+          42,
+          132,
+          429,
+          1430,
+          4862,
+          16796
+        ],
+        "partitions_p0_to_p15": [
+          1,
+          1,
+          2,
+          3,
+          5,
+          7,
+          11,
+          15,
+          22,
+          30,
+          42,
+          56,
+          77,
+          101,
+          135,
+          176
+        ],
+        "p30_pentagonal_verified": 5604
+      }
+    },
+    {
+      "kind": "EXACT_RATIONAL_MARKOV_STATIONARY_AND_BIPARTITE_MIXING_LAW",
+      "law": "Across 4,096 integer-scaled rational stochastic operators (1/D)*W, Markov monoid closure and pi*W == D*pi hold identically (including Ehrenfest binomial equilibrium pi_k = C(5,k)); non-bipartite K_4, C_5, Lazy-Q_3 mix strictly positively by step 8 while bipartite C_6, Q_3, Ehrenfest preserve period-2 parity zeros",
+      "chains_verified": 4096,
+      "named_chains": [
+        "Complete_K4",
+        "OddCycle_C5",
+        "EvenCycle_C6",
+        "Hypercube_Q3",
+        "Lazy_Hypercube_Q3",
+        "Ehrenfest_Urn_5"
+      ]
+    },
+    {
+      "kind": "CONSTRUCTIVE_CANTOR_DIAGONAL_NO_SURJECTION_LAW",
+      "law": "Across all 66,066 functions F : Q_m -> (Q_m -> BBit) (m = 1..4), D_F(x) = !F(x)(x) satisfies F(x) != D_F for all x in Q_m (0 surjections exist)",
+      "maps_exhaustively_verified": 66066
+    }
+  ]
+}

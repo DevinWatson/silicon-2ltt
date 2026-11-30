@@ -1,0 +1,671 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 4,
+  "gpu_kernel_wall_us": 5379378,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 18954,
+  "unified_arena_nodes_total": 531,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2
+  },
+  "pillar_1_epoch_10": {
+    "grothendieck_pair_candidates_tested": 229441,
+    "wall_10a_us": 1975,
+    "congruence_valid_pair_ops": 44,
+    "signed_addition_node_id": 517,
+    "signed_multiplication_node_id": 518,
+    "signed_negation_node_id": 519,
+    "signed_add_cost": 16,
+    "signed_mul_cost": 32,
+    "convolutions_4095_tested": 800,
+    "wall_10b_us": 3795521,
+    "carry_vs_carryless_shell_dictionary": [
+      {
+        "arena_node_id": 520,
+        "ring": "N_mul(#309)",
+        "laws": 7,
+        "shell_zero_k_ge_2": false,
+        "completely_multiplicative": false,
+        "posthoc_gloss": "mu_N(n) [Classical Mobius Function]",
+        "values_1_to_16": [
+          1,
+          -1,
+          -1,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          1,
+          1,
+          0
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          1,
+          -2,
+          -1,
+          1,
+          -3,
+          3,
+          -1,
+          1,
+          -3,
+          0,
+          11,
+          -26
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          1,
+          -1,
+          -2,
+          -1,
+          -4,
+          -1,
+          -2,
+          -1,
+          -4,
+          -4,
+          7,
+          -19
+        ]
+      },
+      {
+        "arena_node_id": 521,
+        "ring": "N_mul(#309)",
+        "laws": 39,
+        "shell_zero_k_ge_2": true,
+        "completely_multiplicative": false,
+        "posthoc_gloss": "mu_F2[x](P) [Polynomial Mobius Function]",
+        "values_1_to_16": [
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          1,
+          0,
+          0
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          1,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "arena_node_id": 522,
+        "ring": "N_mul(#309)",
+        "laws": 2,
+        "shell_zero_k_ge_2": false,
+        "completely_multiplicative": false,
+        "posthoc_gloss": "Lambda_bin(n) [Binary-Integer von Mangoldt Twin (floor(log2) * mu_N)]",
+        "values_1_to_16": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          2,
+          0,
+          3,
+          0,
+          3,
+          0,
+          0,
+          1
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          0,
+          2,
+          5,
+          9,
+          25,
+          41,
+          90,
+          175,
+          368,
+          712,
+          1435,
+          2891
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          0,
+          2,
+          7,
+          16,
+          41,
+          82,
+          172,
+          347,
+          715,
+          1427,
+          2862,
+          5753
+        ]
+      },
+      {
+        "arena_node_id": 523,
+        "ring": "N_mul(#309)",
+        "laws": 31,
+        "shell_zero_k_ge_2": false,
+        "completely_multiplicative": true,
+        "posthoc_gloss": "lambda_N(n) [Classical Liouville (-1)^Omega(n)]",
+        "values_1_to_16": [
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          1,
+          -2,
+          0,
+          0,
+          -4,
+          2,
+          -6,
+          2,
+          -12,
+          -2,
+          0,
+          -44
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          1,
+          -1,
+          -1,
+          -1,
+          -5,
+          -3,
+          -9,
+          -7,
+          -19,
+          -21,
+          -21,
+          -65
+        ]
+      },
+      {
+        "arena_node_id": 524,
+        "ring": "F2x_clmul(#307)",
+        "laws": 0,
+        "shell_zero_k_ge_2": false,
+        "completely_multiplicative": false,
+        "posthoc_gloss": "Lambda_F2[x](P) [Polynomial von Mangoldt Function]",
+        "values_1_to_16": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          3,
+          0,
+          3,
+          0,
+          1,
+          1
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          0,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024,
+          2048
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          0,
+          2,
+          6,
+          14,
+          30,
+          62,
+          126,
+          254,
+          510,
+          1022,
+          2046,
+          4094
+        ]
+      },
+      {
+        "arena_node_id": 525,
+        "ring": "F2x_clmul(#307)",
+        "laws": 31,
+        "shell_zero_k_ge_2": false,
+        "completely_multiplicative": true,
+        "posthoc_gloss": "lambda_F2[x](P) [Polynomial Liouville (-1)^Omega_F2x(P)]",
+        "values_1_to_16": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "binary_shell_sums_B0_to_B11": [
+          1,
+          -2,
+          2,
+          -4,
+          4,
+          -8,
+          8,
+          -16,
+          16,
+          -32,
+          32,
+          -64
+        ],
+        "cumulative_mertens_at_2pow_k_minus_1": [
+          1,
+          -1,
+          1,
+          -3,
+          1,
+          -7,
+          1,
+          -15,
+          1,
+          -31,
+          1,
+          -63
+        ]
+      }
+    ],
+    "discovered_laws": [
+      {
+        "kind": "MOBIUS_DIRAC_IDENTITY",
+        "law": "(#257[1] *_N_mul(#309) #505[mu_N(n)])(n) == [n == 1]",
+        "verified_exact_range": [
+          1,
+          4095
+        ]
+      },
+      {
+        "kind": "MOBIUS_TOTIENT_INVERSION",
+        "law": "(#258[id] *_N #505[mu_N])(n) == #454[phi](n)",
+        "verified_exact_range": [
+          1,
+          32
+        ],
+        "shell_sums_0_11": [
+          1,
+          3,
+          14,
+          54,
+          236,
+          920,
+          3730,
+          14862,
+          59776,
+          238856,
+          956110,
+          3823410
+        ]
+      },
+      {
+        "kind": "MOBIUS_DIRAC_IDENTITY",
+        "law": "(#257[1] *_F2x_clmul(#307) #506[mu_F2[x](P)])(n) == [n == 1]",
+        "verified_exact_range": [
+          1,
+          4095
+        ]
+      },
+      {
+        "kind": "CARRYLESS_SHELL_ANNIHILATION",
+        "law": "forall k in 2..11: sum_{x in [2^k, 2^(k+1)-1]} #521[mu_F2[x](P)](x) == 0",
+        "shell_sums": [
+          1,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "CARRYLESS_EXACT_PNT_SHELL_LAW",
+        "law": "forall k in 1..11: sum_{x in [2^k, 2^(k+1)-1]} #524[Lambda_F2[x](P)](x) == 2^k",
+        "shell_sums": [
+          0,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024,
+          2048
+        ]
+      },
+      {
+        "kind": "CARRYLESS_SQRT_LIOUVILLE_LAW",
+        "law": "forall k in 1..11: |sum_{x in [2^k, 2^(k+1)-1]} #525[lambda_F2[x](P)](x)| == 2^floor((k+1)/2)",
+        "shell_sums": [
+          1,
+          -2,
+          2,
+          -4,
+          4,
+          -8,
+          8,
+          -16,
+          16,
+          -32,
+          32,
+          -64
+        ]
+      }
+    ]
+  },
+  "pillar_3_epochs_11_12": {
+    "quotient_congruence_candidates_tested": 2500,
+    "wall_11_us": 248919,
+    "condensed_quotient_families": [
+      {
+        "arena_node_id": 526,
+        "add_op_arena_id": 277,
+        "mul_op_arena_id": 307,
+        "carrier_sizes_m2_to_12": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "posthoc_gloss": "F_2[x] / (P) [clmod(x, P) via (#277 ^, #307 clmul)]"
+      },
+      {
+        "arena_node_id": 527,
+        "add_op_arena_id": 280,
+        "mul_op_arena_id": 309,
+        "carrier_sizes_m2_to_12": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "posthoc_gloss": "Z / mZ [x mod m via (#280 +, #309 *)]"
+      }
+    ],
+    "quotient_rings_scanned_m2_63": 124,
+    "wall_12_us": 1332963,
+    "poly_totient_node_id": 529,
+    "legendre_character_node_id": 530,
+    "galois_fields_F2k_constructed": [
+      {
+        "modulus_P": 2,
+        "field_order": 2,
+        "unit_group_order": 1,
+        "is_cyclic": true,
+        "smallest_primitive_element": 1
+      },
+      {
+        "modulus_P": 3,
+        "field_order": 2,
+        "unit_group_order": 1,
+        "is_cyclic": true,
+        "smallest_primitive_element": 1
+      },
+      {
+        "modulus_P": 7,
+        "field_order": 4,
+        "unit_group_order": 3,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 11,
+        "field_order": 8,
+        "unit_group_order": 7,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 13,
+        "field_order": 8,
+        "unit_group_order": 7,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 19,
+        "field_order": 16,
+        "unit_group_order": 15,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 25,
+        "field_order": 16,
+        "unit_group_order": 15,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 31,
+        "field_order": 16,
+        "unit_group_order": 15,
+        "is_cyclic": true,
+        "smallest_primitive_element": 3
+      },
+      {
+        "modulus_P": 37,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 41,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 47,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 55,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 59,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      },
+      {
+        "modulus_P": 61,
+        "field_order": 32,
+        "unit_group_order": 31,
+        "is_cyclic": true,
+        "smallest_primitive_element": 2
+      }
+    ],
+    "discovered_laws": [
+      {
+        "kind": "FIELD_IFF_PRIME",
+        "law": "forall m in 2..63: IsField(Z / mZ)  <=>  #395[IsPrime](m)",
+        "field_moduli": [
+          2,
+          3,
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          31,
+          37,
+          41,
+          43,
+          47,
+          53,
+          59,
+          61
+        ]
+      },
+      {
+        "kind": "FIELD_IFF_IRRED_F2X",
+        "law": "forall P in 2..63: IsField(F_2[x] / (P))  <=>  #393[IsIrred_F2[x]](P)  (constructs F_2, F_4, F_8, F_16, F_32)",
+        "field_moduli": [
+          2,
+          3,
+          7,
+          11,
+          13,
+          19,
+          25,
+          31,
+          37,
+          41,
+          47,
+          55,
+          59,
+          61
+        ]
+      },
+      {
+        "kind": "EULER_FERMAT_UNIVERSAL_POWER_LAW",
+        "law": "forall m in 2..63, forall a in (Z/mZ)^x: a^#454[phi](m) == 1 (mod m)  AND  forall A in (F_2[x]/(m))^x: A^Phi_F2x(m) == 1 (mod_F2x m)",
+        "rings_verified": 124
+      },
+      {
+        "kind": "GALOIS_MULT_GROUP_CYCLICITY",
+        "law": "forall irreducible P in 2..63: (F_2[x] / (P))^x is cyclic of order 2^deg(P) - 1",
+        "verified_fields": 14
+      },
+      {
+        "kind": "QUADRATIC_CHARACTER_ORTHOGONALITY_AND_RECIPROCITY",
+        "law": "forall odd primes p < q in 3..61: sum_a chi_p(a) == (0,0), chi_p(ab) == chi_p(a)chi_p(b), and chi_p(q)*chi_q(p) == (-1)^(((p-1)/2)*((q-1)/2))",
+        "odd_prime_pairs_verified": 136
+      }
+    ]
+  }
+}

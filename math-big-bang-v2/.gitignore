@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary and atomic staging files
+*.tmp.*
+*.slab.tmp
+evidence/tmp/
+
+# Compiled binaries, objects, and GPU code objects
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.hsaco
+target/

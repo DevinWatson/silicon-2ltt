@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Math Big Bang v2 — Round 3–5+ Live Frontier Explorer</title>
+<link rel="stylesheet" href="/vendor/katex/katex.min.css" />
+<script defer src="/vendor/katex/katex.min.js"></script>
+<script defer src="/vendor/katex/contrib/auto-render.min.js"></script>
+<style>
+:root {
+  --bg: #0b0f17; --bg-2: #111827; --card: #131b2b; --card-2: #182236;
+  --border: #24324c; --border-hi: #364b70; --fg: #e6edf7; --muted: #93a4be;
+  --accent: #38bdf8; --emerald: #34d399; --amber: #fbbf24; --purple: #a78bfa;
+  --rose: #fb7185; --cyan: #22d3ee; --orange: #fb923c; --shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+[data-theme="light"] {
+  --bg: #f4f7fb; --bg-2: #e9eff7; --card: #ffffff; --card-2: #f8fafc;
+  --border: #d5dfed; --border-hi: #9eb3cf; --fg: #0f172a; --muted: #475569;
+  --accent: #0284c7; --emerald: #059669; --amber: #d97706; --purple: #7c3aed;
+  --rose: #e11d48; --cyan: #0891b2; --orange: #ea580c; --shadow: 0 8px 24px rgba(15,23,42,0.08);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; font-size: 14px; line-height: 1.5; }
+code, pre, .mono { font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace; }
+
+header {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--bg-2) 93%, transparent);
+  backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 10px 18px;
+}
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; max-width: 1680px; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 11px; }
+.brand-badge {
+  width: 38px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--accent), var(--purple));
+  color: #fff; font-weight: 800; font-size: 13px; letter-spacing: -0.5px;
+}
+.brand h1 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
+.brand .sub { font-size: 11.5px; color: var(--muted); }
+.head-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
+  border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+  font-size: 11.5px; color: var(--muted); font-weight: 500;
+}
+.pill strong { color: var(--fg); font-weight: 600; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 8px var(--emerald); }
+.dot.pulse { animation: pulse 1.4s infinite; }
+.dot.warn { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+@keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.25); } }
+.btn {
+  border: 1px solid var(--border); background: var(--card); color: var(--fg);
+  padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 600;
+  cursor: pointer; transition: all 0.15s ease; display: inline-flex; align-items: center; gap: 5px;
+}
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.active { background: color-mix(in srgb, var(--accent) 16%, var(--card)); border-color: var(--accent); color: var(--accent); }
+
+nav.tabs { display: flex; gap: 4px; overflow-x: auto; max-width: 1680px; margin: 9px auto 0; padding-bottom: 2px; }
+nav.tabs button {
+  background: transparent; border: 1px solid transparent; color: var(--muted);
+  padding: 6px 11px; border-radius: 8px; font-size: 12.2px; font-weight: 600;
+  cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+nav.tabs button:hover { color: var(--fg); background: var(--card); }
+nav.tabs button.active {
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 13%, var(--card));
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+.tab-count {
+  display: inline-block; margin-left: 4px; padding: 1px 6px; border-radius: 999px;
+  font-size: 10.5px; background: var(--bg-2); color: var(--muted); border: 1px solid var(--border);
+}
+
+main { max-width: 1680px; margin: 0 auto; padding: 16px 18px 44px; }
+section.tab-panel { display: none; }
+section.tab-panel.active { display: block; animation: fadeIn 0.15s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 11px; margin-bottom: 16px; }
+.kpi {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px;
+  box-shadow: var(--shadow); position: relative; overflow: hidden;
+}
+.kpi .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+.kpi .val { font-size: 24px; font-weight: 800; letter-spacing: -0.025em; margin: 4px 0 3px; font-variant-numeric: tabular-nums; }
+.kpi .meta { font-size: 11.5px; color: var(--muted); }
+.kpi::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--kpi-bar, var(--accent)); }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px; box-shadow: var(--shadow); margin-bottom: 15px; }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 11px; }
+.card-head h2 { margin: 0; font-size: 15px; font-weight: 700; }
+.card-head h3 { margin: 0; font-size: 14px; font-weight: 700; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(430px, 1fr)); gap: 14px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px;
+  border-radius: 6px; font-size: 11px; font-weight: 700; border: 1px solid var(--border); background: var(--card-2); color: var(--fg);
+}
+.badge.pass { color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 45%, var(--border)); background: color-mix(in srgb, var(--emerald) 12%, var(--card)); }
+.badge.wr { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 55%, var(--border)); background: color-mix(in srgb, var(--amber) 14%, var(--card)); }
+.badge.accent { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); background: color-mix(in srgb, var(--accent) 12%, var(--card)); }
+.badge.purple { color: var(--purple); border-color: color-mix(in srgb, var(--purple) 45%, var(--border)); background: color-mix(in srgb, var(--purple) 12%, var(--card)); }
+.badge.rose { color: var(--rose); border-color: color-mix(in srgb, var(--rose) 45%, var(--border)); background: color-mix(in srgb, var(--rose) 12%, var(--card)); }
+.badge.live { color: #fff; background: var(--emerald); border-color: var(--emerald); }
+
+.nov-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.nov-hi { background: color-mix(in srgb, var(--amber) 20%, var(--card)); color: var(--amber); border: 1px solid color-mix(in srgb, var(--amber) 55%, var(--border)); }
+.nov-mid { background: color-mix(in srgb, var(--accent) 16%, var(--card)); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border)); }
+.nov-std { background: color-mix(in srgb, var(--emerald) 14%, var(--card)); color: var(--emerald); border: 1px solid color-mix(in srgb, var(--emerald) 40%, var(--border)); }
+
+.math-box { background: var(--bg-2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; margin: 7px 0; overflow-x: auto; font-size: 13px; }
+.math-inline { overflow-x: auto; max-width: 100%; }
+.katex { font-size: 1.03em; }
+
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+th { background: var(--card-2); color: var(--muted); font-size: 10.8px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; position: sticky; top: 0; }
+tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+tbody tr.selected { background: color-mix(in srgb, var(--accent) 15%, transparent); }
+.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+input[type="search"], select { background: var(--bg-2); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 5px 9px; font-size: 12.5px; outline: none; }
+input[type="search"]:focus, select:focus { border-color: var(--accent); }
+input[type="range"] { accent-color: var(--accent); }
+
+.dag-layout { display: grid; grid-template-columns: 1fr 365px; gap: 14px; }
+@media (max-width: 1100px) { .dag-layout { grid-template-columns: 1fr; } }
+.dag-stage { position: relative; background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px; height: 650px; overflow: hidden; user-select: none; cursor: grab; }
+.dag-stage:active { cursor: grabbing; }
+.dag-stage svg { width: 100%; height: 100%; display: block; }
+.dag-toolbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 11px; }
+.dag-inspector { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; max-height: 650px; overflow-y: auto; }
+.neighbor-chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; margin: 2px; border-radius: 6px; font-size: 11.5px; border: 1px solid var(--border); background: var(--card-2); color: var(--fg); cursor: pointer; }
+.neighbor-chip:hover { border-color: var(--accent); color: var(--accent); }
+
+.bool-lab { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; align-items: start; }
+@media (max-width: 1150px) { .bool-lab { grid-template-columns: 1fr; } }
+.tt-grid-8 { display: grid; grid-template-columns: 32px repeat(8, 1fr); gap: 3px; font-size: 10.5px; margin-top: 8px; }
+.tt-grid-16 { display: grid; grid-template-columns: 28px repeat(16, 1fr); gap: 2px; font-size: 9.5px; margin-top: 8px; }
+.tt-hdr { text-align: center; color: var(--muted); font-family: monospace; font-size: 9.5px; padding: 2px 0; }
+.tt-cell { aspect-ratio: 1/1; border-radius: 4px; display: grid; place-items: center; font-family: monospace; font-weight: 700; cursor: pointer; border: 1px solid var(--border); }
+.tt-cell.b0 { background: var(--bg-2); color: var(--muted); }
+.tt-cell.b1 { background: color-mix(in srgb, var(--emerald) 32%, var(--card)); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 60%, var(--border)); }
+.tt-cell.active-bit { outline: 2px solid var(--amber); outline-offset: 1px; }
+.bit-toggles { display: flex; gap: 5px; flex-wrap: wrap; margin: 8px 0; }
+.bit-btn { padding: 4px 8px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg-2); color: var(--fg); font-family: monospace; font-size: 11.5px; font-weight: 700; cursor: pointer; }
+.bit-btn.on { background: color-mix(in srgb, var(--accent) 24%, var(--card)); border-color: var(--accent); color: var(--accent); }
+
+.split-view { display: grid; grid-template-columns: 320px 1fr; gap: 14px; min-height: 580px; }
+@media (max-width: 960px) { .split-view { grid-template-columns: 1fr; } }
+.list-pane { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px; max-height: 680px; overflow-y: auto; }
+.list-item { padding: 9px 10px; border-radius: 8px; border: 1px solid transparent; cursor: pointer; margin-bottom: 4px; }
+.list-item:hover { background: var(--card-2); border-color: var(--border); }
+.list-item.active { background: color-mix(in srgb, var(--accent) 14%, var(--card)); border-color: var(--accent); }
+.md-body { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; max-height: 680px; overflow-y: auto; line-height: 1.65; }
+.md-body h1, .md-body h2, .md-body h3 { margin-top: 1.05em; margin-bottom: 0.4em; }
+.md-body h1 { font-size: 1.32em; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.md-body h2 { font-size: 1.13em; color: var(--accent); }
+.md-body pre { background: var(--bg-2); border: 1px solid var(--border); border-radius: 8px; padding: 10px; overflow-x: auto; font-size: 12px; }
+.md-body code { background: var(--bg-2); padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+.md-body pre code { background: transparent; padding: 0; }
+.md-body blockquote { border-left: 3px solid var(--accent); margin: 10px 0; padding: 4px 12px; color: var(--muted); }
+
+.json-pane { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; max-height: 680px; overflow: auto; font-family: monospace; font-size: 12px; }
+.jt-key { color: var(--accent); } .jt-str { color: var(--emerald); } .jt-num { color: var(--amber); } .jt-bool { color: var(--purple); } .jt-null { color: var(--muted); }
+details.jt > summary { cursor: pointer; list-style: none; }
+details.jt > summary::-webkit-details-marker { display: none; }
+details.jt > summary::before { content: "▸ "; color: var(--muted); }
+details.jt[open] > summary::before { content: "▾ "; color: var(--accent); }
+.jt-children { padding-left: 16px; border-left: 1px dashed var(--border); margin-left: 4px; }
+
+.chart-wrap { position: relative; width: 100%; height: 275px; }
+.chart-wrap canvas { width: 100%; height: 100%; display: block; }
+#toast {
+  position: fixed; bottom: 18px; right: 18px; z-index: 60;
+  background: var(--card); border: 1px solid var(--emerald); color: var(--fg);
+  padding: 9px 14px; border-radius: 10px; font-size: 12.5px; box-shadow: var(--shadow);
+  opacity: 0; transform: translateY(10px); transition: all 0.2s ease; pointer-events: none;
+}
+#toast.show { opacity: 1; transform: none; }
+.muted { color: var(--muted); } .small { font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div class="brand">
+      <div class="brand-badge">R3–5</div>
+      <div>
+        <h1>Math Big Bang v2 — Round 3–5+ Live Frontier Explorer</h1>
+        <div class="sub">Rounds 3, 3.5, 4, 5 &amp; Live GPU Runs · Lean 4.36 Metatheory · S-Box WR · Ramsey WR · Beyond-Tao ETP · Local KaTeX</div>
+      </div>
+    </div>
+    <div class="head-controls">
+      <span class="pill" id="liveRunPill" style="display:none;"><span class="dot pulse"></span> <strong id="liveRunLbl">LIVE</strong></span>
+      <span class="pill"><span id="liveDot" class="dot"></span> <strong id="liveStatus">Connecting…</strong></span>
+      <span class="pill">Rounds: <strong id="roundsBadge">R3–R5</strong></span>
+      <span class="pill">Updated: <strong id="updatedAt">—</strong></span>
+      <button class="btn" id="btnRefresh">↻ Rescan</button>
+      <button class="btn" id="btnAuto">Auto 5s: ON</button>
+      <button class="btn" id="btnTheme">☀ Light</button>
+    </div>
+  </div>
+  <nav class="tabs" id="mainTabs">
+    <button class="active" data-tab="overview">Overview &amp; Lean 4</button>
+    <button data-tab="dag">Findings DAG <span class="tab-count" id="cntDag">—</span></button>
+    <button data-tab="sbox">S-Box WR Lab <span class="tab-count" id="cntSbox">—</span></button>
+    <button data-tab="ramsey">Ramsey WR Lab <span class="tab-count" id="cntRamsey">—</span></button>
+    <button data-tab="silicon">ETP &amp; Bool-7/6 Lab <span class="tab-count" id="cntSilicon">—</span></button>
+    <button data-tab="tensors">Tensor Rank Lab <span class="tab-count" id="cntTensors">—</span></button>
+    <button data-tab="gpu">GPU Fleet &amp; Live <span class="tab-count" id="cntGpu">—</span></button>
+    <button data-tab="dossiers">Dossiers &amp; Cards <span class="tab-count" id="cntDossiers">—</span></button>
+    <button data-tab="vault">Universal Vault <span class="tab-count" id="cntVault">—</span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- TAB 1: OVERVIEW & LEAN 4 -->
+  <section id="tab-overview" class="tab-panel active">
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Certified Record Milestones (Rounds 4 &amp; 5 — Dual-CCX <code class="mono">.slab</code>)</h2>
+        <span class="badge wr">Honest 2026 Literature Framing · 0 Floating Point</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Round</th><th>Target</th><th>Certified Claim</th><th>Proof Slab</th><th>Run</th></tr></thead>
+          <tbody id="wrbBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Foundations v2 &amp; External Lean 4.36.0 Metatheory</h2>
+        <span class="badge pass">306 Lean 4 Theorems · 0 Mathlib · 0 Sorry · 30/30 Silicon Axioms</span>
+      </div>
+      <div class="grid-4" id="foundationsGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Campaign Timeline (Round 3 → Round 3.5 → Round 4 → Round 5 Live)</h2>
+        <span class="muted small">Round 1 &amp; Round 2 excluded from view · Auto-picks up live sprints &amp; future Round 6+</span>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Round</th><th>Run ID</th><th>Status</th><th>Tracks</th><th class="num">GPU Evals</th><th class="num">Batches</th><th class="num">.slabs</th><th class="num">p50 Duty</th><th>Timestamp (UTC)</th></tr></thead>
+          <tbody id="campaignsBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>Formal Mathematical Definitions (Rounds 3–5+)</h2>
+        <span class="badge accent">Local KaTeX Computer Modern</span>
+      </div>
+      <div class="grid-2" id="mathDefsGrid"></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: FINDINGS DAG -->
+  <section id="tab-dag" class="tab-panel">
+    <div class="card">
+      <div class="dag-toolbar">
+        <strong style="font-size:14px;">Round 3–5+ Findings Dependency DAG</strong>
+        <label class="small muted">Track:
+          <select id="dagTrackFilter">
+            <option value="ALL">All R3–R5+ Tracks</option>
+            <option value="Foundations v2">Foundations + Lean 4</option>
+            <option value="S-Box WR">S-Box WR (R4/R5)</option>
+            <option value="Ramsey WR">Ramsey WR (R5)</option>
+            <option value="ETP-Native">ETP-Native &amp; Bool-7</option>
+            <option value="Tensor-F2">Tensor-F2 (GF(2))</option>
+            <option value="Tensor-Z/F3">Tensor-Z / F₃</option>
+          </select>
+        </label>
+        <label class="small muted">Min Novelty: <strong id="dagMinNovLbl">0</strong>
+          <input type="range" id="dagMinNov" min="0" max="99" value="0" style="width:110px;vertical-align:middle;" />
+        </label>
+        <label class="small muted">Color:
+          <select id="dagColorMode">
+            <option value="track">By Track</option>
+            <option value="novelty">Novelty Heatmap</option>
+          </select>
+        </label>
+        <button class="btn" id="btnDagFit">Fit View</button>
+        <span class="muted small" style="margin-left:auto;">Drag to pan · Scroll to zoom · Click node to trace upstream (cyan) / downstream (emerald)</span>
+      </div>
+      <div class="dag-layout">
+        <div class="dag-stage" id="dagStage"><svg id="dagSvg" xmlns="http://www.w3.org/2000/svg"></svg></div>
+        <aside class="dag-inspector" id="dagInspector"><div class="muted small">Click any node to inspect its KaTeX formula, novelty score, and dependency chain.</div></aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: S-BOX WR LAB -->
+  <section id="tab-sbox" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Cryptographic S-Box Straight-Line Circuit World-Record Lab (R4/R5)</h2>
+          <div class="muted small">Strictly in <span class="katex-inline-static" data-tex="\{\mathrm{XOR}, \mathrm{XNOR}, \mathrm{AND}\}">{XOR, XNOR, AND}</span> · Multi-basis GL(8,2) tower-field gauge equivalence · Dual-CCX <code class="mono">SBOXSLP5</code></div>
+        </div>
+        <span class="pill" id="sboxMeta">—</span>
+      </div>
+      <div class="chart-wrap"><canvas id="sboxChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Global Best Certified S-Box Circuits (All 9 Targets)</h3></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Target</th><th>Certified Theorem</th><th class="num">Gates</th><th class="num">ANDs</th><th>Reference Benchmark</th><th>Status</th><th>Round / Slab</th><th class="num">Novelty</th></tr></thead>
+          <tbody id="sboxBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: RAMSEY WR LAB -->
+  <section id="tab-ramsey" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Ramsey Graph Coloring Lower-Bound Lab (R3.5–R5)</h2>
+          <div class="muted small">Pure-integer GPU + CaDiCaL SAT-repair hunting zero monochromatic energy <span class="katex-inline-static" data-tex="E = |K_s| + |I_t| = 0">E = 0</span> on <span class="katex-inline-static" data-tex="K_n">K_n</span></div>
+        </div>
+        <span class="pill" id="ramseyMeta">—</span>
+      </div>
+      <div class="chart-wrap"><canvas id="ramseyChart"></canvas></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Active Ramsey Lower-Bound Frontier &amp; Calibration</h3></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Target</th><th>Survey [LB, UB]</th><th>Certified Energy State</th><th class="num">Seed E</th><th class="num">Best E</th><th>Run / Slab</th><th class="num">Novelty</th></tr></thead>
+          <tbody id="ramseyBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: ETP & SILICON-NATIVE LAB -->
+  <section id="tab-silicon" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>ETP-Native &amp; Silicon-Native Discovery Lab (Beyond Tao + Bool-7/6 + BV-LRAT)</h2>
+          <div class="muted small" id="snBanner">Zero human seeds/floats · Live 6-worker CaDiCaL 2.1.2 UNSAT sharpness proofs beyond Tao's <=4-op ETP corpus</div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <button class="btn active" data-sn="eq_1b">Eq-1B Sharp n=9 <span class="tab-count" id="snCnt1b">—</span></button>
+          <button class="btn" data-sn="eq_1a">Eq-1A Magmas <span class="tab-count" id="snCnt1a">—</span></button>
+          <button class="btn" data-sn="bool7">Bool-7 (128-bit) <span class="tab-count" id="snCntB7">—</span></button>
+          <button class="btn" data-sn="bool6">Bool-6 (64-bit) <span class="tab-count" id="snCntB6">—</span></button>
+          <button class="btn" data-sn="bv_lrat">BV-LRAT <span class="tab-count" id="snCntBv">—</span></button>
+          <input type="search" id="snSearch" placeholder="Filter formulas, >4-op, hex…" style="width:195px;" />
+        </div>
+      </div>
+
+      <div id="snPane-eq_1b" class="sn-pane">
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Sharp Minimal Separating Magma Countermodel</th><th>Tier &amp; Sharpness</th><th class="num">min |M|</th><th>Round</th><th class="num">Novelty</th></tr></thead>
+            <tbody id="snBody1b"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="snPane-eq_1a" class="sn-pane" style="display:none;">
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Universal Infinite-Magma Implication</th><th>Corpus Tier</th><th class="num">Steps</th><th>Round</th><th class="num">Novelty</th></tr></thead>
+            <tbody id="snBody1a"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="snPane-bool7" class="sn-pane" style="display:none;">
+        <div class="bool-lab">
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Bucket</th><th>7-Variable Invariant</th><th>Flag</th><th class="num">W_max</th><th class="num">AC_max</th><th class="num">Nov</th></tr></thead>
+              <tbody id="snBodyB7"></tbody>
+            </table>
+          </div>
+          <div class="card" style="margin-bottom:0;">
+            <div class="card-head" style="margin-bottom:5px;">
+              <h3 id="b7Title">Bool-7 Champion</h3>
+              <span class="badge wr" id="b7Flag">—</span>
+            </div>
+            <div id="b7Math" class="math-box"></div>
+            <div class="small muted" id="b7Desc"></div>
+            <div class="small mono muted" id="b7Hex" style="margin-top:4px;word-break:break-all;"></div>
+            <div style="margin-top:8px;font-size:12px;font-weight:700;">Interactive 7-Bit Evaluator (128-bit Truth Table)</div>
+            <div class="bit-toggles" id="b7Bits"></div>
+            <div class="pill" style="margin-bottom:6px;" id="b7EvalOut">f(0000000) = 0</div>
+            <div class="tt-grid-16" id="b7Grid"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="snPane-bool6" class="sn-pane" style="display:none;">
+        <div class="bool-lab">
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Bucket</th><th>6-Variable Invariant</th><th class="num">Bal</th><th class="num">W_max</th><th class="num">AC_max</th><th class="num">Nov</th></tr></thead>
+              <tbody id="snBodyB6"></tbody>
+            </table>
+          </div>
+          <div class="card" style="margin-bottom:0;">
+            <div class="card-head" style="margin-bottom:5px;"><h3 id="b6Title">Bool-6 Champion</h3><span class="badge pass" id="b6Hex">—</span></div>
+            <div id="b6Math" class="math-box"></div>
+            <div class="small muted" id="b6Desc"></div>
+            <div style="margin-top:8px;font-size:12px;font-weight:700;">Interactive 6-Bit Evaluator (64-bit Truth Table)</div>
+            <div class="bit-toggles" id="b6Bits"></div>
+            <div class="pill" style="margin-bottom:6px;" id="b6EvalOut">f(000000) = 0</div>
+            <div class="tt-grid-8" id="b6Grid"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="snPane-bv_lrat" class="sn-pane" style="display:none;">
+        <div class="card" style="background:var(--card-2);margin-bottom:12px;">
+          <div class="card-head"><h3>Round 5 Target Champions (Zero-Trust SilVM-0 Tseitin + LRAT UNSAT)</h3></div>
+          <div id="bvTargetsGrid" class="grid-2"></div>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Width</th><th>Cross-Domain Arithmetic/Bitwise Identity (PROVED_UNSAT)</th><th class="num">Ops</th><th class="num">ΔSize</th><th class="num">Novelty</th></tr></thead>
+            <tbody id="snBodyBv"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 6: TENSOR RANK LAB -->
+  <section id="tab-tensors" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>Global Best Bilinear Matrix-Multiplication Rank (Aggregated Across R3, R3.5, R4)</h2>
+        <span class="badge wr">★ 4 Tied World Records · 8 GF(2) Shapes + 6 Exact Z / F₃ Shapes</span>
+      </div>
+      <div class="chart-wrap"><canvas id="tensorChart"></canvas></div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head"><h3>Tensor-F2 (Bit-Sliced <span class="katex-inline-static" data-tex="\mathbb{F}_2">GF(2)</span>)</h3><span class="pill" id="tf2Meta">—</span></div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Shape</th><th>Global Best Bound</th><th class="num">Saving</th><th>Round</th><th>Status</th><th class="num">Nov</th></tr></thead>
+            <tbody id="tf2Body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h3>Tensor-Z &amp; <span class="katex-inline-static" data-tex="\mathbb{F}_3">F₃</span> (Ternary)</h3>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <span class="pill" id="tzMeta">—</span>
+            <select id="tzModeFilter"><option value="ALL">Z &amp; F₃ (12)</option><option value="Z">Exact Z (6)</option><option value="F3">F₃ (6)</option></select>
+          </div>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Shape</th><th>Field</th><th>Global Best Bound</th><th class="num">Saving</th><th>Round</th><th>Status</th><th class="num">Nov</th></tr></thead>
+            <tbody id="tzBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 7: GPU FLEET & LIVE TELEMETRY -->
+  <section id="tab-gpu" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>RX 7900 XTX Governed Duty-Cycle Telemetry (R3–R5+ &amp; Live Runs)</h2>
+          <div class="muted small">Target 85%–93% governed band · 3-slot parallel fleet · Zero TDR faults</div>
+        </div>
+        <select id="teleRunSelect"></select>
+      </div>
+      <div class="chart-wrap"><canvas id="gpuChart"></canvas></div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-head"><h3>Active &amp; Recent Slot Statuses (R3–R5+)</h3></div>
+        <div id="slotsGrid" class="grid-3" style="grid-template-columns:repeat(auto-fit,minmax(195px,1fr));margin-bottom:10px;"></div>
+        <div id="queuesBar" style="display:flex;gap:7px;flex-wrap:wrap;"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Latest Certifier Summaries (R3–R5+)</h3></div>
+        <div class="tbl-wrap" style="max-height:360px;overflow-y:auto;">
+          <table>
+            <thead><tr><th>Round</th><th>Run / Track</th><th>Verdict</th><th class="num">Batches</th><th class="num">Evals</th><th class="num">.slabs</th><th></th></tr></thead>
+            <tbody id="certSumBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>AI Council GPU Board Log (R3–R5+ Entries)</h3></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>UTC Time</th><th>Status</th><th>Worker</th><th>Detail</th></tr></thead>
+          <tbody id="gpuBoardBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 8: DOSSIERS & CARDS -->
+  <section id="tab-dossiers" class="tab-panel">
+    <div class="split-view">
+      <div class="list-pane" id="dossierList"></div>
+      <div class="md-body" id="dossierBody"><div class="muted">Select a Round 3–5+ dossier, mechanism card, or Lean 4 metatheory report.</div></div>
+    </div>
+  </section>
+
+  <!-- TAB 9: UNIVERSAL VAULT -->
+  <section id="tab-vault" class="tab-panel">
+    <div class="card" style="padding:11px 15px;">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input type="search" id="vaultSearch" placeholder="Search R3–R5+ JSON files by name, path, round, verdict…" style="flex:1;min-width:220px;" />
+        <select id="vaultTrack">
+          <option value="ALL">All Tracks</option>
+          <option value="S-Box WR">S-Box WR</option>
+          <option value="Ramsey WR">Ramsey WR</option>
+          <option value="ETP-Native">ETP-Native</option>
+          <option value="Comb/S-Box">Comb/S-Box</option>
+          <option value="Tensor-F2">Tensor-F2</option>
+          <option value="Tensor-Z/F3">Tensor-Z/F3</option>
+          <option value="Silicon-Native">Silicon-Native</option>
+          <option value="Foundations v2">Foundations v2</option>
+        </select>
+        <span class="pill" id="vaultCountPill">—</span>
+      </div>
+    </div>
+    <div class="split-view">
+      <div class="list-pane" id="vaultList"></div>
+      <div class="json-pane" id="vaultViewer"><div class="muted">Click any indexed Round 3–5+ JSON file to inspect its live structure.</div></div>
+    </div>
+  </section>
+</main>
+
+<div id="toast"></div>
+
+<script>
+const STATE = {
+  snap: null, lastHash: null, autoSync: true, activeTab: "overview",
+  snTrack: "eq_1b", bool7Idx: 0, b7Input: 0, bool6Idx: 0, b6Input: 0,
+  selectedDagId: "r5-hub", dagTf: { x: 20, y: 18, k: 0.85 },
+  dagDragging: false, dagDragStart: null,
+  selectedDossierId: null, selectedVaultId: null, teleRunId: null,
+};
+
+const TRACK_COLORS = {
+  "R5": "#fb7185", "R3–R4": "#38bdf8", "Foundations v2": "#a78bfa",
+  "S-Box WR": "#fbbf24", "Ramsey WR": "#fb923c", "ETP-Native": "#22d3ee",
+  "Tensor-F2": "#34d399", "Tensor-Z/F3": "#60a5fa",
+};
+
+function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c])); }
+function fmtInt(n) { return (n == null || isNaN(n)) ? "—" : Number(n).toLocaleString("en-US"); }
+function fmtBig(n) {
+  if (n == null || isNaN(n)) return "—";
+  const v = Number(n);
+  if (v >= 1e12) return (v / 1e12).toFixed(2) + "T";
+  if (v >= 1e9) return (v / 1e9).toFixed(2) + "B";
+  if (v >= 1e6) return (v / 1e6).toFixed(2) + "M";
+  if (v >= 1e3) return (v / 1e3).toFixed(1) + "K";
+  return String(v);
+}
+function fmtBytes(b) {
+  if (b == null) return "—";
+  if (b >= 1073741824) return (b / 1073741824).toFixed(2) + " GiB";
+  if (b >= 1048576) return (b / 1048576).toFixed(1) + " MiB";
+  if (b >= 1024) return (b / 1024).toFixed(1) + " KiB";
+  return b + " B";
+}
+function novBadge(score) {
+  const s = Number(score || 0);
+  const cls = s >= 94 ? "nov-hi" : (s >= 88 ? "nov-mid" : "nov-std");
+  return `<span class="nov-pill ${cls}">★ ${s}</span>`;
+}
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => el.classList.remove("show"), 3200);
+}
+function renderTex(tex, displayMode = false) {
+  if (!tex) return "";
+  if (window.katex) {
+    try { return window.katex.renderToString(tex, { displayMode, throwOnError: false, strict: "ignore" }); } catch (_) {}
+  }
+  return `<code class="mono">${esc(tex)}</code>`;
+}
+function renderStaticKatex() {
+  document.querySelectorAll(".katex-inline-static").forEach(el => {
+    const tex = el.getAttribute("data-tex");
+    if (tex && window.katex) el.innerHTML = renderTex(tex, false);
+  });
+}
+
+function switchTab(tab) {
+  STATE.activeTab = tab;
+  document.querySelectorAll("#mainTabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  document.querySelectorAll("section.tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tab));
+  if (tab === "dag") renderDag();
+  if (tab === "sbox") requestAnimationFrame(drawSboxChart);
+  if (tab === "ramsey") requestAnimationFrame(drawRamseyChart);
+  if (tab === "tensors") requestAnimationFrame(drawTensorChart);
+  if (tab === "gpu") requestAnimationFrame(drawGpuChart);
+  if (tab === "dossiers" && !STATE.selectedDossierId && STATE.snap?.dossiers?.length) openDossier(STATE.snap.dossiers[0].id);
+  if (tab === "vault" && !STATE.selectedVaultId && STATE.snap?.vault?.files?.length) openVaultFile(STATE.snap.vault.files[0].id);
+}
+document.querySelectorAll("#mainTabs button").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+
+/* ==================== OVERVIEW ==================== */
+function renderOverview() {
+  const snap = STATE.snap; if (!snap) return;
+  const k = snap.kpis; const f = snap.frontier;
+
+  document.getElementById("roundsBadge").textContent = (k.rounds_discovered || ["R3"]).join(", ");
+  document.getElementById("cntDag").textContent = k.dag_nodes;
+  document.getElementById("cntSbox").textContent = k.sbox_targets;
+  document.getElementById("cntRamsey").textContent = k.ramsey_targets;
+  document.getElementById("cntSilicon").textContent = k.bool7_cells + " B7";
+  document.getElementById("cntTensors").textContent = (f.tensor_f2.shapes.length + f.tensor_z.slabs.length);
+  document.getElementById("cntGpu").textContent = (snap.gpu_fleet.telemetry_runs || []).length;
+  document.getElementById("cntDossiers").textContent = k.discovered_dossiers;
+  document.getElementById("cntVault").textContent = k.discovered_json_files;
+
+  const livePill = document.getElementById("liveRunPill");
+  if (k.latest_is_live) {
+    livePill.style.display = "inline-flex";
+    document.getElementById("liveRunLbl").textContent = `LIVE · ${esc(k.latest_run_id)}`;
+  } else {
+    livePill.style.display = "none";
+  }
+
+  const kpis = [
+    { lbl: "Total GPU Evals (R3–R5+)", val: fmtBig(k.total_gpu_evals), meta: `${f.campaigns.length} campaigns · Latest: ${esc(k.latest_run_id)}`, bar: "var(--accent)" },
+    { lbl: "Dual-CCX .slab Proofs", val: fmtInt(k.total_slab_certificates), meta: `Opposite-CCX C99 == Rust · 0 floating point`, bar: "var(--purple)" },
+    { lbl: "Records Beaten / Tied", val: `${k.world_records_beaten} + ${k.tied_world_records}`, meta: `GF64-INV 69G · Th36 15G · Exact36 13G · AES 107G · 4 Tensor WRs`, bar: "var(--amber)" },
+    { lbl: "Beyond-Tao Sharp Magmas", val: fmtInt(k.etp_sharp_beyond_4op), meta: `PROVED_SHARP_AT_9 (>4-op ETP) · ${k.bool7_cells} Bool-7 Pareto cells`, bar: "var(--cyan)" },
+    { lbl: "Lean 4.36 Metatheory", val: "306 Thms", meta: `11,704 lines · 0 Mathlib · 0 sorry · 30/30 silicon axioms`, bar: "var(--emerald)" },
+    { lbl: "Findings DAG & Novelty", val: `★ ${k.max_novelty_score}`, meta: `${k.dag_nodes} nodes · ${k.dag_edges} edges · Active slots: ${k.active_slots}`, bar: "var(--rose)" },
+  ];
+  document.getElementById("kpiGrid").innerHTML = kpis.map(c => `
+    <div class="kpi" style="--kpi-bar:${c.bar}">
+      <div class="lbl">${esc(c.lbl)}</div>
+      <div class="val">${esc(c.val)}</div>
+      <div class="meta">${esc(c.meta)}</div>
+    </div>`).join("");
+
+  const wrRows = (f.world_records_beaten || []).map(w => {
+    const cat = w.classification || "Strict Improvement Over Literature";
+    const isCal = cat.includes("Calibration");
+    const note = w.target === "AES_8x8_FIPS197"
+      ? " [Certified Known Bound / Calibration: 107G/32A in {AND,XOR,XNOR} with XNOR folding vs Boyar-Peralta '10 113G / Maximov-Ekstrand '19 109G / Jain '26 106G]"
+      : "";
+    return `<tr>
+      <td><span class="badge ${isCal ? "accent" : "wr"}">${esc(w.round)} · ${esc(isCal ? "Calibration" : "Strict Improvement")}</span></td>
+      <td class="mono" style="font-weight:700;">${esc(w.target)}</td>
+      <td>${esc(w.claim)}${esc(note)}</td>
+      <td class="mono small">${esc(w.slab_name || "—")}</td>
+      <td class="mono small muted">${esc(w.run_id)}</td>
+    </tr>`;
+  });
+  // Add live R5 AES 107G/32A milestone row transparently as Certified Known Bound / Calibration
+  const aes = (f.sbox_wr.targets || []).find(x => x.target === "AES_8x8_FIPS197");
+  if (aes) {
+    wrRows.unshift(`<tr>
+      <td><span class="badge accent">${esc(aes.round)} · Calibration</span></td>
+      <td class="mono" style="font-weight:700;">AES_8x8_FIPS197</td>
+      <td><strong>Certified Known Bound / Calibration:</strong> Exact (256/256) in <strong>${esc(aes.best_gates)} gates (${esc(aes.best_and)} AND)</strong> in {AND,XOR,XNOR} basis (vs Boyar-Peralta '10 113G, Maximov-Ekstrand '19 109G, Jain '26 106G)</td>
+      <td class="mono small">${esc(aes.best_slab || "—")}</td>
+      <td class="mono small muted">${esc(aes.run_id)}</td>
+    </tr>`);
+  }
+  document.getElementById("wrbBody").innerHTML = wrRows.join("");
+
+  document.getElementById("foundationsGrid").innerHTML = (f.foundations || []).map(fn => `
+    <div class="card" style="margin-bottom:0;background:var(--card-2);">
+      <div style="display:flex;justify-content:space-between;gap:6px;align-items:flex-start;">
+        <strong style="font-size:13px;">${esc(fn.name)}</strong>
+        <div style="display:flex;gap:5px;flex-shrink:0;"><span class="badge pass">${esc(fn.round)}</span>${novBadge(fn.novelty_score)}</div>
+      </div>
+      <div class="math-box">${renderTex(fn.math_latex, false)}</div>
+      <div class="small muted">${esc(fn.description)}</div>
+      <div class="small mono muted" style="margin-top:5px;">${esc(fn.detail)}</div>
+    </div>`).join("");
+
+  document.getElementById("campaignsBody").innerHTML = (f.campaigns || []).map(c => {
+    const vCls = c.is_live ? "live" : (c.verdict === "PASS" ? "pass" : (c.verdict === "IN-PROGRESS" ? "accent" : "rose"));
+    return `<tr>
+      <td><span class="badge accent">${esc(c.round)}</span></td>
+      <td class="mono" style="font-weight:700;">${esc(c.run_id)}</td>
+      <td><span class="badge ${vCls}">${c.is_live ? "● LIVE" : esc(c.verdict)}</span></td>
+      <td class="mono small muted">${esc((c.tracks || []).join(", "))}</td>
+      <td class="num mono" style="font-weight:700;">${fmtBig(c.total_evals)}</td>
+      <td class="num mono">${fmtInt(c.total_batches)}</td>
+      <td class="num mono">${fmtInt(c.total_certified_slabs)}</td>
+      <td class="num mono">${c.p50_duty_pct ? esc(c.p50_duty_pct) + "%" : "—"}</td>
+      <td class="mono small muted">${esc(c.completed_utc)}</td>
+    </tr>`;
+  }).join("");
+
+  document.getElementById("mathDefsGrid").innerHTML = (f.math_definitions || []).map(m => `
+    <div class="card" style="margin-bottom:0;background:var(--card-2);">
+      <strong style="font-size:13.5px;">${esc(m.name)}</strong>
+      <div class="math-box">${renderTex(m.formula_latex, false)}</div>
+      <div class="small muted">${esc(m.description)}</div>
+    </div>`).join("");
+}
+
+/* ==================== FINDINGS DAG ==================== */
+function dagNoveltyColor(n) {
+  if (n >= 97) return "#fbbf24"; if (n >= 93) return "#fb7185";
+  if (n >= 88) return "#a78bfa"; if (n >= 83) return "#38bdf8"; return "#34d399";
+}
+function renderDag() {
+  const dag = STATE.snap?.dag; if (!dag) return;
+  const trk = document.getElementById("dagTrackFilter").value;
+  const minNov = Number(document.getElementById("dagMinNov").value);
+  const cmode = document.getElementById("dagColorMode").value;
+  document.getElementById("dagMinNovLbl").textContent = minNov;
+
+  let nodes = dag.nodes.filter(n => (n.novelty || 0) >= minNov);
+  if (trk !== "ALL") nodes = nodes.filter(n => n.track === trk || ["tcb-core","found-hub","r34-hub","r5-hub"].includes(n.id));
+  const vis = new Set(nodes.map(n => n.id));
+  const edges = dag.edges.filter(e => vis.has(e.src) && vis.has(e.dst));
+  if (!vis.has(STATE.selectedDagId) && nodes.length) STATE.selectedDagId = nodes.find(n => n.id === "r5-hub")?.id || nodes[0].id;
+
+  const byL = new Map();
+  nodes.forEach(n => { const l = n.layer ?? 0; if (!byL.has(l)) byL.set(l, []); byL.get(l).push(n); });
+  const pos = new Map();
+  [...byL.keys()].sort((a,b) => a-b).forEach((l, li) => {
+    const arr = byL.get(l).slice().sort((a,b) => a.track.localeCompare(b.track) || b.novelty - a.novelty);
+    const rowH = arr.length > 16 ? 56 : 70;
+    const startY = Math.max(36, (620 - Math.max(1, arr.length - 1) * rowH) / 2);
+    arr.forEach((n, idx) => pos.set(n.id, { x: 34 + li * 252, y: startY + idx * rowH, w: 190, h: arr.length > 16 ? 44 : 50 }));
+  });
+
+  const up = new Set(), dn = new Set(), q1 = [STATE.selectedDagId], q2 = [STATE.selectedDagId];
+  while (q1.length) { const c = q1.shift(); edges.forEach(e => { if (e.dst === c && !up.has(e.src)) { up.add(e.src); q1.push(e.src); } }); }
+  while (q2.length) { const c = q2.shift(); edges.forEach(e => { if (e.src === c && !dn.has(e.dst)) { dn.add(e.dst); q2.push(e.dst); } }); }
+
+  const svg = document.getElementById("dagSvg"), tf = STATE.dagTf;
+  const lNames = ["L0 · TCB", "L1 · Rounds & Lean 4", "L2 · Track Engines", "L3 · Subtracks", "L4 · Certified Frontier"];
+  let html = `<defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker>
+    <marker id="au" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#22d3ee"/></marker>
+    <marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#34d399"/></marker>
+  </defs><g id="dagWorld" transform="translate(${tf.x},${tf.y}) scale(${tf.k})">`;
+
+  lNames.forEach((lbl, i) => { html += `<text x="${34 + i*252 + 95}" y="16" text-anchor="middle" fill="var(--muted)" font-size="11" font-weight="700">${esc(lbl)}</text>`; });
+  edges.forEach(e => {
+    const a = pos.get(e.src), b = pos.get(e.dst); if (!a || !b) return;
+    const x1 = a.x + a.w, y1 = a.y + a.h/2, x2 = b.x, y2 = b.y + b.h/2, mx = (x1+x2)/2;
+    const isU = (e.dst === STATE.selectedDagId || up.has(e.dst)) && up.has(e.src);
+    const isD = (e.src === STATE.selectedDagId || dn.has(e.src)) && dn.has(e.dst);
+    html += `<path d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" fill="none" stroke="${isU?'#22d3ee':(isD?'#34d399':'var(--border-hi)')}" stroke-width="${isU||isD?2.4:1.2}" opacity="${isU||isD?0.95:0.38}" marker-end="${isU?'url(#au)':(isD?'url(#an)':'url(#ad)')}"/>`;
+  });
+  nodes.forEach(n => {
+    const p = pos.get(n.id); if (!p) return;
+    const col = cmode === "novelty" ? dagNoveltyColor(n.novelty) : (TRACK_COLORS[n.track] || "#38bdf8");
+    const sel = n.id === STATE.selectedDagId, isU = up.has(n.id), isD = dn.has(n.id);
+    const dim = STATE.selectedDagId && !sel && !isU && !isD;
+    const lines = String(n.label).split("\n");
+    html += `<g class="dag-node" data-id="${esc(n.id)}" style="cursor:pointer;opacity:${dim?0.3:1}">
+      <rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="8" fill="var(--card)" stroke="${sel?'#fff':(isU?'#22d3ee':(isD?'#34d399':col))}" stroke-width="${sel?2.6:1.4}"/>
+      <rect x="${p.x}" y="${p.y}" width="5" height="${p.h}" rx="2" fill="${col}"/>
+      <text x="${p.x+12}" y="${p.y+18}" fill="var(--fg)" font-size="11" font-weight="700">${esc(lines[0]||"")}</text>
+      <text x="${p.x+12}" y="${p.y+34}" fill="var(--muted)" font-size="10">${esc(lines[1]||"")}</text>
+      <rect x="${p.x+p.w-35}" y="${p.y+5}" width="30" height="15" rx="7" fill="var(--bg-2)" stroke="${col}" stroke-width="0.9"/>
+      <text x="${p.x+p.w-20}" y="${p.y+16}" text-anchor="middle" fill="${col}" font-size="9.2" font-weight="800">${n.novelty}</text>
+    </g>`;
+  });
+  svg.innerHTML = html + `</g>`;
+  svg.querySelectorAll(".dag-node").forEach(g => g.addEventListener("click", ev => { ev.stopPropagation(); STATE.selectedDagId = g.getAttribute("data-id"); renderDag(); }));
+
+  const node = dag.nodes.find(n => n.id === STATE.selectedDagId), box = document.getElementById("dagInspector");
+  if (!node) return;
+  const ups = dag.edges.filter(e => e.dst === node.id).map(e => dag.nodes.find(n => n.id === e.src)).filter(Boolean);
+  const dns = dag.edges.filter(e => e.src === node.id).map(e => dag.nodes.find(n => n.id === e.dst)).filter(Boolean);
+  box.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+      <h3 style="margin:0;font-size:14.5px;">${esc(String(node.label).replace(/\n/g," · "))}</h3>${novBadge(node.novelty)}
+    </div>
+    <div style="display:flex;gap:5px;flex-wrap:wrap;">
+      <span class="badge accent">${esc(node.round)}</span><span class="badge purple">${esc(node.track)}</span>
+      <span class="badge">Layer ${node.layer}</span><span class="badge">${esc(node.kind)}</span>
+    </div>
+    ${node.formula_latex ? `<div class="math-box">${renderTex(node.formula_latex, false)}</div>` : ""}
+    <div class="small" style="line-height:1.55;">${esc(node.description)}</div>
+    ${node.jump ? `<button class="btn primary" id="btnDagJump">Open in ${esc(node.jump.tab.toUpperCase())} Lab →</button>` : ""}
+    <div><div class="small muted" style="font-weight:700;margin-bottom:4px;">Upstream (${ups.length})</div>
+      <div>${ups.map(u => `<span class="neighbor-chip" onclick="selectDagNode('${esc(u.id)}')">← ${esc(u.label.replace(/\n/g," "))}</span>`).join("") || `<span class="muted small">Root</span>`}</div>
+    </div>
+    <div><div class="small muted" style="font-weight:700;margin-bottom:4px;">Downstream (${dns.length})</div>
+      <div>${dns.map(d => `<span class="neighbor-chip" onclick="selectDagNode('${esc(d.id)}')">${esc(d.label.replace(/\n/g," "))} →</span>`).join("") || `<span class="muted small">Leaf</span>`}</div>
+    </div>`;
+  const jb = document.getElementById("btnDagJump");
+  if (jb && node.jump) jb.onclick = () => {
+    if (node.jump.sn_track) setSnTrack(node.jump.sn_track);
+    if (typeof node.jump.bool7_idx === "number") { STATE.bool7Idx = node.jump.bool7_idx; renderBool7Inspector(); }
+    switchTab(node.jump.tab);
+  };
+}
+window.selectDagNode = id => { STATE.selectedDagId = id; renderDag(); };
+(function bindDag() {
+  const st = document.getElementById("dagStage");
+  st.addEventListener("mousedown", e => { if (e.target.closest(".dag-node")) return; STATE.dagDragging = true; STATE.dagDragStart = { x: e.clientX - STATE.dagTf.x, y: e.clientY - STATE.dagTf.y }; });
+  window.addEventListener("mousemove", e => {
+    if (!STATE.dagDragging) return;
+    STATE.dagTf.x = e.clientX - STATE.dagDragStart.x; STATE.dagTf.y = e.clientY - STATE.dagDragStart.y;
+    const w = document.getElementById("dagWorld"); if (w) w.setAttribute("transform", `translate(${STATE.dagTf.x},${STATE.dagTf.y}) scale(${STATE.dagTf.k})`);
+  });
+  window.addEventListener("mouseup", () => { STATE.dagDragging = false; });
+  st.addEventListener("wheel", e => {
+    e.preventDefault(); const f = e.deltaY < 0 ? 1.1 : 0.91, r = st.getBoundingClientRect();
+    const mx = e.clientX - r.left, my = e.clientY - r.top, nk = Math.min(2.2, Math.max(0.3, STATE.dagTf.k * f));
+    STATE.dagTf.x = mx - (mx - STATE.dagTf.x) * (nk / STATE.dagTf.k); STATE.dagTf.y = my - (my - STATE.dagTf.y) * (nk / STATE.dagTf.k); STATE.dagTf.k = nk;
+    const w = document.getElementById("dagWorld"); if (w) w.setAttribute("transform", `translate(${STATE.dagTf.x},${STATE.dagTf.y}) scale(${STATE.dagTf.k})`);
+  }, { passive: false });
+  ["dagTrackFilter","dagMinNov","dagColorMode"].forEach(id => document.getElementById(id).addEventListener("input", renderDag));
+  document.getElementById("btnDagFit").addEventListener("click", () => { STATE.dagTf = { x: 16, y: 16, k: 0.78 }; renderDag(); });
+})();
+
+/* ==================== S-BOX WR LAB ==================== */
+function renderSbox() {
+  const sb = STATE.snap?.frontier?.sbox_wr; if (!sb) return;
+  document.getElementById("sboxMeta").innerHTML = `<strong>${fmtBig(sb.totals.evals)}</strong> evals · ${fmtInt(sb.totals.batches)} batches · ${sb.totals.slabs} .slabs`;
+  document.getElementById("sboxBody").innerHTML = (sb.targets || []).map(t => {
+    const bCls = t.is_record ? "wr" : (t.status.includes("SHY") || t.status === "IMPROVED" ? "accent" : "pass");
+    return `<tr>
+      <td class="mono" style="font-weight:700;">${esc(t.target)}</td>
+      <td class="math-inline">${renderTex(t.math_latex, false)}</td>
+      <td class="num mono" style="font-weight:800;font-size:13.5px;">${t.best_gates}</td>
+      <td class="num mono" style="color:var(--purple);font-weight:700;">${t.best_and}</td>
+      <td class="small muted">${esc(t.ref_label)}</td>
+      <td><span class="badge ${bCls}">${t.is_record ? "★ " : ""}${esc(t.status)}</span></td>
+      <td><span class="badge">${esc(t.round)}</span> <span class="mono small muted">${t.best_slab ? ".slab" : "witness"}</span></td>
+      <td class="num">${novBadge(t.novelty_score)}</td>
+    </tr>`;
+  }).join("");
+  if (STATE.activeTab === "sbox") drawSboxChart();
+}
+function drawSboxChart() {
+  const cv = document.getElementById("sboxChart"), list = STATE.snap?.frontier?.sbox_wr?.targets || [];
+  if (!cv || !list.length) return;
+  const r = cv.getBoundingClientRect(); if (r.width < 10) return;
+  const dpr = window.devicePixelRatio || 1; cv.width = r.width*dpr; cv.height = r.height*dpr;
+  const ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); const W = r.width, H = r.height;
+  const cs = getComputedStyle(document.documentElement);
+  const fg = cs.getPropertyValue("--fg").trim(), muted = cs.getPropertyValue("--muted").trim(), border = cs.getPropertyValue("--border").trim();
+  const accent = cs.getPropertyValue("--accent").trim(), purple = cs.getPropertyValue("--purple").trim(), amber = cs.getPropertyValue("--amber").trim();
+  const pad = { l: 44, r: 18, t: 30, b: 44 }, cw = W-pad.l-pad.r, ch = H-pad.t-pad.b;
+  const maxV = Math.max(...list.map(x => x.best_gates)) * 1.15;
+  ctx.clearRect(0, 0, W, H); ctx.strokeStyle = border;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.t + ch*(1-i/4); ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W-pad.r, y); ctx.stroke();
+    ctx.fillStyle = muted; ctx.font = "11px monospace"; ctx.textAlign = "right"; ctx.fillText(Math.round(maxV*i/4), pad.l-7, y+4);
+  }
+  [["Total Gates (AXN)", accent], ["AND Gates (MC)", purple]].forEach(([t, c], i) => {
+    ctx.fillStyle = c; ctx.fillRect(pad.l + i*145, 8, 11, 11);
+    ctx.fillStyle = fg; ctx.font = "11.5px sans-serif"; ctx.textAlign = "left"; ctx.fillText(t, pad.l + i*145 + 16, 17);
+  });
+  const gw = cw / list.length, bw = Math.min(24, gw * 0.32);
+  list.forEach((it, i) => {
+    const cx = pad.l + gw*i + gw/2;
+    [[it.best_gates, accent], [it.best_and, purple]].forEach(([v, c], j) => {
+      const h = (v/maxV)*ch, x = cx + (j===0 ? -bw-2 : 2), y = pad.t + ch - h;
+      ctx.fillStyle = c; ctx.fillRect(x, y, bw, h);
+      ctx.fillStyle = fg; ctx.font = "bold 10.5px monospace"; ctx.textAlign = "center"; ctx.fillText(v, x+bw/2, y-4);
+    });
+    if (it.is_record) { ctx.fillStyle = amber; ctx.font = "bold 10px sans-serif"; ctx.textAlign = "center"; ctx.fillText("★REC", cx, pad.t-2); }
+    ctx.fillStyle = muted; ctx.font = "10.5px monospace"; ctx.textAlign = "center"; ctx.fillText(it.target.replace("_8x8_FIPS197",""), cx, H-18);
+  });
+}
+
+/* ==================== RAMSEY WR LAB ==================== */
+function renderRamsey() {
+  const rm = STATE.snap?.frontier?.ramsey_wr; if (!rm) return;
+  document.getElementById("ramseyMeta").innerHTML = `<strong>${fmtBig(rm.totals.evals)}</strong> evals · ${fmtInt(rm.totals.batches)} batches`;
+  document.getElementById("ramseyBody").innerHTML = (rm.targets || []).map(t => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(t.name)}</td>
+      <td class="mono small">[${t.survey_lb}, ${t.survey_ub}] (n=${t.n})</td>
+      <td><div class="math-inline">${renderTex(t.math_latex, false)}</div><div class="small muted">${esc(t.description)}</div></td>
+      <td class="num mono muted">${t.min_seed_E ?? "—"}</td>
+      <td class="num mono" style="font-weight:800;color:${t.best_E===0?'var(--emerald)':(t.best_E<=6?'var(--amber)':'var(--fg)')};">${t.best_E}</td>
+      <td><span class="badge ${t.is_calibration?'pass':'accent'}">${t.is_calibration?'CAL E=0':esc(t.round)}</span> <span class="mono small muted">${t.best_slab ? ".slab" : esc(t.run_id.slice(0,16))}</span></td>
+      <td class="num">${novBadge(t.novelty_score)}</td>
+    </tr>`).join("");
+  if (STATE.activeTab === "ramsey") drawRamseyChart();
+}
+function drawRamseyChart() {
+  const cv = document.getElementById("ramseyChart"), list = STATE.snap?.frontier?.ramsey_wr?.targets || [];
+  if (!cv || !list.length) return;
+  const r = cv.getBoundingClientRect(); if (r.width < 10) return;
+  const dpr = window.devicePixelRatio || 1; cv.width = r.width*dpr; cv.height = r.height*dpr;
+  const ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); const W = r.width, H = r.height;
+  const cs = getComputedStyle(document.documentElement);
+  const fg = cs.getPropertyValue("--fg").trim(), muted = cs.getPropertyValue("--muted").trim(), border = cs.getPropertyValue("--border").trim();
+  const accent = cs.getPropertyValue("--accent").trim(), emerald = cs.getPropertyValue("--emerald").trim();
+  const pad = { l: 48, r: 18, t: 28, b: 42 }, cw = W-pad.l-pad.r, ch = H-pad.t-pad.b;
+  const maxE = Math.max(10, ...list.map(x => Math.max(x.min_seed_E || 0, x.best_E || 0))) * 1.12;
+  ctx.clearRect(0, 0, W, H); ctx.strokeStyle = border;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.t + ch*(1-i/4); ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W-pad.r, y); ctx.stroke();
+    ctx.fillStyle = muted; ctx.font = "11px monospace"; ctx.textAlign = "right"; ctx.fillText(Math.round(maxE*i/4), pad.l-7, y+4);
+  }
+  [["Seed Energy", muted], ["Best Energy E (lower -> 0)", accent]].forEach(([t, c], i) => {
+    ctx.fillStyle = c; ctx.fillRect(pad.l + i*140, 7, 11, 11);
+    ctx.fillStyle = fg; ctx.font = "11.5px sans-serif"; ctx.textAlign = "left"; ctx.fillText(t, pad.l + i*140 + 16, 16);
+  });
+  const gw = cw / list.length, bw = Math.min(26, gw * 0.3);
+  list.forEach((it, i) => {
+    const cx = pad.l + gw*i + gw/2;
+    const sE = it.min_seed_E ?? it.best_E;
+    [[sE, muted, 0.35], [it.best_E, it.best_E===0 ? emerald : accent, 0.92]].forEach(([v, c, al], j) => {
+      const h = Math.max(2, (v/maxE)*ch), x = cx + (j===0 ? -bw-2 : 2), y = pad.t + ch - h;
+      ctx.fillStyle = c; ctx.globalAlpha = al; ctx.fillRect(x, y, bw, h); ctx.globalAlpha = 1;
+      if (j === 1) { ctx.fillStyle = it.best_E===0 ? emerald : fg; ctx.font = "bold 10.5px monospace"; ctx.textAlign = "center"; ctx.fillText("E="+v, x+bw/2, y-4); }
+    });
+    ctx.fillStyle = muted; ctx.font = "10.5px monospace"; ctx.textAlign = "center"; ctx.fillText(it.name, cx, H-16);
+  });
+}
+
+/* ==================== ETP & SILICON-NATIVE LAB ==================== */
+function setSnTrack(t) {
+  STATE.snTrack = t;
+  document.querySelectorAll("[data-sn]").forEach(b => b.classList.toggle("active", b.dataset.sn === t));
+  document.querySelectorAll(".sn-pane").forEach(p => p.style.display = (p.id === "snPane-" + t) ? "" : "none");
+  if (t === "bool7") renderBool7Inspector();
+  if (t === "bool6") renderBool6Inspector();
+}
+document.querySelectorAll("[data-sn]").forEach(b => b.addEventListener("click", () => setSnTrack(b.dataset.sn)));
+document.getElementById("snSearch").addEventListener("input", renderSiliconNative);
+
+function renderSiliconNative() {
+  const etp = STATE.snap?.frontier?.etp_native; if (!etp) return;
+  const q = document.getElementById("snSearch").value.trim().toLowerCase();
+  const tot = etp.totals || {};
+  document.getElementById("snBanner").textContent = `Live/Latest ETP (${etp.live_run || "R5"}): ${fmtInt(tot.eq_1b_sharp_verified)} sharp verified (${fmtInt(tot.eq_1b_sharp_beyond_4op)} beyond Tao <=4-op corpus, max sharp order ${tot.eq_1b_max_sharp_order}) · ${tot.bool7_cells} Bool-7 & ${tot.bool6_cells} Bool-6 Pareto cells`;
+  document.getElementById("snCnt1b").textContent = etp.eq_1b.length;
+  document.getElementById("snCnt1a").textContent = etp.eq_1a.length;
+  document.getElementById("snCntB7").textContent = etp.bool7.length;
+  document.getElementById("snCntB6").textContent = etp.bool6.length;
+  document.getElementById("snCntBv").textContent = etp.bv_targets.length + etp.bv_lrat.length;
+
+  const f1b = (etp.eq_1b || []).filter(e => !q || (e.id + e.l1 + e.l2 + e.sharpness_status + (e.beyond_etp_4op ? "beyond tao >4-op" : "")).toLowerCase().includes(q));
+  document.getElementById("snBody1b").innerHTML = f1b.map(e => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(e.id)}</td>
+      <td><div class="math-inline">${renderTex(e.math_latex, false)}</div><div class="small muted">${esc(e.description)}</div></td>
+      <td>
+        ${e.beyond_etp_4op ? `<span class="badge wr">★ BEYOND TAO >4-OP</span> ` : ""}
+        <span class="badge ${e.sharp?'pass':''}">${esc(e.sharpness_status)}</span>
+      </td>
+      <td class="num mono" style="font-weight:700;">${e.n_sep}</td>
+      <td><span class="badge">${esc(e.round)}</span></td>
+      <td class="num">${novBadge(e.novelty_score)}</td>
+    </tr>`).join("");
+
+  const f1a = (etp.eq_1a || []).filter(e => !q || (e.id + e.l1 + e.l2 + e.novelty_tier).toLowerCase().includes(q));
+  document.getElementById("snBody1a").innerHTML = f1a.map(e => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(e.id)}</td>
+      <td><div class="math-inline">${renderTex(e.math_latex, false)}</div><div class="small muted">${esc(e.description)}</div></td>
+      <td>${e.beyond_etp_4op ? `<span class="badge wr">★ BEYOND TAO >4-OP</span>` : `<span class="badge">Universal</span>`}</td>
+      <td class="num mono">${e.proof_steps}</td>
+      <td><span class="badge">${esc(e.round)}</span></td>
+      <td class="num">${novBadge(e.novelty_score)}</td>
+    </tr>`).join("");
+
+  const fb7 = (etp.bool7 || []).map((b, origIdx) => ({ b, origIdx })).filter(({ b }) => !q || (b.bucket + b.tt_lo_hex + b.tt_hi_hex + b.description).toLowerCase().includes(q));
+  document.getElementById("snBodyB7").innerHTML = fb7.map(({ b, origIdx }) => `
+    <tr class="${origIdx === STATE.bool7Idx ? 'selected' : ''}" style="cursor:pointer;" onclick="selectBool7(${origIdx})">
+      <td class="mono" style="font-weight:700;">${esc(b.bucket)}</td>
+      <td class="math-inline">${renderTex(b.math_latex, false)}</td>
+      <td>${b.open_frontier_breakthrough ? `<span class="badge wr">★ BREAKTHROUGH</span>` : (b.beat_campaign4b ? `<span class="badge accent">BEAT R4B</span>` : `<span class="badge pass">${b.bal?"BAL":"UNBAL"}</span>`)}</td>
+      <td class="num mono">${b.w_max}</td>
+      <td class="num mono">${b.ac_max}</td>
+      <td class="num">${novBadge(b.novelty_score)}</td>
+    </tr>`).join("");
+
+  const fb6 = (etp.bool6 || []).map((b, origIdx) => ({ b, origIdx })).filter(({ b }) => !q || (b.bucket + b.tt_hex + b.description).toLowerCase().includes(q));
+  document.getElementById("snBodyB6").innerHTML = fb6.map(({ b, origIdx }) => `
+    <tr class="${origIdx === STATE.bool6Idx ? 'selected' : ''}" style="cursor:pointer;" onclick="selectBool6(${origIdx})">
+      <td class="mono" style="font-weight:700;">${esc(b.bucket)}</td>
+      <td class="math-inline">${renderTex(b.math_latex, false)}</td>
+      <td class="num">${b.bal ? `<span class="badge pass">BAL</span>` : `<span class="badge">UNBAL</span>`}</td>
+      <td class="num mono">${b.w_max}</td>
+      <td class="num mono">${b.ac_max}</td>
+      <td class="num">${novBadge(b.novelty_score)}</td>
+    </tr>`).join("");
+
+  document.getElementById("bvTargetsGrid").innerHTML = (etp.bv_targets || []).map(bt => `
+    <div class="card" style="margin-bottom:0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong class="mono">${esc(bt.target_name)} (${bt.s_live} ops · BV${bt.width})</strong>
+        <div><span class="badge pass">PROVED_UNSAT</span> ${novBadge(bt.novelty_score)}</div>
+      </div>
+      <div class="math-box">${renderTex(bt.math_latex, false)}</div>
+      <div class="small mono muted" style="word-break:break-all;">${esc(bt.expr)}</div>
+      <div class="small muted" style="margin-top:4px;">${esc(bt.description)}</div>
+    </div>`).join("") || `<div class="muted small">No BV target champions yet.</div>`;
+
+  const fbv = (etp.bv_lrat || []).filter(b => !q || (b.id + b.e1 + b.e2).toLowerCase().includes(q));
+  document.getElementById("snBodyBv").innerHTML = fbv.map(b => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(b.id)}</td>
+      <td><span class="badge accent">BV${b.width}</span></td>
+      <td><div class="math-inline">${renderTex(b.math_latex, false)}</div><div class="small mono muted" style="word-break:break-all;">${esc(b.e1)} == ${esc(b.e2)}</div></td>
+      <td class="num mono">${b.len1}→${b.len2}</td>
+      <td class="num mono" style="color:var(--emerald);font-weight:700;">-${b.size_diff}</td>
+      <td class="num">${novBadge(b.novelty_score)}</td>
+    </tr>`).join("");
+
+  renderBool7Inspector();
+  renderBool6Inspector();
+}
+
+window.selectBool7 = i => { STATE.bool7Idx = i; renderSiliconNative(); };
+window.toggleB7Bit = b => { STATE.b7Input ^= (1 << b); renderBool7Inspector(); };
+window.setB7Input = idx => { STATE.b7Input = idx; renderBool7Inspector(); };
+function renderBool7Inspector() {
+  const list = STATE.snap?.frontier?.etp_native?.bool7 || [];
+  const item = list[STATE.bool7Idx] || list[0]; if (!item) return;
+  document.getElementById("b7Title").textContent = item.bucket;
+  document.getElementById("b7Flag").textContent = item.open_frontier_breakthrough ? "★ OPEN-FRONTIER BREAKTHROUGH" : `NL=${item.nl} MC≤${item.mc_live}`;
+  document.getElementById("b7Math").innerHTML = renderTex(item.math_latex, false);
+  document.getElementById("b7Desc").textContent = item.description;
+  document.getElementById("b7Hex").textContent = `hi=${item.tt_hi_hex} · lo=${item.tt_lo_hex}`;
+  let tt = 0n; try { tt = (BigInt(item.tt_hi_hex) << 64n) | BigInt(item.tt_lo_hex); } catch (_) {}
+  document.getElementById("b7Bits").innerHTML = [6,5,4,3,2,1,0].map(bit => {
+    const on = (STATE.b7Input >> bit) & 1;
+    return `<button class="bit-btn ${on?'on':''}" onclick="toggleB7Bit(${bit})">x${bit}=${on}</button>`;
+  }).join("");
+  const outB = Number((tt >> BigInt(STATE.b7Input)) & 1n);
+  let ones = 0; for (let i = 0; i < 128; i++) if ((tt >> BigInt(i)) & 1n) ones++;
+  document.getElementById("b7EvalOut").innerHTML = `Input <strong>${STATE.b7Input.toString(2).padStart(7,"0")}</strong> (${STATE.b7Input}) ⇒ <strong>f(x) = ${outB}</strong> · wt = ${ones}/128`;
+  let cells = `<div class="tt-hdr">r\\c</div>`;
+  for (let c = 0; c < 16; c++) cells += `<div class="tt-hdr">${c.toString(16)}</div>`;
+  for (let r = 0; r < 8; r++) {
+    cells += `<div class="tt-hdr">${r}</div>`;
+    for (let c = 0; c < 16; c++) {
+      const idx = (r << 4) | c, b = Number((tt >> BigInt(idx)) & 1n);
+      cells += `<div class="tt-cell b${b} ${idx===STATE.b7Input?'active-bit':''}" title="x=${idx.toString(2).padStart(7,'0')} -> ${b}" onclick="setB7Input(${idx})">${b}</div>`;
+    }
+  }
+  document.getElementById("b7Grid").innerHTML = cells;
+}
+
+window.selectBool6 = i => { STATE.bool6Idx = i; renderSiliconNative(); };
+window.toggleB6Bit = b => { STATE.b6Input ^= (1 << b); renderBool6Inspector(); };
+window.setB6Input = idx => { STATE.b6Input = idx; renderBool6Inspector(); };
+function renderBool6Inspector() {
+  const list = STATE.snap?.frontier?.etp_native?.bool6 || [];
+  const item = list[STATE.bool6Idx] || list[0]; if (!item) return;
+  document.getElementById("b6Title").textContent = item.bucket;
+  document.getElementById("b6Hex").textContent = item.tt_hex;
+  document.getElementById("b6Math").innerHTML = renderTex(item.math_latex, false);
+  document.getElementById("b6Desc").textContent = item.description;
+  let tt = 0n; try { tt = BigInt(item.tt_hex); } catch (_) {}
+  document.getElementById("b6Bits").innerHTML = [5,4,3,2,1,0].map(bit => {
+    const on = (STATE.b6Input >> bit) & 1;
+    return `<button class="bit-btn ${on?'on':''}" onclick="toggleB6Bit(${bit})">x${bit}=${on}</button>`;
+  }).join("");
+  const outB = Number((tt >> BigInt(STATE.b6Input)) & 1n);
+  let ones = 0; for (let i = 0; i < 64; i++) if ((tt >> BigInt(i)) & 1n) ones++;
+  document.getElementById("b6EvalOut").innerHTML = `Input <strong>${STATE.b6Input.toString(2).padStart(6,"0")}</strong> (${STATE.b6Input}) ⇒ <strong>f(x) = ${outB}</strong> · wt = ${ones}/64`;
+  let cells = `<div class="tt-hdr">r\\c</div>`;
+  for (let c = 0; c < 8; c++) cells += `<div class="tt-hdr">${c.toString(2).padStart(3,"0")}</div>`;
+  for (let r = 0; r < 8; r++) {
+    cells += `<div class="tt-hdr">${r.toString(2).padStart(3,"0")}</div>`;
+    for (let c = 0; c < 8; c++) {
+      const idx = (r << 3) | c, b = Number((tt >> BigInt(idx)) & 1n);
+      cells += `<div class="tt-cell b${b} ${idx===STATE.b6Input?'active-bit':''}" onclick="setB6Input(${idx})">${b}</div>`;
+    }
+  }
+  document.getElementById("b6Grid").innerHTML = cells;
+}
+
+/* ==================== TENSORS ==================== */
+function renderTensors() {
+  const f = STATE.snap?.frontier; if (!f) return;
+  const tf2 = f.tensor_f2, tz = f.tensor_z;
+  document.getElementById("tf2Meta").innerHTML = `<strong>${fmtBig(tf2.totals.evals)}</strong> evals · ${tf2.shapes.length} shapes`;
+  document.getElementById("tf2Body").innerHTML = (tf2.shapes || []).map(s => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(s.shape_str)}</td>
+      <td class="math-inline">${renderTex(s.math_latex, false)}</td>
+      <td class="num mono" style="color:var(--emerald);font-weight:700;">-${s.saving_pct}%</td>
+      <td><span class="badge">${esc(s.round)}</span></td>
+      <td>${s.tied_wr ? `<span class="badge wr">★ TIED WR</span>` : `<span class="badge pass">CERT</span>`}</td>
+      <td class="num">${novBadge(s.novelty_score)}</td>
+    </tr>`).join("");
+
+  const mf = document.getElementById("tzModeFilter").value;
+  document.getElementById("tzMeta").innerHTML = `<strong>${fmtBig(tz.totals.evals)}</strong> evals · ${tz.slabs.length} records`;
+  document.getElementById("tzBody").innerHTML = (tz.slabs || []).filter(m => mf === "ALL" || m.mode === mf).map(m => `
+    <tr>
+      <td class="mono" style="font-weight:700;">${esc(m.shape_str)}</td>
+      <td><span class="badge ${m.mode==='Z'?'accent':'purple'}">${esc(m.mode)}</span></td>
+      <td class="math-inline">${renderTex(m.math_latex, false)}</td>
+      <td class="num mono" style="color:var(--emerald);font-weight:700;">-${m.saving_pct}%</td>
+      <td><span class="badge">${esc(m.round)}</span></td>
+      <td>${m.tied_wr ? `<span class="badge wr">★ TIED WR</span>` : `<span class="badge pass">CERT</span>`}</td>
+      <td class="num">${novBadge(m.novelty_score)}</td>
+    </tr>`).join("");
+  if (STATE.activeTab === "tensors") drawTensorChart();
+}
+document.getElementById("tzModeFilter").addEventListener("change", renderTensors);
+function drawTensorChart() {
+  const cv = document.getElementById("tensorChart"), f = STATE.snap?.frontier; if (!cv || !f) return;
+  const r = cv.getBoundingClientRect(); if (r.width < 10) return;
+  const dpr = window.devicePixelRatio || 1; cv.width = r.width*dpr; cv.height = r.height*dpr;
+  const ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); const W = r.width, H = r.height;
+  const cs = getComputedStyle(document.documentElement);
+  const fg = cs.getPropertyValue("--fg").trim(), muted = cs.getPropertyValue("--muted").trim(), border = cs.getPropertyValue("--border").trim();
+  const accent = cs.getPropertyValue("--accent").trim(), emerald = cs.getPropertyValue("--emerald").trim(), amber = cs.getPropertyValue("--amber").trim();
+  const items = [
+    ...(f.tensor_f2.shapes || []).map(s => ({ lbl: `F2 ${s.shape_str}`, sch: s.schoolbook_rank, rk: s.rank, wr: s.record_rank, tied: s.tied_wr })),
+    ...(f.tensor_z.slabs || []).filter(m => m.mode === "Z").map(m => ({ lbl: `Z ${m.shape_str}`, sch: m.schoolbook_rank, rk: m.rank, wr: m.record_rank, tied: m.tied_wr })),
+  ];
+  const pad = { l: 44, r: 16, t: 30, b: 44 }, cw = W-pad.l-pad.r, ch = H-pad.t-pad.b;
+  const maxV = Math.max(...items.map(i => i.sch)) * 1.12;
+  ctx.clearRect(0, 0, W, H); ctx.strokeStyle = border;
+  for (let i = 0; i <= 4; i++) {
+    const y = pad.t + ch*(1-i/4); ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W-pad.r, y); ctx.stroke();
+    ctx.fillStyle = muted; ctx.font = "11px monospace"; ctx.textAlign = "right"; ctx.fillText(Math.round(maxV*i/4), pad.l-7, y+4);
+  }
+  [["Schoolbook", muted], ["Global Best R3–R4", accent], ["World Record", emerald]].forEach(([t, c], i) => {
+    ctx.fillStyle = c; ctx.fillRect(pad.l + i*145, 8, 11, 11);
+    ctx.fillStyle = fg; ctx.font = "11.5px sans-serif"; ctx.textAlign = "left"; ctx.fillText(t, pad.l + i*145 + 16, 17);
+  });
+  const gw = cw / items.length, bw = Math.min(16, gw * 0.24);
+  items.forEach((it, i) => {
+    const cx = pad.l + gw*i + gw/2;
+    [[it.sch, muted, 0.32], [it.rk, accent, 0.92], [it.wr, emerald, 0.9]].forEach(([v, c, al], j) => {
+      const h = (v/maxV)*ch, x = cx + (j-1.5)*(bw+1.5), y = pad.t + ch - h;
+      ctx.fillStyle = c; ctx.globalAlpha = al; ctx.fillRect(x, y, bw, h); ctx.globalAlpha = 1;
+      if (j === 1) { ctx.fillStyle = fg; ctx.font = "bold 9.5px monospace"; ctx.textAlign = "center"; ctx.fillText(v, x+bw/2, y-4); }
+    });
+    if (it.tied) { ctx.fillStyle = amber; ctx.font = "bold 9.5px sans-serif"; ctx.textAlign = "center"; ctx.fillText("★WR", cx, pad.t-2); }
+    ctx.fillStyle = muted; ctx.font = "9.5px monospace"; ctx.textAlign = "center"; ctx.fillText(it.lbl, cx, H-18);
+  });
+}
+
+/* ==================== GPU FLEET & TELEMETRY ==================== */
+function renderGpuFleet() {
+  const gf = STATE.snap?.gpu_fleet; if (!gf) return;
+  const sel = document.getElementById("teleRunSelect"), runs = gf.telemetry_runs || [];
+  if (!STATE.teleRunId && runs.length) STATE.teleRunId = runs[0].id;
+  sel.innerHTML = runs.map(r => `<option value="${esc(r.id)}" ${r.id===STATE.teleRunId?'selected':''}>${esc(r.label)}</option>`).join("");
+
+  document.getElementById("slotsGrid").innerHTML = (gf.slots || []).slice(0, 6).map(sl => `
+    <div class="card" style="margin-bottom:0;padding:10px;background:var(--card-2);">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong class="mono">${esc(sl.hunt_name || sl.file.replace(".status.json",""))}</strong>
+        <span class="badge ${sl.age_s < 60 ? 'live' : ''}">${sl.age_s < 60 ? '● LIVE' : esc(sl.state || 'DONE')}</span>
+      </div>
+      <div class="small muted mono" style="margin-top:3px;">${esc(sl.run)}</div>
+      <div class="small muted" style="margin-top:3px;">Evals: <strong>${fmtBig(sl.evals_completed)}</strong> · Duty: <strong>${sl.recent_duty_bps ? (sl.recent_duty_bps/100).toFixed(1)+"%" : "—"}</strong></div>
+      <div class="small muted mono">${esc(sl.mtime_iso)}</div>
+    </div>`).join("");
+
+  document.getElementById("queuesBar").innerHTML = Object.entries(gf.queue_depths || {}).map(([k, v]) => `<span class="pill">Queue <strong>${esc(k)}</strong>: ${v}</span>`).join("");
+  document.getElementById("certSumBody").innerHTML = (gf.cert_summaries || []).map(c => `
+    <tr>
+      <td><span class="badge accent">${esc(c.round)}</span></td>
+      <td><div class="mono" style="font-weight:700;">${esc(c.track)}</div><div class="small muted mono">${esc(c.run)}</div></td>
+      <td><span class="badge ${String(c.verdict).toUpperCase()==='PASS'?'pass':''}">${esc(c.verdict)}</span></td>
+      <td class="num mono">${fmtInt(c.batches)}</td>
+      <td class="num mono">${fmtBig(c.evals)}</td>
+      <td class="num mono">${fmtInt(c.slabs)}</td>
+      <td><button class="btn" onclick="jumpVault('${esc(c.file_id)}')">JSON</button></td>
+    </tr>`).join("");
+
+  document.getElementById("gpuBoardBody").innerHTML = (gf.gpu_board || []).map(b => `
+    <tr><td class="mono small">${esc(b.time)}</td><td><span class="badge">${esc(b.status)}</span></td><td class="mono small">${esc(b.worker)}</td><td class="small">${esc(b.detail)}</td></tr>`).join("");
+  if (STATE.activeTab === "gpu") drawGpuChart();
+}
+document.getElementById("teleRunSelect").addEventListener("change", e => { STATE.teleRunId = e.target.value; drawGpuChart(); });
+function drawGpuChart() {
+  const cv = document.getElementById("gpuChart"), gf = STATE.snap?.gpu_fleet; if (!cv || !gf) return;
+  const run = (gf.telemetry_runs || []).find(r => r.id === STATE.teleRunId) || (gf.telemetry_runs || [])[0];
+  if (!run || !run.series?.length) return;
+  const r = cv.getBoundingClientRect(); if (r.width < 10) return;
+  const dpr = window.devicePixelRatio || 1; cv.width = r.width*dpr; cv.height = r.height*dpr;
+  const ctx = cv.getContext("2d"); ctx.scale(dpr, dpr); const W = r.width, H = r.height;
+  const cs = getComputedStyle(document.documentElement);
+  const muted = cs.getPropertyValue("--muted").trim(), border = cs.getPropertyValue("--border").trim();
+  const accent = cs.getPropertyValue("--accent").trim(), emerald = cs.getPropertyValue("--emerald").trim(), amber = cs.getPropertyValue("--amber").trim();
+  const pad = { l: 46, r: 18, t: 20, b: 30 }, cw = W-pad.l-pad.r, ch = H-pad.t-pad.b;
+  const vals = run.series.map(s => ((s.governed_duty_bps ?? s.compute_bps ?? s.effective_compute_bps ?? 0) / 100));
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = emerald; ctx.globalAlpha = 0.12; ctx.fillRect(pad.l, pad.t + ch*0.07, cw, ch*0.08); ctx.globalAlpha = 1;
+  ctx.strokeStyle = border;
+  [0,25,50,75,90,100].forEach(p => {
+    const y = pad.t + ch*(1-p/100); ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(W-pad.r, y); ctx.stroke();
+    ctx.fillStyle = muted; ctx.font = "11px monospace"; ctx.textAlign = "right"; ctx.fillText(p+"%", pad.l-7, y+4);
+  });
+  ctx.beginPath();
+  vals.forEach((v, i) => {
+    const x = pad.l + (cw*i)/Math.max(1, vals.length-1), y = pad.t + ch*(1-Math.min(100,Math.max(0,v))/100);
+    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  });
+  ctx.strokeStyle = accent; ctx.lineWidth = 2; ctx.stroke();
+  ctx.lineTo(pad.l+cw, pad.t+ch); ctx.lineTo(pad.l, pad.t+ch); ctx.closePath();
+  ctx.fillStyle = accent; ctx.globalAlpha = 0.12; ctx.fill(); ctx.globalAlpha = 1;
+  const my = pad.t + ch*(1-run.mean_duty_pct/100);
+  ctx.setLineDash([5,4]); ctx.strokeStyle = amber; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(pad.l, my); ctx.lineTo(W-pad.r, my); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle = amber; ctx.font = "bold 11px monospace"; ctx.textAlign = "right"; ctx.fillText(`mean ${run.mean_duty_pct}%`, W-pad.r-4, my-5);
+}
+
+/* ==================== DOSSIERS & VAULT ==================== */
+function renderDossierList() {
+  document.getElementById("dossierList").innerHTML = (STATE.snap?.dossiers || []).map(d => `
+    <div class="list-item ${d.id===STATE.selectedDossierId?'active':''}" onclick="openDossier('${esc(d.id)}')">
+      <div style="font-weight:700;font-size:12.5px;">${esc(d.name)}</div>
+      <div class="small muted mono">${esc(d.rel_path)}</div>
+      <div style="display:flex;gap:5px;margin-top:4px;"><span class="badge accent">${esc(d.round)}</span><span class="badge">${esc(d.track)}</span><span class="small muted" style="margin-left:auto;">${fmtBytes(d.bytes)}</span></div>
+    </div>`).join("");
+}
+function mdToHtml(md) {
+  let s = esc(md);
+  s = s.replace(/```(\w*)\n([\s\S]*?)```/g, (_, l, c) => `<pre><code>${c}</code></pre>`);
+  s = s.replace(/^### (.+)$/gm, "<h3>$1</h3>").replace(/^## (.+)$/gm, "<h2>$1</h2>").replace(/^# (.+)$/gm, "<h1>$1</h1>");
+  s = s.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/`([^`\n]+)`/g, "<code>$1</code>");
+  s = s.replace(/^&gt; (.+)$/gm, "<blockquote>$1</blockquote>").replace(/^- (.+)$/gm, "<li>$1</li>");
+  s = s.replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`).replace(/\n{2,}/g, "</p><p>");
+  return `<p>${s}</p>`;
+}
+window.openDossier = async function(id) {
+  STATE.selectedDossierId = id; renderDossierList();
+  const body = document.getElementById("dossierBody"); body.innerHTML = `<div class="muted">Loading…</div>`;
+  try {
+    const data = await (await fetch(`/api/dossier?id=${encodeURIComponent(id)}`)).json();
+    body.innerHTML = `<div class="small mono muted" style="margin-bottom:10px;">${esc(data.rel_path || data.path)}</div>` + mdToHtml(data.markdown || "");
+    if (window.renderMathInElement) window.renderMathInElement(body, { delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError: false });
+  } catch (e) { body.innerHTML = `<div class="muted">Error: ${esc(e.message)}</div>`; }
+};
+
+function renderVaultList() {
+  const files = STATE.snap?.vault?.files || [], q = document.getElementById("vaultSearch").value.trim().toLowerCase(), trk = document.getElementById("vaultTrack").value;
+  const flt = files.filter(f => (trk === "ALL" || f.track === trk) && (!q || (f.name+f.rel_path+f.round+f.track+f.verdict).toLowerCase().includes(q)));
+  document.getElementById("vaultCountPill").textContent = `${flt.length} / ${files.length} R3–R5+ JSON files`;
+  document.getElementById("vaultList").innerHTML = flt.map(f => `
+    <div class="list-item ${f.id===STATE.selectedVaultId?'active':''}" onclick="openVaultFile('${esc(f.id)}')">
+      <div style="display:flex;justify-content:space-between;gap:6px;"><span class="mono" style="font-weight:700;font-size:12px;">${esc(f.name)}</span><span class="badge ${String(f.verdict).toUpperCase()==='PASS'?'pass':''}">${esc(f.verdict)}</span></div>
+      <div class="small muted mono" style="word-break:break-all;">${esc(f.rel_path)}</div>
+      <div class="small muted" style="display:flex;justify-content:space-between;margin-top:3px;"><span>${esc(f.round)} · ${esc(f.track)}</span><span>${fmtBytes(f.bytes)}</span></div>
+    </div>`).join("");
+}
+["vaultSearch","vaultTrack"].forEach(id => document.getElementById(id).addEventListener("input", renderVaultList));
+function buildJsonTree(val, d = 0) {
+  if (val === null) return `<span class="jt-null">null</span>`;
+  if (typeof val === "boolean") return `<span class="jt-bool">${val}</span>`;
+  if (typeof val === "number") return `<span class="jt-num">${val}</span>`;
+  if (typeof val === "string") return `<span class="jt-str">"${esc(val.length>260?val.slice(0,260)+"…":val)}"</span>`;
+  if (Array.isArray(val)) {
+    if (!val.length) return "[]";
+    return `<details class="jt" ${d<1?"open":""}><summary class="muted">Array(${val.length})</summary><div class="jt-children">${val.slice(0,80).map((v,i)=>`<div><span class="muted">[${i}]:</span> ${buildJsonTree(v,d+1)}</div>`).join("")}${val.length>80?`<div class="muted">… +${val.length-80}</div>`:""}</div></details>`;
+  }
+  const ks = Object.keys(val); if (!ks.length) return "{}";
+  return `<details class="jt" ${d<2?"open":""}><summary class="muted">Object(${ks.length})</summary><div class="jt-children">${ks.map(k=>`<div><span class="jt-key">"${esc(k)}"</span>: ${buildJsonTree(val[k],d+1)}</div>`).join("")}</div></details>`;
+}
+window.openVaultFile = async function(id) {
+  STATE.selectedVaultId = id; renderVaultList();
+  const pane = document.getElementById("vaultViewer"); pane.innerHTML = `<div class="muted">Loading…</div>`;
+  try {
+    const p = await (await fetch(`/api/file?id=${encodeURIComponent(id)}`)).json();
+    pane.innerHTML = `<div class="small muted" style="margin-bottom:8px;border-bottom:1px solid var(--border);padding-bottom:6px;"><strong>${esc(p.name)}</strong> · ${esc(p.rel_path)} · ${fmtBytes(p.bytes)}</div>` + buildJsonTree(p.data, 0);
+  } catch (e) { pane.innerHTML = `<div class="muted">Error: ${esc(e.message)}</div>`; }
+};
+window.jumpVault = id => { switchTab("vault"); openVaultFile(id); };
+
+/* ==================== POLLING ==================== */
+async function fetchSnapshot(force = false) {
+  try {
+    const res = await fetch(`/api/snapshot${force ? "?force=1" : ""}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const snap = await res.json();
+    const changed = STATE.lastHash && STATE.lastHash !== snap.snapshot_hash;
+    STATE.snap = snap; STATE.lastHash = snap.snapshot_hash;
+    document.getElementById("liveDot").classList.remove("warn");
+    document.getElementById("liveStatus").textContent = `Live (${snap.scan_ms} ms)`;
+    document.getElementById("updatedAt").textContent = snap.generated_at_utc.replace("T", " ").replace("Z", "");
+    renderStaticKatex(); renderOverview(); renderSbox(); renderRamsey(); renderSiliconNative(); renderTensors(); renderGpuFleet(); renderDossierList(); renderVaultList();
+    if (STATE.activeTab === "dag") renderDag();
+    if (changed) toast(`Live update synced (${fmtBig(snap.kpis.total_gpu_evals)} evals, ${snap.kpis.total_slab_certificates} .slabs)`);
+  } catch (_) {
+    document.getElementById("liveDot").classList.add("warn");
+    document.getElementById("liveStatus").textContent = "Reconnecting…";
+  }
+}
+document.getElementById("btnRefresh").addEventListener("click", () => { fetchSnapshot(true); toast("Rescanned R3–R5+ artifacts"); });
+document.getElementById("btnAuto").addEventListener("click", e => { STATE.autoSync = !STATE.autoSync; e.target.textContent = `Auto 5s: ${STATE.autoSync ? "ON" : "OFF"}`; });
+document.getElementById("btnTheme").addEventListener("click", e => {
+  const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", cur); e.target.textContent = cur === "dark" ? "☀ Light" : "☾ Dark";
+  if (STATE.activeTab === "sbox") drawSboxChart(); if (STATE.activeTab === "ramsey") drawRamseyChart();
+  if (STATE.activeTab === "tensors") drawTensorChart(); if (STATE.activeTab === "gpu") drawGpuChart();
+});
+window.addEventListener("resize", () => {
+  if (STATE.activeTab === "sbox") drawSboxChart(); if (STATE.activeTab === "ramsey") drawRamseyChart();
+  if (STATE.activeTab === "tensors") drawTensorChart(); if (STATE.activeTab === "gpu") drawGpuChart();
+});
+window.addEventListener("DOMContentLoaded", () => { fetchSnapshot(true); setInterval(() => { if (STATE.autoSync) fetchSnapshot(false); }, 5000); });
+</script>
+</body>
+</html>

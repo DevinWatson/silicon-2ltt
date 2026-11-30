@@ -1,0 +1,404 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros of zeta(s) over Q.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 3,
+  "gpu_kernel_wall_us": 37980,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 613,
+  "unified_arena_nodes_total": 752,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4,
+    "FOURIER_DUAL": 3,
+    "PADIC_LIM": 4,
+    "PROJ_SPACE": 2,
+    "ELLIPTIC_CURVE": 4,
+    "POSET_MOBIUS": 4,
+    "MARKOV_PROB": 2,
+    "CANTOR_POW": 2,
+    "GALOIS_EXT": 4,
+    "SIMPLE_GRP": 4,
+    "COHOM_CUP": 4,
+    "SKEIN_INV": 4,
+    "CHAR_REP": 3,
+    "MODULAR_FORM": 5,
+    "SOS_POS": 4,
+    "LINEAR_CODE": 4,
+    "RH_CRITERIA": 6,
+    "WEIL_POS": 6,
+    "SCAN_KSTATE": 3,
+    "COUPLED_REC2": 4,
+    "FOLD_SUM": 1,
+    "INEQ_DOM": 2,
+    "HORN_GUARD": 2,
+    "GROBNER_IDEAL": 4,
+    "TROPICAL_SEMI": 4,
+    "GAUSS_BONNET": 4,
+    "SPECTRAL_STURM": 4,
+    "FARKAS_MATROID": 4,
+    "CONWAY_NIMBER": 4,
+    "HEYTING_LOGIC": 3,
+    "COMPUTABILITY": 3,
+    "CAT_ADJUNCTION": 4,
+    "WEIL_MINER": 4,
+    "CARRY_INV": 4,
+    "MODULARITY_BRIDGE": 3,
+    "RAMANUJAN_ODE": 3,
+    "WITT_VECTOR": 4
+  },
+  "frontier1a_blind_modularity_collision": {
+    "eta_4part_partitions_of_24_tested": 108,
+    "hecke_eigenform_eta_products_discovered": 8,
+    "hecke_eigenforms": [
+      {
+        "eta_idx": 10,
+        "partition_of_24": [
+          1,
+          1,
+          11,
+          11
+        ],
+        "newman_level_N": 11,
+        "c_2_3_5_7_11": [
+          -2,
+          -1,
+          1,
+          -2,
+          1
+        ]
+      },
+      {
+        "eta_idx": 16,
+        "partition_of_24": [
+          1,
+          2,
+          7,
+          14
+        ],
+        "newman_level_N": 14,
+        "c_2_3_5_7_11": [
+          -1,
+          -2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "eta_idx": 22,
+        "partition_of_24": [
+          1,
+          3,
+          5,
+          15
+        ],
+        "newman_level_N": 15,
+        "c_2_3_5_7_11": [
+          -1,
+          -1,
+          1,
+          0,
+          -4
+        ]
+      },
+      {
+        "eta_idx": 52,
+        "partition_of_24": [
+          2,
+          2,
+          10,
+          10
+        ],
+        "newman_level_N": 20,
+        "c_2_3_5_7_11": [
+          0,
+          -2,
+          -1,
+          2,
+          0
+        ]
+      },
+      {
+        "eta_idx": 62,
+        "partition_of_24": [
+          2,
+          4,
+          6,
+          12
+        ],
+        "newman_level_N": 24,
+        "c_2_3_5_7_11": [
+          0,
+          -1,
+          -2,
+          0,
+          4
+        ]
+      },
+      {
+        "eta_idx": 80,
+        "partition_of_24": [
+          3,
+          3,
+          9,
+          9
+        ],
+        "newman_level_N": 27,
+        "c_2_3_5_7_11": [
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "eta_idx": 97,
+        "partition_of_24": [
+          4,
+          4,
+          8,
+          8
+        ],
+        "newman_level_N": 32,
+        "c_2_3_5_7_11": [
+          0,
+          0,
+          -2,
+          0,
+          0
+        ]
+      },
+      {
+        "eta_idx": 107,
+        "partition_of_24": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "newman_level_N": 36,
+        "c_2_3_5_7_11": [
+          0,
+          0,
+          0,
+          -4,
+          0
+        ]
+      }
+    ],
+    "weierstrass_curves_scanned": 4096,
+    "smooth_elliptic_curves": 4078,
+    "modular_curve_collisions_found": 17,
+    "conductors_autonomously_matched": [
+      {
+        "conductor_N": 11,
+        "eta_partition": [
+          1,
+          1,
+          11,
+          11
+        ],
+        "first_curve_weierstrass": [
+          0,
+          -1,
+          0,
+          -5,
+          13
+        ],
+        "disc_E": -45056,
+        "good_primes_matched_up_to_229": 47,
+        "curves_in_box_matching_form": 2
+      },
+      {
+        "conductor_N": 14,
+        "eta_partition": [
+          1,
+          2,
+          7,
+          14
+        ],
+        "first_curve_weierstrass": [
+          1,
+          0,
+          1,
+          -1,
+          0
+        ],
+        "disc_E": -28,
+        "good_primes_matched_up_to_229": 47,
+        "curves_in_box_matching_form": 2
+      },
+      {
+        "conductor_N": 15,
+        "eta_partition": [
+          1,
+          3,
+          5,
+          15
+        ],
+        "first_curve_weierstrass": [
+          0,
+          -1,
+          0,
+          0,
+          12
+        ],
+        "disc_E": -61440,
+        "good_primes_matched_up_to_229": 47,
+        "curves_in_box_matching_form": 3
+      },
+      {
+        "conductor_N": 20,
+        "eta_partition": [
+          2,
+          2,
+          10,
+          10
+        ],
+        "first_curve_weierstrass": [
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        "disc_E": 80,
+        "good_primes_matched_up_to_229": 47,
+        "curves_in_box_matching_form": 2
+      },
+      {
+        "conductor_N": 24,
+        "eta_partition": [
+          2,
+          4,
+          6,
+          12
+        ],
+        "first_curve_weierstrass": [
+          0,
+          -1,
+          0,
+          -4,
+          4
+        ],
+        "disc_E": 2304,
+        "good_primes_matched_up_to_229": 48,
+        "curves_in_box_matching_form": 2
+      },
+      {
+        "conductor_N": 27,
+        "eta_partition": [
+          3,
+          3,
+          9,
+          9
+        ],
+        "first_curve_weierstrass": [
+          0,
+          0,
+          1,
+          0,
+          -7
+        ],
+        "disc_E": -19683,
+        "good_primes_matched_up_to_229": 48,
+        "curves_in_box_matching_form": 3
+      },
+      {
+        "conductor_N": 32,
+        "eta_partition": [
+          4,
+          4,
+          8,
+          8
+        ],
+        "first_curve_weierstrass": [
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "disc_E": 64,
+        "good_primes_matched_up_to_229": 48,
+        "curves_in_box_matching_form": 2
+      },
+      {
+        "conductor_N": 36,
+        "eta_partition": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_curve_weierstrass": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "disc_E": -432,
+        "good_primes_matched_up_to_229": 48,
+        "curves_in_box_matching_form": 1
+      }
+    ],
+    "node_ids": [
+      742,
+      743,
+      744
+    ]
+  },
+  "frontier1b_ramanujan_odes_jacobi_and_witt_vectors": {
+    "ramanujan_12DE2_eq_E2sq_minus_E4_coeffs": 65,
+    "ramanujan_3DE4_eq_E2E4_minus_E6_coeffs": 65,
+    "ramanujan_2DE6_eq_E2E6_minus_E4sq_coeffs": 65,
+    "ramanujan_DDelta_eq_E2Delta_coeffs": 65,
+    "jacobi_theta3_4_eq_theta2_4_plus_theta4_4_coeffs": 65,
+    "jacobi_four_square_r4_divisor_formula_n1_to_64": 64,
+    "witt_vector_W3_Fp_pairs_verified_p2_p3_p5": 16418,
+    "witt_ring_isomorphism_to_Z_mod_p3_exact_pairs": 16418,
+    "node_ids": [
+      745,
+      746,
+      747,
+      748,
+      749,
+      750,
+      751
+    ]
+  }
+}

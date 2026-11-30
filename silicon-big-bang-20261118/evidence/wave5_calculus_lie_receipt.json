@@ -1,0 +1,203 @@
+{
+  "note": "Finite and fixed-width results say nothing about the zeros.",
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 5,
+  "gpu_kernel_wall_us": 16429,
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 548,
+  "unified_arena_nodes_total": 623,
+  "unified_arena_tag_histogram": {
+    "BIT0": 1,
+    "BIT1": 1,
+    "BVAR": 3,
+    "MUX": 251,
+    "ZERO": 1,
+    "BIT_LIFT1": 1,
+    "XVAR": 3,
+    "BIN_SCAN": 42,
+    "BIN_COMP": 77,
+    "BIN_REC": 30,
+    "BOUND_EX": 23,
+    "BOUND_ALL": 42,
+    "BOUND_CNT": 14,
+    "BOUND_MAX": 16,
+    "CONV_INV": 12,
+    "GROTH_OP": 3,
+    "MONOID_CONV": 6,
+    "QUOT_MIN": 3,
+    "QUOT_STRUCT": 2,
+    "TYPE_PRIM": 5,
+    "MONOID_FRAC": 9,
+    "TERNARY_MAX": 2,
+    "BOUND_MIN": 2,
+    "SCAN2BIT": 6,
+    "PI2_SKOLEM": 4,
+    "TYPE_HOM": 7,
+    "TYPE_MAT2": 8,
+    "POLY_EXT": 5,
+    "CYCLO_GAUSS": 3,
+    "DYADIC_REAL": 4,
+    "TYPE_SIG": 21,
+    "CHAIN_HOM": 7,
+    "JET_SERIES": 5,
+    "QUAT_ALG": 4
+  },
+  "wave5a_jet_series_odes_bernoulli": {
+    "jet_pairs_tested": 65536,
+    "ode_frequencies_tested": 256,
+    "wall_jet_us": 14328,
+    "wall_ode_us": 1073,
+    "bernoulli_and_faulhaber": {
+      "bernoulli_B0_to_B12": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          30
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          30
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          66
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -691,
+          2730
+        ]
+      ],
+      "irregular_prime_B12_numerator": 691,
+      "faulhaber_instances_verified": 192,
+      "exp_of_log_1_plus_t_exact": true
+    },
+    "bernoulli_node_id": 618,
+    "sincos_node_id": 617
+  },
+  "wave5b_5c_5d_jacobi_quaternions_lie": {
+    "jacobi_pairs_tested": 65536,
+    "quaternion_pairs_tested": 262144,
+    "lie_3d_algebras_tested": 19683,
+    "wall_jacobi_us": 263,
+    "wall_quat_us": 353,
+    "wall_lie_us": 412,
+    "q8_unit_count": 8,
+    "so3_cross_hits": 2
+  },
+  "discovered_laws": [
+    {
+      "kind": "JET_SERIES_FTC_AND_PICARD_EULER_IDENTITY",
+      "law": "In Z[i]_{div}[[t]]/(t^13), D(Int(F)) == F, Picard ODEs F'=z*F and y''=-w^2*y condense exp, cos, sin, verifying exp(z1*t)*exp(z2*t) == exp((z1+z2)*t), cos^2+sin^2 == 1, exp(i*w*t) == cos(w*t)+i*sin(w*t), and exp(log(1+t)) == 1+t",
+      "series_pairs_verified": 65536,
+      "ode_frequencies_verified": 256
+    },
+    {
+      "kind": "BERNOULLI_IRREGULAR_PRIME_691_AND_FAULHABER_SUMS",
+      "law": "Inverting (exp(t)-1)/t in Q[[t]]/(t^13) condenses Bernoulli numbers B_0..B_12 (B_12 = -691/2730, irregular prime 691!) and verifies Faulhaber's power-sum formula across 192 (p, X) pairs",
+      "bernoulli_B0_to_B12": [
+        [
+          1,
+          1
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          30
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          30
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          5,
+          66
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -691,
+          2730
+        ]
+      ]
+    },
+    {
+      "kind": "JACOBI_DETERMINANT_DERIVATIVE_BRIDGE",
+      "law": "Lifting Wave-2 det into Wave-3 dual matrices M_2(Z[eps]/(eps^2)) discovers det(I + eps*A) == 1 + tr(A)*eps and det(B + eps*A) == det(B) + tr(adj(B)*A)*eps across all 65,536 matrix pairs",
+      "pairs_verified": 65536
+    },
+    {
+      "kind": "HAMILTON_QUATERNIONS_AND_EULER_FOUR_SQUARE_MULTIPLICATIVITY",
+      "law": "Subalgebra [[z, w], [-conj(w), conj(z)]] subset M_2(Z[i]) condenses non-commutative division algebra H with |Q_8| = 8, zero zero-divisors, and Euler's 4-square norm law N(q1*q2) == N(q1)*N(q2)",
+      "pairs_verified": 262144
+    },
+    {
+      "kind": "LIE_ALGEBRA_CROSS_PRODUCT_ISOLATED_FROM_19683_3D_ALGEBRAS",
+      "law": "Out of all 3^9 = 19,683 cyclic 3D bilinear algebras, dropping ASSOC for SKEW + JACOBI + ORTHOG uniquely isolates +-(X x Y) = so_3(Z)",
+      "cross_product_hits": 2
+    }
+  ]
+}

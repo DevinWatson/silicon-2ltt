@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "step": "1C",
+  "suite": "tests/test_fault_inject_rn.py",
+  "scope_disclaimer": "Engineering fault-injection and opposite-CCX verification receipt for SLIR v3.3 Module A checkers; finite fault-injection results prove nothing about open mathematical conjectures or zeros of zeta/L-functions.",
+  "paper_inputs": [
+    {
+      "id": "SLIR-v3.3",
+      "citation": "spec/SLIR-v3.md (Clean-Sheet Master Plan v3.3, Section 10: R_N Transcript Chaining & Single-Pass Unbuffered I/O)",
+      "status": "formalized_wire_spec"
+    },
+    {
+      "id": "BLAKE3-2020",
+      "citation": "J. O'Connor, J.-P. Aumasson, S. Neves, Z. Wilcox-O'Hearn, BLAKE3: One Function, Fast Everywhere (2020-01-09)",
+      "status": "verified_test_vectors"
+    }
+  ],
+  "ccx_discovery": {
+    "discovered_l3_masks_hex": [
+      "0x00ff",
+      "0xff00"
+    ],
+    "c99_ccx_mask_hex": "0x00ff",
+    "rust_ccx_mask_hex": "0xff00",
+    "distinct_l3_ccx_count": 2
+  },
+  "part_a_disk_fault_injection": {
+    "goldens_tested": [
+      "G001",
+      "G005",
+      "G029",
+      "G049",
+      "G056",
+      "G060",
+      "G062"
+    ],
+    "baselines": [
+      {
+        "golden": "G001",
+        "zone_a_len": 4096,
+        "item_count": 3,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      },
+      {
+        "golden": "G005",
+        "zone_a_len": 4096,
+        "item_count": 2,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      },
+      {
+        "golden": "G029",
+        "zone_a_len": 4096,
+        "item_count": 1,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      },
+      {
+        "golden": "G049",
+        "zone_a_len": 4096,
+        "item_count": 3,
+        "vm_steps_c99": 87,
+        "vm_steps_rust": 87,
+        "rn_match": true
+      },
+      {
+        "golden": "G056",
+        "zone_a_len": 4096,
+        "item_count": 5,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      },
+      {
+        "golden": "G060",
+        "zone_a_len": 4096,
+        "item_count": 2,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      },
+      {
+        "golden": "G062",
+        "zone_a_len": 4096,
+        "item_count": 1,
+        "vm_steps_c99": 0,
+        "vm_steps_rust": 0,
+        "rn_match": true
+      }
+    ],
+    "zone_a_classes_tested": 15,
+    "zone_a_flips_total": 221,
+    "zone_a_flips_detected": 221,
+    "zone_a_detection_bps": 10000,
+    "reverse_rust_flips_total": 26,
+    "reverse_rust_flips_detected": 26,
+    "per_class_summary": {
+      "hdr_magic": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 21,
+        "rn_diff": 0
+      },
+      "hdr_proto": {
+        "total": 14,
+        "detected": 14,
+        "reject_diff": 14,
+        "rn_diff": 0
+      },
+      "hdr_flags_caps": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 21,
+        "rn_diff": 0
+      },
+      "hdr_zone_a_len": {
+        "total": 14,
+        "detected": 14,
+        "reject_diff": 14,
+        "rn_diff": 0
+      },
+      "hdr_counts": {
+        "total": 14,
+        "detected": 14,
+        "reject_diff": 14,
+        "rn_diff": 0
+      },
+      "hdr_pad": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 21,
+        "rn_diff": 0
+      },
+      "tlv_dir": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 21,
+        "rn_diff": 0
+      },
+      "tlv_gap": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 21,
+        "rn_diff": 0
+      },
+      "import_sigs": {
+        "total": 6,
+        "detected": 6,
+        "reject_diff": 6,
+        "rn_diff": 0
+      },
+      "import_ast": {
+        "total": 6,
+        "detected": 6,
+        "reject_diff": 6,
+        "rn_diff": 0
+      },
+      "word_slices": {
+        "total": 3,
+        "detected": 3,
+        "reject_diff": 2,
+        "rn_diff": 1
+      },
+      "item_table": {
+        "total": 21,
+        "detected": 21,
+        "reject_diff": 20,
+        "rn_diff": 1
+      },
+      "thm_type": {
+        "total": 18,
+        "detected": 18,
+        "reject_diff": 18,
+        "rn_diff": 0
+      },
+      "thm_proof": {
+        "total": 18,
+        "detected": 18,
+        "reject_diff": 18,
+        "rn_diff": 0
+      },
+      "def_body": {
+        "total": 2,
+        "detected": 2,
+        "reject_diff": 2,
+        "rn_diff": 0
+      }
+    },
+    "zone_b_checks_total": 49,
+    "zone_b_invariant_pass": 49,
+    "zone_b_invariance_bps": 10000
+  },
+  "part_b_ram_fault_injection": {
+    "goldens_tested": [
+      "G029",
+      "G056"
+    ],
+    "targets": [
+      "merkle",
+      "r0",
+      "rk",
+      "rn",
+      "val",
+      "arena",
+      "env"
+    ],
+    "targets_detected_count": 7,
+    "runs_total": 14,
+    "runs_detected": 14,
+    "detection_bps": 10000,
+    "release_c99_rejects_fault_inject": {
+      "exit_code": 3,
+      "stdout": "ERR IO 101 0 0",
+      "pass": true
+    },
+    "release_rust_rejects_fault_inject": {
+      "exit_code": 3,
+      "stdout": "ERR IO 101 0 0",
+      "pass": true
+    },
+    "runs": [
+      {
+        "golden": "G029",
+        "target": "merkle",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK ccc0cc0c8e86da789329d4279b32d5a9eb102228ceb588aed3fe6fe0168eb29d 1 0",
+        "rust_exit": 0,
+        "rust_rn": "8cacbdaca909c30a6025c96146a8b4aefa46eff3ba44ac2bf073b6f16e1760c2",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G029",
+        "target": "r0",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK e04bf3328bdff846376831f5fce98d404243fbd1f5cc6a19e3f3bec8dfd88074 1 0",
+        "rust_exit": 0,
+        "rust_rn": "00320ffb4bdb005800b911df0482e9e325d07cbd829c5d0781bce4da963cea56",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G029",
+        "target": "rk",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK 7f488d59e2e6eb119b817be8b59b41607c4184c456a3f11acb388032c97c9224 1 0",
+        "rust_exit": 0,
+        "rust_rn": "7e488d59e2e6eb119b817be8b59b41607c4184c456a3f11acb388032c97c9224",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G029",
+        "target": "rn",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK b38b7c123dd52789b133b70fa4d246087a565eba1e8e36735be0d6686b0f3828 1 0",
+        "rust_exit": 0,
+        "rust_rn": "b28b7c123dd52789b133b70fa4d246087a565eba1e8e36735be0d6686b0f3828",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G029",
+        "target": "val",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR INFER 602 0 31",
+        "rust_exit": 0,
+        "rust_rn": "1321531ac9d2e25627d02d83af36d69f806ed9d3c2fe81122e3509a062a89ab9",
+        "detected": true,
+        "mode": "reject"
+      },
+      {
+        "golden": "G029",
+        "target": "arena",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR CONV 701 0 27",
+        "rust_exit": 0,
+        "rust_rn": "ca74f77d673afb55ac2d70545c162110519220edbba4c9b425f6da11da9f23cc",
+        "detected": true,
+        "mode": "reject"
+      },
+      {
+        "golden": "G029",
+        "target": "env",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR CONV 701 0 12",
+        "rust_exit": 0,
+        "rust_rn": "bdb0e50ab0effc85e1c140b0eacd8bde89ead2b8e113f15d36090520193d2cb3",
+        "detected": true,
+        "mode": "reject"
+      },
+      {
+        "golden": "G056",
+        "target": "merkle",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK 36b41f1cefda09deeb49135f4266e23c43894f0fffa2b8cc79043178dd9df965 5 0",
+        "rust_exit": 0,
+        "rust_rn": "e86e03ba49db252ebe5af4199bfae9c86be517104643b76bf603c509d234f43a",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G056",
+        "target": "r0",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK 5157ad9fa98b02d6d2fb4be4213c295fce39f81ab0492889711cfb82d667af06 5 0",
+        "rust_exit": 0,
+        "rust_rn": "b51b87e742446b910d343225b9fc53ef28acd28df495d104516a2eda276b6e72",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G056",
+        "target": "rk",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK 43ed62a0ffeac2163d2a92289405ef5cb3f8878bfeea78179d727216b141c9d1 5 0",
+        "rust_exit": 0,
+        "rust_rn": "34117d206bde20dfda91fa0c7fe4a2d5aec93224940999cb0d34e2a2b10d7938",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G056",
+        "target": "rn",
+        "c99_fi_exit": 0,
+        "c99_fi_out": "OK bb0781afa9ab1c31213de92ed30db1f1c3d1524ebbb7c93e873e02e7424d6d3d 5 0",
+        "rust_exit": 0,
+        "rust_rn": "abfb5a75217596c14a2c07dfa0a04499fdc97df2c200ed9574b2d4a18eefa5f1",
+        "detected": true,
+        "mode": "rn_mismatch"
+      },
+      {
+        "golden": "G056",
+        "target": "val",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR INFER 602 0 9",
+        "rust_exit": 0,
+        "rust_rn": "934d5862d22c7c45bbde89e7ad22af44a869f9ff12a6e391c059eb996112bea1",
+        "detected": true,
+        "mode": "reject"
+      },
+      {
+        "golden": "G056",
+        "target": "arena",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR CONV 701 0 5",
+        "rust_exit": 0,
+        "rust_rn": "e7b687762de870d7c3f784874ed7cf4f70af3b4abf0c59f0e346816c68681ff6",
+        "detected": true,
+        "mode": "reject"
+      },
+      {
+        "golden": "G056",
+        "target": "env",
+        "c99_fi_exit": 1,
+        "c99_fi_out": "ERR CONV 701 0 0",
+        "rust_exit": 0,
+        "rust_rn": "2ea5b478baf51860531c3c7941d9f0ff8d43db9d747ee0cd467c199d884dd588",
+        "detected": true,
+        "mode": "reject"
+      }
+    ]
+  },
+  "elapsed_ms": 27485,
+  "provenance": {
+    "tree_blake3": "898011557c79be222aa6a1e66828a64b633ecb19ab7c5d6d433fced2219eb55b"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_gcc_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_a_fault_inject",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O1",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-DSIV3_FAULT_INJECT",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_fi.exe",
+      "bin_blake3": "93985f0ff5f2a4c6a26311aed9cff5c892c728291bf33923a42cec11d8581334"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

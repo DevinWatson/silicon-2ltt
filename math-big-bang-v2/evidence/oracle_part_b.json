@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "phase": "2b",
+  "suite": "tests/oracles/oracle_part_b.py",
+  "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+  "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d",
+  "scope_disclaimer": "Phase-2B clean-room semantic oracle and anti-vacuity gate receipt for Bench-v3-Alpha Part B. Finite/fixed-width E-graph proofs, finite-model witnesses, graph separation checks, and SM-09..SM-13 mutant kills are certified engineering artifacts and prove nothing about open conjectures or zeros of zeta/L-functions.",
+  "paper_inputs": [
+    {
+      "id": "SEMANTIC-ORACLE-V3.3",
+      "citation": "spec/SEMANTIC_ORACLE_GATE.md (Gates 1-3, SM-09..SM-13 Phase-2B Kill Matrix)"
+    },
+    {
+      "id": "ATLAS-V3.3",
+      "citation": "spec/ATLAS-v3.md (4-Plane Atlas, >=2-Element Witness Gate, WL-Hard Separation)"
+    },
+    {
+      "id": "DISCOVERY-V3.3",
+      "citation": "spec/DISCOVERY_V3.md (Boruvka EProof Tapes, AC/Assoc/Partial/Hyperedge Rules)"
+    },
+    {
+      "id": "SLIR-V3.3",
+      "citation": "spec/SLIR-v3.md (Clean-Room Zone-A TLV & DAG Wire Specification)"
+    }
+  ],
+  "anti_vacuity_proofs_verified": 8,
+  "anti_vacuity_proofs": [
+    {
+      "id": "ANTI-VAC-ATLAS-1",
+      "description": "1-element trivial model (|M| = 1) rejected (SM-13)",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\atlas\\anti_vac_atlas_1.slab",
+      "sha256": "e201b981e8607c6ad546150a59a392edc035d8c2c87c67191ab303c40ca713e7",
+      "merkle_root": "6a57599d014d0597b813eecbf5ad3c73f71a56c897ace4bf79016ef7e44608fb",
+      "r_n": "87a5a286dc8eb99fc73f0a94ba79f6e8b7ae9ce71737d25a4a3d66ca4e9ca4c7",
+      "units": 1,
+      "pi_empty_items": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-2",
+      "description": "Constant 2-element witness (op(a) == op(b)) rejected",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\atlas\\anti_vac_atlas_2.slab",
+      "sha256": "497df592a4a05a6e8f5a69600a9fe7403c107b8c7887d2b105a7be5b3e2b050b",
+      "merkle_root": "728d4d30a3bbac31f2aae5cb4764d9db83dd3ae73d89acc2215b32f1b686f50c",
+      "r_n": "9f6799c068f6ee448040bc34a0f0788f379270c41c544885bce663bb403d871d",
+      "units": 1,
+      "pi_empty_items": 1,
+      "vm_steps": 0,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-3",
+      "description": "Forged non-associative Z_3 subtraction claiming INV_ASSOCIATIVE",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\atlas\\anti_vac_atlas_3.slab",
+      "sha256": "b2a86d571497f0773013d52278f46b015e9525c11cb69c7635ce75010c841310",
+      "merkle_root": "bac221f7bbf34abdf953adba539dce39cd344e1ccd1aafd74cb2070b18efd12a",
+      "r_n": "1db3d723b79546aa7fd1b4e0a46ad89e08082339511dc7836c0b66f9dde9302b",
+      "units": 1,
+      "pi_empty_items": 1,
+      "vm_steps": 1495,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-ATLAS-4",
+      "description": "Forged non-bijective map claiming INV_BIJECTIVE",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\atlas\\anti_vac_atlas_4.slab",
+      "sha256": "f3668995f2a8493ff70bd7ccab1b095dc6dafab07d0b856058cc5b067f447dd4",
+      "merkle_root": "4e99746e15c151863da3029d1cf2c8dd08c6afe1a3f506a673b7d9ee8d9e3186",
+      "r_n": "e467728ad233903e0dd3eeaa4b34ef9366bbc86b7c9a09c2346b6e3123fa5333",
+      "units": 1,
+      "pi_empty_items": 1,
+      "vm_steps": 945,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-1",
+      "description": "AssocOnly a*b=b*a refuted via Spec_EProof + 2-elem left-zero semigroup (SM-10)",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\eproof\\anti-vac-eproof-1.slab",
+      "sha256": "0414d9ca3a584454136e1a35089d05677446fccd41c07505358dc294394e59a3",
+      "merkle_root": "40039d333fd9fc72964808a3c2059cc2ed46d8f6e187a8fe133140a74e766045",
+      "r_n": "39e0959c587431d562888f372164e9ffbc09be6d752fb2e029120dda9338ec53",
+      "units": 3,
+      "pi_empty_items": 3,
+      "vm_steps": 453,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-2",
+      "description": "ACOnly x*x=x refuted via Spec_EProof + (Z_2, +) witness (SM-09)",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\eproof\\anti-vac-eproof-2.slab",
+      "sha256": "6eb9a508f42c0ccc0055a3b7aa3ee8fd774d6253a7e326ece0e24be84d01e035",
+      "merkle_root": "fc37c80fa2bfb9076dc4ae4ec4ff1ab34776c22183968bac9cde4773a7ee8e2a",
+      "r_n": "d32ed9461d05c92031a6a97bd2981d29cc52c7718786d125b4293ceae1142d53",
+      "units": 3,
+      "pi_empty_items": 3,
+      "vm_steps": 414,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-3",
+      "description": "PartialDiv unguarded 1/0 + cross-sort INST refuted via Spec_EProof (SM-11)",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\eproof\\anti-vac-eproof-3.slab",
+      "sha256": "c1f94eaeaf171ea1b15846a84e09459a431f5cbd63619ad50c7d724259f20758",
+      "merkle_root": "d38467e58e5765c8f30f7c10cd71c4f8b217f48eb22be17a0475eff844aba8e1",
+      "r_n": "9f362903a2747e18a36cfd1f206554cb7c121fcc984a46f389707da9fdc5a745",
+      "units": 4,
+      "pi_empty_items": 4,
+      "vm_steps": 403,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    },
+    {
+      "id": "ANTI-VAC-EPROOF-4",
+      "description": "Fredkin swapped outputs CSWAP(0,1,0) refuted via Spec_EProof (SM-12)",
+      "path": "E:\\math-big-bang-v2\\part_b_slabs\\eproof\\anti-vac-eproof-4.slab",
+      "sha256": "8603b21c032029d8557ca32c42c2bc18dbfee83c884614057ecb0ddcbfd83f57",
+      "merkle_root": "8b7e9706c5baf377b3e05ec8473c9d74f345885699868add3733aa22f19e3161",
+      "r_n": "918b2e5927a550862152331dd989701dcb272dd9b8c8e9c095bf956c3d9e8b14",
+      "units": 3,
+      "pi_empty_items": 3,
+      "vm_steps": 419,
+      "axiom_mask": 0,
+      "caps": 0,
+      "syntactic_pi_empty": true,
+      "parity_ok": true
+    }
+  ],
+  "raw_redecode_checked": 55,
+  "raw_redecode_workloads": [
+    {
+      "name": "atlas_witness_pos",
+      "slab_merkle_root": "c5c828ff9caadfba4d7a943aacedc4873f8f1843011678752d221f96dc590b2a",
+      "r_n": "cc24566a7140c0575d5b3a62c312fa4774fd26c73a531391874d26d36246e118",
+      "vm_steps": 111762,
+      "witnesses_redecoded_and_verified": 50
+    },
+    {
+      "name": "POS-ASSOC-REASSOC",
+      "slab_merkle_root": "9d9dfd3071d75ab19b454ce68ca37bb956342a34305c267bea0d318f5db7740d",
+      "r_n": "5eec6d3966ee536855fcdaa6127811ba01879a77efc39b71e4f6df409878e702",
+      "vm_steps": 649,
+      "steps_verified": 1
+    },
+    {
+      "name": "POS-AC-MULTISET",
+      "slab_merkle_root": "cd0904b2b435da1be814ddee04941f0b66baa6fc00aed40dacc72a67cd978e74",
+      "r_n": "c3c54983cfe605e34f7768a16d5987bcb613f4e1a41d242d3191bc30594c686e",
+      "vm_steps": 3412,
+      "steps_verified": 2
+    },
+    {
+      "name": "POS-PARTIAL-GUARDED",
+      "slab_merkle_root": "c37a518941d8315850e8c5a0eed0c1f6f2e001313ae39e291ca808355c23160e",
+      "r_n": "dfd3915bbd1ab36c22da53ff6f242ebffad7f36c963c4fcb6f67640399147397",
+      "vm_steps": 391,
+      "steps_verified": 1
+    },
+    {
+      "name": "POS-FREDKIN-ORDERED",
+      "slab_merkle_root": "17c3d87c240f50bad799c374d6fb8ca05a545cdd93d534a525029c3586645140",
+      "r_n": "59f972cd89c0f615c5d417d97105aa703a24bc8bc43a50b98222eedcfca67f50",
+      "vm_steps": 797,
+      "steps_verified": 2
+    },
+    {
+      "name": "POS-BORUVKA-CHAIN",
+      "slab_merkle_root": "db1dacb8b86e81c2a35abbced8c93ba349364230b78ebf3090c7e6e0c4ef4d3c",
+      "r_n": "73a04ed1636e267a2dbe2d1160934413ceef1c8b8c68d13a739fa780e7e74282",
+      "vm_steps": 908,
+      "steps_verified": 3
+    }
+  ],
+  "oracle_cases_passed": {
+    "atlas_witness_cases": 50,
+    "eproof_cases": 5,
+    "wl_hard_oracle": {
+      "shrikhande_srg_16_6_2_2": true,
+      "rook_4x4_srg_16_6_2_2": true,
+      "tr_a3_both_equal": 192,
+      "shrikhande_k4_cliques": 0,
+      "rook_4x4_k4_cliques": 8,
+      "separated": true,
+      "c6_triangles": 0,
+      "two_k3_triangles": 2,
+      "c6_vs_2k3_separated": true
+    },
+    "flint_version": "0.9.0",
+    "sympy_version": "1.14.0"
+  },
+  "mutants_tested": 5,
+  "mutants_killed": 5,
+  "mutants": [
+    {
+      "id": "SM-09",
+      "phase": "2b",
+      "subsystem": "EProof",
+      "description": "ACBagPool set-dedup injecting false idempotence x*x = x",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "ac66ccae3a37e3fe56e42fa0639efaee5bcc97b70cc3c2be6076bfd4cd86fca4",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-EPROOF-2",
+      "kill_reason": "cleanroom_eproof_oracle_reject: step[0] ac_multiset_violation: {0: 2} != {0: 1} + ANTI-VAC-EPROOF-2"
+    },
+    {
+      "id": "SM-10",
+      "phase": "2b",
+      "subsystem": "EProof",
+      "description": "Assoc-only op lowered to commutative bag (a*b = b*a)",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "adcf047c5f5232d5ea0cca8b77cd1f269639dabf44fd0933c02b02e68ede7c69",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-EPROOF-1",
+      "kill_reason": "cleanroom_eproof_oracle_reject: step[0] assoc_order_violation: [0, 1] != [1, 0] + ANTI-VAC-EPROOF-1"
+    },
+    {
+      "id": "SM-11",
+      "phase": "2b",
+      "subsystem": "EProof",
+      "description": "Drop DefMask guard check on partial op 1/0 / cross-sort INST",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "84e09907268ddb032bbb781dacf7a386c709fea2bae178980ac22c501e91f4b9",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-EPROOF-3",
+      "kill_reason": "cleanroom_eproof_oracle_reject: step[0] def_mask_guard_bypass: proven=0x0 need=0x1 + ANTI-VAC-EPROOF-3"
+    },
+    {
+      "id": "SM-12",
+      "phase": "2b",
+      "subsystem": "EProof",
+      "description": "Unordered multi-output hyperedge matching swapping Fredkin wires",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "97ada0468860003b84ba9642afdfa3a960e8dc094c385685255ce1382053d0a0",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-EPROOF-4",
+      "kill_reason": "cleanroom_eproof_oracle_reject: step[0] positional_wire_swap: (5, (0, 1, 0)) != (5, (0, 0, 1)) + ANTI-VAC-EPROOF-4"
+    },
+    {
+      "id": "SM-13",
+      "phase": "2b",
+      "subsystem": "Atlas",
+      "description": "Skip >=2-element witness gate (|M|=1) + 1-WL Shrikhande/Rook collision",
+      "mutant_passed_ring2_rn_parity": true,
+      "mutant_r_n": "cbaf2a008fd3388a588b54bfa1484ec99016d2d26d7f4d1760cf41f399654369",
+      "mutant_axiom_mask": 0,
+      "killed": true,
+      "killed_by_gate1": "ANTI-VAC-ATLAS-1",
+      "kill_reason": "cleanroom_atlas_witness_reject: carrier_size_lt_2_or_gt_64: n=1 + flint_k4_sep(sh=0!=rk=8) + ANTI-VAC-ATLAS-1"
+    }
+  ],
+  "total_duration_ns": 9919915200,
+  "provenance": {
+    "tree_blake3": "cd7c8b9ee95820dc175acd5f904fcbc2dafba86e9326496041d94cbddc6ec65a",
+    "manifest_sha256": "480bed35d80a9e97fb33ecc2a14491e59bb02979551a0d8f62da07c731682a4d"
+  },
+  "artifacts": [
+    {
+      "name": "checker_a_c99_o2",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "flags": [
+        "-O2",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-D__USE_MINGW_ANSI_STDIO=1",
+        "-static"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0"
+    },
+    {
+      "name": "checker_b_rust_release",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "flags": [
+        "cargo",
+        "build",
+        "--release",
+        "--workspace"
+      ],
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef"
+    }
+  ],
+  "verdict": "PASS"
+}

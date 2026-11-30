@@ -1,0 +1,162 @@
+{
+  "note": "Finite-width / bounded-prime-power Weil or Dirichlet positivity certificates say NOTHING about the zeros of zeta(s) or L(s, chi) over Q; every learned proposal is untrusted until verified by the exact S512 interval checker or the Lean 4 proof kernel.",
+  "paper_inputs_unformalised": [
+    "Weil (1952, Medd. Lunds Univ. Mat. Sem., Tome Suppl., 252-265)"
+  ],
+  "device": "AMD Radeon RX 7900 XTX",
+  "gpu_launches": 65,
+  "gpu_kernel_wall_us": 298693,
+  "cpu_differential_mismatches": 0,
+  "python_exact_s512_mismatches": 0,
+  "lean_kernel_exit_code": 0,
+  "lean_kernel_check_ms": 3310,
+  "total_wall_ms": 143866,
+  "unified_arena_nodes_total": 798,
+  "apex4a_q16_cem_weil64_generator": {
+    "generations": 32,
+    "rollouts_per_generation": 4096,
+    "total_64d_trajectories_evaluated": 131072,
+    "trajectories_certified_strictly_positive_by_s512": 131072,
+    "q16_policy_row_sum_exact": 65536,
+    "polar_zeta_gen0_rayleigh_scaled_2p12": 43401,
+    "polar_zeta_gen31_rayleigh_scaled_2p12": 4688,
+    "polar_zeta_strict_improvement_verified": true,
+    "polar_zeta_gen31_best_vec_sum": -72,
+    "polar_zeta_gen31_pos_neg_coords": [
+      19,
+      39
+    ],
+    "pole_free_chi4_gen0_rayleigh_scaled_2p12": 42026,
+    "pole_free_chi4_gen31_rayleigh_scaled_2p12": 7249,
+    "pole_free_chi4_strict_improvement_verified": true,
+    "pole_free_chi4_gen31_best_vec_sum": 30,
+    "pole_free_chi4_gen31_pos_neg_coords": [
+      32,
+      27
+    ],
+    "node_ids": [
+      794,
+      795
+    ]
+  },
+  "apex4b_q16_bigram_depth5_theorem_synthesizer": {
+    "bigram_model": {
+      "model": "q16_conditional_production_table_trigram_with_bigram_backoff",
+      "contexts_trained": 369,
+      "bigram_contexts": 145,
+      "trigram_contexts": 224,
+      "op_tokens_count": 72,
+      "leaf_tokens_count": 5,
+      "q16_row_sum_invariant": 65536,
+      "training_corpus": {
+        "e6_theorems": 1799,
+        "e6_semantically_nonconstant_theorems": 1715,
+        "bootstrap_strict_pairs": 983
+      },
+      "bootstrap_strict_candidates": 1980,
+      "bootstrap_strict_proved_pairs": 983,
+      "top_root_ops_q16": [
+        {
+          "op": 57,
+          "weight_q16": 12422
+        },
+        {
+          "op": 72,
+          "weight_q16": 9475
+        },
+        {
+          "op": 63,
+          "weight_q16": 8291
+        },
+        {
+          "op": 64,
+          "weight_q16": 6699
+        },
+        {
+          "op": 38,
+          "weight_q16": 4647
+        },
+        {
+          "op": 19,
+          "weight_q16": 3962
+        },
+        {
+          "op": 73,
+          "weight_q16": 3384
+        },
+        {
+          "op": 40,
+          "weight_q16": 2673
+        }
+      ]
+    },
+    "total_trees_gpu_evaluated": 16384,
+    "probes_per_tree": 256,
+    "total_ast_evaluations_on_gpu": 4194304,
+    "unlearned_uniform_depth4_5_provable_yield": 131,
+    "learned_q16_bigram_depth4_5_provable_yield": 711,
+    "yield_definition": "STRICT non-constant Lean-provable depth-4/5 equational identities per 8,192 ASTs: signature class not constant (>= 2 distinct values over the 256 probes), not a bare variable projection, rhs the shallowest composite class member, lhs depth 4 or 5, lhs != rhs even up to root-argument swap",
+    "learned_over_unlearned_strict_yield_ratio_x1000": 5427,
+    "learned_lift_over_unlearned_percent": 442,
+    "lift_requirement_ge_2x_met": true,
+    "previous_lift_on_all_collisions_percent": 3,
+    "cohort_mining_stats": {
+      "unlearned": {
+        "collision_classes": 344,
+        "constant_classes_skipped": 8,
+        "projection_classes_skipped": 3,
+        "strict_classes": 333,
+        "strict_candidate_pairs": 392,
+        "lean_synthesizer_proved_identities": 131,
+        "distinct_rhs_composites": 84,
+        "proved_depth5_lhs": 63
+      },
+      "learned": {
+        "collision_classes": 691,
+        "constant_classes_skipped": 4,
+        "projection_classes_skipped": 3,
+        "strict_classes": 684,
+        "strict_candidate_pairs": 1219,
+        "lean_synthesizer_proved_identities": 711,
+        "distinct_rhs_composites": 257,
+        "proved_depth5_lhs": 304
+      }
+    },
+    "learned_strictly_beats_unlearned": true,
+    "theorems_emitted_and_verified_in_lean4": 200,
+    "depth_breakdown_verified_in_lean4": {
+      "4": 140,
+      "5": 60
+    },
+    "non_constant_rhs_theorems": 200,
+    "distinct_rhs_in_emitted_theorems": 200,
+    "unused_binder_theorems": 0,
+    "lean_compile_attempts": 1,
+    "lean_theorems_dropped_and_replaced": 0,
+    "lean_axioms_used_in_emitted_theorems": [],
+    "theorems_with_no_axioms": 200,
+    "quot_sound_occurrences": 0,
+    "classical_choice_occurrences": 0,
+    "sorry_axiom_occurrences": 0,
+    "lean_olean_output": "E:\\silicon-big-bang-20261118\\bin\\Apex4LearnedDepth5TheoremsVerify.olean",
+    "sample_learned_theorems": [
+      "(op_57 (op_10 (op_64 x2 (op_64 (BBin.pos BPos.one) x1)) BBin.zero) (op_57 (BBin.pos BPos.one) (op_64 (op_9 x1 BBin.zero) x1))) = (op_10 (op_64 x2 x1) BBin.zero)",
+      "(op_72 (op_9 (op_73 (op_64 (op_8 x0 BBin.zero) x2) (op_62 (op_37 x0 BBin.zero) (op_49 x0 x2))) BBin.zero) (op_64 (BBin.pos BPos.one) x0)) = (op_10 (op_73 (op_9 (op_64 (op_8 x0 BBin.zero) x2) BBin.zero) x0) BBin.zero)",
+      "(op_2 (op_10 (op_64 x2 (op_9 x2 BBin.zero)) BBin.zero) BBin.zero) = (op_10 x2 BBin.zero)",
+      "(op_11 (op_72 (op_2 (op_63 (op_10 x0 BBin.zero) x0) BBin.zero) (op_64 (op_59 (op_6 (BBin.pos BPos.one) BBin.zero) (op_63 BBin.zero x0)) (op_9 (op_73 x0 x0) BBin.zero))) BBin.zero) = (op_11 (op_63 x0 x0) BBin.zero)",
+      "(op_11 (op_72 x2 (op_63 (op_64 x0 (op_2 x2 BBin.zero)) x2)) BBin.zero) = (op_11 (op_72 (op_2 x2 BBin.zero) (op_63 BBin.zero x2)) BBin.zero)",
+      "(op_11 (op_72 (op_8 x2 BBin.zero) (op_64 (op_8 x1 BBin.zero) x0)) BBin.zero) = (op_11 (op_72 (op_8 x2 BBin.zero) (op_73 BBin.zero (op_64 x0 x0))) BBin.zero)",
+      "(op_11 (op_72 (op_9 (op_64 x1 (op_64 x0 x2)) BBin.zero) x2) BBin.zero) = (op_11 (op_72 (op_9 x2 BBin.zero) x2) BBin.zero)",
+      "(op_11 (op_73 (op_9 (op_45 x2 x0) BBin.zero) x0) BBin.zero) = (op_11 (op_73 (op_9 x0 BBin.zero) x0) BBin.zero)",
+      "(op_3 (op_63 x1 (op_9 (op_73 x1 x1) BBin.zero)) BBin.zero) = (op_11 (op_73 BBin.zero x1) BBin.zero)",
+      "(op_64 (op_8 (op_72 (op_2 (op_10 x1 BBin.zero) BBin.zero) (op_64 (op_8 x0 BBin.zero) (op_63 x2 x0))) BBin.zero) (op_63 (op_9 x0 BBin.zero) x0)) = (op_12 (op_63 (op_57 x0 x2) x0) BBin.zero)",
+      "(op_12 (op_64 (op_8 (op_64 x1 x0) BBin.zero) x0) BBin.zero) = (op_12 (op_64 (op_8 x1 BBin.zero) x0) BBin.zero)",
+      "(op_12 (op_64 x0 (op_72 (op_9 x1 BBin.zero) (op_57 x0 x0))) BBin.zero) = (op_12 (op_64 x0 x1) BBin.zero)"
+    ],
+    "target_lean_file": "lean/Apex4LearnedDepth5TheoremsVerify.lean",
+    "node_ids": [
+      796,
+      797
+    ]
+  }
+}

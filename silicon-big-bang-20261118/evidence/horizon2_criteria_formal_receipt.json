@@ -1,0 +1,136 @@
+{
+  "note": "Finite-n evaluations (1 <= n <= 5,040) and fixed-width / bounded-prime-power Weil or Dirichlet positivity certificates say nothing about the zeros of zeta(s) or L(s, chi) over Q; unformalised literature equivalences stay on paper_inputs and no route to RH or GRH is claimed.",
+  "paper_inputs": [
+    {
+      "id": "Lagarias2002",
+      "citation": "J. C. Lagarias, 'An elementary problem equivalent to the Riemann Hypothesis', Amer. Math. Monthly 109 (2002), 534-543.",
+      "role": "Literature equivalence RH <=> (forall n >= 1, sigma_1(n) <= H_n + exp(H_n) log(H_n)); NOT used as an unformalised step."
+    },
+    {
+      "id": "Robin1984",
+      "citation": "G. Robin, 'Grandes valeurs de la fonction somme des diviseurs et hypothese de Riemann', J. Math. Pures Appl. 63 (1984), 187-213.",
+      "role": "Literature equivalence RH <=> (forall n >= 5041, sigma_1(n) < exp(gamma) n log log n); NOT used as an unformalised step."
+    },
+    {
+      "id": "Weil1952",
+      "citation": "A. Weil, 'Sur les \"formules explicites\" de la theorie des nombres premiers', Medd. Lunds Univ. Mat. Sem. (1952), 252-265.",
+      "role": "Literature explicit-formula positivity criterion; NOT used as an unformalised step."
+    }
+  ],
+  "lean_file": "lean/Horizon2ExplicitRobinCriteriaVerify.lean",
+  "lean_kernel_exit_code": 0,
+  "lean_kernel_check_ms": 1436,
+  "cpu_differential_mismatches": 0,
+  "proved_theorems": [
+    "bsigma1_ground_identities",
+    "bsigma1_prime_only_trivial_divisors",
+    "bsigma1_prime_eq_p_add_one",
+    "bsigma1_composite_gt_n_add_one",
+    "bsign_le_cancel_pos_right",
+    "brat_le_trans",
+    "bharmonic_ground_H1_H2_H3_H4",
+    "bharmonic_step_mono",
+    "brat_int_le_iff",
+    "blagarias_integer_verifier_sound",
+    "brobin_implies_lagarias_algebraic",
+    "bbochner_weil_conv_eq_gram_sos",
+    "bbochner_weil_gram_nonneg",
+    "bdirichlet_char_twist_dominance"
+  ],
+  "exact_harmonics_H1_to_H12": {
+    "H_1": "1/1",
+    "H_2": "3/2",
+    "H_3": "11/6",
+    "H_4": "25/12",
+    "H_5": "137/60",
+    "H_6": "49/20",
+    "H_7": "363/140",
+    "H_8": "761/280",
+    "H_9": "7129/2520",
+    "H_10": "7381/2520",
+    "H_11": "83711/27720",
+    "H_12": "86021/27720"
+  },
+  "s128_lagarias_instances_certified": 5040,
+  "tightest_relative_n_in_2_to_5040": 12,
+  "landmark_instances": [
+    {
+      "n": 1,
+      "sigma1_n": 1,
+      "rhs_floor_int": 1,
+      "certified_int_slack": 0,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 2,
+      "sigma1_n": 3,
+      "rhs_floor_int": 3,
+      "certified_int_slack": 0,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 6,
+      "sigma1_n": 12,
+      "rhs_floor_int": 12,
+      "certified_int_slack": 0,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 12,
+      "sigma1_n": 28,
+      "rhs_floor_int": 28,
+      "certified_int_slack": 0,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 60,
+      "sigma1_n": 168,
+      "rhs_floor_int": 170,
+      "certified_int_slack": 2,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 120,
+      "sigma1_n": 360,
+      "rhs_floor_int": 366,
+      "certified_int_slack": 6,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 360,
+      "sigma1_n": 1170,
+      "rhs_floor_int": 1204,
+      "certified_int_slack": 34,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 840,
+      "sigma1_n": 2880,
+      "rhs_floor_int": 2985,
+      "certified_int_slack": 105,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 2520,
+      "sigma1_n": 9360,
+      "rhs_floor_int": 9567,
+      "certified_int_slack": 207,
+      "passes_integer_lagarias_check": true
+    },
+    {
+      "n": 5040,
+      "sigma1_n": 19344,
+      "rhs_floor_int": 19836,
+      "certified_int_slack": 492,
+      "passes_integer_lagarias_check": true
+    }
+  ],
+  "unified_arena_nodes_total": 772,
+  "node_ids": [
+    768,
+    769,
+    770,
+    771
+  ],
+  "total_wall_ms": 1526
+}

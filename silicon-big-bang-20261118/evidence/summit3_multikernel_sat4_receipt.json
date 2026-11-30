@@ -1,0 +1,206 @@
+{
+  "note": "Finite-n/N evaluations and fixed-width / bounded-prime-power Weil, NBBD, Li, or Dirichlet certificates say NOTHING about the zeros of zeta(s) or L(s, chi) over Q; literature equivalences remain on paper_inputs and no route to RH or GRH is claimed.",
+  "cpu_differential_mismatches": 0,
+  "total_wall_ms": 960136,
+  "unified_arena_nodes_total": 816,
+  "unified_arena_constructor_tags_total": 95,
+  "arena_epoch104_nodes": 812,
+  "arena_epoch104_tags": 93,
+  "node_semantics_split": {
+    "executable_node16_circuit_nodes": 410,
+    "executable_node16_circuit_tags": "0..9",
+    "provenance_dag_ledger_nodes": 406,
+    "provenance_dag_ledger_tags": "10..94",
+    "note": "Tags 0..9 are executable Node16 circuit nodes (evaluated by the Boolean/NPN circuit kernels); tags 10 and above are provenance DAG ledger records that bind a claim to a receipt and evaluate nothing."
+  },
+  "planted_adversarial_refusals_verified": 10,
+  "gate1_dual_lean_and_leanchecker": {
+    "modules_verified": 24,
+    "toolchains_verified": [
+      "lean-4.34.1",
+      "lean-4.35.0"
+    ],
+    "leanchecker_replays_passed": 48,
+    "planted_corrupt_olean_refused": true
+  },
+  "gate2_exhaustive_axiom_and_statement_audit": {
+    "total_declarations_manifested": 4197,
+    "statements_jsonl_sha256": "65f05d918ed4f0f9f7593f3e50b3694f1bbdc9861fd03f661633e371483036f4",
+    "theorems_audited_by_print_axioms": 3311,
+    "zero_axiom_theorems": 2945,
+    "propext_only_theorems": 366,
+    "classical_choice_theorems": 0,
+    "quot_sound_theorems": 0,
+    "sorry_theorems": 0,
+    "custom_axiom_theorems": 0,
+    "planted_sorry_and_custom_axiom_refused": true
+  },
+  "gate3_second_independent_rust_kernel_nanoda": {
+    "exported_declarations_verified_100pct": 4197,
+    "cli_batches_checked": 9,
+    "nanoda_total_kernel_declaration_checks": 9387,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "nat_extension_enabled": true,
+    "string_extension_enabled": true,
+    "planted_corrupted_ndjson_proof_refused": true
+  },
+  "gate4_real_lean_to_sat4_bundle_check": {
+    "producer": "sbb-v4-gen (lean4export ndjson -> ix_compile -> .ixe -> atom-emit v4 -> atom-importer bundle-check)",
+    "lean_version": "4.35.0",
+    "ndjson_sha256": "f4356269ba66f0e483b8a3eae58cce904fef215074276c64bdaeb917be81986f",
+    "ndjson_declarations": 65385,
+    "ixe_sha256": "664450eba8ace497487f8cd043991b877d375b16294a0262d580badcbabee723",
+    "ixe_consts": 57416,
+    "ungrounded": 0,
+    "sbb_names": 6014,
+    "statements_listed": 4197,
+    "statements_absent_from_export": 0,
+    "bundle_check_exit_code": 0,
+    "assumption_A2_status": "CHECKED in this command by the importer: every DEPS record against the Ixon environment content key, the D-atom statement target, REC heads (counts under importer)",
+    "assumptions_A1_A3_status": "A1 and A3 closed by assertion, NOT checked in this command",
+    "units": 6150,
+    "deps_checked": 130046,
+    "deps_matched": 130046,
+    "dep_mismatch": 0,
+    "dep_unresolved": 0,
+    "target_bad": 0,
+    "parse_failures": 0,
+    "checker_status_histogram": {
+      "ACCEPT": 6109,
+      "TRUSTED_PENDING": 41
+    },
+    "trusted_pending_units": 41,
+    "units_accepted_by_importer": 5579,
+    "units_bundle_accepted": 4918,
+    "units_closure_accepted": 4918,
+    "sbb_theorem_names": 3750,
+    "sbb_theorems_checker_accept_zero_residue": 3706,
+    "sbb_theorems_bundle_accepted": 2644,
+    "sbb_theorems_closure_accepted": 2644,
+    "sbb_by_kind": [
+      {
+        "kind": "ctor",
+        "names": 125,
+        "with_unit": 125,
+        "accept_zero_residue": 125,
+        "accepted": 125,
+        "bundle_accepted": 125,
+        "closure_accepted": 125
+      },
+      {
+        "kind": "def",
+        "names": 2029,
+        "with_unit": 2029,
+        "accept_zero_residue": 2027,
+        "accepted": 1900,
+        "bundle_accepted": 1900,
+        "closure_accepted": 1900
+      },
+      {
+        "kind": "induct",
+        "names": 55,
+        "with_unit": 55,
+        "accept_zero_residue": 55,
+        "accepted": 55,
+        "bundle_accepted": 55,
+        "closure_accepted": 55
+      },
+      {
+        "kind": "rec",
+        "names": 55,
+        "with_unit": 55,
+        "accept_zero_residue": 55,
+        "accepted": 55,
+        "bundle_accepted": 55,
+        "closure_accepted": 55
+      },
+      {
+        "kind": "thm",
+        "names": 3750,
+        "with_unit": 3750,
+        "accept_zero_residue": 3706,
+        "accepted": 3302,
+        "bundle_accepted": 2644,
+        "closure_accepted": 2644
+      }
+    ],
+    "bundle_merkle_root_sha256": "9f1df4761ffc34750eddab19cf1f513d879166d29b43af875533f4d7b8f0ae3d",
+    "mutants_rejected": 6,
+    "mutant_reports": [
+      {
+        "file": "mutants/m00_bad_magic.sat4",
+        "sha256": "40ae9cfbcdd7984a2bf75f256aa0a9df7de8d0b9ca93f101f47488162e254d1b",
+        "bytes": 3808,
+        "expected": "format refused (non-v4 magic)",
+        "v4check_exit": 2,
+        "rejected": true
+      },
+      {
+        "file": "mutants/m01_flip_body_byte.sat4",
+        "sha256": "d7558232b6056b83fc2cf0b6f86dc97b501347970bfdbb595cae3a99d4b212e4",
+        "bytes": 3808,
+        "expected": "checker rejects or refuses",
+        "v4check_exit": 2,
+        "rejected": true
+      },
+      {
+        "file": "mutants/m02_header_budget_over_cap.sat4",
+        "sha256": "bbf608fb85a0038c590f3aafd544266cc0bf5d40197a1edd8824e37eda744ead",
+        "bytes": 3808,
+        "expected": "budget above cap refused",
+        "v4check_exit": 14,
+        "rejected": true
+      },
+      {
+        "file": "mutants/m03_truncated.sat4",
+        "sha256": "71cc9386e97536f7cf433c469a6935fa28736aeedce493c8553416b30d48b3e6",
+        "bytes": 2538,
+        "expected": "truncated table refused",
+        "v4check_exit": 2,
+        "rejected": true
+      },
+      {
+        "file": "tamper_bundle/tables/000/i000001u0-0000c2507aa11433.sat4",
+        "kind": "bundle-level: one byte of one table flipped, records bind sha256",
+        "bundle_check_exit": 13,
+        "rejected": true
+      },
+      {
+        "file": "(original tables against a foreign .ixe)",
+        "kind": "DEPS/A2: every DEPS record must resolve against the environment",
+        "bundle_check_exit": 4,
+        "rejected": true
+      }
+    ],
+    "live_v4check_spot_checks": [
+      {
+        "table": "i000001u0-0000c2507aa11433.sat4",
+        "status": "ACCEPT",
+        "code": 0
+      },
+      {
+        "table": "i000002u0-00010a5cd6c5e38c.sat4",
+        "status": "ACCEPT",
+        "code": 0
+      },
+      {
+        "table": "i000012u0-0012cd35849fbb0b.sat4",
+        "status": "ACCEPT",
+        "code": 0
+      }
+    ],
+    "propext_boundary_note": "The importer lists the propext-shaped axiom as UNCLASSIFIED because its --std-axioms list is meant to come from the Init+Std role binding, which was not self-declared; units depending on it, and on the TRUSTED_PENDING units, are checker ACCEPT or TRUSTED_PENDING but not bundle_accepted. ACCEPT with residue 0 is therefore a larger set than bundle_accepted."
+  },
+  "node_ids": [
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815
+  ]
+}

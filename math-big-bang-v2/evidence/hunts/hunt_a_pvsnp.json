@@ -1,0 +1,1183 @@
+{
+  "hunt_id": "hunt_a_pvsnp",
+  "verdict": "PASS",
+  "scope_disclaimer": "Live RX 7900 XTX Frontier Hunt A (PvsNP Rung 3) certified evidence receipt. Every machine-checked theorem herein is strictly a Rung 3 linear circuit lower bound (B2 >= 3n - 4d = 3072 q10 with closed 5/2 n = 2560 q10 corollary; U2 >= 16/5 n - 17/5 d = 3276 q10). Both IsAffDisp and IsH2Mixed are Razborov-Rudich RR97-natural properties capped at Rung 3. Nothing in this receipt claims or proves P != NP or any super-polynomial circuit lower bound.",
+  "paper_inputs": [
+    {
+      "id": "DK-2011",
+      "citation": "E. Demenkov & A. S. Kulikov (2011), An elementary proof of a 3n - o(n) lower bound on the circuit complexity of affine dispersers, MFCS 2011"
+    },
+    {
+      "id": "FGHK-2016",
+      "citation": "M. G. Find, A. Golovnev, E. A. Hirsch & A. S. Kulikov (2016), A better-than-3n lower bound for the circuit complexity of an explicit function, FOCS 2016"
+    },
+    {
+      "id": "LY-2022",
+      "citation": "J. Li & T. Yang (2022), 31/10 n - o(n) circuit lower bounds for explicit functions, STOC 2022"
+    },
+    {
+      "id": "SCHNORR-1974",
+      "citation": "C.-P. Schnorr (1974), Zwei lineare untere Schranken fur die Komplexitat Boolescher Funktionen, Computing 13"
+    },
+    {
+      "id": "BLUM-1984",
+      "citation": "N. Blum (1984), A Boolean function requiring 3n network size, Theor. Comput. Sci. 28"
+    },
+    {
+      "id": "LR-2001",
+      "citation": "O. Lachish & R. Raz (2001), Explicit lower bound of 9/2 n - o(n) for Boolean circuits, STOC 2001"
+    },
+    {
+      "id": "IM-2002",
+      "citation": "K. Iwama & H. Morizumi (2002), An explicit lower bound of 5n - o(n) for Boolean circuits, MFCS 2002"
+    },
+    {
+      "id": "BGS-1975",
+      "citation": "T. Baker, J. Gill & R. Solovay (1975), Relativizations of the P =? NP question, SIAM J. Comput. 4"
+    },
+    {
+      "id": "RR-1997",
+      "citation": "A. A. Razborov & S. Rudich (1997), Natural proofs, J. Comput. Syst. Sci. 55"
+    },
+    {
+      "id": "AW-2009",
+      "citation": "S. Aaronson & A. Wigderson (2009), Algebrization: A new barrier in complexity theory, ACM TOCT 1"
+    }
+  ],
+  "mechanism_card": {
+    "path": "hunts/hunt_a_pvsnp/MECHANISM_CARD.md",
+    "blake3": "31ee29cb7d3187d631b2ed7a733c5bde47c5222413dd869cb1e286046a71fbbd"
+  },
+  "dossier": {
+    "path": "hunts/hunt_a_pvsnp/HUNT_A_DOSSIER.md",
+    "blake3": "7872c57b630b8bfd9df150f4430c83415e1523619b0ed30ae6485fd475836da1"
+  },
+  "artifacts": [
+    {
+      "name": "bb3_hunt_a_miner.hsaco",
+      "src_path": "hunts/hunt_a_pvsnp/bb3_hunt_a_miner.hip",
+      "src_blake3": "3cc6e0323a66108f8b855db56b8c6e24226347dd1280cafe141715e2a09d236e",
+      "bin_path": "E:\\math-big-bang-v2\\hunts\\hsaco\\bb3_hunt_a_miner.hsaco",
+      "bin_blake3": "90049bff01a0d36adec588d5d56156eaef5db2f34187a98d0961fd6db89ae34a",
+      "flags": "--genco --offload-arch=gfx1100 -nogpuinc -nogpulib -O3 -std=c++17 -Wall -Wextra -Werror"
+    },
+    {
+      "name": "bb3_pvsnp_falsifier.hsaco",
+      "src_path": "kernels/bb3_pvsnp_falsifier.hip",
+      "src_blake3": "eaea0cf536b8fb64ba278902b5dc102c09ae8e6e381a37536d4b639a3bdc9482",
+      "bin_path": "E:\\math-big-bang-v2\\hsaco\\bb3_pvsnp_falsifier.hsaco",
+      "bin_blake3": "f198d0af5fc29a438c9800ec58daafc7bcbb0d3d9d3a6d460de7d74a8eeeb281",
+      "flags": "--genco --offload-arch=gfx1100 -nogpuinc -nogpulib -O3 -std=c++17 -Wall -Wextra -Werror"
+    },
+    {
+      "name": "siv3_check_gcc_o2.exe",
+      "src_path": "check/siv3_check.c",
+      "src_blake3": "a4a63a7902ce2d47b36ee7e559cc3073531c06390ac9cc57cceb3837b49dec1f",
+      "bin_path": "E:\\math-big-bang-v2\\bin\\c99\\siv3_check_gcc_o2.exe",
+      "bin_blake3": "68295070344cea43c35c500b67de53860e45f6c3cf5ea32b0132b99fcd3c27c0",
+      "flags": "-std=c99 -O2 -Wall -Wextra -Werror -fno-strict-aliasing"
+    },
+    {
+      "name": "siv3.exe",
+      "src_path": "crates/siv3-cli/src/main.rs",
+      "src_blake3": "129fb166beb43f62812a98fa0ea1cedc20d0e8cd30699b9591750ac6a3733fad",
+      "bin_path": "E:\\math-big-bang-v2\\cargo-target\\release\\siv3.exe",
+      "bin_blake3": "bc7c58792acdf6f60668e9c9844c1b50f1caa5111ea803b1f29747f285f702ef",
+      "flags": "cargo build --release -p siv3-cli"
+    }
+  ],
+  "frontier_progress_q10": {
+    "b2_wave1_baseline_q10": 2048,
+    "b2_hunt_a_cor_5_over_2_q10": 2560,
+    "b2_hunt_a_closed_3n_q10": 3072,
+    "b2_gain_q10": 1024,
+    "u2_wave1_baseline_q10": 3072,
+    "u2_hunt_a_closed_16_over_5_q10": 3276,
+    "u2_gain_q10": 204
+  },
+  "closed_all_n_theorems": {
+    "b2_affdisp_3n": {
+      "id": "HUNT-A-B2-AFFDISP-3N",
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_a\\hunt_a_b2_affdisp_3n.slab",
+      "slab_blake3": "dde0e5577e392612a6a33964e8e5e4edf5a123133870bc957ece04b656956014",
+      "slab_bytes": 376832,
+      "sidecar_path": "E:\\math-big-bang-v2\\hunts\\hunt_a\\hunt_a_b2_affdisp_3n.json",
+      "sidecar_blake3": "8395a81bc71d2cf0eb9af3fb2b20c58310ed0fcd75591b281d6e2e9767b34b5f",
+      "merkle_root": "a046331e74ca6b0e7a3dd0ced48ef74d6586dc622cad5776725c12a50e6fe811",
+      "imports_total": 482,
+      "imports_reachable": 373,
+      "item_count": 4,
+      "dead_word_slice_count": 0,
+      "unreferenced_arena_words": 0,
+      "pvsnp_gel_decoded": {
+        "ok": true,
+        "basis_id": 0,
+        "family_id": 7,
+        "slope_num": 3,
+        "slope_den": 1,
+        "slope_q10": 3072,
+        "offset_c": 4,
+        "base_n0": 3,
+        "base_size_lb": 4,
+        "n_branches": 4,
+        "branches": [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            4,
+            2
+          ],
+          [
+            3,
+            1,
+            4,
+            3
+          ]
+        ]
+      },
+      "pvsnp_ckt_decoded": {
+        "ok": true,
+        "reason": "ok",
+        "n_vars": 3,
+        "n_gates": 4,
+        "basis_id": 0,
+        "out_wire": 8,
+        "target_fn_id": 7,
+        "expected_tt": 232,
+        "actual_tt": 232,
+        "gates": [
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            8,
+            5,
+            6
+          ],
+          [
+            6,
+            2,
+            7
+          ]
+        ]
+      },
+      "units": [
+        {
+          "index": 0,
+          "name": "b2_affdisp_all_n_lb_3n_minus_4d",
+          "claim_cid": "820b435ca3299091634a1a55001f9c4be530cac2a2ee372981389201b7d4dc88",
+          "node_count": 173,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        },
+        {
+          "index": 1,
+          "name": "b2_affdisp_all_n_lb_2p5n_cor",
+          "claim_cid": "ee462bec2539582bb78f8234f9560083facac4b6bfbcedf3e097ab15346342e4",
+          "node_count": 46,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        },
+        {
+          "index": 2,
+          "name": "antivac_affdisp_maj3_d2_n3",
+          "claim_cid": "1f97a40d03f43dcd45263a83e87150e71757d6ffa6b782a424d2d508ea4b958f",
+          "node_count": 22,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        },
+        {
+          "index": 3,
+          "name": "b2_maj3_witness_ub",
+          "claim_cid": "1fa626e6d879aacfd0e0f75b4f1fcefc053c22055817b71d87f11a451d0dcbb3",
+          "node_count": 151,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        }
+      ],
+      "opposite_ccx_parity": {
+        "ok": true,
+        "nonce": "0552664fa797c73a54ed518aeb26e330",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "r_n": "efdcfbdcca8064d7ce5e0f14d6763e3952ae8ff19efabc9e27f17b321724eac9",
+        "units": 4,
+        "vm_steps": 0,
+        "wall_ns": 26838617200
+      },
+      "build_time_r_n": "525667dded4dd0c24f3dcb0944af76f9a8d8f25143b4b00241bdeabbdb9e3712",
+      "tamper_checks": [
+        {
+          "tag": "TAMPER_GEL_hunt_a_b2_affdisp_3n",
+          "slab": "hunt_a_b2_affdisp_3n.slab",
+          "flipped_byte_offset": 371744,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "c99_stdout": "ERR IMPORT 407 466 0",
+          "rust_stdout": "ERR IMPORT 407 466 0",
+          "rejected_by_both_checkers": true
+        },
+        {
+          "tag": "TAMPER_CKT_hunt_a_b2_affdisp_3n",
+          "slab": "hunt_a_b2_affdisp_3n.slab",
+          "flipped_byte_offset": 371856,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "c99_stdout": "ERR IMPORT 407 467 0",
+          "rust_stdout": "ERR IMPORT 407 467 0",
+          "rejected_by_both_checkers": true
+        }
+      ],
+      "ok": true
+    },
+    "u2_h2mixed_16_over_5_n": {
+      "id": "HUNT-A-U2-H2MIXED-3P2N",
+      "slab_path": "E:\\math-big-bang-v2\\hunts\\hunt_a\\hunt_a_u2_3p2n.slab",
+      "slab_blake3": "d768131b3372951b67c441359b7b36b2e582b7fe3cdb5006de5922055ccb976f",
+      "slab_bytes": 1064960,
+      "sidecar_path": "E:\\math-big-bang-v2\\hunts\\hunt_a\\hunt_a_u2_3p2n.json",
+      "sidecar_blake3": "a358134f758e7b0fbe293cd6455f18cd280c8d45070e9db421771da61a6af578",
+      "merkle_root": "56fbd0bf8f61d83c42d97cd552fa1a97b6cd10c86f9a3c8d237bb3ac0a3eff62",
+      "imports_total": 1351,
+      "imports_reachable": 1191,
+      "item_count": 3,
+      "dead_word_slice_count": 0,
+      "unreferenced_arena_words": 0,
+      "pvsnp_gel_decoded": {
+        "ok": true,
+        "basis_id": 1,
+        "family_id": 8,
+        "slope_num": 16,
+        "slope_den": 5,
+        "slope_q10": 3276,
+        "offset_c": 17,
+        "base_n0": 4,
+        "base_size_lb": 9,
+        "n_branches": 5,
+        "branches": [
+          [
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            1,
+            17,
+            1
+          ],
+          [
+            2,
+            0,
+            5,
+            2
+          ],
+          [
+            3,
+            1,
+            17,
+            3
+          ],
+          [
+            4,
+            1,
+            17,
+            4
+          ]
+        ]
+      },
+      "pvsnp_ckt_decoded": {
+        "ok": true,
+        "reason": "ok",
+        "n_vars": 4,
+        "n_gates": 9,
+        "basis_id": 1,
+        "out_wire": 14,
+        "target_fn_id": 8,
+        "expected_tt": 60256,
+        "actual_tt": 60256,
+        "gates": [
+          [
+            13,
+            2,
+            3
+          ],
+          [
+            13,
+            3,
+            4
+          ],
+          [
+            11,
+            4,
+            2
+          ],
+          [
+            11,
+            5,
+            6
+          ],
+          [
+            8,
+            5,
+            9
+          ],
+          [
+            11,
+            8,
+            10
+          ],
+          [
+            2,
+            11,
+            7
+          ],
+          [
+            14,
+            3,
+            8
+          ],
+          [
+            4,
+            13,
+            12
+          ]
+        ]
+      },
+      "units": [
+        {
+          "index": 0,
+          "name": "u2_h2mixed_all_n_lb_3p2n",
+          "claim_cid": "191601779e39fb9d6f7b3675a4cf7853b24cf14536733292020823717d088dac",
+          "node_count": 160,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        },
+        {
+          "index": 1,
+          "name": "antivac_h2mixed_f4_d4_n4",
+          "claim_cid": "d664e519ea7483d0a6803ad83a27afb69d41881f9c6a92a7fc39e1d72ae45c7d",
+          "node_count": 23,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        },
+        {
+          "index": 2,
+          "name": "u2_h2mixed_f4_witness_ub",
+          "claim_cid": "059eee0afe6ecc480081be91d8d6b138ac417ece4637b22adaacad017b12a9fb",
+          "node_count": 214,
+          "axiom_mask": 0,
+          "caps": 0,
+          "has_higher_order_step_premise": false,
+          "is_dummy_nat_refl": false,
+          "clean": true
+        }
+      ],
+      "opposite_ccx_parity": {
+        "ok": true,
+        "nonce": "6f76736b8a095b247051d77f8788e473",
+        "ccx_a": "0xff",
+        "ccx_b": "0xff00",
+        "rc_a": 0,
+        "rc_b": 0,
+        "r_n": "d8d556bd80a5d453c238bf6f4a4502f94e0b64852176fe5203040dbfee8592c1",
+        "units": 3,
+        "vm_steps": 0,
+        "wall_ns": 55125895000
+      },
+      "build_time_r_n": "f7ac608818c1154411d7002a326bb1022f10f433422f306f0d7b5315e9a81621",
+      "tamper_checks": [
+        {
+          "tag": "TAMPER_GEL_hunt_a_u2_3p2n",
+          "slab": "hunt_a_u2_3p2n.slab",
+          "flipped_byte_offset": 1061792,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "c99_stdout": "ERR IMPORT 407 630 0",
+          "rust_stdout": "ERR IMPORT 407 630 0",
+          "rejected_by_both_checkers": true
+        },
+        {
+          "tag": "TAMPER_CKT_hunt_a_u2_3p2n",
+          "slab": "hunt_a_u2_3p2n.slab",
+          "flipped_byte_offset": 1061912,
+          "c99_rc": 1,
+          "rust_rc": 1,
+          "c99_stdout": "ERR IMPORT 407 631 0",
+          "rust_stdout": "ERR IMPORT 407 631 0",
+          "rejected_by_both_checkers": true
+        }
+      ],
+      "ok": true
+    },
+    "independent_antivac_bruteforce": {
+      "b2_affdisp_maj3": {
+        "n_vars": 3,
+        "d_dim": 2,
+        "tt": 232,
+        "subspaces_checked": 56,
+        "nonconstant_on_all_subspaces": true
+      },
+      "u2_h2mixed_f4": {
+        "n_vars": 4,
+        "tt": 60256,
+        "pairs_checked": 144,
+        "all_pairs_distinguished": true
+      }
+    }
+  },
+  "gpu_mining_and_falsification": {
+    "results_path": "E:\\math-big-bang-v2\\hunts\\hunt_a\\ge_miner_results.json",
+    "results_blake3": "9e5acc61738bce89689ef3f4252c9439177a97cb5c0cb4d516e169a45c4282bd",
+    "device_name": "AMD Radeon RX 7900 XTX",
+    "hip_runtime_version": 60551382,
+    "total_gpu_evals": 14700064,
+    "total_gpu_wall_ns": 217948100,
+    "agg_evals_per_sec": 67447543,
+    "peak_vram_bytes": 16777216,
+    "all_cpu_replay_bit_exact": true,
+    "all_chunk_b_over_4_invariant": true,
+    "cadical_bank_queries_total": 31,
+    "cadical_bank_witnesses_total": 27,
+    "cadical_bank_witnesses_reverified": 27,
+    "cadical_bank_unsat_lb_only": 2,
+    "cadical_bank_bounded_cap": 2,
+    "refutations_count": 9,
+    "refutations_reverified": 9,
+    "refutations": [
+      {
+        "id": "REFUTE-01",
+        "basis": "B2",
+        "n_vars": 4,
+        "conjecture_refuted": "Conjecture: L_B2(MOD3_0^4) >= 8 (testing 3n - 4 at n=4)",
+        "witness_n_gates": 7,
+        "witness_out_wire": 12,
+        "witness_tt": 26753,
+        "witness_gates": [
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            8,
+            4,
+            5
+          ],
+          [
+            4,
+            2,
+            6
+          ],
+          [
+            6,
+            6,
+            7
+          ],
+          [
+            6,
+            4,
+            8
+          ],
+          [
+            6,
+            5,
+            10
+          ],
+          [
+            1,
+            9,
+            11
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 8,
+        "counterexample_gates": 7
+      },
+      {
+        "id": "REFUTE-03",
+        "basis": "B2",
+        "n_vars": 3,
+        "conjecture_refuted": "Conjecture: L_B2(MOD3_1^3) >= 5 (testing 5/2 n - 5/2 at n=3)",
+        "witness_n_gates": 4,
+        "witness_out_wire": 8,
+        "witness_tt": 22,
+        "witness_gates": [
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            8,
+            2,
+            4
+          ],
+          [
+            4,
+            3,
+            6
+          ],
+          [
+            6,
+            5,
+            7
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 5,
+        "counterexample_gates": 4
+      },
+      {
+        "id": "REFUTE-04",
+        "basis": "B2",
+        "n_vars": 4,
+        "conjecture_refuted": "Conjecture: L_B2(Q2_CYCLE^4) >= 6 (testing 2n - 2 for cyclic quadratic)",
+        "witness_n_gates": 3,
+        "witness_out_wire": 8,
+        "witness_tt": 4680,
+        "witness_gates": [
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            6,
+            3,
+            5
+          ],
+          [
+            8,
+            6,
+            7
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 6,
+        "counterexample_gates": 3
+      },
+      {
+        "id": "REFUTE-05",
+        "basis": "B2",
+        "n_vars": 5,
+        "conjecture_refuted": "Conjecture: L_B2(Q2_CYCLE^5) >= 9 (testing 5/2 n - 7/2 for cyclic quadratic)",
+        "witness_n_gates": 8,
+        "witness_out_wire": 14,
+        "witness_tt": 3991058504,
+        "witness_gates": [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            14,
+            3,
+            4
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            6,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            10
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            8,
+            12
+          ],
+          [
+            6,
+            9,
+            13
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 9,
+        "counterexample_gates": 8
+      },
+      {
+        "id": "REFUTE-06",
+        "basis": "U2",
+        "n_vars": 3,
+        "conjecture_refuted": "Conjecture: L_U2(MOD3_0^3) >= 6 (testing 4n - 6 at n=3)",
+        "witness_n_gates": 5,
+        "witness_out_wire": 9,
+        "witness_tt": 129,
+        "witness_gates": [
+          [
+            8,
+            2,
+            3
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            14,
+            3,
+            4
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            1,
+            6,
+            8
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 6,
+        "counterexample_gates": 5
+      },
+      {
+        "id": "REFUTE-08",
+        "basis": "B2",
+        "n_vars": 4,
+        "conjecture_refuted": "Conjecture: L_B2(MOD4_0^4) >= 7 (testing 5/2 n - 3 for MOD4)",
+        "witness_n_gates": 5,
+        "witness_out_wire": 10,
+        "witness_tt": 32769,
+        "witness_gates": [
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            6,
+            3,
+            5
+          ],
+          [
+            14,
+            7,
+            8
+          ],
+          [
+            1,
+            6,
+            9
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_min_gates": 7,
+        "counterexample_gates": 5
+      },
+      {
+        "id": "REFUTE-09",
+        "basis": "B2",
+        "n_vars": 4,
+        "conjecture_refuted": "Naive GE Rule: Every optimal B2 MOD3_0^4 circuit has a 1-var constant restriction killing >= 4 gates",
+        "witness_n_gates": 7,
+        "witness_out_wire": 12,
+        "witness_tt": 26753,
+        "witness_gates": [
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            8,
+            4,
+            5
+          ],
+          [
+            4,
+            2,
+            6
+          ],
+          [
+            6,
+            6,
+            7
+          ],
+          [
+            6,
+            4,
+            8
+          ],
+          [
+            6,
+            5,
+            10
+          ],
+          [
+            1,
+            9,
+            11
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_elim_min": 4,
+        "counterexample_elim_actual": 3
+      },
+      {
+        "id": "REFUTE-10",
+        "basis": "B2",
+        "n_vars": 3,
+        "conjecture_refuted": "Naive GE Rule: Every optimal B2 MOD3_0^3 circuit has a 1-var constant restriction killing >= 3 gates",
+        "witness_n_gates": 3,
+        "witness_out_wire": 7,
+        "witness_tt": 129,
+        "witness_gates": [
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            6,
+            2,
+            4
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_elim_min": 3,
+        "counterexample_elim_actual": 2
+      },
+      {
+        "id": "REFUTE-11",
+        "basis": "U2",
+        "n_vars": 3,
+        "conjecture_refuted": "Naive GE Rule: Every optimal U2 PARITY_3 circuit has a 1-var constant restriction killing >= 4 gates",
+        "witness_n_gates": 6,
+        "witness_out_wire": 10,
+        "witness_tt": 150,
+        "witness_gates": [
+          [
+            8,
+            2,
+            3
+          ],
+          [
+            14,
+            2,
+            3
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            14,
+            8,
+            9
+          ]
+        ],
+        "reverified_exact": true,
+        "claimed_elim_min": 4,
+        "counterexample_elim_actual": 3
+      }
+    ],
+    "campaigns": [
+      {
+        "id": "GPU-CAMP-1-B2-MOD3-n4-s6",
+        "n_vars": 4,
+        "n_gates": 6,
+        "basis_id": 0,
+        "count": 2097152,
+        "wall_ns": 33072700,
+        "evals_per_sec": 63410365,
+        "min_hdist": 2,
+        "pot_ok_1v": 2097090,
+        "pot_ok_2v": 1927345,
+        "pot_ok_aff": 1622576,
+        "prefix_blake3": "ea68a4f401b66139066fb09d0f93d63ea5d1aa6381442d588fea3cd1ea58bc9d",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      },
+      {
+        "id": "GPU-CAMP-2-B2-MOD3-n4-s7",
+        "n_vars": 4,
+        "n_gates": 7,
+        "basis_id": 0,
+        "count": 2097152,
+        "wall_ns": 33848200,
+        "evals_per_sec": 61957563,
+        "min_hdist": 1,
+        "pot_ok_1v": 2097132,
+        "pot_ok_2v": 2021171,
+        "pot_ok_aff": 1715823,
+        "prefix_blake3": "cfaee621fffa96b3325fd6225f4f9330af7f9b7ae7d91eb64cc544a31a60f153",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      },
+      {
+        "id": "GPU-CAMP-3-B2-MOD3-n5-s10",
+        "n_vars": 5,
+        "n_gates": 10,
+        "basis_id": 0,
+        "count": 2097152,
+        "wall_ns": 35897400,
+        "evals_per_sec": 58420721,
+        "min_hdist": 5,
+        "pot_ok_1v": 2097124,
+        "pot_ok_2v": 2019288,
+        "pot_ok_aff": 1645619,
+        "prefix_blake3": "d9d57979616aabe1a4919813c76d7014183d8afceb29cbeba50c2df26111bfbf",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      },
+      {
+        "id": "GPU-CAMP-4-B2-AFFDISP-n5-s12",
+        "n_vars": 5,
+        "n_gates": 12,
+        "basis_id": 0,
+        "count": 2097152,
+        "wall_ns": 35978800,
+        "evals_per_sec": 58288547,
+        "min_hdist": 5,
+        "pot_ok_1v": 2097150,
+        "pot_ok_2v": 2065509,
+        "pot_ok_aff": 1758037,
+        "prefix_blake3": "718b7e0d0aa6958d5a95ecce34adee4b53d7cf21842fb74b8db544b7c1bb141d",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      },
+      {
+        "id": "GPU-CAMP-5-U2-MOD3-n4-s8",
+        "n_vars": 4,
+        "n_gates": 8,
+        "basis_id": 1,
+        "count": 2097152,
+        "wall_ns": 36131600,
+        "evals_per_sec": 58042046,
+        "min_hdist": 3,
+        "pot_ok_1v": 2097152,
+        "pot_ok_2v": 2003529,
+        "pot_ok_aff": 1654568,
+        "prefix_blake3": "34928899cd5954400ec7b4f6c6cbf06b572801986ff44663fe0eff57f5b6acc1",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      },
+      {
+        "id": "GPU-CAMP-6-U2-MOD3-n5-s12",
+        "n_vars": 5,
+        "n_gates": 12,
+        "basis_id": 1,
+        "count": 2097152,
+        "wall_ns": 35889500,
+        "evals_per_sec": 58433580,
+        "min_hdist": 9,
+        "pot_ok_1v": 2097152,
+        "pot_ok_2v": 2026167,
+        "pot_ok_aff": 1548292,
+        "prefix_blake3": "f88022bdc067d2bf6395a77ae9520305a5adc7b75df2a875f527aafe420a1648",
+        "chunk_b_over_4_invariant": true,
+        "cpu_replay_bit_exact": true
+      }
+    ],
+    "potential_grids": {
+      "B2_MIN_BANK_2P5N": {
+        "n_circuits": 8,
+        "n_pot_vectors": 65536,
+        "allow_affine_1v": 0,
+        "req_slope_num": 5,
+        "req_slope_den": 2,
+        "full_pass_vectors": 45668,
+        "wall_ns": 1682600,
+        "cpu_replay_512_bit_exact": true
+      },
+      "B2_MIN_BANK_3N_AFF": {
+        "n_circuits": 8,
+        "n_pot_vectors": 65536,
+        "allow_affine_1v": 1,
+        "req_slope_num": 3,
+        "req_slope_den": 1,
+        "full_pass_vectors": 39859,
+        "wall_ns": 1971100,
+        "cpu_replay_512_bit_exact": true
+      },
+      "U2_MIN_BANK_3P5N": {
+        "n_circuits": 7,
+        "n_pot_vectors": 65536,
+        "allow_affine_1v": 0,
+        "req_slope_num": 7,
+        "req_slope_den": 2,
+        "full_pass_vectors": 35840,
+        "wall_ns": 1510300,
+        "cpu_replay_512_bit_exact": true
+      },
+      "U2_MIN_BANK_4N": {
+        "n_circuits": 7,
+        "n_pot_vectors": 65536,
+        "allow_affine_1v": 0,
+        "req_slope_num": 4,
+        "req_slope_den": 1,
+        "full_pass_vectors": 23552,
+        "wall_ns": 1965900,
+        "cpu_replay_512_bit_exact": true
+      }
+    },
+    "rr97_naturalness_audit": {
+      "n_rand_samples": 65536,
+      "n_prg_samples": 65536,
+      "natural_flagged_count": 5,
+      "non_large_count": 1,
+      "rand_blake3": "6b157780b5904c7b51d757510df9b5bdc236b898bdb2507dae54b4cd9cc46742",
+      "prg_blake3": "226d6058198a8936889ed04e16f51116c00b68099599f8b322bd547b6339c102",
+      "properties": [
+        {
+          "property_id": "P0_ANF_DEG_GE3",
+          "description": "6-var ANF algebraic degree >= 3",
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P1_ANF_DEG_GE5",
+          "description": "6-var ANF algebraic degree >= 5",
+          "random_hits": 65015,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1015,
+          "prg_hits": 65049,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1016,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P2_TOT_INF_GE128",
+          "description": "6-var total Boolean influence >= 128/64 (2)",
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P3_NON_AFFINE",
+          "description": "6-var non-affine (ANF degree >= 2)",
+          "random_hits": 65536,
+          "random_total": 65536,
+          "random_hit_rate_q10": 1024,
+          "prg_hits": 65536,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 1024,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P4_NEAR_BALANCED",
+          "description": "6-var Hamming weight in [24, 40]",
+          "random_hits": 63428,
+          "random_total": 65536,
+          "random_hit_rate_q10": 991,
+          "prg_hits": 63449,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 991,
+          "largeness_flag": true,
+          "rr_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "P5_EXACT_MOD3",
+          "description": "Exact MOD_{3, r}^6 truth table (sparse, non-large)",
+          "random_hits": 0,
+          "random_total": 65536,
+          "random_hit_rate_q10": 0,
+          "prg_hits": 0,
+          "prg_total": 65536,
+          "prg_hit_rate_q10": 0,
+          "largeness_flag": false,
+          "rr_natural": false,
+          "allowed_rung_max": 4,
+          "superpoly_pvsnp_eligible": true
+        }
+      ],
+      "proved_hunt_a_properties": [
+        {
+          "property_id": "HUNT_A_IS_AFF_DISP",
+          "basis": "B2",
+          "relativizes_bgs75": false,
+          "algebrizes_aw09": false,
+          "rr97_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        },
+        {
+          "property_id": "HUNT_A_IS_H2MIXED",
+          "basis": "U2",
+          "relativizes_bgs75": false,
+          "algebrizes_aw09": false,
+          "rr97_natural": true,
+          "allowed_rung_max": 3,
+          "superpoly_pvsnp_eligible": false
+        }
+      ]
+    },
+    "ok": true
+  },
+  "static_and_hygiene_audit": {
+    "files_audited_count": 10,
+    "files": [
+      {
+        "path": "hunts/hunt_a_pvsnp/__init__.py",
+        "bytes": 99,
+        "blake3": "dc537555b1ba1b931b24ed787968d4a904dda8b484ed4ea607fd26355436c12c",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/b2_affdisp_3n.py",
+        "bytes": 816438,
+        "blake3": "93e6e925f7696fe276a245ffa6d39223aa1dc84bd60dff0068986562e285e7b1",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/bb3_hunt_a_miner.hip",
+        "bytes": 34399,
+        "blake3": "3cc6e0323a66108f8b855db56b8c6e24226347dd1280cafe141715e2a09d236e",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/ge_miner.py",
+        "bytes": 61378,
+        "blake3": "e48faeceb18507a63739e359a8725f8e54d11cd7d3e4982288e917779a51d7fe",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/HUNT_A_DOSSIER.md",
+        "bytes": 23409,
+        "blake3": "7872c57b630b8bfd9df150f4430c83415e1523619b0ed30ae6485fd475836da1",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/MECHANISM_CARD.md",
+        "bytes": 11317,
+        "blake3": "31ee29cb7d3187d631b2ed7a733c5bde47c5222413dd869cb1e286046a71fbbd",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/u2_3p2n.py",
+        "bytes": 495607,
+        "blake3": "c61e0ec4b18f7c329d58265be7dc759a82bfe00581d80fa4a20ef8722b7cdbfb",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/u2_3p2n_build.py",
+        "bytes": 782864,
+        "blake3": "cc711ed7c687b16a7f5487248d9667f25e0ccdd23eaf2305daf74b11238e65aa",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/u2_3p2n_slab.py",
+        "bytes": 490457,
+        "blake3": "17a99577024309e4e094ba84550ac29e6d00789d1cdc430b7b14c9e08fe0d54c",
+        "violations": 0
+      },
+      {
+        "path": "hunts/hunt_a_pvsnp/verify_hunt_a.py",
+        "bytes": 48705,
+        "blake3": "6bef3311bd3f9858f493c7ed6867bff96b5b38018c7c47c7508a5a99e4a418c3",
+        "violations": 0
+      }
+    ],
+    "hunt_a_hsaco_violations": 0,
+    "falsifier_hsaco_violations": 0,
+    "oversized_files_ge_1mb": 0,
+    "pycache_count": 0,
+    "total_violations": 0,
+    "ok": true
+  },
+  "verify_wall_ns": 303695879400
+}
