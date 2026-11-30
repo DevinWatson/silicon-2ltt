@@ -22,6 +22,9 @@ jobs:
           echo "Module A: $OUT_A"
           echo "Module B: $OUT_B"
           test "$OUT_A" = "$OUT_B"
+          for slab in units/tourn5_exact/*.slab; do
+            /tmp/siv3_check verify "$slab" --nonce 00000000000000000000000000000000
+          done
 
       - uses: dtolnay/rust-toolchain@stable
 

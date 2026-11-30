@@ -9,17 +9,17 @@ Machine-checked soundness and relative consistency proof of the **`2LTT-SILICON-
 
 ## Build & Verification
 
-All Lake build artifacts (`.olean`, `.ilean`, `.c`, IR) are redirected outside the repository via `buildDir = "E:/math-big-bang-v2/metatheory_lean4_build"` in `lakefile.toml`, keeping the repository free of `.lake/` binary bloat.
+All Lake build artifacts (`.olean`, `.ilean`, `.c`, IR) are written under `.lake/build` (`lakefile.toml`).
 
 - **Toolchain:** `leanprover/lean4:v4.36.0` (`Lean 4.36.0`, `Lake 5.0.0`)
 - **Zero Mathlib**, **zero `sorry`**, **zero custom `axiom`**, **zero `unsafe` / `partial`**, **zero `bv_decide` / `native_decide`**.
 
-```powershell
-cd c:\Users\devin\Desktop\math\math-big-bang-v2\metatheory_lean4
+```bash
+cd math-big-bang-v2/metatheory_lean4
 lake build --wfail
 ```
 
-Expected result: `Build completed successfully (22 jobs).` with `0` errors and `0` warnings.
+Expected result: `Build completed successfully` with `0` errors and `0` warnings.
 
 ---
 
@@ -36,8 +36,9 @@ Expected result: `Build completed successfully (22 jobs).` with `0` errors and `
 | `Silicon2LTT/DenoteMacros.lean` | 1,779 | 113,553 | 86 (86) | Denotation characterization lemmas for all syntactic macros (`arr`, `appArr`, `prod`, `boolIte`, `UnitAt`, `ttAt`, `natStepTy`, `w64BinStepTy`, `w64ExtHypTy`, and all 14 `IWDesc` macros via `IWEnvOk`) |
 | `Silicon2LTT/Soundness.lean` | 2,010 | 162,969 | 26 (21) | Constructive mutual soundness (`soundness_ctx`, `soundness_ax`, `soundness_typing`, `soundness_conv`) and **`silicon_2ltt_a_consistent`** (ZERO `Classical.choice`) |
 | `Silicon2LTT/ClassicalModel.lean` | 481 | 25,931 | 17 (17) | Module-A (`caps = 0`) soundness & relative consistency of `LEM_Prop`, `LEM_hProp`, Module-A `LEM`, `DNE_Prop`, `DNE_hProp` (`silicon_2ltt_a_classical_consistent`, transparently using `Classical.choice`) |
-| `Silicon2LTT.lean` | 22 | 1,521 | 0 (0) | Root umbrella import module |
-| **Total** | **11,704** | **708,526** | **306 (253)** | **10 `.lean` files** (every file `< 165 KB << 1 MB`) |
+| `Silicon2LTT/ExportedCerts.lean` | 452 | 29,900 | 34 (34) | Auto-generated `.slab` -> Lean 4.36.0 bridge certifying 8 flagship Module-A `.slab` slabs (`32` items, `0` `Classical.choice`) |
+| `Silicon2LTT/TournamentInducibility.lean` | 1,066 | 53,539 | 31 (31) | Machine-checked Razborov `N = 5` Flag-Algebra proofs + constructive blow-up witnesses for all **6 exact rational 5-vertex tournament inducibilities** (`1`, `5/16`, `15/128`, `3/8`, `1/16`, `1/16`), plus the `T5_06` `12/12` quasirandomness-forcing identity (`0` `Classical.choice`) |
+| `Silicon2LTT.lean` | 23 | 1,592 | 0 (0) | Root umbrella import module |
 
 ---
 
