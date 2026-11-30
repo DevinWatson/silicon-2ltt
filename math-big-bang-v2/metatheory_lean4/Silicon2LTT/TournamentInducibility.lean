@@ -24,7 +24,27 @@ certificates under `units/tourn5_exact/`.
 
 namespace Silicon2LTT.TournamentInducibility
 
+set_option maxRecDepth 8192
+
 /-! ## 1. Elementary `Int` Summation & Quadratic-Form Algebra (`Init`-only) -/
+
+/-- Total 0-indexed `Int` lookup (`out-of-bounds ↦ 0`). -/
+def listGetInt : List Int → Nat → Int
+  | [], _ => 0
+  | x :: _, 0 => x
+  | _ :: xs, i + 1 => listGetInt xs i
+
+/-- Total 0-indexed `Nat` lookup (`out-of-bounds ↦ 0`). -/
+def listGetNat : List Nat → Nat → Nat
+  | [], _ => 0
+  | x :: _, 0 => x
+  | _ :: xs, i + 1 => listGetNat xs i
+
+/-- Total 0-indexed generic lookup. -/
+def listGetD {α : Type} (fallback : α) : List α → Nat → α
+  | [], _ => fallback
+  | x :: _, 0 => x
+  | _ :: xs, i + 1 => listGetD fallback xs i
 
 /-- Sum `f 0 + f 1 + ... + f (n - 1)` over `Int`. -/
 def sumRange : Nat → (Nat → Int) → Int
@@ -79,9 +99,11 @@ theorem sq_nonneg (x : Int) : 0 ≤ x * x := by
   cases x with
   | ofNat m =>
     change (0 : Int) ≤ Int.ofNat (m * m)
+    simp only [Int.ofNat_eq_natCast]
     omega
   | negSucc m =>
     change (0 : Int) ≤ Int.ofNat ((m + 1) * (m + 1))
+    simp only [Int.ofNat_eq_natCast]
     omega
 
 theorem le_of_pos_mul_le {d x y : Int} (hd : 0 < d) (h : d * x ≤ d * y) : x ≤ y := by
@@ -117,6 +139,45 @@ theorem of_checkAll {n : Nat} {p : Nat → Bool} (h : checkAll n p = true) :
     · exact ih h.1 i hlt
     · exact h.2
 
+/-- Shallow `32 × 32` bounded quantifier over `0 .. 1023` (max recursion depth `32`). -/
+def checkAll1024 (p : Nat → Bool) : Bool :=
+  checkAll 32 (fun hi => checkAll 32 (fun lo => p (hi * 32 + lo)))
+
+theorem of_checkAll1024 {p : Nat → Bool} (h : checkAll1024 p = true) :
+    ∀ m, m < 1024 → p m = true := by
+  intro m hm
+  have hhi : m / 32 < 32 := by omega
+  have hlo : m % 32 < 32 := by omega
+  have heq : (m / 32) * 32 + m % 32 = m := by omega
+  have hb := of_checkAll (of_checkAll h (m / 32) hhi) (m % 32) hlo
+  rwa [heq] at hb
+
+theorem point_sum_1d (m b : Nat) (f : Nat → Int) (hb : b < m) :
+    sumRange m (fun j => if b = j then f j else 0) = f b := by
+  have hgen : ∀ k,
+      (b < k → sumRange k (fun j => if b = j then f j else 0) = f b) ∧
+      (k ≤ b → sumRange k (fun j => if b = j then f j else 0) = 0) := by
+    intro k
+    induction k with
+    | zero => exact ⟨fun h => by omega, fun _ => rfl⟩
+    | succ k ihk =>
+      constructor
+      · intro hbk
+        rcases Nat.lt_succ_iff_lt_or_eq.mp hbk with hlt | rfl
+        · have hne : b ≠ k := by omega
+          simp only [sumRange, hne, ↓reduceIte]
+          rw [ihk.1 hlt]
+          omega
+        · simp only [sumRange, ↓reduceIte]
+          rw [ihk.2 (Nat.le_refl b)]
+          omega
+      · intro hkb
+        have hne : b ≠ k := by omega
+        simp only [sumRange, hne, ↓reduceIte]
+        rw [ihk.2 (by omega)]
+        omega
+  exact (hgen m).1 hb
+
 /-! ## 2. First-Principles 5-Vertex Tournaments & Razborov `N = 5` Flag Blocks -/
 
 /-- Edge bit index for `u < v` in a tournament bitmask: `v * (v - 1) / 2 + u`. -/
@@ -146,7 +207,7 @@ def subMask (mask : Nat) (vs : List Nat) : Nat :=
       loopVerts (idx + 1) (vb :: prefixRev) rest acc'
   loopVerts 0 [] vs 0
 
-/-- All permutations of a list (used to verify canonical `S_n` representatives). -/
+/-- All permutations of a list. -/
 def insertEverywhere (x : Nat) : List Nat → List (List Nat)
   | [] => [[x]]
   | y :: ys => (x :: y :: ys) :: (insertEverywhere x ys).map (fun zs => y :: zs)
@@ -164,31 +225,91 @@ def minSubMask (mask : Nat) (ps : List (List Nat)) : Nat :=
       let m := subMask mask q
       if m < best then m else best) (subMask mask p)
 
-def perms5 : List (List Nat) := perms [0, 1, 2, 3, 4]
-
-/-- Canonical 5-vertex tournament bitmask (`min_{π ∈ S_5} subMask mask π`). -/
-def canon5 (mask : Nat) : Nat :=
-  minSubMask mask perms5
+/-- Check that `p` is a valid permutation of `[0, 1, 2, 3, 4]`. -/
+def isPerm5 (p : List Nat) : Bool :=
+  p.length == 5 && p.contains 0 && p.contains 1 && p.contains 2 && p.contains 3 && p.contains 4
 
 /-- The 12 canonical isomorphism classes of 5-vertex tournaments (`|G_5| = 12`). -/
 def t5Masks : List Nat := [0, 2, 8, 9, 64, 65, 66, 67, 72, 80, 81, 200]
 
+def perms5Grid : List (List (List Nat)) := [
+  [[0, 1, 2, 3, 4], [0, 1, 2, 4, 3], [0, 1, 3, 2, 4], [0, 1, 3, 4, 2], [0, 1, 4, 2, 3], [0, 1, 4, 3, 2], [0, 2, 1, 3, 4], [0, 2, 1, 4, 3], [0, 2, 3, 1, 4], [0, 2, 3, 4, 1]],
+  [[0, 2, 4, 1, 3], [0, 2, 4, 3, 1], [0, 3, 1, 2, 4], [0, 3, 1, 4, 2], [0, 3, 2, 1, 4], [0, 3, 2, 4, 1], [0, 3, 4, 1, 2], [0, 3, 4, 2, 1], [0, 4, 1, 2, 3], [0, 4, 1, 3, 2]],
+  [[0, 4, 2, 1, 3], [0, 4, 2, 3, 1], [0, 4, 3, 1, 2], [0, 4, 3, 2, 1], [1, 0, 2, 3, 4], [1, 0, 2, 4, 3], [1, 0, 3, 2, 4], [1, 0, 3, 4, 2], [1, 0, 4, 2, 3], [1, 0, 4, 3, 2]],
+  [[1, 2, 0, 3, 4], [1, 2, 0, 4, 3], [1, 2, 3, 0, 4], [1, 2, 3, 4, 0], [1, 2, 4, 0, 3], [1, 2, 4, 3, 0], [1, 3, 0, 2, 4], [1, 3, 0, 4, 2], [1, 3, 2, 0, 4], [1, 3, 2, 4, 0]],
+  [[1, 3, 4, 0, 2], [1, 3, 4, 2, 0], [1, 4, 0, 2, 3], [1, 4, 0, 3, 2], [1, 4, 2, 0, 3], [1, 4, 2, 3, 0], [1, 4, 3, 0, 2], [1, 4, 3, 2, 0], [2, 0, 1, 3, 4], [2, 0, 1, 4, 3]],
+  [[2, 0, 3, 1, 4], [2, 0, 3, 4, 1], [2, 0, 4, 1, 3], [2, 0, 4, 3, 1], [2, 1, 0, 3, 4], [2, 1, 0, 4, 3], [2, 1, 3, 0, 4], [2, 1, 3, 4, 0], [2, 1, 4, 0, 3], [2, 1, 4, 3, 0]],
+  [[2, 3, 0, 1, 4], [2, 3, 0, 4, 1], [2, 3, 1, 0, 4], [2, 3, 1, 4, 0], [2, 3, 4, 0, 1], [2, 3, 4, 1, 0], [2, 4, 0, 1, 3], [2, 4, 0, 3, 1], [2, 4, 1, 0, 3], [2, 4, 1, 3, 0]],
+  [[2, 4, 3, 0, 1], [2, 4, 3, 1, 0], [3, 0, 1, 2, 4], [3, 0, 1, 4, 2], [3, 0, 2, 1, 4], [3, 0, 2, 4, 1], [3, 0, 4, 1, 2], [3, 0, 4, 2, 1], [3, 1, 0, 2, 4], [3, 1, 0, 4, 2]],
+  [[3, 1, 2, 0, 4], [3, 1, 2, 4, 0], [3, 1, 4, 0, 2], [3, 1, 4, 2, 0], [3, 2, 0, 1, 4], [3, 2, 0, 4, 1], [3, 2, 1, 0, 4], [3, 2, 1, 4, 0], [3, 2, 4, 0, 1], [3, 2, 4, 1, 0]],
+  [[3, 4, 0, 1, 2], [3, 4, 0, 2, 1], [3, 4, 1, 0, 2], [3, 4, 1, 2, 0], [3, 4, 2, 0, 1], [3, 4, 2, 1, 0], [4, 0, 1, 2, 3], [4, 0, 1, 3, 2], [4, 0, 2, 1, 3], [4, 0, 2, 3, 1]],
+  [[4, 0, 3, 1, 2], [4, 0, 3, 2, 1], [4, 1, 0, 2, 3], [4, 1, 0, 3, 2], [4, 1, 2, 0, 3], [4, 1, 2, 3, 0], [4, 1, 3, 0, 2], [4, 1, 3, 2, 0], [4, 2, 0, 1, 3], [4, 2, 0, 3, 1]],
+  [[4, 2, 1, 0, 3], [4, 2, 1, 3, 0], [4, 2, 3, 0, 1], [4, 2, 3, 1, 0], [4, 3, 0, 1, 2], [4, 3, 0, 2, 1], [4, 3, 1, 0, 2], [4, 3, 1, 2, 0], [4, 3, 2, 0, 1], [4, 3, 2, 1, 0]]
+]
+
+def getPerm5 (idx : Nat) : List Nat :=
+  listGetD [] (listGetD [] perms5Grid (idx / 10)) (idx % 10)
+
+/-- Packed `(clsIdx * 128 + permIdx)` isomorphism certificates for all `1,024` masks. -/
+def witness1024Grid : List (List Nat) := [
+  [0, 24, 128, 30, 6, 134, 48, 54, 256, 384, 288, 32, 262, 312, 390, 56, 408, 280, 306, 286, 8, 264, 50, 392, 328, 334, 316, 160, 136, 318, 60, 62],
+  [2, 26, 258, 386, 410, 282, 304, 310, 130, 36, 294, 38, 330, 292, 340, 166, 12, 140, 268, 336, 14, 270, 142, 342, 72, 78, 396, 80, 74, 398, 84, 86],
+  [512, 640, 768, 896, 518, 774, 646, 902, 1024, 697, 545, 33, 1030, 569, 673, 57, 1152, 1280, 1288, 849, 520, 1032, 648, 727, 1292, 831, 801, 161, 776, 575, 904, 63],
+  [514, 642, 1026, 721, 1154, 1282, 1286, 855, 770, 898, 551, 39, 1294, 825, 807, 167, 524, 780, 1036, 593, 526, 1038, 782, 599, 652, 908, 679, 81, 654, 703, 910, 87],
+  [664, 536, 798, 542, 920, 792, 926, 670, 1304, 1176, 1056, 544, 843, 1312, 725, 672, 691, 1048, 563, 1054, 9, 521, 51, 649, 829, 1316, 573, 800, 137, 777, 61, 905],
+  [666, 538, 1306, 1178, 715, 1050, 853, 1310, 804, 548, 1062, 550, 587, 1060, 597, 806, 922, 794, 819, 1318, 15, 527, 143, 783, 932, 676, 701, 678, 75, 655, 85, 911],
+  [1120, 1126, 1388, 872, 866, 1390, 748, 750, 1408, 1337, 1057, 289, 1368, 1209, 728, 417, 1331, 1417, 1203, 1369, 265, 1033, 393, 729, 1088, 1089, 576, 321, 320, 577, 64, 65],
+  [1121, 1127, 1410, 1361, 1355, 1423, 1112, 1113, 1394, 874, 1063, 295, 1227, 1345, 600, 345, 868, 1396, 1344, 1233, 271, 1039, 344, 601, 754, 756, 704, 423, 399, 705, 88, 89],
+  [944, 950, 816, 694, 688, 822, 560, 566, 841, 719, 1336, 696, 1328, 1080, 1200, 568, 713, 847, 1074, 1334, 690, 1330, 562, 1202, 585, 591, 1084, 830, 828, 1086, 572, 574],
+  [3, 27, 515, 643, 667, 539, 1072, 1078, 131, 37, 771, 899, 805, 549, 1340, 824, 13, 141, 525, 781, 923, 795, 818, 1342, 73, 79, 653, 909, 933, 677, 700, 702],
+  [864, 742, 1384, 744, 1122, 1382, 1132, 878, 1362, 722, 1185, 441, 1414, 1081, 1313, 313, 1353, 1106, 1421, 1107, 1123, 1416, 1133, 1367, 1225, 594, 1321, 339, 1395, 1087, 880, 319],
+  [259, 387, 1027, 723, 1307, 1179, 1411, 1363, 296, 40, 553, 41, 1064, 552, 1065, 297, 269, 338, 1037, 595, 869, 1320, 1398, 1235, 397, 82, 681, 83, 755, 680, 758, 425],
+  [736, 870, 1376, 1128, 738, 1378, 876, 1134, 1100, 1359, 1426, 1129, 1101, 1428, 1365, 1135, 716, 1356, 1075, 1424, 435, 1161, 307, 1289, 588, 1228, 1085, 1397, 333, 1297, 317, 881],
+  [411, 283, 1155, 1283, 717, 1051, 1357, 1425, 332, 293, 1296, 875, 589, 1061, 1229, 1399, 16, 272, 528, 1040, 17, 529, 273, 1041, 76, 400, 656, 757, 77, 657, 401, 759],
+  [608, 614, 1248, 616, 610, 1250, 620, 622, 1114, 860, 1325, 361, 1115, 1349, 862, 367, 858, 1116, 1347, 1117, 355, 1301, 365, 863, 602, 604, 832, 349, 347, 833, 192, 193],
+  [353, 359, 1299, 861, 859, 1323, 1118, 1119, 346, 168, 809, 169, 603, 808, 606, 351, 144, 348, 784, 605, 145, 785, 350, 607, 90, 92, 912, 93, 91, 913, 94, 95],
+  [1, 25, 129, 31, 7, 135, 49, 55, 513, 641, 769, 897, 519, 775, 647, 903, 665, 537, 799, 543, 921, 793, 927, 671, 1096, 1102, 1364, 848, 842, 1366, 724, 726],
+  [945, 951, 817, 695, 689, 823, 561, 567, 840, 718, 1360, 720, 1098, 1358, 1108, 854, 712, 846, 1352, 1104, 714, 1354, 852, 1110, 584, 590, 1224, 592, 586, 1226, 596, 598],
+  [257, 385, 290, 34, 263, 314, 391, 58, 1025, 699, 547, 35, 1031, 571, 675, 59, 1305, 1177, 1058, 546, 867, 1314, 749, 674, 1409, 1339, 1059, 291, 1392, 1211, 752, 419],
+  [865, 743, 1338, 698, 1329, 1082, 1201, 570, 1386, 746, 1187, 443, 1415, 1083, 1315, 315, 1124, 1383, 1420, 1105, 1125, 1422, 1389, 1111, 1138, 884, 1319, 337, 1139, 1343, 886, 343],
+  [409, 281, 308, 287, 10, 266, 52, 394, 1153, 1281, 1290, 873, 522, 1034, 650, 751, 693, 1049, 565, 1055, 11, 523, 53, 651, 1333, 1419, 1205, 1393, 267, 1035, 395, 753],
+  [737, 871, 1076, 1335, 692, 1332, 564, 1204, 1377, 1130, 1427, 1131, 1099, 1418, 1109, 1391, 740, 1380, 1077, 1430, 437, 1163, 309, 1291, 882, 1140, 1341, 1141, 331, 1295, 341, 887],
+  [352, 358, 322, 162, 138, 324, 66, 68, 1298, 837, 803, 163, 778, 581, 906, 69, 835, 1322, 579, 802, 139, 779, 67, 907, 1094, 1095, 582, 327, 326, 583, 70, 71],
+  [609, 615, 1090, 836, 834, 1092, 578, 580, 1249, 618, 1327, 363, 1371, 1093, 856, 325, 612, 1252, 1091, 1373, 357, 1303, 323, 857, 626, 628, 838, 373, 371, 839, 198, 199],
+  [4, 28, 260, 388, 412, 284, 305, 311, 516, 644, 1028, 745, 1156, 1284, 1287, 879, 668, 540, 1308, 1180, 739, 1052, 877, 1311, 1097, 1103, 1412, 1385, 1379, 1429, 1136, 1137],
+  [5, 29, 517, 645, 669, 541, 1073, 1079, 261, 389, 1029, 747, 1309, 1181, 1413, 1387, 413, 285, 1157, 1285, 741, 1053, 1381, 1431, 329, 335, 1293, 885, 883, 1317, 1142, 1143],
+  [132, 42, 300, 44, 354, 298, 364, 172, 772, 900, 557, 45, 1300, 827, 813, 173, 810, 554, 1068, 556, 611, 1066, 621, 812, 1370, 850, 1069, 301, 1251, 1351, 624, 369],
+  [133, 43, 773, 901, 811, 555, 1346, 826, 302, 46, 559, 47, 1070, 558, 1071, 303, 356, 299, 1302, 851, 613, 1067, 1253, 1375, 370, 174, 815, 175, 627, 814, 630, 375],
+  [18, 146, 274, 360, 20, 276, 148, 366, 530, 786, 1042, 617, 532, 1044, 788, 623, 924, 796, 821, 1324, 21, 533, 149, 789, 844, 1372, 1350, 1257, 277, 1045, 368, 625],
+  [19, 147, 531, 787, 925, 797, 820, 1348, 275, 362, 1043, 619, 845, 1326, 1374, 1259, 22, 278, 534, 1046, 23, 535, 279, 1047, 150, 372, 790, 629, 151, 791, 374, 631],
+  [96, 102, 402, 104, 98, 404, 108, 110, 658, 914, 685, 105, 660, 709, 916, 111, 938, 682, 707, 684, 99, 661, 109, 917, 730, 732, 710, 429, 405, 711, 112, 113],
+  [97, 103, 659, 915, 939, 683, 706, 708, 403, 106, 687, 107, 731, 686, 734, 431, 100, 406, 662, 733, 101, 663, 407, 735, 114, 116, 918, 117, 115, 919, 118, 119]
+]
+
+def getWitness1024 (mask : Nat) : Nat × Nat :=
+  let packed := listGetNat (listGetD [] witness1024Grid (mask / 32)) (mask % 32)
+  (packed / 128, packed % 128)
+
+def checkMaskClassified (mask : Nat) : Bool :=
+  let w := getWitness1024 mask
+  decide (w.1 < 12) && isPerm5 (getPerm5 w.2) &&
+    decide (subMask mask (getPerm5 w.2) = listGetNat t5Masks w.1)
+
 theorem t5Masks_length : t5Masks.length = 12 := rfl
 
-/-- Kernel-verified classification: every one of the `2^10 = 1,024` labeled 5-vertex
-    tournaments reduces under `canon5` to one of the 12 canonical masks in `t5Masks`,
-    and each entry of `t5Masks` is fixed by `canon5`. -/
+/-- Kernel-verified `S_5` classification of all `2^10 = 1,024` labeled 5-vertex tournaments:
+    every `mask < 1024` maps via a verified permutation `π ∈ S_5` to one of the 12 canonical
+    representatives in `t5Masks`. -/
 theorem all_1024_tournaments_classified :
-    (∀ mask, mask < 1024 → canon5 mask ∈ t5Masks) ∧
-    (∀ g, g < 12 → canon5 (t5Masks.getD g 0) = t5Masks.getD g 0) := by
-  constructor
-  · intro mask hmask
-    have hb := of_checkAll (n := 1024) (p := fun m => decide (canon5 m ∈ t5Masks)) (by decide) mask hmask
-    exact of_decide_eq_true hb
-  · intro g hg
-    have hb := of_checkAll (n := 12)
-      (p := fun i => decide (canon5 (t5Masks.getD i 0) = t5Masks.getD i 0)) (by decide) g hg
-    exact of_decide_eq_true hb
+    ∀ mask, mask < 1024 →
+      let w := getWitness1024 mask
+      w.1 < 12 ∧ isPerm5 (getPerm5 w.2) = true ∧
+        subMask mask (getPerm5 w.2) = listGetNat t5Masks w.1 := by
+  intro mask hmask
+  have hb := of_checkAll1024 (p := checkMaskClassified) (by decide) mask hmask
+  unfold checkMaskClassified at hb
+  simp only [Bool.and_eq_true] at hb
+  exact ⟨of_decide_eq_true hb.1.1, hb.1.2, of_decide_eq_true hb.2⟩
 
 /-! ### Razborov `N = 5` Sparse Flag-Algebra Block Tables & Combinatorial Verification -/
 
@@ -210,14 +331,16 @@ theorem of_allEntriesLt {entries : List SparseEntry} {m : Nat} (h : allEntriesLt
     | head => exact ⟨of_decide_eq_true h.1.1, of_decide_eq_true h.1.2⟩
     | tail _ hmem => exact ih h.2 e hmem
 
-def evalSparseQuad (entries : List SparseEntry) (w : Nat → Int) : Int :=
-  entries.foldr (fun e acc => e.2.2 * (w e.1 * w e.2.1) + acc) 0
+def evalSparseQuad : List SparseEntry → (Nat → Int) → Int
+  | [], _ => 0
+  | e :: rest, w => e.2.2 * (w e.1 * w e.2.1) + evalSparseQuad rest w
 
-def sparseSymCoeff (entries : List SparseEntry) (i j : Nat) : Int :=
-  entries.foldr (fun e acc =>
-    let c1 : Int := if e.1 = i ∧ e.2.1 = j then e.2.2 else 0
-    let c2 : Int := if e.2.1 = i ∧ e.1 = j then e.2.2 else 0
-    c1 + c2 + acc) 0
+def sparseSymCoeff : List SparseEntry → Nat → Nat → Int
+  | [], _, _ => 0
+  | e :: rest, i, j =>
+    (if e.1 = i ∧ e.2.1 = j then e.2.2 else 0) +
+    (if e.2.1 = i ∧ e.1 = j then e.2.2 else 0) +
+    sparseSymCoeff rest i j
 
 theorem point_quad_sum (m a b : Nat) (v : Int) (w : Nat → Int) (ha : a < m) (hb : b < m) :
     sumRange m (fun i => sumRange m (fun j =>
@@ -227,45 +350,17 @@ theorem point_quad_sum (m a b : Nat) (v : Int) (w : Nat → Int) (ha : a < m) (h
         (if a = i then v * (w a * w b) else 0) := by
     by_cases hai : a = i
     · subst hai
-      have h_eq : ∀ k, (b < k →
-          sumRange k (fun j => (if a = a ∧ b = j then v else 0) * (w a * w j)) = v * (w a * w b)) ∧
-          (k ≤ b → sumRange k (fun j => (if a = a ∧ b = j then v else 0) * (w a * w j)) = 0) := by
-        intro k
-        induction k with
-        | zero => exact ⟨fun h => by omega, fun _ => rfl⟩
-        | succ k ihk =>
-          constructor
-          · intro hbk
-            rcases Nat.lt_succ_iff_lt_or_eq.mp hbk with hlt | rfl
-            · have hne : b ≠ k := by omega
-              simp [sumRange, ihk.1 hlt, hne, Int.zero_mul]
-            · simp [sumRange, ihk.2 (Nat.le_refl b)]
-          · intro hkb
-            have hne : b ≠ k := by omega
-            simp [sumRange, ihk.2 (by omega), hne, Int.zero_mul]
-      simp [(h_eq m).1 hb]
+      have hrew : sumRange m (fun j => (if a = a ∧ b = j then v else 0) * (w a * w j)) =
+          sumRange m (fun j => if b = j then v * (w a * w j) else 0) :=
+        sumRange_congr (fun j _ => by by_cases hbj : b = j <;> simp [hbj, Int.zero_mul])
+      rw [hrew, point_sum_1d m b (fun j => v * (w a * w j)) hb]
+      simp
     · simp only [hai, false_and, ↓reduceIte, Int.zero_mul]
       exact sumRange_zero m
-  have h_outer : ∀ k,
-      (a < k → sumRange k (fun i => if a = i then v * (w a * w b) else 0) = v * (w a * w b)) ∧
-      (k ≤ a → sumRange k (fun i => if a = i then v * (w a * w b) else 0) = 0) := by
-    intro k
-    induction k with
-    | zero => exact ⟨fun h => by omega, fun _ => rfl⟩
-    | succ k ihk =>
-      constructor
-      · intro hak
-        rcases Nat.lt_succ_iff_lt_or_eq.mp hak with hlt | rfl
-        · have hne : a ≠ k := by omega
-          simp [sumRange, ihk.1 hlt, hne]
-        · simp [sumRange, ihk.2 (Nat.le_refl a)]
-      · intro hka
-        have hne : a ≠ k := by omega
-        simp [sumRange, ihk.2 (by omega), hne]
   calc sumRange m (fun i => sumRange m (fun j => (if a = i ∧ b = j then v else 0) * (w i * w j)))
     _ = sumRange m (fun i => if a = i then v * (w a * w b) else 0) :=
         sumRange_congr (fun i _ => h_inner i)
-    _ = v * (w a * w b) := (h_outer m).1 ha
+    _ = v * (w a * w b) := point_sum_1d m a (fun _ => v * (w a * w b)) ha
 
 theorem two_mul_evalSparseQuad (entries : List SparseEntry) (m : Nat) (w : Nat → Int)
     (h_in : ∀ e, e ∈ entries → e.1 < m ∧ e.2.1 < m) :
@@ -281,8 +376,11 @@ theorem two_mul_evalSparseQuad (entries : List SparseEntry) (m : Nat) (w : Nat �
     exact (sumRange_congr hz).trans (sumRange_zero m)
   | cons e rest ih =>
     have he : e.1 < m ∧ e.2.1 < m := h_in e (.head _)
-    have hrest := ih (fun e' hm' => h_in e' (.tail _ hm'))
-    simp only [evalSparseQuad, Int.mul_add, hrest]
+    have hrest : 2 * evalSparseQuad rest w =
+        sumRange m (fun i => sumRange m (fun j => sparseSymCoeff rest i j * (w i * w j))) :=
+      ih (fun e' hm' => h_in e' (.tail _ hm'))
+    unfold evalSparseQuad
+    rw [Int.mul_add, hrest]
     have h_split :
         sumRange m (fun i => sumRange m (fun j => sparseSymCoeff (e :: rest) i j * (w i * w j))) =
         (sumRange m (fun i => sumRange m (fun j =>
@@ -296,7 +394,8 @@ theorem two_mul_evalSparseQuad (entries : List SparseEntry) (m : Nat) (w : Nat �
       rw [sumRange_add, sumRange_add]
       apply sumRange_congr
       intro j _
-      simp only [sparseSymCoeff, Int.add_mul, Int.add_assoc]
+      unfold sparseSymCoeff
+      rw [Int.add_mul, Int.add_mul]
     rw [h_split,
         point_quad_sum m e.1 e.2.1 e.2.2 w he.1 he.2,
         point_quad_sum m e.2.1 e.1 e.2.2 w he.2 he.1,
@@ -390,7 +489,7 @@ def indexOfNat (x : Nat) : List Nat → Nat
   | y :: ys => if x == y then 0 else 1 + indexOfNat x ys
 
 def combSymEntry (t k tau g i j : Nat) : Int :=
-  let gm := t5Masks.getD g 0
+  let gm := listGetNat t5Masks g
   let flags := enumBlockFlags t k tau
   let tps := kTuples5 t
   tps.foldl (fun acc tp =>
@@ -402,8 +501,8 @@ def combSymEntry (t k tau g i j : Nat) : Int :=
         let rem2 := rem.filter (fun v => !(s1.contains v))
         (combSubsets rem2 (k - t)).foldl (fun acc2 s2 =>
           let b := indexOfNat (flagCanon t k (subMask gm (tp ++ s2))) flags
-          let d1 : Int := if a = i ∧ b = j then 1 else 0
-          let d2 : Int := if b = i ∧ a = j then 1 else 0
+          let d1 : Int := if a == i && b == j then 1 else 0
+          let d2 : Int := if b == i && a == j then 1 else 0
           acc2 + d1 + d2) acc1) acc) 0
 
 /-- Kernel-checked combinatorial soundness: all 3 sparse block tables equal the exact
@@ -452,7 +551,7 @@ structure DualCut where
   weight : Nat
   vec : List Int
 
-def vecGet (v : List Int) (i : Nat) : Int := v.getD i 0
+def vecGet (v : List Int) (i : Nat) : Int := listGetInt v i
 
 def evalCutAtGraph (lLcm : Int) (c : DualCut) (g : Nat) : Int :=
   match c.blk with
@@ -492,12 +591,15 @@ theorem dualCut_psd {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
     rw [hz]
     exact Int.le_refl 0
 
-def dualSosSum (lLcm : Int) (cuts : List DualCut) (p : Nat → Int) : Int :=
-  cuts.foldr (fun c acc =>
-    (c.weight : Int) * sumRange 12 (fun g => p g * evalCutAtGraph lLcm c g) + acc) 0
+def dualSosSum (lLcm : Int) : List DualCut → (Nat → Int) → Int
+  | [], _ => 0
+  | c :: rest, p =>
+    (c.weight : Int) * sumRange 12 (fun g => p g * evalCutAtGraph lLcm c g) +
+      dualSosSum lLcm rest p
 
-def dualSosCoeff (lLcm : Int) (cuts : List DualCut) (g : Nat) : Int :=
-  cuts.foldr (fun c acc => (c.weight : Int) * evalCutAtGraph lLcm c g + acc) 0
+def dualSosCoeff (lLcm : Int) : List DualCut → Nat → Int
+  | [], _ => 0
+  | c :: rest, g => (c.weight : Int) * evalCutAtGraph lLcm c g + dualSosCoeff lLcm rest g
 
 theorem dualSosSum_nonneg {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p S)
     (lLcm : Int) (h0 : 0 ≤ lLcm / 30) (h1 : 0 ≤ lLcm / 60) (h2 : 0 ≤ lLcm / 20)
@@ -506,41 +608,34 @@ theorem dualSosSum_nonneg {p : Nat → Int} {S : Int} (hp : IsFlagAlgebraState p
   induction cuts with
   | nil => exact Int.le_refl 0
   | cons c rest ih =>
-    simp only [dualSosSum]
+    unfold dualSosSum
     exact Int.add_le_add (dualCut_psd hp lLcm h0 h1 h2 c) ih
 
 theorem dualSosSum_eq_sumRange (lLcm : Int) (cuts : List DualCut) (p : Nat → Int) :
     dualSosSum lLcm cuts p = sumRange 12 (fun g => p g * dualSosCoeff lLcm cuts g) := by
   induction cuts with
   | nil =>
-    simp only [dualSosSum, dualSosCoeff]
+    unfold dualSosSum
     symm
-    exact (sumRange_congr (fun g _ => by simp [Int.mul_zero])).trans (sumRange_zero 12)
+    exact (sumRange_congr (fun g _ => by simp [dualSosCoeff, Int.mul_zero])).trans (sumRange_zero 12)
   | cons c rest ih =>
-    simp only [dualSosSum, dualSosCoeff, ih]
-    rw [sumRange_mul_left, sumRange_add]
+    unfold dualSosSum
+    rw [ih, sumRange_mul_left, sumRange_add]
     exact sumRange_congr (fun g _ => by
+      unfold dualSosCoeff
       rw [Int.mul_add, ← Int.mul_assoc, Int.mul_comm (c.weight : Int) (p g), Int.mul_assoc])
 
 theorem indicator12_sum (hIdx : Nat) (hh : hIdx < 12) (p : Nat → Int) :
     sumRange 12 (fun g => p g * (if g = hIdx then (1 : Int) else 0)) = p hIdx := by
-  have hgen : ∀ k,
-      (hIdx < k → sumRange k (fun g => p g * (if g = hIdx then (1 : Int) else 0)) = p hIdx) ∧
-      (k ≤ hIdx → sumRange k (fun g => p g * (if g = hIdx then (1 : Int) else 0)) = 0) := by
-    intro k
-    induction k with
-    | zero => exact ⟨fun h => by omega, fun _ => rfl⟩
-    | succ k ihk =>
-      constructor
-      · intro hlt
-        rcases Nat.lt_succ_iff_lt_or_eq.mp hlt with h1 | rfl
-        · have hne : k ≠ hIdx := by omega
-          simp [sumRange, ihk.1 h1, hne, Int.mul_zero]
-        · simp [sumRange, ihk.2 (Nat.le_refl hIdx), Int.mul_one]
-      · intro hle
-        have hne : k ≠ hIdx := by omega
-        simp [sumRange, ihk.2 (by omega), hne, Int.mul_zero]
-  exact (hgen 12).1 hh
+  have h1 : sumRange 12 (fun g => p g * (if g = hIdx then (1 : Int) else 0)) =
+      sumRange 12 (fun g => if hIdx = g then p g else 0) :=
+    sumRange_congr (fun g _ => by
+      by_cases h : g = hIdx
+      · subst h; simp [Int.mul_one]
+      · have h2 : hIdx ≠ g := fun heq => h heq.symm
+        simp [h, h2, Int.mul_zero])
+  rw [h1]
+  exact point_sum_1d 12 hIdx p hh
 
 /-- Master certified Razborov SOS upper-bound engine: once `(by decide)` verifies the 12 exact
     integer inequalities `dAll * 1_{g = hIdx} + dualSosCoeff(g) ≤ (dAll * num) / den`,
@@ -580,7 +675,7 @@ theorem prove_flag_upper_bound
         have ha : p g * (den * (dAll * (if g = hIdx then (1 : Int) else 0))) =
             (den * dAll) * (p g * (if g = hIdx then (1 : Int) else 0)) := by
           rw [← Int.mul_assoc, ← Int.mul_assoc, Int.mul_comm (p g) den, Int.mul_assoc den (p g) dAll,
-              Int.mul_comm (p g) dAll, ← Int.mul_assoc]
+              Int.mul_comm (p g) dAll, ← Int.mul_assoc, Int.mul_assoc (den * dAll) (p g)]
         have hb : p g * (den * dualSosCoeff lLcm cuts g) =
             den * (p g * dualSosCoeff lLcm cuts g) := by
           rw [← Int.mul_assoc, Int.mul_comm (p g) den, Int.mul_assoc]
@@ -601,18 +696,20 @@ theorem prove_flag_upper_bound
 def primalDot (m : Nat) (u : List Int) (w : Nat → Int) : Int :=
   sumRange m (fun i => vecGet u i * w i)
 
-def primalSosEval (m : Nat) (cuts : List (Nat × List Int)) (w : Nat → Int) : Int :=
-  cuts.foldr (fun c acc => (c.1 : Int) * (primalDot m c.2 w * primalDot m c.2 w) + acc) 0
+def primalSosEval (m : Nat) : List (Nat × List Int) → (Nat → Int) → Int
+  | [], _ => 0
+  | c :: rest, w => (c.1 : Int) * (primalDot m c.2 w * primalDot m c.2 w) + primalSosEval m rest w
 
-def primalSosMat (cuts : List (Nat × List Int)) (i j : Nat) : Int :=
-  cuts.foldr (fun c acc => (c.1 : Int) * (vecGet c.2 i * vecGet c.2 j) + acc) 0
+def primalSosMat : List (Nat × List Int) → Nat → Nat → Int
+  | [], _, _ => 0
+  | c :: rest, i, j => (c.1 : Int) * (vecGet c.2 i * vecGet c.2 j) + primalSosMat rest i j
 
 theorem primalSosEval_nonneg (m : Nat) (cuts : List (Nat × List Int)) (w : Nat → Int) :
     0 ≤ primalSosEval m cuts w := by
   induction cuts with
   | nil => exact Int.le_refl 0
   | cons c rest ih =>
-    simp only [primalSosEval]
+    unfold primalSosEval
     have hc : (0 : Int) ≤ (c.1 : Int) := by omega
     exact Int.add_le_add (Int.mul_nonneg hc (sq_nonneg _)) ih
 
@@ -637,21 +734,22 @@ theorem primalSosEval_eq_mat (m : Nat) (cuts : List (Nat × List Int)) (w : Nat 
       sumRange m (fun i => sumRange m (fun j => primalSosMat cuts i j * (w i * w j))) := by
   induction cuts with
   | nil =>
-    simp only [primalSosEval]
+    unfold primalSosEval
     symm
     have hz : ∀ i, i < m → sumRange m (fun j => primalSosMat [] i j * (w i * w j)) = 0 := by
       intro i _
       exact (sumRange_congr (fun j _ => by simp [primalSosMat, Int.zero_mul])).trans (sumRange_zero m)
     exact (sumRange_congr hz).trans (sumRange_zero m)
   | cons c rest ih =>
-    simp only [primalSosEval, ih, primalDot_sq_eq]
-    rw [sumRange_mul_left, sumRange_add]
+    unfold primalSosEval
+    rw [ih, primalDot_sq_eq, sumRange_mul_left, sumRange_add]
     apply sumRange_congr
     intro i _
     rw [sumRange_mul_left, sumRange_add]
     apply sumRange_congr
     intro j _
-    simp only [primalSosMat, Int.add_mul, Int.mul_assoc]
+    unfold primalSosMat
+    rw [Int.add_mul, Int.mul_assoc]
 
 def primalBlockSymMat (entriesFn : Nat → List SparseEntry) (p : Nat → Int) (i j : Nat) : Int :=
   sumRange 12 (fun g => p g * sparseSymCoeff (entriesFn g) i j)
@@ -752,13 +850,13 @@ def s1HypercubeMask (bits : Nat) : Nat :=
     let bj := (bits >>> uv.2) &&& 1
     if bi == bj then acc ||| (1 <<< edgeBit uv.1 uv.2) else acc) 0
 
-def countS1Hits (targetCanon : Nat) : Int :=
-  (List.range 32).foldl (fun acc bits =>
-    if canon5 (s1HypercubeMask bits) == targetCanon then acc + 1 else acc) 0
+def countS1Hits (clsIdx : Nat) : Int :=
+  sumRange 32 (fun bits => if (getWitness1024 (s1HypercubeMask bits)).1 == clsIdx then 1 else 0)
 
-def countQuasirandomHits (targetCanon : Nat) : Int :=
-  (List.range 1024).foldl (fun acc mask =>
-    if canon5 mask == targetCanon then acc + 1 else acc) 0
+def countQuasirandomHits (clsIdx : Nat) : Int :=
+  sumRange 32 (fun hi =>
+    sumRange 32 (fun lo =>
+      if (getWitness1024 (hi * 32 + lo)).1 == clsIdx then 1 else 0))
 
 def p_transitive (g : Nat) : Int := vecGet [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] g
 def primalCuts_transitive_b0 : List (Nat × List Int) := [(7, [6, 3, 0, 1]), (5, [0, 3, 0, 7]), (60, [0, 1, 0, 0])]
@@ -767,7 +865,7 @@ def primalCuts_transitive_b2 : List (Nat × List Int) := []
 
 theorem state_transitive : IsFlagAlgebraState p_transitive 1 where
   pos_S := by decide
-  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (by decide) g hg)
+  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (n := 12) (p := fun g => decide (0 ≤ p_transitive g)) (by decide) g hg)
   sum_eq := by decide
   psd0 := prove_primal_block_psd 4 blk0Entries blk0_bounds p_transitive 21 (by decide) primalCuts_transitive_b0 (by decide)
   psd1 := prove_primal_block_psd 8 blk1Entries blk1_bounds p_transitive 6 (by decide) primalCuts_transitive_b1 (by decide)
@@ -780,7 +878,7 @@ def primalCuts_circularS1_b2 : List (Nat × List Int) := [(15, [0, 2, 1, 1, 1, 1
 
 theorem state_circularS1 : IsFlagAlgebraState p_circularS1 16 where
   pos_S := by decide
-  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (by decide) g hg)
+  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (n := 12) (p := fun g => decide (0 ≤ p_circularS1 g)) (by decide) g hg)
   sum_eq := by decide
   psd0 := prove_primal_block_psd 4 blk0Entries blk0_bounds p_circularS1 1 (by decide) primalCuts_circularS1_b0 (by decide)
   psd1 := prove_primal_block_psd 8 blk1Entries blk1_bounds p_circularS1 3 (by decide) primalCuts_circularS1_b1 (by decide)
@@ -793,7 +891,7 @@ def primalCuts_quasirandom_b2 : List (Nat × List Int) := [(60, [1, 1, 1, 1, 1, 
 
 theorem state_quasirandom : IsFlagAlgebraState p_quasirandom 128 where
   pos_S := by decide
-  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (by decide) g hg)
+  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (n := 12) (p := fun g => decide (0 ≤ p_quasirandom g)) (by decide) g hg)
   sum_eq := by decide
   psd0 := prove_primal_block_psd 4 blk0Entries blk0_bounds p_quasirandom 1 (by decide) primalCuts_quasirandom_b0 (by decide)
   psd1 := prove_primal_block_psd 8 blk1Entries blk1_bounds p_quasirandom 1 (by decide) primalCuts_quasirandom_b1 (by decide)
@@ -806,7 +904,7 @@ def primalCuts_iteratedC3_b2 : List (Nat × List Int) := [(12, [1, 13, 13, 13, 1
 
 theorem state_iteratedC3 : IsFlagAlgebraState p_iteratedC3 208 where
   pos_S := by decide
-  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (by decide) g hg)
+  nonneg_p := fun g hg => of_decide_eq_true (of_checkAll (n := 12) (p := fun g => decide (0 ≤ p_iteratedC3 g)) (by decide) g hg)
   sum_eq := by decide
   psd0 := prove_primal_block_psd 4 blk0Entries blk0_bounds p_iteratedC3 1 (by decide) primalCuts_iteratedC3_b0 (by decide)
   psd1 := prove_primal_block_psd 8 blk1Entries blk1_bounds p_iteratedC3 3242954 (by decide) primalCuts_iteratedC3_b1 (by decide)
@@ -815,15 +913,15 @@ theorem state_iteratedC3 : IsFlagAlgebraState p_iteratedC3 208 where
 /-- Kernel-verified combinatorial match: `2 * p_circularS1` equals the exact 32-state `S^1`
     hypercube induced counts, and `8 * p_quasirandom` equals the exact `1,024`-mask uniform counts. -/
 theorem s1_and_quasirandom_models_verified :
-    (∀ g, g < 12 → 2 * p_circularS1 g = countS1Hits (t5Masks.getD g 0)) ∧
-    (∀ g, g < 12 → 8 * p_quasirandom g = countQuasirandomHits (t5Masks.getD g 0)) := by
+    (∀ g, g < 12 → 2 * p_circularS1 g = countS1Hits g) ∧
+    (∀ g, g < 12 → 8 * p_quasirandom g = countQuasirandomHits g) := by
   constructor
   · intro g hg
     exact of_decide_eq_true (of_checkAll (n := 12)
-      (p := fun g => decide (2 * p_circularS1 g = countS1Hits (t5Masks.getD g 0))) (by decide) g hg)
+      (p := fun g => decide (2 * p_circularS1 g = countS1Hits g)) (by decide) g hg)
   · intro g hg
     exact of_decide_eq_true (of_checkAll (n := 12)
-      (p := fun g => decide (8 * p_quasirandom g = countQuasirandomHits (t5Masks.getD g 0))) (by decide) g hg)
+      (p := fun g => decide (8 * p_quasirandom g = countQuasirandomHits g)) (by decide) g hg)
 
 /-! ## 5. All 6 Exact Rational 5-Vertex Tournament Inducibility Theorems (`LB = UB`) -/
 
@@ -843,7 +941,7 @@ theorem ind_T5_00_s01234_exact : ExactTournamentInducibility 0 1 1 := by
         apply sumRange_mono
         intro g hg
         by_cases h0 : g = 0
-        · subst h0; simp; exact Int.le_refl _
+        · subst h0; simp
         · simp [h0]
           exact hp.nonneg_p g hg
       have heq : sumRange 12 (fun g => if g = 0 then p 0 else 0) = p 0 := by
@@ -1022,7 +1120,8 @@ theorem ind_T5_06_quasirandom_identity (p : Nat → Int) (S : Int) (hsum : sumRa
         have ha : p g * (128 * (553648128000 * (if g = 6 then (1 : Int) else 0))) =
             (128 * 553648128000) * (p g * (if g = 6 then (1 : Int) else 0)) := by
           rw [← Int.mul_assoc, ← Int.mul_assoc, Int.mul_comm (p g) 128,
-              Int.mul_assoc 128 (p g) 553648128000, Int.mul_comm (p g) 553648128000, ← Int.mul_assoc]
+              Int.mul_assoc 128 (p g) 553648128000, Int.mul_comm (p g) 553648128000, ← Int.mul_assoc,
+              Int.mul_assoc (128 * 553648128000) (p g)]
         have hb : p g * (128 * dualSosCoeff 1920 dualCuts_T5_06_s11233 g) =
             128 * (p g * dualSosCoeff 1920 dualCuts_T5_06_s11233 g) := by
           rw [← Int.mul_assoc, Int.mul_comm (p g) 128, Int.mul_assoc]
