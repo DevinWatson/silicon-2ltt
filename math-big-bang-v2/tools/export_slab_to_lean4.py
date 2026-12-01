@@ -1187,7 +1187,7 @@ private def convSilvmExecGround (p i : Silicon.WordSlice) (s0 : Silicon.VmState)
       let h := Silicon.w64_shr g 1
       have hlt : h.toNat < g.toNat := by
         have hshr : h.toNat = g.toNat / 2 := by
-          simp only [h, Silicon.w64_shr, BitVec.toNat_ushiftRight]
+          simp only [h, Silicon.w64_shr]
           exact Nat.shiftRight_eq_div_pow g.toNat 1
         have hpos : 0 < g.toNat := by
           cases hg_eq : g.toNat with
@@ -1341,6 +1341,7 @@ def export_slabs_to_lean4(
 
     if any_silvm:
         header_lines.append("set_option maxRecDepth 16384")
+        header_lines.append("set_option maxHeartbeats 4000000")
         header_lines.append("")
         header_lines.extend(_SILVM_HELPERS_LEAN.strip("\n").splitlines())
         header_lines.append("")

@@ -33,6 +33,7 @@ private def convAlu3Eq (op : AluOp3) (a b c r : BitVec 64) (h : evalAlu3 op a b 
   h ▸ Conv.betaAlu3 (op := op) (a := a) (b := b) (c := c) CtxOk.nil
 
 set_option maxRecDepth 16384
+set_option maxHeartbeats 4000000
 
 private theorem vmStateEq (a b : Silicon.VmState)
     (hpc : a.pc = b.pc) (hst : a.status = b.status)
@@ -107,7 +108,7 @@ private def convSilvmExecGround (p i : Silicon.WordSlice) (s0 : Silicon.VmState)
       let h := Silicon.w64_shr g 1
       have hlt : h.toNat < g.toNat := by
         have hshr : h.toNat = g.toNat / 2 := by
-          simp only [h, Silicon.w64_shr, BitVec.toNat_ushiftRight]
+          simp only [h, Silicon.w64_shr]
           exact Nat.shiftRight_eq_div_pow g.toNat 1
         have hpos : 0 < g.toNat := by
           cases hg_eq : g.toNat with
