@@ -8,7 +8,11 @@ import Silicon2LTT.DenoteMacros
 import Silicon2LTT.Soundness
 import Silicon2LTT.ClassicalModel
 import Silicon2LTT.ExportedCerts
+import Silicon2LTT.ExportedSilVMCerts
+import Silicon2LTT.ChunkedSilVM
 import Silicon2LTT.TournamentInducibility
+import Silicon2LTT.FlagFiniteBridge
+import Silicon2LTT.AlgebraicInducibility
 
 /-!
 # `Silicon2LTT`: Mechanized Metatheory of `2LTT-SILICON-A` (Module A) in Pure Lean 4.36.0

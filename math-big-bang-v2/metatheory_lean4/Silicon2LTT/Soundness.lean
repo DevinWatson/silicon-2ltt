@@ -1986,6 +1986,18 @@ def soundness_conv : {Γ : Ctx} → {A t1 t2 : Tm} → Conv Γ A t1 t2 → SemCo
       let ⟨vs, ⟨hDs1, hDs2⟩⟩ := convAt (soundness_conv hs) hρ tyInterp_vmState
       let ⟨vg, ⟨hDg1, hDg2⟩⟩ := convAt (soundness_conv hg) hρ tyInterp_w64
       ⟨semVmState, ULift.up (silvm_exec vp.down vi.down vs.down vg.down), ⟨tyInterp_vmState, ⟨vp.down, vi.down, vs.down, vg.down, hDp1, hDi1, hDs1, hDg1, rfl⟩, ⟨vp.down, vi.down, vs.down, vg.down, hDp2, hDi2, hDs2, hDg2, rfl⟩⟩⟩
+  | _, _, _, _, .congVmPc hs => fun ρ hρ =>
+      let ⟨vs, ⟨hDs1, hDs2⟩⟩ := convAt (soundness_conv hs) hρ tyInterp_vmState
+      ⟨semW64, ULift.up (vm_pc vs.down), ⟨tyInterp_w64, ⟨vs.down, hDs1, rfl⟩, ⟨vs.down, hDs2, rfl⟩⟩⟩
+  | _, _, _, _, .congVmStatus hs => fun ρ hρ =>
+      let ⟨vs, ⟨hDs1, hDs2⟩⟩ := convAt (soundness_conv hs) hρ tyInterp_vmState
+      ⟨semW64, ULift.up (vm_status vs.down), ⟨tyInterp_w64, ⟨vs.down, hDs1, rfl⟩, ⟨vs.down, hDs2, rfl⟩⟩⟩
+  | _, _, _, _, .congVmReg hs => fun ρ hρ =>
+      let ⟨vs, ⟨hDs1, hDs2⟩⟩ := convAt (soundness_conv hs) hρ tyInterp_vmState
+      ⟨semW64, ULift.up (vm_reg _ vs.down), ⟨tyInterp_w64, ⟨vs.down, hDs1, rfl⟩, ⟨vs.down, hDs2, rfl⟩⟩⟩
+  | _, _, _, _, .congVmMem hs => fun ρ hρ =>
+      let ⟨vs, ⟨hDs1, hDs2⟩⟩ := convAt (soundness_conv hs) hρ tyInterp_vmState
+      ⟨semSlice, ULift.up (vm_mem vs.down), ⟨tyInterp_slice, ⟨vs.down, hDs1, rfl⟩, ⟨vs.down, hDs2, rfl⟩⟩⟩
 
 end
 

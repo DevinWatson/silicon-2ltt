@@ -964,6 +964,14 @@ inductive Conv : Ctx → Tm → Tm → Tm → Type where
       Conv Γ .WordSlice p1 p2 → Conv Γ .WordSlice i1 i2 →
       Conv Γ .VmState s1 s2 → Conv Γ .Word64 g1 g2 →
       Conv Γ .VmState (.SilVMExec p1 i1 s1 g1) (.SilVMExec p2 i2 s2 g2)
+  | congVmPc {Γ : Ctx} {s1 s2 : Tm} :
+      Conv Γ .VmState s1 s2 → Conv Γ .Word64 (.VmPc s1) (.VmPc s2)
+  | congVmStatus {Γ : Ctx} {s1 s2 : Tm} :
+      Conv Γ .VmState s1 s2 → Conv Γ .Word64 (.VmStatus s1) (.VmStatus s2)
+  | congVmReg {Γ : Ctx} {k : Fin 16} {s1 s2 : Tm} :
+      Conv Γ .VmState s1 s2 → Conv Γ .Word64 (.VmReg k s1) (.VmReg k s2)
+  | congVmMem {Γ : Ctx} {s1 s2 : Tm} :
+      Conv Γ .VmState s1 s2 → Conv Γ .WordSlice (.VmMem s1) (.VmMem s2)
 
 end
 

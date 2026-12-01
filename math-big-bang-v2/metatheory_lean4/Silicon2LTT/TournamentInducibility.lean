@@ -983,55 +983,26 @@ theorem ind_T5_04_s11233_exact : ExactTournamentInducibility 4 5 16 := by
       (by decide) (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
   · exact ⟨p_circularS1, 16, state_circularS1, by decide⟩
 
+/-- SDD congruence-compressed 21-bit, 11-cut zero-slack SOS certificate for `T5_06_s11233`
+    (`15/128`, down from 40-bit `D_all = 553,648,128,000` / 42 cuts via `sdd_congruence_compress.py`). -/
 def dualCuts_T5_06_s11233 : List DualCut := [
-  ⟨0, 4400, [(-139 : Int), 192, 79, (-132 : Int)]⟩,
-  ⟨0, 4400, [(-49 : Int), 0, 66, (-17 : Int)]⟩,
-  ⟨0, 22809600, [(-1 : Int), 0, 0, 1]⟩,
-  ⟨0, 359221, [0, 1, (-1 : Int), 0]⟩,
-  ⟨0, 327071, [(-2 : Int), 1, 0, 1]⟩,
-  ⟨0, 8505948, [(-1 : Int), 1, 0, 0]⟩,
-  ⟨0, 8205745, [(-1 : Int), 0, 1, 0]⟩,
-  ⟨0, 8787879, [(-1 : Int), 0, 0, 1]⟩,
-  ⟨1, 4400, [(-112 : Int), 613, 538, (-404 : Int), 4, (-716 : Int), (-51 : Int), 128]⟩,
-  ⟨1, 4400, [(-12 : Int), 0, 80, (-26 : Int), 0, (-47 : Int), (-3 : Int), 8]⟩,
-  ⟨1, 4400, [(-89 : Int), 0, 0, 67, 0, 24, 2, (-4 : Int)]⟩,
-  ⟨1, 15840000, [(-1 : Int), 0, 0, 0, 1, 0, 0, 0]⟩,
-  ⟨1, 4400, [(-74 : Int), 0, 0, 0, 0, 77, 2, (-5 : Int)]⟩,
-  ⟨1, 15840000, [(-1 : Int), 0, 0, 0, 0, 0, 1, 0]⟩,
-  ⟨1, 16372400, [(-1 : Int), 0, 0, 0, 0, 0, 0, 1]⟩,
-  ⟨1, 681504, [(-2 : Int), 1, 0, 1, 0, 0, 0, 0]⟩,
-  ⟨1, 1009232, [(-2 : Int), 0, 1, 0, 1, 0, 0, 0]⟩,
-  ⟨1, 2738160, [0, 0, 1, 0, 0, (-1 : Int), 0, 0]⟩,
-  ⟨1, 564400, [0, 0, 0, 0, 1, 0, (-1 : Int), 0]⟩,
-  ⟨1, 8329696, [(-1 : Int), 1, 0, 0, 0, 0, 0, 0]⟩,
-  ⟨1, 5263808, [(-1 : Int), 0, 1, 0, 0, 0, 0, 0]⟩,
-  ⟨1, 8329696, [(-1 : Int), 0, 0, 1, 0, 0, 0, 0]⟩,
-  ⟨1, 7437568, [(-1 : Int), 0, 0, 0, 1, 0, 0, 0]⟩,
-  ⟨1, 6273040, [(-1 : Int), 0, 0, 0, 0, 1, 0, 0]⟩,
-  ⟨1, 8446800, [(-1 : Int), 0, 0, 0, 0, 0, 1, 0]⟩,
-  ⟨1, 9011200, [(-1 : Int), 0, 0, 0, 0, 0, 0, 1]⟩,
-  ⟨2, 4400, [(-377 : Int), 523, 64, (-381 : Int), 64, (-270 : Int), 116, 261]⟩,
-  ⟨2, 4400, [(-334 : Int), 0, 519, (-225 : Int), 57, 150, (-398 : Int), 231]⟩,
-  ⟨2, 4400, [(-307 : Int), 0, 0, 276, 354, (-132 : Int), (-48 : Int), (-143 : Int)]⟩,
-  ⟨2, 4400, [(-119 : Int), 0, 0, 0, 375, (-382 : Int), (-292 : Int), 418]⟩,
-  ⟨2, 17600, [(-22 : Int), 0, 0, 0, 0, 57, 26, (-61 : Int)]⟩,
-  ⟨2, 39600, [(-9 : Int), 0, 0, 0, 0, 0, 34, (-25 : Int)]⟩,
-  ⟨2, 44884400, [(-1 : Int), 0, 0, 0, 0, 0, 0, 1]⟩,
-  ⟨2, 4018816, [0, 1, 0, 0, 0, (-1 : Int), 0, 0]⟩,
-  ⟨2, 549456, [0, 1, 0, 0, 0, 0, 0, (-1 : Int)]⟩,
-  ⟨2, 4442928, [(-1 : Int), 1, 0, 0, 0, 0, 0, 0]⟩,
-  ⟨2, 9011200, [(-1 : Int), 0, 1, 0, 0, 0, 0, 0]⟩,
-  ⟨2, 9011200, [(-1 : Int), 0, 0, 1, 0, 0, 0, 0]⟩,
-  ⟨2, 9011200, [(-1 : Int), 0, 0, 0, 1, 0, 0, 0]⟩,
-  ⟨2, 4992384, [(-1 : Int), 0, 0, 0, 0, 1, 0, 0]⟩,
-  ⟨2, 9011200, [(-1 : Int), 0, 0, 0, 0, 0, 1, 0]⟩,
-  ⟨2, 8461744, [(-1 : Int), 0, 0, 0, 0, 0, 0, 1]⟩
+  ⟨0, 3246, [1, (-2 : Int), 0, 1]⟩,
+  ⟨0, 2157, [1, (-1 : Int), (-1 : Int), 1]⟩,
+  ⟨1, 512, [0, 2, 0, 0, (-1 : Int), (-1 : Int), 0, 0]⟩,
+  ⟨1, 18048, [1, 0, (-2 : Int), 1, 0, 0, 0, 0]⟩,
+  ⟨1, 9152, [0, 0, 2, (-1 : Int), 0, (-1 : Int), 0, 0]⟩,
+  ⟨1, 9840, [0, 1, 1, (-2 : Int), 0, 0, 0, 0]⟩,
+  ⟨1, 12544, [1, 1, 0, 0, 0, (-2 : Int), 0, 0]⟩,
+  ⟨1, 5392, [0, 1, 1, 0, 0, (-2 : Int), 0, 0]⟩,
+  ⟨2, 20352, [2, (-1 : Int), (-1 : Int), 0, 0, 0, 0, 0]⟩,
+  ⟨2, 14208, [0, 0, 0, 1, 0, 1, 0, (-2 : Int)]⟩,
+  ⟨2, 65952, [1, (-1 : Int), 0, 1, 0, 0, 0, (-1 : Int)]⟩
 ]
 
 /-- Exact zero-slack SOS certificate theorem for `T5_06_s11233`: `ind(T5_06_s11233) = 15/128`. -/
 theorem ind_T5_06_s11233_exact : ExactTournamentInducibility 6 15 128 := by
   constructor
-  · exact prove_flag_upper_bound 6 (by decide) 15 128 553648128000 1920 dualCuts_T5_06_s11233
+  · exact prove_flag_upper_bound 6 (by decide) 15 128 1637376 120 dualCuts_T5_06_s11233
       (by decide) (by decide) (by decide) (by decide) (by decide) (by decide) (by decide)
   · exact ⟨p_quasirandom, 128, state_quasirandom, by decide⟩
 
@@ -1093,48 +1064,48 @@ theorem ind_T5_11_s22222_exact : ExactTournamentInducibility 11 1 16 := by
     Unlike inequality-only SOS bounds, `dualCuts_T5_06_s11233` has **zero slack on ALL 12
     5-vertex tournaments simultaneously** (`12/12` sharp): for *every* function `p : Nat → Int`
     with `sumRange 12 p = S`,
-    `553648128000 * (128 * p 6) + 128 * dualSosSum 1920 dualCuts_T5_06_s11233 p = (553648128000 * 15) * S`. -/
+    `1637376 * (128 * p 6) + 128 * dualSosSum 120 dualCuts_T5_06_s11233 p = (1637376 * 15) * S`. -/
 theorem ind_T5_06_quasirandom_identity (p : Nat → Int) (S : Int) (hsum : sumRange 12 p = S) :
-    553648128000 * (128 * p 6) + 128 * dualSosSum 1920 dualCuts_T5_06_s11233 p = (553648128000 * 15) * S := by
+    1637376 * (128 * p 6) + 128 * dualSosSum 120 dualCuts_T5_06_s11233 p = (1637376 * 15) * S := by
   have hcert : ∀ g, g < 12 →
-      128 * (553648128000 * (if g = 6 then (1 : Int) else 0) + dualSosCoeff 1920 dualCuts_T5_06_s11233 g) =
-      553648128000 * 15 := by
+      128 * (1637376 * (if g = 6 then (1 : Int) else 0) + dualSosCoeff 120 dualCuts_T5_06_s11233 g) =
+      1637376 * 15 := by
     intro g hg
     exact of_decide_eq_true (of_checkAll (n := 12) (p := fun g =>
-      decide (128 * (553648128000 * (if g = 6 then (1 : Int) else 0) +
-        dualSosCoeff 1920 dualCuts_T5_06_s11233 g) = 553648128000 * 15)) (by decide) g hg)
+      decide (128 * (1637376 * (if g = 6 then (1 : Int) else 0) +
+        dualSosCoeff 120 dualCuts_T5_06_s11233 g) = 1637376 * 15)) (by decide) g hg)
   have h1 : sumRange 12 (fun g =>
-      p g * (128 * (553648128000 * (if g = 6 then (1 : Int) else 0) +
-        dualSosCoeff 1920 dualCuts_T5_06_s11233 g))) =
-      sumRange 12 (fun g => p g * (553648128000 * 15)) :=
+      p g * (128 * (1637376 * (if g = 6 then (1 : Int) else 0) +
+        dualSosCoeff 120 dualCuts_T5_06_s11233 g))) =
+      sumRange 12 (fun g => p g * (1637376 * 15)) :=
     sumRange_congr (fun g hg => by rw [hcert g hg])
-  have hrhs : sumRange 12 (fun g => p g * (553648128000 * 15)) = (553648128000 * 15) * S := by
+  have hrhs : sumRange 12 (fun g => p g * (1637376 * 15)) = (1637376 * 15) * S := by
     rw [← sumRange_mul_right, hsum, Int.mul_comm]
   have hlhs : sumRange 12 (fun g =>
-      p g * (128 * (553648128000 * (if g = 6 then (1 : Int) else 0) +
-        dualSosCoeff 1920 dualCuts_T5_06_s11233 g))) =
-      553648128000 * (128 * p 6) + 128 * dualSosSum 1920 dualCuts_T5_06_s11233 p := by
+      p g * (128 * (1637376 * (if g = 6 then (1 : Int) else 0) +
+        dualSosCoeff 120 dualCuts_T5_06_s11233 g))) =
+      1637376 * (128 * p 6) + 128 * dualSosSum 120 dualCuts_T5_06_s11233 p := by
     have hsplit : sumRange 12 (fun g =>
-        p g * (128 * (553648128000 * (if g = 6 then (1 : Int) else 0) +
-          dualSosCoeff 1920 dualCuts_T5_06_s11233 g))) =
-        sumRange 12 (fun g => (128 * 553648128000) * (p g * (if g = 6 then (1 : Int) else 0))) +
-        sumRange 12 (fun g => 128 * (p g * dualSosCoeff 1920 dualCuts_T5_06_s11233 g)) := by
+        p g * (128 * (1637376 * (if g = 6 then (1 : Int) else 0) +
+          dualSosCoeff 120 dualCuts_T5_06_s11233 g))) =
+        sumRange 12 (fun g => (128 * 1637376) * (p g * (if g = 6 then (1 : Int) else 0))) +
+        sumRange 12 (fun g => 128 * (p g * dualSosCoeff 120 dualCuts_T5_06_s11233 g)) := by
       rw [sumRange_add]
       exact sumRange_congr (fun g _ => by
         rw [Int.mul_add, Int.mul_add]
-        have ha : p g * (128 * (553648128000 * (if g = 6 then (1 : Int) else 0))) =
-            (128 * 553648128000) * (p g * (if g = 6 then (1 : Int) else 0)) := by
+        have ha : p g * (128 * (1637376 * (if g = 6 then (1 : Int) else 0))) =
+            (128 * 1637376) * (p g * (if g = 6 then (1 : Int) else 0)) := by
           rw [← Int.mul_assoc, ← Int.mul_assoc, Int.mul_comm (p g) 128,
-              Int.mul_assoc 128 (p g) 553648128000, Int.mul_comm (p g) 553648128000, ← Int.mul_assoc,
-              Int.mul_assoc (128 * 553648128000) (p g)]
-        have hb : p g * (128 * dualSosCoeff 1920 dualCuts_T5_06_s11233 g) =
-            128 * (p g * dualSosCoeff 1920 dualCuts_T5_06_s11233 g) := by
+              Int.mul_assoc 128 (p g) 1637376, Int.mul_comm (p g) 1637376, ← Int.mul_assoc,
+              Int.mul_assoc (128 * 1637376) (p g)]
+        have hb : p g * (128 * dualSosCoeff 120 dualCuts_T5_06_s11233 g) =
+            128 * (p g * dualSosCoeff 120 dualCuts_T5_06_s11233 g) := by
           rw [← Int.mul_assoc, Int.mul_comm (p g) 128, Int.mul_assoc]
         rw [ha, hb])
     rw [hsplit, ← sumRange_mul_left, indicator12_sum 6 (by decide) p,
         ← sumRange_mul_left, ← dualSosSum_eq_sumRange]
-    have hc : (128 * (553648128000 : Int)) * p 6 = 553648128000 * (128 * p 6) := by
-      rw [Int.mul_comm (128 : Int) 553648128000, Int.mul_assoc]
+    have hc : (128 * (1637376 : Int)) * p 6 = 1637376 * (128 * p 6) := by
+      rw [Int.mul_comm (128 : Int) 1637376, Int.mul_assoc]
     rw [hc]
   rw [← hlhs, h1, hrhs]
 
@@ -1159,7 +1130,7 @@ theorem all_six_exact_5vertex_tournament_inducibilities :
 def tourn5ExactSlabManifest : List (String × Nat × String) := [
   ("EXACT_N5_T5_00_s01234.slab", 12288, "01177fd102c64e218d45c42b789b2676b6b4d2e2dec10d61e0e2db80e150c6dc"),
   ("EXACT_N5_T5_04_s11233.slab", 16384, "b84d1477a7b7f5489a347d881e53afff4054dba862f9e1008cf6ad5cbb23011e"),
-  ("EXACT_N5_T5_06_s11233.slab", 16384, "8dc29ab6e6f64e9a73bc853149f6dbd84dc5fcccea580b9d667d3ce75ba0964c"),
+  ("EXACT_N5_T5_06_s11233.slab", 8192, "d00a1810246e6293a5f8319ca9babfba2d454b877caca4f06a16b4354010d8cb"),
   ("EXACT_N5_T5_08_s12223.slab", 16384, "d46774abd3350da276765c47e22db5577dc4e186cdad03e7b4bd22ea83141c07"),
   ("EXACT_N5_T5_09_s12223.slab", 16384, "7fc28caa411befa6241351bf88e61e2b8e9c786a0cfc00b61000afd0bf9058b4"),
   ("EXACT_N5_T5_11_s22222.slab", 12288, "826b1ef914fc7c71482c9f1ac30e6a42b0c36ef594629f98f1000641b293f20b")

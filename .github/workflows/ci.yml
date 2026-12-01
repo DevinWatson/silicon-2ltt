@@ -22,8 +22,11 @@ jobs:
           echo "Module A: $OUT_A"
           echo "Module B: $OUT_B"
           test "$OUT_A" = "$OUT_B"
-          for slab in units/tourn5_exact/*.slab; do
-            /tmp/siv3_check verify "$slab" --nonce 00000000000000000000000000000000
+          for slab in units/tourn5_exact/*.slab units/tourn5_tight/*.slab; do
+            OUT_SA=$(/tmp/siv3_check verify "$slab" --nonce 00000000000000000000000000000000)
+            OUT_SB=$(/tmp/siv3_cubical_check verify "$slab" --nonce 00000000000000000000000000000000)
+            echo "$slab -> $OUT_SA"
+            test "$OUT_SA" = "$OUT_SB"
           done
 
       - uses: dtolnay/rust-toolchain@stable
@@ -40,6 +43,7 @@ jobs:
         working-directory: math-big-bang-v2
         run: |
           python3 -B verify_v3.py --self-test
+          python3 -B tools/emit_chunked_silvm.py --self-test
           python3 -B -m unittest -v tests/test_causal_feature_invariance.py
 
       - name: Install elan & build Lean 4.36.0 metatheory
