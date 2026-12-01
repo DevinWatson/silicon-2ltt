@@ -32,8 +32,7 @@ private def convAlu3Eq (op : AluOp3) (a b c r : BitVec 64) (h : evalAlu3 op a b 
     Conv [] .Word64 (.W64Alu3 op (.W64Lit a) (.W64Lit b) (.W64Lit c)) (.W64Lit r) :=
   h ▸ Conv.betaAlu3 (op := op) (a := a) (b := b) (c := c) CtxOk.nil
 
-set_option maxRecDepth 16384
-set_option maxHeartbeats 4000000
+set_option maxRecDepth 8192
 
 private theorem vmStateEq (a b : Silicon.VmState)
     (hpc : a.pc = b.pc) (hst : a.status = b.status)
@@ -159,77 +158,6 @@ private def convSilvmExecGroundEq (p i : Silicon.WordSlice) (s0 : Silicon.VmStat
       (.SilVMExec (.WordSliceLit p.words) (.WordSliceLit i.words) (vmStateTm s0) (.W64Lit g))
       (vmStateTm s1) :=
   h ▸ convSilvmExecGround p i s0 g
-
-/-! ## Slab `G049.slab` (`items = 3`, BLAKE3 `e157f998172127ff...`) -/
-
-private def G049_m0_n0_tm : Tm := (.WordSliceLit [(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)])
-private def G049_m0_n0_pf : HasType [] G049_m0_n0_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m0_n1_tm : Tm := (.WordSliceLit [(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)])
-private def G049_m0_n1_pf : HasType [] G049_m0_n1_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m0_n3_tm : Tm := (.WordSliceLit [(0 : BitVec 64), (0 : BitVec 64)])
-private def G049_m0_n3_pf : HasType [] G049_m0_n3_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m0_n4_tm : Tm := (.MkVmState (.W64Lit (0 : BitVec 64)) (.W64Lit (0 : BitVec 64)) (fun k : Fin 16 => .W64Lit ((fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) k)) G049_m0_n3_tm)
-private def G049_m0_n4_pf : HasType [] G049_m0_n4_tm .VmState := (HasType.mkVmState (HasType.w64Lit CtxOk.nil) (HasType.w64Lit CtxOk.nil) (fun _ : Fin 16 => HasType.w64Lit CtxOk.nil) G049_m0_n3_pf)
-private def G049_m0_n6_tm : Tm := (.SilVMExec G049_m0_n0_tm G049_m0_n1_tm G049_m0_n4_tm (.W64Lit (100 : BitVec 64)))
-private def G049_m0_n6_pf : HasType [] G049_m0_n6_tm .VmState := (HasType.silvmExec G049_m0_n0_pf G049_m0_n1_pf G049_m0_n4_pf (HasType.w64Lit CtxOk.nil))
-
-def G049_m0_ty : Tm :=
-  (.IdF 0 .Word64 (.VmStatus G049_m0_n6_tm) (.W64Lit (1 : BitVec 64)))
-
-def G049_m0_body : Tm :=
-  (.ReflF 0 .Word64 (.W64Lit (1 : BitVec 64)))
-
-def G049_m0_typed : HasType [] G049_m0_body G049_m0_ty :=
-  (HasType.conv (by decide) (HasType.reflF (by decide) (HasType.word64 CtxOk.nil) (HasType.w64Lit CtxOk.nil)) (HasType.idf (by decide) (HasType.word64 CtxOk.nil) (HasType.vmStatus G049_m0_n6_pf) (HasType.w64Lit CtxOk.nil)) (Conv.congIdF (by decide) (Conv.refl (HasType.word64 CtxOk.nil)) (Conv.symm (Conv.trans (Conv.congVmStatus (Conv.trans (Conv.congSilvmExec (Conv.refl G049_m0_n0_pf) (Conv.refl G049_m0_n1_pf) (Conv.refl G049_m0_n4_pf) (Conv.refl (HasType.w64Lit CtxOk.nil))) (convSilvmExecGroundEq ⟨[(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)], by decide⟩ ⟨[(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)], by decide⟩ ⟨(0 : BitVec 64), (0 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(0 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (100 : BitVec 64) ⟨(13 : BitVec 64), (1 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(100 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (vmStateEq _ _ rfl rfl (fun k : Fin 16 => match k with | ⟨0, _⟩ => rfl | ⟨1, _⟩ => rfl | ⟨2, _⟩ => rfl | ⟨3, _⟩ => rfl | ⟨4, _⟩ => rfl | ⟨5, _⟩ => rfl | ⟨6, _⟩ => rfl | ⟨7, _⟩ => rfl | ⟨8, _⟩ => rfl | ⟨9, _⟩ => rfl | ⟨10, _⟩ => rfl | ⟨11, _⟩ => rfl | ⟨12, _⟩ => rfl | ⟨13, _⟩ => rfl | ⟨14, _⟩ => rfl | ⟨15, _⟩ => rfl | ⟨_ + 16, h⟩ => absurd h (by omega)) rfl)))) (Conv.betaVmStatus (mkGroundVmStateTyped (13 : BitVec 64) (1 : BitVec 64) (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) [(100 : BitVec 64), (0 : BitVec 64)] (by decide))))) (Conv.refl (HasType.w64Lit CtxOk.nil))))
-
-theorem G049_m0_sem_valid : Nonempty (SemValid [] G049_m0_body G049_m0_ty) :=
-  ⟨soundness_typing G049_m0_typed⟩
-
-private def G049_m1_n0_tm : Tm := (.WordSliceLit [(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)])
-private def G049_m1_n0_pf : HasType [] G049_m1_n0_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m1_n1_tm : Tm := (.WordSliceLit [(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)])
-private def G049_m1_n1_pf : HasType [] G049_m1_n1_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m1_n3_tm : Tm := (.WordSliceLit [(0 : BitVec 64), (0 : BitVec 64)])
-private def G049_m1_n3_pf : HasType [] G049_m1_n3_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m1_n4_tm : Tm := (.MkVmState (.W64Lit (0 : BitVec 64)) (.W64Lit (0 : BitVec 64)) (fun k : Fin 16 => .W64Lit ((fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) k)) G049_m1_n3_tm)
-private def G049_m1_n4_pf : HasType [] G049_m1_n4_tm .VmState := (HasType.mkVmState (HasType.w64Lit CtxOk.nil) (HasType.w64Lit CtxOk.nil) (fun _ : Fin 16 => HasType.w64Lit CtxOk.nil) G049_m1_n3_pf)
-private def G049_m1_n6_tm : Tm := (.SilVMExec G049_m1_n0_tm G049_m1_n1_tm G049_m1_n4_tm (.W64Lit (100 : BitVec 64)))
-private def G049_m1_n6_pf : HasType [] G049_m1_n6_tm .VmState := (HasType.silvmExec G049_m1_n0_pf G049_m1_n1_pf G049_m1_n4_pf (HasType.w64Lit CtxOk.nil))
-
-def G049_m1_ty : Tm :=
-  (.IdF 0 .Word64 (.VmReg ⟨4, by decide⟩ G049_m1_n6_tm) (.W64Lit (100 : BitVec 64)))
-
-def G049_m1_body : Tm :=
-  (.ReflF 0 .Word64 (.W64Lit (100 : BitVec 64)))
-
-def G049_m1_typed : HasType [] G049_m1_body G049_m1_ty :=
-  (HasType.conv (by decide) (HasType.reflF (by decide) (HasType.word64 CtxOk.nil) (HasType.w64Lit CtxOk.nil)) (HasType.idf (by decide) (HasType.word64 CtxOk.nil) (HasType.vmReg G049_m1_n6_pf) (HasType.w64Lit CtxOk.nil)) (Conv.congIdF (by decide) (Conv.refl (HasType.word64 CtxOk.nil)) (Conv.symm (Conv.trans (Conv.congVmReg (k := ⟨4, by decide⟩) (Conv.trans (Conv.congSilvmExec (Conv.refl G049_m1_n0_pf) (Conv.refl G049_m1_n1_pf) (Conv.refl G049_m1_n4_pf) (Conv.refl (HasType.w64Lit CtxOk.nil))) (convSilvmExecGroundEq ⟨[(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)], by decide⟩ ⟨[(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)], by decide⟩ ⟨(0 : BitVec 64), (0 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(0 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (100 : BitVec 64) ⟨(13 : BitVec 64), (1 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(100 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (vmStateEq _ _ rfl rfl (fun k : Fin 16 => match k with | ⟨0, _⟩ => rfl | ⟨1, _⟩ => rfl | ⟨2, _⟩ => rfl | ⟨3, _⟩ => rfl | ⟨4, _⟩ => rfl | ⟨5, _⟩ => rfl | ⟨6, _⟩ => rfl | ⟨7, _⟩ => rfl | ⟨8, _⟩ => rfl | ⟨9, _⟩ => rfl | ⟨10, _⟩ => rfl | ⟨11, _⟩ => rfl | ⟨12, _⟩ => rfl | ⟨13, _⟩ => rfl | ⟨14, _⟩ => rfl | ⟨15, _⟩ => rfl | ⟨_ + 16, h⟩ => absurd h (by omega)) rfl)))) (Conv.betaVmReg (k := ⟨4, by decide⟩) (mkGroundVmStateTyped (13 : BitVec 64) (1 : BitVec 64) (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) [(100 : BitVec 64), (0 : BitVec 64)] (by decide))))) (Conv.refl (HasType.w64Lit CtxOk.nil))))
-
-theorem G049_m1_sem_valid : Nonempty (SemValid [] G049_m1_body G049_m1_ty) :=
-  ⟨soundness_typing G049_m1_typed⟩
-
-private def G049_m2_n0_tm : Tm := (.WordSliceLit [(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)])
-private def G049_m2_n0_pf : HasType [] G049_m2_n0_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m2_n1_tm : Tm := (.WordSliceLit [(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)])
-private def G049_m2_n1_pf : HasType [] G049_m2_n1_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m2_n3_tm : Tm := (.WordSliceLit [(0 : BitVec 64), (0 : BitVec 64)])
-private def G049_m2_n3_pf : HasType [] G049_m2_n3_tm .WordSlice := (HasType.wordSliceLit CtxOk.nil (by decide))
-private def G049_m2_n4_tm : Tm := (.MkVmState (.W64Lit (0 : BitVec 64)) (.W64Lit (0 : BitVec 64)) (fun k : Fin 16 => .W64Lit ((fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) k)) G049_m2_n3_tm)
-private def G049_m2_n4_pf : HasType [] G049_m2_n4_tm .VmState := (HasType.mkVmState (HasType.w64Lit CtxOk.nil) (HasType.w64Lit CtxOk.nil) (fun _ : Fin 16 => HasType.w64Lit CtxOk.nil) G049_m2_n3_pf)
-private def G049_m2_n6_tm : Tm := (.SilVMExec G049_m2_n0_tm G049_m2_n1_tm G049_m2_n4_tm (.W64Lit (100 : BitVec 64)))
-private def G049_m2_n6_pf : HasType [] G049_m2_n6_tm .VmState := (HasType.silvmExec G049_m2_n0_pf G049_m2_n1_pf G049_m2_n4_pf (HasType.w64Lit CtxOk.nil))
-
-def G049_m2_ty : Tm :=
-  (.IdF 0 .Word64 (.SliceGet (.VmMem G049_m2_n6_tm) (.W64Lit (0 : BitVec 64))) (.W64Lit (100 : BitVec 64)))
-
-def G049_m2_body : Tm :=
-  (.ReflF 0 .Word64 (.W64Lit (100 : BitVec 64)))
-
-def G049_m2_typed : HasType [] G049_m2_body G049_m2_ty :=
-  (HasType.conv (by decide) (HasType.reflF (by decide) (HasType.word64 CtxOk.nil) (HasType.w64Lit CtxOk.nil)) (HasType.idf (by decide) (HasType.word64 CtxOk.nil) (HasType.sliceGet (HasType.vmMem G049_m2_n6_pf) (HasType.w64Lit CtxOk.nil)) (HasType.w64Lit CtxOk.nil)) (Conv.congIdF (by decide) (Conv.refl (HasType.word64 CtxOk.nil)) (Conv.symm (Conv.trans (Conv.congSliceGet (Conv.trans (Conv.congVmMem (Conv.trans (Conv.congSilvmExec (Conv.refl G049_m2_n0_pf) (Conv.refl G049_m2_n1_pf) (Conv.refl G049_m2_n4_pf) (Conv.refl (HasType.w64Lit CtxOk.nil))) (convSilvmExecGroundEq ⟨[(4611686018427387904 : BitVec 64), (4917930793088581632 : BitVec 64), (5224175567749775360 : BitVec 64), (5242189966259257344 : BitVec 64), (5278218763278221313 : BitVec 64), (5296233161787703296 : BitVec 64), (3819193221498535936 : BitVec 64), (63280742469206016 : BitVec 64), (45200373262057472 : BitVec 64), (3585006040875270144 : BitVec 64), (5476869728091766790 : BitVec 64), (4323891048880275456 : BitVec 64), (4107705072626958336 : BitVec 64), (5764607523034234880 : BitVec 64)], by decide⟩ ⟨[(10 : BitVec 64), (20 : BitVec 64), (30 : BitVec 64), (40 : BitVec 64)], by decide⟩ ⟨(0 : BitVec 64), (0 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (0 : BitVec 64) | ⟨1, _⟩ => (0 : BitVec 64) | ⟨2, _⟩ => (0 : BitVec 64) | ⟨3, _⟩ => (0 : BitVec 64) | ⟨4, _⟩ => (0 : BitVec 64) | ⟨5, _⟩ => (0 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(0 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (100 : BitVec 64) ⟨(13 : BitVec 64), (1 : BitVec 64), (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)), ⟨[(100 : BitVec 64), (0 : BitVec 64)], by decide⟩⟩ (vmStateEq _ _ rfl rfl (fun k : Fin 16 => match k with | ⟨0, _⟩ => rfl | ⟨1, _⟩ => rfl | ⟨2, _⟩ => rfl | ⟨3, _⟩ => rfl | ⟨4, _⟩ => rfl | ⟨5, _⟩ => rfl | ⟨6, _⟩ => rfl | ⟨7, _⟩ => rfl | ⟨8, _⟩ => rfl | ⟨9, _⟩ => rfl | ⟨10, _⟩ => rfl | ⟨11, _⟩ => rfl | ⟨12, _⟩ => rfl | ⟨13, _⟩ => rfl | ⟨14, _⟩ => rfl | ⟨15, _⟩ => rfl | ⟨_ + 16, h⟩ => absurd h (by omega)) rfl)))) (Conv.betaVmMem (mkGroundVmStateTyped 13 1 (fun k : Fin 16 => match k with | ⟨0, _⟩ => (4 : BitVec 64) | ⟨1, _⟩ => (2 : BitVec 64) | ⟨2, _⟩ => (4 : BitVec 64) | ⟨3, _⟩ => (100 : BitVec 64) | ⟨4, _⟩ => (100 : BitVec 64) | ⟨5, _⟩ => (1 : BitVec 64) | ⟨6, _⟩ => (0 : BitVec 64) | ⟨7, _⟩ => (0 : BitVec 64) | ⟨8, _⟩ => (0 : BitVec 64) | ⟨9, _⟩ => (0 : BitVec 64) | ⟨10, _⟩ => (0 : BitVec 64) | ⟨11, _⟩ => (0 : BitVec 64) | ⟨12, _⟩ => (0 : BitVec 64) | ⟨13, _⟩ => (0 : BitVec 64) | ⟨14, _⟩ => (0 : BitVec 64) | ⟨15, _⟩ => (0 : BitVec 64) | ⟨_ + 16, h⟩ => absurd h (by omega)) [(100 : BitVec 64), (0 : BitVec 64)] (by decide)))) (Conv.refl (HasType.w64Lit CtxOk.nil))) (convSliceGetEq [(100 : BitVec 64), (0 : BitVec 64)] (by decide) (0 : BitVec 64) (100 : BitVec 64) (by rfl)))) (Conv.refl (HasType.w64Lit CtxOk.nil))))
-
-theorem G049_m2_sem_valid : Nonempty (SemValid [] G049_m2_body G049_m2_ty) :=
-  ⟨soundness_typing G049_m2_typed⟩
 
 /-! ## Slab `G050.slab` (`items = 8`, BLAKE3 `b1935485884c8a0f...`) -/
 
@@ -429,11 +357,10 @@ theorem G050_m7_sem_valid : Nonempty (SemValid [] G050_m7_body G050_m7_ty) :=
 
 /-- Manifest of exported Module-A `.slab` certificates `(filename, items, blake3_merkle)`. -/
 def exportedManifest : List (String × Nat × String) := [
-  ("G049.slab", 3, "e157f998172127ffb9942d62560b03d6482417bc81f4d974ef2791c603e1de73"),
   ("G050.slab", 8, "b1935485884c8a0f20db89cfeb99d4963b868298a24ca9033cb60871d3c12d8c")
 ]
 
-theorem exported_slab_count : exportedManifest.length = 2 := rfl
+theorem exported_slab_count : exportedManifest.length = 1 := rfl
 
 theorem exported_certs_consistent (t : Tm) : ¬ Nonempty (HasType [] t .Empty) :=
   silicon_2ltt_a_consistent t

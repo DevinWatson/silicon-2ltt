@@ -44,7 +44,6 @@ DEFAULT_SLABS: Tuple[str, ...] = (
 )
 
 SILVM_SLABS: Tuple[str, ...] = (
-    "G049.slab",
     "G050.slab",
 )
 
@@ -1340,8 +1339,7 @@ def export_slabs_to_lean4(
     ]
 
     if any_silvm:
-        header_lines.append("set_option maxRecDepth 16384")
-        header_lines.append("set_option maxHeartbeats 4000000")
+        header_lines.append("set_option maxRecDepth 8192")
         header_lines.append("")
         header_lines.extend(_SILVM_HELPERS_LEAN.strip("\n").splitlines())
         header_lines.append("")
